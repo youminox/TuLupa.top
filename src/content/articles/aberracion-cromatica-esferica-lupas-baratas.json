@@ -1,0 +1,188 @@
+{
+  "id": 254,
+  "slug": "aberracion-cromatica-esferica-lupas-baratas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Aberración Cromática y Esférica: Por Qué Fallan las Lupas Baratas",
+  "metaDescription": "Cómo reconocer halos violetas y deformación de barril al mirar una cuadrícula y qué tratamientos ópticos los eliminan por completo.",
+  "primaryKeyword": "aberracion cromatica en lupas explicacion",
+  "secondaryKeywords": [
+    "aberracion cromatica en lupas explicacion guia",
+    "aberracion cromatica en lupas explicacion explicacion",
+    "aberracion cromatica en lupas explicacion consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre aberracion cromatica en lupas explicacion con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x estándar en lupas de joyero/gemología",
+    "workingDistanceMm": "20 mm – 25 mm desde la lente al objeto",
+    "lensType": "Triplete acromático-aplanático cementado (3 elementos de vidrio)",
+    "illumination": "Luz natural o LED blanco neutro",
+    "outputOrMount": "Cuerpo metálico plegable con recubrimiento antirreflejos negro mate"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1007,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las lupas baratas de 10x fallan porque usan una o dos lentes simples que no pueden enfocar todos los colores ni los bordes en el mismo punto. Esto genera aberración cromática (halos violetas y amarillos en los contornos) y aberración esférica (líneas curvadas y bordes borrosos). Solo un triplete acromático-aplanático de tres lentes cementadas corrige ambos defectos.",
+  "comparisonTable": {
+    "caption": "Comparativa óptica entre lupa simple, doblete y triplete profesional 10x",
+    "headers": [
+      "Diseño óptico",
+      "Elementos de vidrio",
+      "Aberración cromática",
+      "Nitidez en bordes",
+      "Uso adecuado"
+    ],
+    "rows": [
+      [
+        "Lente simple (monolente)",
+        "1 lente acrílica o vidrio",
+        "Muy alta (halos de color)",
+        "Pobre (solo centro nítido)",
+        "Lectura puntual o juguete"
+      ],
+      [
+        "Doblete acromático",
+        "2 lentes (juntas o separadas)",
+        "Baja-media en el centro",
+        "Curvatura notable en bordes",
+        "Uso aficionado en monedas/sellos"
+      ],
+      [
+        "Triplete Hastings / Aplanático",
+        "3 lentes cementadas",
+        "Prácticamente nula",
+        "Plana y nítida de borde a borde",
+        "Gemología, numismática pro y botánica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Mejor Valor 10x",
+      "bestFor": "Numismática, botánica, geología y revisión de diamantes sin distorsión",
+      "category": "Lupa triplete profesional 10x",
+      "magnificationSpec": "10x reales (diámetro útil 21 mm)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "38 – 52 € / $39 – $49",
+      "keySpecs": [
+        "Lente triplete acromática y aplanática de 21 mm de diámetro",
+        "Tratamiento antirreflejos multicapa de alto contraste",
+        "Carcasa metálica robusta con acabado negro mate interior"
+      ],
+      "pros": [
+        "Campo visual muy amplio (21 mm) frente a otros tripletes de 18 mm",
+        "Imagen plana y neutra sin halos violetas al evaluar gemas o cecas"
+      ],
+      "cons": [
+        "Algo más pesada que las lupas compactas de 18 mm"
+      ],
+      "analysis": "La BelOMO 10x Triplet es famosa entre geólogos, coleccionistas de monedas y joyeros por ofrecer un triplete acromático-aplanático de 21 mm a un precio muy contenido. Al mirar una cuadrícula con ella, las líneas permanecen rectas hasta el mismo borde del marco.",
+      "queryES": "BelOMO 10x Triplet lupa joyero",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Estándar Clásico",
+      "bestFor": "Tasación gemológica, inspección técnica y quien busca máxima compacidad",
+      "category": "Lupa Hastings Triplet 10x",
+      "magnificationSpec": "10x reales (diámetro ~15,8 mm)",
+      "workingDistanceSpec": "25 mm (1 pulgada)",
+      "priceRange": "55 – 75 € / $52 – $68",
+      "keySpecs": [
+        "Diseño original Hastings de tres elementos ópticos cementados",
+        "Corrección cromática y de campo plano certificada",
+        "Cuerpo metálico abatible compacto de bolsillo"
+      ],
+      "pros": [
+        "Fidelidad cromática absoluta para clasificar color en gemas",
+        "Cabe en cualquier bolsillo o estuche de herramientas"
+      ],
+      "cons": [
+        "Diámetro de lente algo menor que la BelOMO, exige acercar más el ojo"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x lleva décadas siendo la referencia en escuelas de gemología. Su fórmula de tres vidrios con distintos índices de refracción anula cualquier franja de color falsa alrededor de inclusiones o grabados.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x lupa",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-aberracion-cromatica",
+      "heading": "Aberración cromática: por qué ves halos violetas y amarillos",
+      "level": 2,
+      "paragraphs": [
+        "La luz blanca está formada por ondas de distintos colores, desde el azul-violeta (longitud de onda corta) hasta el rojo (longitud de onda larga). Cuando esa luz atraviesa una lupa barata hecha con una sola lente convexa, el vidrio actúa como un prisma: dobla más los rayos azules que los rojos.",
+        "Como resultado, el foco azul y el foco rojo no caen en el mismo plano. Al mirar el borde de una letra negra sobre papel blanco o el contorno de una moneda plateada, aparecen franjas de color violeta, cian o amarillo que nunca existieron en el objeto real. En gemología o filatelia, este defecto arruina la evaluación del color auténtico y fatiga la vista al instante."
+      ]
+    },
+    {
+      "id": "que-es-aberracion-esferica-y-barril",
+      "heading": "Aberración esférica y distorsión: el efecto ojo de pez en los bordes",
+      "level": 2,
+      "paragraphs": [
+        "Las lentes económicas se tallan con superficies esféricas simples porque es lo más barato de moldear. Sin embargo, los rayos de luz que entran cerca del borde de la lente se desvían con más fuerza que los que pasan por el centro.",
+        "Eso provoca dos problemas visibles: la aberración esférica (la imagen nunca queda nítida del todo a la vez en el centro y en la periferia) y la distorsión geométrica (las líneas rectas se curvan hacia afuera como un barril o hacia adentro como un cojín). Si miras una hoja milimetrada con una lupa barata de 10x, solo el 30% central se ve recto y definido."
+      ],
+      "bullets": [
+        "Centro nítido y bordes borrosos: señal clásica de lente esférica sin corregir.",
+        "Líneas curvas en una cuadrícula: distorsión de barril o cojín.",
+        "Reflejos fantasmas internos: ausencia de recubrimiento antirreflejos y carcasa brillante."
+      ]
+    },
+    {
+      "id": "como-corriges-ambos-defectos-triplete",
+      "heading": "Cómo resuelve ambos fallos un triplete acromático-aplanático",
+      "level": 2,
+      "paragraphs": [
+        "Para eliminar la aberración cromática y aplanar el campo visual a la vez, los ingenieros ópticos combinan tres lentes independientes fabricadas con vidrios de distinto índice de refracción (vidrio crown y vidrio flint) cementadas entre sí con bálsamo o resina óptica.",
+        "Ese bloque de tres elementos —conocido como triplete Hastings o triplete acromático-aplanático— hace que las longitudes de onda roja, verde y azul converjan en el mismo plano focal y que los rayos periféricos enfoquen exactamente igual que los centrales. Por eso un buen triplete 10x parece ofrecer \"más aumento\" aunque marque los mismos 10x que una lupa de 5 euros: toda la superficie de la lente es utilizable."
+      ],
+      "callout": {
+        "label": "Prueba rápida de 5 segundos",
+        "text": "Apoya la lupa sobre una hoja de papel cuadriculado o una regla milimetrada. Si las líneas se doblan cerca del borde o tienen bordes azulados, la lupa no es un triplete real aunque la caja lo ponga."
+      }
+    },
+    {
+      "id": "cuidado-con-lupas-30x-y-60x-falsas",
+      "heading": "Por qué las lupas baratas de \"30x\" y \"60x\" amplifican el problema",
+      "level": 3,
+      "paragraphs": [
+        "En Amazon abundan lupas de bolsillo diminutas que prometen 30x, 40x o 60x por menos de diez euros. Al tener una curvatura extrema en un diámetro minúsculo y carecer de corrección múltiple, la aberración cromática y la curvatura de campo se disparan hasta dejar un punto útil de apenas dos milímetros. Para inspecciones serias a mano alzada, un triplete 10x auténtico ofrece mucha más información real y claridad que cualquier lupa barata de 30x."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si mi lupa de 10x es un triplete auténtico o un doblete barato?",
+      "answer": "Haz la prueba de la cuadrícula: un triplete mantiene las líneas rectas y nítidas prácticamente hasta el borde metálico sin halos de color. Además, si miras el reflejo de una lámpara sobre la lente, en un triplete verás reflejos más tenues y uniformes."
+    },
+    {
+      "question": "¿Por qué las carcasas de los tripletes buenos son negras por dentro?",
+      "answer": "El acabado negro mate absorbe la luz parásita que rebota en los bordes del metal, evitando velos blancos y aumentando el contraste de la imagen."
+    },
+    {
+      "question": "¿Qué diferencia hay entre acromático y aplanático?",
+      "answer": "Acromático significa que corrige los halos de color (aberración cromática); aplanático significa que corrige la deformación esférica para que toda la superficie plana salga enfocada de borde a borde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

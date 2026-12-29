@@ -1,0 +1,189 @@
+{
+  "id": 68,
+  "slug": "modos-alto-contraste-baja-vision-amarillo-negro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Modos de Alto Contraste en Lupas Electrónicas (Amarillo/Negro)",
+  "metaDescription": "Por qué invertir la polaridad a texto blanco o amarillo sobre fondo negro mejora la velocidad de lectura en degeneración macular y cataratas.",
+  "primaryKeyword": "modos de alto contraste baja vision dmae",
+  "secondaryKeywords": [
+    "modos de alto contraste baja vision dmae guia",
+    "modos de alto contraste baja vision dmae explicacion",
+    "modos de alto contraste baja vision dmae consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre modos de alto contraste baja vision dmae con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "MagniPros 3X Página Completa SMD LED",
+    "Eschenbach Mobilux LED 3.5x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "3x – 22x según lupa óptica o electrónica",
+    "workingDistanceMm": "Apoyo directo en pantalla o 10–15 cm en lupa LED",
+    "lensType": "Procesado digital de polaridad vs lente óptica iluminada",
+    "illumination": "Pantalla emisiva invertida vs LED SMD neutro/frío",
+    "outputOrMount": "Lupa electrónica de mano / lupa óptica iluminada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 957,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Invertir la polaridad en una lupa electrónica a texto blanco o amarillo sobre fondo negro reduce drásticamente el deslumbramiento interno del ojo (dispersión luminosa) y multiplica el contraste percibido. Esto permite leer más rápido y con menos fatiga a personas con degeneración macular (DMAE), cataratas o retinopatía diabética, algo que una lupa óptica tradicional de cristal no puede hacer porque solo amplía el brillo del papel blanco.",
+  "comparisonTable": {
+    "caption": "Comparativa de modos de contraste más útiles según patología visual",
+    "headers": [
+      "Modo de visualización",
+      "Reducción de deslumbramiento",
+      "Patologías donde más ayuda",
+      "Limitación principal"
+    ],
+    "rows": [
+      [
+        "Amarillo sobre negro",
+        "Máxima (filtra parte del azul)",
+        "DMAE, cataratas y fotofobia severa",
+        "No sirve para ver fotos o colores reales"
+      ],
+      [
+        "Blanco sobre negro",
+        "Muy alta (polaridad invertida)",
+        "Glaucoma, retinopatía y fatiga visual",
+        "Puede generar leve halo si el brillo está al 100 %"
+      ],
+      [
+        "Negro sobre blanco (artificial)",
+        "Media (mejora tinta grisácea)",
+        "Periódicos y facturas con poco contraste",
+        "Mantiene mucho fondo blanco luminoso"
+      ],
+      [
+        "Color real + LED óptico",
+        "Baja",
+        "Baja visión leve (<4x) y fotografías",
+        "Depende del contraste original del papel"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MagniPros 3X Página Completa SMD LED",
+      "badge": "Inicio accesible",
+      "bestFor": "Baja visión leve que aún lee en papel con buena iluminación uniforme",
+      "category": "Lupa óptica de página con LED",
+      "magnificationSpec": "3x reales",
+      "workingDistanceSpec": "10 – 14 cm sobre la página",
+      "priceRange": "20 – 30 € / $19 – $28",
+      "keySpecs": [
+        "Lente Fresnel acrílica gigante de página completa",
+        "Tira de LED SMD con tres temperaturas de color regulables",
+        "Diseño ultraligero para sostener sobre libros o periódicos"
+      ],
+      "pros": [
+        "Muy económica y con luz cálida regulable para evitar deslumbramiento",
+        "Cubre toda la anchura de una columna sin mover tanto la mano"
+      ],
+      "cons": [
+        "No invierte colores ni supera los 3 aumentos reales"
+      ],
+      "analysis": "Para personas en fases iniciales de presbicia o baja visión leve que todavía conservan buena sensibilidad al contraste, la MagniPros 3X aporta un campo de lectura enorme y permite cambiar el tono de sus LED a luz cálida para suavizar el reflejo del papel blanco.",
+      "queryES": "MagniPros 3X lupa pagina completa LED",
+      "queryUS": "MagniPros 3X page magnifier SMD LED"
+    },
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Óptica asférica",
+      "bestFor": "Lectura diaria rápida de prospectos y facturas con máxima nitidez",
+      "category": "Lupa óptica de mano con LED",
+      "magnificationSpec": "3.5x (10 dioptrías)",
+      "workingDistanceSpec": "~10 cm",
+      "priceRange": "65 – 85 € / $68 – $89",
+      "keySpecs": [
+        "Lente asférica PXM con recubrimiento cera-tec antirrayado",
+        "Incluye filtros deslizables para ajustar temperatura de luz",
+        "Mango ergonómico con interruptor grande y pilas AA"
+      ],
+      "pros": [
+        "Nitidez uniforme sin deformación en los bordes",
+        "Los filtros intercambiables permiten suavizar la luz blanca"
+      ],
+      "cons": [
+        "No sustituye a una lupa electrónica si hay pérdida severa de contraste"
+      ],
+      "analysis": "La Eschenbach Mobilux LED 3.5x es la referencia óptica cuando el tamaño de letra es el problema principal pero el contraste aún es aceptable. Sus filtros de luz intercambiables ayudan a reducir el brillo molesto en papel satinado, aunque a partir de 5x o en DMAE avanzada conviene dar el salto a una lupa electrónica con modo amarillo/negro.",
+      "queryES": "Eschenbach Mobilux LED 3.5x",
+      "queryUS": "Eschenbach Mobilux LED 3.5x"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-lupa-cristal-en-dmae",
+      "heading": "Por qué ampliar una letra gris con cristal no siempre permite leerla",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una persona desarrolla cataratas o degeneración macular asociada a la edad (DMAE), su retina no solo pierde agudeza para distinguir formas pequeñas: pierde sensibilidad al contraste. Un ticket de supermercado, un periódico con tinta lavada o una factura en papel reciclado se vuelven ilegibles incluso bajo una lupa de 5 aumentos.",
+        "Al encender una lupa óptica con LED potente sobre un libro blanco, toda la página refleja luz hacia el ojo. En presencia de cataratas o opacidades vítreas, esa luz blanca se dispersa dentro del globo ocular creando un velo luminoso que borra precisamente las letras oscuras."
+      ],
+      "bullets": [
+        "Papel blanco iluminado = 90 % de la pantalla emitiendo luz dispersa.",
+        "Fondo negro con texto invertido = menos del 15 % de superficie iluminada.",
+        "Resultado clínico: mayor velocidad de lectura y menos lagrimeo."
+      ]
+    },
+    {
+      "id": "ciencia-del-modo-amarillo-sobre-negro",
+      "heading": "El secreto del modo amarillo sobre negro frente al blanco sobre negro",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las lupas electrónicas (como la Eschenbach Smartlux o la HumanWare Explore) ofrecen dos modos estrella de polaridad invertida: blanco sobre negro y amarillo sobre negro.",
+        "El blanco sobre negro ofrece el contraste matemático máximo, pero en ojos muy sensibles puede generar cierto halo alrededor de las letras. El amarillo sobre negro elimina la banda azul de alta energía —la que más se dispersa en el cristalino envejecido—, logrando trazos más definidos y confortables para leer durante media hora seguida."
+      ],
+      "callout": {
+        "label": "Prueba práctica antes de comprar",
+        "text": "Puedes comprobar si tu familiar mejora con polaridad invertida activando la función 'Invertir colores' o el modo oscuro con letra amarilla en la accesibilidad de su teléfono o tablet antes de invertir en una lupa electrónica."
+      }
+    },
+    {
+      "id": "filtros-opticos-vs-digitales",
+      "heading": "Alternativas si una lupa electrónica se sale de presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Las lupas electrónicas de grado médico oscilan entre 400 y 900 euros. Si la pérdida de contraste es moderada, existen soluciones intermedias: usar una lupa óptica asférica con filtros de corte selectivo amarillo (450 nm) o gafas con filtro terapéutico amarillo/ámbar combinadas con una lupa LED regulable."
+      ]
+    },
+    {
+      "id": "tamano-de-pantalla-y-palabras",
+      "heading": "El equilibrio entre aumento y palabras por línea",
+      "level": 3,
+      "paragraphs": [
+        "Con el modo de alto contraste activado suele necesitarse ligeramente menos aumento que en color real para reconocer la misma palabra. Mantener el zoom entre 5x y 8x en lugar de subir a 15x permite ver frases completas en pantalla y leer con mucha mayor fluidez."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el modo amarillo sobre negro cansa menos que el negro sobre blanco?",
+      "answer": "Porque el fondo negro elimina el exceso de luz que rebota en el ojo y el color amarillo filtra la luz azul de onda corta, reduciendo la dispersión luminosa típica de las cataratas y la DMAE."
+    },
+    {
+      "question": "¿Sirven las apps de lupa del móvil con filtro de inversión de color?",
+      "answer": "Funcionan de forma puntual para leer un menú o etiqueta, pero las pantallas de móvil brillan mucho, tienen botones pequeños y carecen de pie de apoyo estable sobre el libro, lo que cansa el brazo en lectura larga."
+    },
+    {
+      "question": "¿A partir de qué aumento suele ser mejor pasar de lupa óptica a lupa electrónica?",
+      "answer": "Por encima de 5x o 6x, las lupas ópticas tienen lentes muy pequeñas y estrechas que muestran pocas letras a la vez. Si necesitas 6x o más, o sufres pérdida severa de contraste, una lupa electrónica de 5\" o 7\" es mucho más cómoda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

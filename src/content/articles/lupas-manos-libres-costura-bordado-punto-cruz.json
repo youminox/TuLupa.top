@@ -1,0 +1,264 @@
+{
+  "id": 229,
+  "slug": "lupas-manos-libres-costura-bordado-punto-cruz",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Mejores Lupas Manos Libres para Costura, Bordado y Punto de Cruz",
+  "metaDescription": "Comparamos lupas de cuello, gafas lupa ligeras LED y viseras con luz fría/neutra para coser y bordar durante horas sin cansar la vista ni las cervicales.",
+  "primaryKeyword": "mejores lupas manos libres para costura y bordado",
+  "secondaryKeywords": [
+    "lupa cuello bordado",
+    "gafas lupa punto de cruz",
+    "lupa costura luz led",
+    "glocusent lupa cuello"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores lupas manos libres para costura y bordado con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "YOCTOSUN LED Recargable",
+    "Carson MagniVisor Deluxe CP-60",
+    "Eschenbach maxDETAIL",
+    "Carson VisorMag"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1,5x – 3,5x reales (óptimo para costura y bastidor)",
+    "workingDistanceMm": "180 mm – 400 mm según dioptría",
+    "lensType": "Lentes acrílicas intercambiables / Galileanas / Clip-on",
+    "illumination": "LED frontal recargable por USB o sin luz en modelos ligeros",
+    "outputOrMount": "Gafas lupa ligeras, visera diadema y clip sobre gafas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1505,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para coser, bordar o hacer punto de cruz durante horas sin dolor cervical ni fatiga ocular, necesitas un aumento moderado de 1,5x a 2,5x que mantenga una distancia de trabajo cómoda de 25 a 40 cm para mover la aguja y el hilo. Opciones como las gafas ligeras YOCTOSUN LED Recargable, la visera Carson MagniVisor Deluxe CP-60, las gafas galileanas Eschenbach maxDETAIL o el clip Carson VisorMag cubren cada necesidad según uses gafas graduadas o no.",
+  "comparisonTable": {
+    "caption": "Comparativa de lupas manos libres recomendadas para costura y bordado",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Aumento útil en costura",
+      "Distancia de trabajo",
+      "Peso / Comodidad"
+    ],
+    "rows": [
+      [
+        "YOCTOSUN LED Recargable",
+        "Gafas / Diadema híbrida",
+        "1x, 1,5x, 2x, 2,5x, 3,5x",
+        "150 – 350 mm",
+        "Ligera (~75 g sin pilas), USB-C/Micro-USB"
+      ],
+      [
+        "Carson MagniVisor Deluxe CP-60",
+        "Visera diadema cerrada",
+        "1,5x, 2x, 2,5x, 3x",
+        "180 – 320 mm",
+        "Cómoda con gafas graduadas debajo"
+      ],
+      [
+        "Eschenbach maxDETAIL",
+        "Gafas galileanas",
+        "2x reales (enfocable)",
+        "400 mm (larga distancia)",
+        "49 g, sin peso en la nariz"
+      ],
+      [
+        "Carson VisorMag",
+        "Clip-on para gafas",
+        "1,5x – 3x según versión",
+        "200 – 300 mm",
+        "Ultraligera (17 g), sin luz"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Favorita Costura",
+      "bestFor": "Sesiones largas de punto de cruz y bordado con luz frontal integrada",
+      "category": "Gafas lupa LED recargables",
+      "magnificationSpec": "5 lentes intercambiables: 1,0x, 1,5x, 2,0x, 2,5x y 3,5x",
+      "workingDistanceSpec": "200 mm – 350 mm (en 1,5x y 2,0x)",
+      "priceRange": "19 – 26 € / $19 – $25",
+      "keySpecs": [
+        "Patillas desmontables intercambiables por cinta elástica trasera",
+        "Batería de litio recargable por USB (sin peso de pilas AAA)",
+        "2 niveles de brillo LED orientables hacia la tela",
+        "Estuche rígido con ranuras para las 5 lentes acrílicas"
+      ],
+      "pros": [
+        "Muy ligera sobre la nariz al prescindir de pilas desechables",
+        "La lente 1,5x y 2,0x permite enhebrar agujas y ver el bastidor entero"
+      ],
+      "cons": [
+        "Si usas gafas graduadas muy anchas, puede costar encajar las patillas",
+        "Las lentes de 3,5x obligan a acercar demasiado la tela"
+      ],
+      "analysis": "La YOCTOSUN LED Recargable es una de las compras más agradecidas para bordado en casa. Su gran ventaja frente a las viseras pesadas con 3 pilas AAA es el reparto de peso: al usar batería recargable ligera y puente nasal de goma blanda, puedes coser durante dos horas seguidas sin marcas rojas. Además, cambiar las patillas por la cinta elástica incluida evita que se deslice cuando miras hacia abajo.",
+      "queryES": "YOCTOSUN lupa gafas LED recargable",
+      "queryUS": "YOCTOSUN rechargeable headband magnifying glass"
+    },
+    {
+      "name": "Carson MagniVisor Deluxe CP-60",
+      "badge": "Mejor con Gafas",
+      "bestFor": "Quienes llevan gafas graduadas y buscan cero presión en el tabique nasal",
+      "category": "Visera lupa con luz LED",
+      "magnificationSpec": "4 lentes intercambiables: 1,5x, 2,0x, 2,5x y 3,0x",
+      "workingDistanceSpec": "180 mm – 330 mm",
+      "priceRange": "32 – 42 € / $29 – $38",
+      "keySpecs": [
+        "Diadema ajustable que reparte el peso alrededor del cráneo",
+        "Espacio holgado para llevar tus gafas graduadas debajo sin roces",
+        "Visera abatible hacia arriba al instante para mirar la tele o el patrón",
+        "Luz LED frontal de 3 diodos (usa 3 pilas AAA)"
+      ],
+      "pros": [
+        "No apoya nada sobre el puente de la nariz",
+        "Subir y bajar la visera con un dedo resulta muy práctico al consultar gráficos"
+      ],
+      "cons": [
+        "Más voluminosa y cálida que unas gafas lupa en verano",
+        "Funciona con pilas AAA en lugar de batería USB"
+      ],
+      "analysis": "Si ya usas gafas para ver de cerca o progresivas, poner unas gafas lupa encima suele resultar incómodo. La Carson MagniVisor Deluxe CP-60 soluciona ese problema apoyándose únicamente en la frente mediante una banda acolchada. Las lentes de 1,5x y 2,0x ofrecen un campo visual ancho ideal para contar hilos en tela Aida o lino fino, y basta un toque para levantar la visera cuando necesites ver de lejos.",
+      "queryES": "Carson MagniVisor Deluxe CP-60",
+      "queryUS": "Carson MagniVisor Deluxe CP-60 head worn magnifier"
+    },
+    {
+      "name": "Eschenbach maxDETAIL",
+      "badge": "Ergonomía Cervical",
+      "bestFor": "Evitar encorvar la espalda gracias a sus 40 cm de distancia de enfoque",
+      "category": "Gafas galileanas 2x",
+      "magnificationSpec": "2,0x ópticos reales con ajuste individual por ojo (±3 dpt)",
+      "workingDistanceSpec": "400 mm (40 cm constantes)",
+      "priceRange": "95 – 120 € / $99 – $125",
+      "keySpecs": [
+        "Óptica telescópica galileana alemana de 2x reales",
+        "Enfoque independiente en cada ojo para compensar miopía o hipermetropía",
+        "Peso pluma de solo 49 gramos con patillas moldeables",
+        "No requiere luz integrada (se usa con lámpara de salón o cuello)"
+      ],
+      "pros": [
+        "Te permite coser con la espalda recta apoyada en el respaldo del sofá",
+        "Calidad óptica cristalina sin distorsión en los bordes"
+      ],
+      "cons": [
+        "Precio elevado frente a viseras de plástico",
+        "Campo visual más cerrado que una lente plana de 1,5x"
+      ],
+      "analysis": "Las gafas Eschenbach maxDETAIL están diseñadas precisamente para personas que pasan muchas horas haciendo labores finas y sufren de dolor de cuello. A diferencia de las lupas simples que te obligan a acercar la tela a 20 cm de la cara, su sistema galileano enfoca a 40 cm de distancia con 2x reales. No lleva luz propia, por lo que funciona de maravilla combinada con una luz de cuello o un flexo.",
+      "queryES": "Eschenbach maxDETAIL gafas lupa",
+      "queryUS": "Eschenbach maxDETAIL magnifying glasses"
+    },
+    {
+      "name": "Carson VisorMag",
+      "badge": "Ultraligera Clip-On",
+      "bestFor": "Añadir aumento rápido sobre tus gafas graduadas de lectura sin peso extra",
+      "category": "Lupa clip-on abatible",
+      "magnificationSpec": "Disponible en +1,50 / +2,00 / +2,50 / +3,00 dioptrías (1,38x – 1,75x)",
+      "workingDistanceSpec": "220 mm – 350 mm",
+      "priceRange": "15 – 22 € / $14 – $19",
+      "keySpecs": [
+        "Pinza recubierta de goma que se sujeta al puente de cualquier gafa",
+        "Mecanismo abatible hacia arriba cuando no se necesita aumento",
+        "Peso de apenas 17 gramos con funda rígida incluida",
+        "Lentes acrílicas transparentes sin marco inferior"
+      ],
+      "pros": [
+        "Prácticamente invisible en peso y cabe en el bolso de costura",
+        "Aprovecha tu propia corrección de astigmatismo de tus gafas"
+      ],
+      "cons": [
+        "Sin iluminación LED incorporada",
+        "Aumento más moderado que una visera de 2,5x"
+      ],
+      "analysis": "El Carson VisorMag es la solución minimalista perfecta si ya tienes buena iluminación en tu rincón de costura y solo necesitas un empujón extra sobre tus gafas habituales para enhebrar o contar puntadas en telas oscuras. Al pesar solo 17 gramos y no tener carcasa lateral, no da calor ni bloquea la visión periférica.",
+      "queryES": "Carson VisorMag lupa clip gafas",
+      "queryUS": "Carson VisorMag clip-on flip-up magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-aumento-elegir-costura",
+      "heading": "Por qué 1,5x o 2x es mejor que 3,5x para bordar y hacer punto de cruz",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar una lupa manos libres para costura, es tentador colocar directamente la lente de mayor aumento (3,5x o 5x). En la práctica, ese exceso empeora la experiencia: cuanto mayor es el aumento de una lente simple, más cerca tienes que poner el bastidor de tu nariz y más estrecho se vuelve el campo de visión.",
+        "Para punto de cruz en tela Aida 14 o 16, patchwork o bordado tradicional, los aumentos entre 1,5x y 2,0x son el punto dulce. Te dejan entre 25 y 35 cm de espacio para tirar de la hebra sin golpear la visera con el brazo y mantienen nítido un área amplia del patrón."
+      ],
+      "bullets": [
+        "1,5x a 2,0x: ideal para punto de cruz, costura a mano y enhebrado cómodo.",
+        "2,5x a 3,0x: útil únicamente para petit point, lino de trama muy cerrada (32–40 ct) o sacar hilos rebeldes."
+      ]
+    },
+    {
+      "id": "luz-fria-vs-neutra-en-hilos",
+      "heading": "Luz fría frente a luz neutra: cómo afecta al color de los hilos",
+      "level": 2,
+      "paragraphs": [
+        "Las viseras económicas suelen montar LED blanco muy frío (6500K) que produce un contraste alto para distinguir los agujeros de la tela blanca, pero puede enfriar ligeramente los tonos crema, beige o azul marino muy próximos entre sí.",
+        "Si trabajas con gamas de hilos muy sutiles (como degradados DMC), combina la lupa ligera sin luz con una lámpara de cuello de temperatura regulable a 4000K–4500K, o usa el LED frontal solo cuando trabajes sobre tela negra o azul oscura."
+      ]
+    },
+    {
+      "id": "gafas-vs-visera-vs-lupa-cuello",
+      "heading": "Gafas lupa, visera o lupa de cuello: cuál cansa menos las cervicales",
+      "level": 2,
+      "paragraphs": [
+        "Cada formato reparte la carga de manera distinta. Las lupas de cuello con lente grande colgando del pecho obligan a mantener la cabeza quieta mirando hacia abajo en un ángulo fijo, lo que acaba fatigando las cervicales tras una hora.",
+        "Las gafas lupa ligeras (como YOCTOSUN) o las viseras de diadema (Carson MagniVisor) siguen el movimiento natural de tu cabeza. Si además sufres de cuello rígido, las gafas galileanas de larga distancia (Eschenbach maxDETAIL) te dejan trabajar a 40 cm con la espalda recta."
+      ],
+      "callout": {
+        "label": "Truco contra el mareo inicial",
+        "text": "Cuando uses unas gafas lupa por primera vez, mira exclusivamente al bastidor a través de ellas. Si levantas la vista para buscar algo en la habitación con la lente puesta, verás borroso y puedes marearte; súbela antes."
+      }
+    },
+    {
+      "id": "cuidado-lentes-acrilicas",
+      "heading": "Mantenimiento de las lentes intercambiables",
+      "level": 3,
+      "paragraphs": [
+        "Casi todas las viseras y gafas lupa de costura utilizan lentes acrílicas para mantener el peso bajo. No las limpies con el borde de la camiseta ni con papel de cocina, ya que las rayarás con facilidad; usa siempre la gamuza de microfibra y guárdalas en su caja compartimentada al terminar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu lupa manos libres ideal para costura",
+    "paragraphs": [
+      "Si no usas gafas graduadas para leer y buscas una solución completa con luz recargable y varias lentes, la YOCTOSUN LED Recargable ofrece la mejor relación comodidad-precio del mercado. Si llevas gafas graduadas, elige la visera Carson MagniVisor Deluxe CP-60 para no presionar tus monturas, o el clip Carson VisorMag si ya tienes buena iluminación.",
+      "Para bordadoras intensivas con dolor de cuello crónico que buscan máxima calidad óptica a 40 cm de distancia, las Eschenbach maxDETAIL justifican cada euro invertido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden usar gafas lupa encima de mis gafas graduadas de vista cansada?",
+      "answer": "Con viseras de diadema abierta como la Carson MagniVisor Deluxe CP-60 sí, cómodamente. Con gafas lupa de patillas cerradas resulta más incómodo salvo que uses un clip abatible como el Carson VisorMag."
+    },
+    {
+      "question": "¿Qué aumento es mejor para punto de cruz en tela negra?",
+      "answer": "Un aumento de 2,0x combinado con luz LED frontal dirigida directamente sobre la tela negra marca la diferencia, ya que ilumina los orificios desde arriba sin crear sombras de tu propia mano."
+    },
+    {
+      "question": "¿Las gafas lupa cansan más la vista que coser sin ellas?",
+      "answer": "Al contrario: si eliges la lente adecuada (1,5x o 2,0x) y respetas su distancia focal natural sin forzar los ojos, reducen drásticamente el esfuerzo de acomodación del cristalino."
+    },
+    {
+      "question": "¿Cuánto dura la batería de una visera LED recargable?",
+      "answer": "Modelos como la YOCTOSUN ofrecen entre 4 y 8 horas de luz continua por carga dependiendo de si usas el nivel de brillo bajo o alto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

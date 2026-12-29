@@ -1,0 +1,216 @@
+{
+  "id": 56,
+  "slug": "como-convertir-dioptrias-a-aumentos-y-distancia-focal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Cómo Convertir Dioptrías a Aumentos (X) y Distancia Focal (mm)",
+  "metaDescription": "Explicación clara de la fórmula comercial (D/4 + 1) frente a la fórmula óptica (D/4) y cómo calcular la distancia focal exacta f = 1000 / D.",
+  "primaryKeyword": "convertir dioptrias a aumentos formula",
+  "secondaryKeywords": [
+    "convertir dioptrias a aumentos formula guia",
+    "convertir dioptrias a aumentos formula explicacion",
+    "convertir dioptrias a aumentos formula consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre convertir dioptrias a aumentos formula con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.75x – 6.0x (3D a 20D)",
+    "workingDistanceMm": "50 mm – 333 mm",
+    "lensType": "Lente convergente simple / bifocal",
+    "illumination": "No aplica (física óptica general)",
+    "outputOrMount": "Lupas de mano, viseras y lámparas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1073,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la distancia focal en milímetros divide 1000 entre las dioptrías (f = 1000 / D). Para pasar dioptrías a aumentos (X) existen dos fórmulas: la comercial (M = D / 4 + 1), usada en Amazon y lámparas de mesa asumiendo acomodación ocular máxima, y la óptica estricta (M = D / 4), empleada por fabricantes de precisión como Eschenbach o Zeiss con el ojo relajado.",
+  "comparisonTable": {
+    "caption": "Tabla rápida de conversión de dioptrías a aumentos y distancia focal",
+    "headers": [
+      "Dioptrías (D)",
+      "Aumento comercial (D/4 + 1)",
+      "Aumento óptico relajado (D/4)",
+      "Distancia focal f (1000/D)",
+      "Aplicación típica"
+    ],
+    "rows": [
+      [
+        "3 D",
+        "1.75x",
+        "0.75x (+1 = 1.75x cerca)",
+        "333 mm",
+        "Lámpara lupa de lectura y manicura"
+      ],
+      [
+        "4 D",
+        "2.00x",
+        "1.00x",
+        "250 mm",
+        "Lupa de página completa o visera DA-4"
+      ],
+      [
+        "5 D",
+        "2.25x",
+        "1.25x",
+        "200 mm",
+        "Lámpara lupa estándar de taller y estética"
+      ],
+      [
+        "8 D",
+        "3.00x",
+        "2.00x",
+        "125 mm",
+        "Lupa de mano para lectura / lámpara detalle"
+      ],
+      [
+        "12 D",
+        "4.00x",
+        "3.00x",
+        "83 mm",
+        "Lupa asférica de baja visión moderada"
+      ],
+      [
+        "20 D",
+        "6.00x",
+        "5.00x",
+        "50 mm",
+        "Inserto bifocal o lupa de bolsillo"
+      ],
+      [
+        "40 D",
+        "11.0x",
+        "10.0x",
+        "25 mm",
+        "Lupa triplete de joyero / numismática"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Ejemplo 5D + 20D",
+      "bestFor": "Comprobar en la práctica el salto entre 200 mm (5D) y 50 mm (20D)",
+      "category": "Lámpara lupa bifocal",
+      "magnificationSpec": "5D (2.25x) + inserto 20D (6x)",
+      "workingDistanceSpec": "200 mm principal / 50 mm en inserto",
+      "priceRange": "75 – 95 € / $79 – $99",
+      "keySpecs": [
+        "Cristal principal de 5 dioptrías (178 mm de diámetro)",
+        "Lente secundaria incrustada de 20 dioptrías",
+        "Iluminación SMD LED de 1200 lúmenes"
+      ],
+      "pros": [
+        "Permite trabajar cómodo a 20 cm y bajar a 5 cm solo cuando hace falta",
+        "Evita comprar dos lámparas diferentes"
+      ],
+      "cons": [
+        "El círculo bifocal ocupa una pequeña zona inferior del campo visual"
+      ],
+      "analysis": "La Neatfi XL Bifocal ilustra perfectamente las matemáticas de las dioptrías: su lente principal de 5D te da 200 mm de distancia focal para manejar herramientas, mientras que el inserto de 20D concentra 6x comerciales reduciendo el enfoque a apenas 50 mm.",
+      "queryES": "Neatfi XL Bifocal lampara lupa 1200lm",
+      "queryUS": "Neatfi XL Bifocal magnifying lamp 1200lm"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "5D Alta Claridad",
+      "bestFor": "Trabajos continuos a 200 mm con máxima iluminación",
+      "category": "Lámpara lupa profesional",
+      "magnificationSpec": "5D (2.25x comerciales)",
+      "workingDistanceSpec": "200 mm nominales",
+      "priceRange": "110 – 140 € / $115 – $145",
+      "keySpecs": [
+        "Lente única de 5 dioptrías sin inserto bifocal",
+        "2200 lúmenes regulables en brillo y temperatura",
+        "Brazo metálico de largo alcance"
+      ],
+      "pros": [
+        "Superficie óptica limpia al 100 % sin saltos de aumento",
+        "Excelente contraste en piezas metálicas y piel"
+      ],
+      "cons": [
+        "Sin zona de aumento extra para microcomponentes"
+      ],
+      "analysis": "Si buscas aprovechar los 200 mm de distancia focal que definen a una lente de 5D sin interrupciones en el cristal, la Neatfi Elite HD XL ofrece la combinación más luminosa de su categoría.",
+      "queryES": "Neatfi Elite HD XL lampara lupa 2200lm",
+      "queryUS": "Neatfi Elite HD XL magnifying lamp 2200lm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-divide-entre-4",
+      "heading": "De dónde sale el número 4 en la fórmula de aumentos",
+      "level": 2,
+      "paragraphs": [
+        "El número 4 no es arbitrario: proviene de la distancia mínima de visión distinta estándar del ojo humano, fijada convencionalmente en 25 centímetros (0,25 metros). Como 1 metro dividido entre 0,25 metros es igual a 4, la potencia de referencia para comparar cualquier lupa se expresa en cuartos de metro.",
+        "Cuando sostienes un objeto a 25 cm sin lupa, lo ves a tamaño 1x. Si interpones una lente convergente y acercas el objeto hasta su plano focal, la imagen proyectada sobre tu retina ocupa un ángulo mayor proporcional a D / 4."
+      ]
+    },
+    {
+      "id": "formula-comercial-vs-optica",
+      "heading": "Fórmula comercial (D/4 + 1) frente a fórmula óptica (D/4): por qué no coinciden",
+      "level": 2,
+      "paragraphs": [
+        "Si comparas una lámpara lupa genérica de Amazon con una lupa alemana de Eschenbach o Zeiss, notarás que con las mismas dioptrías declaran aumentos distintos. La razón es el estado de acomodación del ojo que asume cada fórmula.",
+        "La fórmula óptica estricta (M = D / 4) asume que colocas el objeto exactamente en la distancia focal de la lente y que tu ojo mira al infinito completamente relajado, sin forzar el cristalino. En cambio, la fórmula comercial (M = D / 4 + 1) asume que acercas el objeto un poco más adentro de la distancia focal y sumas el esfuerzo máximo de acomodación de tu ojo joven a 25 cm, añadiendo un \"+1\" artificial al resultado."
+      ],
+      "bullets": [
+        "En una lente de 4D: M = 4/4 = 1x óptico (no amplía con ojo relajado), pero se vende como 2x comercial (4/4 + 1).",
+        "En una lente de 8D: M = 2x óptico frente a 3x comercial.",
+        "En potencias altas como 40D (joyería): la diferencia relativa se reduce (10x frente a 11x)."
+      ],
+      "callout": {
+        "label": "Cómo evitar engaños al comprar",
+        "text": "Pide o calcula siempre las dioptrías (D) o la distancia focal en milímetros. Un fabricante puede llamar \"3x\" a una lente de 8D usando D/4 + 1, o llamar \"3x\" a una lente de 12D usando D/4."
+      }
+    },
+    {
+      "id": "calcular-distancia-focal-exacta",
+      "heading": "Cómo calcular la distancia focal exacta en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "La distancia focal (f) indica la separación máxima entre la lente y el objeto para que la imagen sea nítida con el ojo relajado. Su cálculo es exacto y universal: f (en mm) = 1000 / D.",
+        "Por ejemplo, una lupa de 5 dioptrías tiene f = 1000 / 5 = 200 mm (20 cm). Una lupa de joyero de 10x reales (40D) tiene f = 1000 / 40 = 25 mm (2,5 cm). Si acercas la lupa más allá de esa distancia, la imagen sigue enfocada gracias a la acomodación de tu ojo; si la alejas más allá de f, la imagen se invierte y se vuelve borrosa."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-con-lupa-sin-etiqueta",
+      "heading": "Truco casero para averiguar las dioptrías de una lupa sin etiqueta",
+      "level": 3,
+      "paragraphs": [
+        "Si tienes una lupa antigua en un cajón y no sabes cuántas dioptrías tiene, enfoca la luz de una ventana lejana o del techo sobre una hoja de papel blanco en la mesa. Mide con una regla los milímetros entre la lente y el punto nítido proyectado en el papel: esa es su distancia focal f. Divide 1000 entre esos milímetros y obtendrás las dioptrías exactas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué una lupa marcada como 2x a veces casi no aumenta?",
+      "answer": "Porque muchos vendedores aplican la fórmula comercial D/4 + 1 a lentes de solo 4 dioptrías (4/4 + 1 = 2x). Con el ojo relajado, una lente de 4D ofrece apenas 1x de aumento angular neto."
+    },
+    {
+      "question": "¿La distancia focal es igual a la distancia a la que debo poner el ojo?",
+      "answer": "No exactamente. La distancia focal mide la separación entre el objeto y la lente. En lupas de mano de bajo aumento puedes mantener el ojo a 20–30 cm de la lente; en lupas de 10x (25 mm de focal) conviene acercar el ojo casi al cristal para no perder campo visual."
+    },
+    {
+      "question": "¿Se suman las dioptrías si pongo dos lupas una encima de otra?",
+      "answer": "Sí, de forma aproximada cuando están juntas: dos lentes de 4D pegadas equivalen a unos 8D (reduciendo la distancia focal a la mitad, 125 mm), aunque aumentan las aberraciones y los reflejos internos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

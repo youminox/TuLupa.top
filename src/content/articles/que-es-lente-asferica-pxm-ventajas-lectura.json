@@ -1,0 +1,190 @@
+{
+  "id": 58,
+  "slug": "que-es-lente-asferica-pxm-ventajas-lectura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Qué Es una Lente Asférica (PXM) y Por Qué Reduce la Distorsión",
+  "metaDescription": "Explicación clara de la geometría asférica en lupas de lectura de alto aumento frente a lentes biconvexas tradicionales de cristal grueso.",
+  "primaryKeyword": "que es una lente asferica lupa pxm",
+  "secondaryKeywords": [
+    "que es una lente asferica lupa pxm guia",
+    "que es una lente asferica lupa pxm explicacion",
+    "que es una lente asferica lupa pxm consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre que es una lente asferica lupa pxm con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "MagniPros 3X Página Completa SMD LED",
+    "Eschenbach Mobilux LED 3.5x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "3x – 12.5x sin aberración periférica",
+    "workingDistanceMm": "20 mm – 130 mm",
+    "lensType": "Asférica de resina óptica PXM con capa dura",
+    "illumination": "SMD LED calibrado",
+    "outputOrMount": "Lupas de mano y apoyo para lectura"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lente asférica abandona la curvatura esférica uniforme de las lupas clásicas y aplana progresivamente su perfil hacia los bordes para que todos los rayos de luz converjan en un único plano nítido. Cuando se fabrica en material PXM —un polímero óptico ligero patentado con recubrimiento antirrayado—, permite construir lupas de 3.5x a 12x mucho más delgadas, ligeras y sin deformación lateral que las lentes biconvexas de cristal grueso.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre lente biconvexa esférica de vidrio y lente asférica PXM",
+    "headers": [
+      "Característica",
+      "Lente biconvexa esférica (vidrio)",
+      "Lente asférica PXM",
+      "Beneficio al leer"
+    ],
+    "rows": [
+      [
+        "Geometría de superficie",
+        "Radio de curvatura constante (parte de una esfera)",
+        "Radio variable, más plano hacia el borde",
+        "Elimina el efecto barril o cojín en los márgenes"
+      ],
+      [
+        "Nitidez fuera del centro",
+        "Solo nítida en el 50–60 % central (a > 3x)",
+        "Nítida en el 90–95 % del diámetro",
+        "Lees toda la línea sin mover la lupa constantemente"
+      ],
+      [
+        "Peso y grosor a 5x",
+        "Gruesa y pesada en el centro",
+        "Delgada y un 50 % más ligera",
+        "Menos fatiga en muñeca y dedos"
+      ],
+      [
+        "Resistencia a caídas",
+        "Frágil (puede astillarse)",
+        "Muy resistente a impactos + capa Cera-Tec",
+        "Segura para uso diario en casa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Referencia Asférica PXM",
+      "bestFor": "Lectura frecuente con distorsión mínima y personas mayores con baja visión",
+      "category": "Lupa asférica PXM con LED",
+      "magnificationSpec": "3.5x (10 D) asférica PXM",
+      "workingDistanceSpec": "100 mm",
+      "priceRange": "65 – 85 € / $68 – $89",
+      "keySpecs": [
+        "Lente asférica PXM de 75 x 50 mm con tratamiento duro Cera-Tec",
+        "Iluminación SMD LED con 3 filtros de temperatura de color",
+        "Peso ultraligero equilibrado en el mango"
+      ],
+      "pros": [
+        "Imagen rectangular nítida de esquina a esquina",
+        "No pesa en la mano ni se rompe si cae al suelo"
+      ],
+      "cons": [
+        "Cuesta más del doble que una lupa acrílica convencional"
+      ],
+      "analysis": "La Eschenbach Mobilux LED 3.5x es el ejemplo clásico de por qué la óptica asférica PXM justifica su precio. A 10 dioptrías, una lupa esférica ordinaria deformaría los renglones en cuanto te alejas del centro; aquí las columnas de texto se mantienen rectas y definidas en toda la lente.",
+      "queryES": "Eschenbach Mobilux LED 3.5x lupa",
+      "queryUS": "Eschenbach Mobilux LED 3.5x magnifier"
+    },
+    {
+      "name": "MagniPros 3X Página Completa SMD LED",
+      "badge": "Alternativa Fresnel Amplia",
+      "bestFor": "Quien prioriza ver media página de golpe a 3x con presupuesto contenido",
+      "category": "Lupa Fresnel LED de página",
+      "magnificationSpec": "3x formato gran angular",
+      "workingDistanceSpec": "120 mm – 160 mm",
+      "priceRange": "20 – 28 € / $21 – $29",
+      "keySpecs": [
+        "Lente Fresnel acrílica ultrafina de 185 x 115 mm",
+        "12 LEDs SMD regulables",
+        "Mango plegable"
+      ],
+      "pros": [
+        "Campo visual gigante a precio muy asequible",
+        "Peso mínimo para su tamaño"
+      ],
+      "cons": [
+        "Los surcos concéntricos de la lente Fresnel restan algo de contraste frente al PXM"
+      ],
+      "analysis": "Aunque utiliza tecnología Fresnel en lugar de talla asférica maciza, la MagniPros 3X es la alternativa lógica cuando necesitas cubrir mucho papel de un vistazo y no pasas de 3x.",
+      "queryES": "MagniPros 3X lupa pagina completa LED",
+      "queryUS": "MagniPros 3X page magnifier SMD LED"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-defecto-de-las-lentes-esfericas",
+      "heading": "Por qué las lupas tradicionales curvan las letras en los bordes",
+      "level": 2,
+      "paragraphs": [
+        "Las lupas clásicas de lectura tienen caras biconvexas esféricas: su perfil forma parte de una esfera perfecta porque es la forma más barata de pulir vidrio o inyectar plástico. Hasta 2x de aumento ese diseño funciona de forma aceptable, pero en cuanto subes a 3.5x, 5x o más, aparece la aberración esférica.",
+        "En una lente esférica muy curvada, los rayos de luz que atraviesan la zona exterior se desvían con más fuerza que los que pasan por el centro. El resultado sobre el papel es evidente: las palabras del centro se ven nítidas, mientras que las de los bordes se curvan hacia adentro o hacia afuera (distorsión de barril o cojín) y pierden foco."
+      ]
+    },
+    {
+      "id": "geometria-asferica-explicada",
+      "heading": "Qué cambia exactamente en una lente asférica",
+      "level": 2,
+      "paragraphs": [
+        "Una lente asférica abandona el radio constante de la esfera y aplica una ecuación polinómica que reduce suavemente la curvatura desde el eje central hasta el perímetro. Al aplanar el borde de forma calculada, los rayos periféricos enfocan exactamente en el mismo plano que los centrales.",
+        "En la práctica, esto permite dos ventajas inmediatas: puedes mantener un diámetro de lente amplio incluso en aumentos altos (4x, 5x, 7x), y puedes leer líneas completas de texto con total nitidez de extremo a extremo sin sentir mareo al desplazar la lupa."
+      ],
+      "bullets": [
+        "Menor grosor en el centro de la lente.",
+        "Campo visual útil hasta un 40 % más ancho que en una lente esférica equivalente.",
+        "Ausencia de líneas curvas que fatigan el cerebro durante la lectura."
+      ]
+    },
+    {
+      "id": "que-es-el-material-pxm",
+      "heading": "Qué es el PXM y en qué se diferencia del acrílico barato",
+      "level": 2,
+      "paragraphs": [
+        "PXM es la denominación comercial de Eschenbach Optik para su resina óptica de polimetilmetacrilato de alta pureza, moldeada bajo tolerancias de precisión imposibles en lupas genéricas. Pesa menos de la mitad que el vidrio crown (densidad ~1,19 g/cm³ frente a ~2,5 g/cm³ del cristal) y tiene una transmisión luminosa superior al 92 %.",
+        "Su punto fuerte frente al acrílico sin tratar es el recubrimiento duro Cera-Tec aplicado por inmersión o vacío. Esta capa protectora eleva la resistencia superficial frente a arañazos y huellas, evitando que la lente se vuelva opaca tras unos meses dentro de un bolso o cajón."
+      ],
+      "callout": {
+        "label": "Cómo identificar una lente asférica real",
+        "text": "Mira de canto o desliza el dedo suavemente desde el centro hacia el borde de una lupa de 4x o 5x. En una asférica notarás cómo la curva se suaviza hacia el marco en lugar de caer de golpe, y al mirar una cuadrícula o texto impreso las líneas cercanas al borde seguirán paralelas."
+      }
+    },
+    {
+      "id": "cuando-compensa-pagar-por-pxm-asferico",
+      "heading": "Cuándo merece la pena invertir en óptica asférica PXM",
+      "level": 3,
+      "paragraphs": [
+        "Si solo necesitas 2x para leer un titular de vez en cuando, una lente esférica o Fresnel económica cumple sin problemas. Pero si tú o un familiar dependéis de aumentos de 3.5x o superiores para leer todos los días durante más de 20 minutos, la geometría asférica PXM marca la diferencia entre leer con fluidez o abandonar el libro por cansancio ocular."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las lentes asféricas PXM son de cristal o de plástico?",
+      "answer": "Son de resina óptica polimérica (un acrílico de grado óptico avanzado), no de vidrio mineral. Gracias a ello pesan la mitad y no se rompen si se caen, manteniendo una claridad equivalente al cristal gracias a su tratamiento duro antirrayado."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre una lente asférica y una aplanática?",
+      "answer": "Una lente asférica corrige la aberración esférica con un único elemento de curvatura variable, ideal para lupas de lectura de 3x a 12x. Un sistema aplanático o triplete combina dos o tres lentes pegadas de distinto índice de refracción, típico en lupas de joyero de 10x a 20x."
+    },
+    {
+      "question": "¿Puedo limpiar una lente PXM con alcohol?",
+      "answer": "No se recomienda usar alcohol puro, acetona ni limpiacristales agresivos porque pueden dañar el recubrimiento duro con el tiempo. Límpiala con agua tibia, una gota de jabón neutro y microfibra suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

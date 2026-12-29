@@ -1,0 +1,195 @@
+{
+  "id": 49,
+  "slug": "que-es-apertura-numerica-resolucion-microscopio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Apertura Numérica (NA) y Límite de Resolución en Microscopía",
+  "metaDescription": "Por qué la apertura numérica importa más que los aumentos impresos en la caja y cuál es el límite físico real del aumento útil en microscopios ópticos.",
+  "primaryKeyword": "apertura numerica microscopio explicacion",
+  "secondaryKeywords": [
+    "apertura numerica microscopio explicacion guia",
+    "apertura numerica microscopio explicacion explicacion",
+    "apertura numerica microscopio explicacion consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre apertura numerica microscopio explicacion con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "Bresser Junior Biolux SEL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Aumento útil máximo = 1000 × NA (~1250x en aceite)",
+    "workingDistanceMm": "0,13 mm (NA 1,25) – 18 mm (NA 0,10)",
+    "lensType": "Objetivos acromáticos / plan-acromáticos DIN",
+    "illumination": "Condensador Abbe NA 1,25 con diafragma iris",
+    "outputOrMount": "Rosca RMS estándar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1130,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Apertura Numérica (NA) mide cuánta luz y detalle angular es capaz de recoger el objetivo de un microscopio según la fórmula NA = n · sen(α). Es el parámetro que fija el límite de resolución física: a mayor NA, menor distancia mínima entre dos puntos distinguibles (hasta ~0,22 micras en aceite 1,25 NA) y mayor aumento útil real, limitado por ley física a 1000 × NA.",
+  "comparisonTable": {
+    "caption": "Relación real entre objetivo, Apertura Numérica (NA), resolución óptica y aumento útil máximo",
+    "headers": [
+      "Objetivo típico",
+      "NA grabada",
+      "Medio entre lente y muestra",
+      "Límite de resolución (550 nm)",
+      "Aumento útil máximo (1000 × NA)"
+    ],
+    "rows": [
+      [
+        "4x (exploración)",
+        "0,10",
+        "Aire (n = 1,00)",
+        "2,75 micras",
+        "100x totales"
+      ],
+      [
+        "10x (tejidos)",
+        "0,25",
+        "Aire (n = 1,00)",
+        "1,10 micras",
+        "250x totales"
+      ],
+      [
+        "40x (células)",
+        "0,65",
+        "Aire (n = 1,00)",
+        "0,42 micras",
+        "650x totales"
+      ],
+      [
+        "100x (bacterias)",
+        "1,25",
+        "Aceite de inmersión (n = 1,515)",
+        "0,22 micras",
+        "1250x totales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope M150C-I",
+      "badge": "Objetivos DIN reales",
+      "bestFor": "Trabajar con objetivos acromáticos calibrados (NA 0,10, 0,25 y 0,65) con aumento útil real",
+      "category": "Microscopio biológico",
+      "magnificationSpec": "40x – 1000x (con ocular 25x)",
+      "workingDistanceSpec": "0,5 mm – 6 mm",
+      "priceRange": "115 – 145 € / $119 – $149",
+      "keySpecs": [
+        "Objetivos DIN estándar con Apertura Numérica grabada en el barrilete",
+        "Condensador de lente única 0,65 NA adaptado al objetivo de 40x",
+        "Enfoque fino micrométrico para planos de profundidad reducida"
+      ],
+      "pros": [
+        "Cumple las especificaciones reales de NA en 4x, 10x y 40x",
+        "Permite actualizar objetivos a rosca RMS estándar"
+      ],
+      "cons": [
+        "Con el ocular de 25x sobre el objetivo 40x (1000x) entras ya en aumento vacío"
+      ],
+      "analysis": "El AmScope M150C-I permite comprobar en la práctica la regla de la Apertura Numérica: con el ocular 10x y el objetivo 40x (NA 0,65) obtienes 400x sumamente nítidos; si cambias al ocular 25x para llegar a 1000x sin objetivo de inmersión, la imagen se agranda pero no revela detalles nuevos.",
+      "queryES": "AmScope M150C-I microscopio",
+      "queryUS": "AmScope M150C-I microscope"
+    },
+    {
+      "name": "Bresser Junior Biolux SEL",
+      "badge": "Ejemplo de aumento vacío",
+      "bestFor": "Uso educativo hasta 400x entendiendo por qué las cifras de 1600x con Barlow son comerciales",
+      "category": "Microscopio didáctico",
+      "magnificationSpec": "40x – 1600x nominal",
+      "workingDistanceSpec": "1 mm – 10 mm",
+      "priceRange": "85 – 110 € / $90 – $115",
+      "keySpecs": [
+        "Objetivos 4x, 10x y 40x con lente Barlow 2x integrada",
+        "Oculares WF10x y WF20x intercambiables",
+        "Iluminación LED regulable"
+      ],
+      "pros": [
+        "Excelente nitidez en sus rangos reales de 40x, 100x y 400x",
+        "Kit completo para aprendizaje escolar"
+      ],
+      "cons": [
+        "El modo 1600x (40x × 20x × 2x) supera el límite de difracción del objetivo 40x"
+      ],
+      "analysis": "El Bresser Junior Biolux SEL es un caso de libro para entender la diferencia entre aumento nominal y resolución óptica. Sus combinaciones de 40x a 400x son totalmente válidas para explorar tejidos vegetales, mientras que el salto a 1600x mediante ocular 20x y Barlow ilustra el concepto de aumento vacío.",
+      "queryES": "Bresser Junior Biolux SEL microscopio",
+      "queryUS": "Bresser Junior Biolux SEL microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significan-los-numeros-en-el-objetivo",
+      "heading": "Cómo leer los números grabados en el cuerpo de un objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Si miras de cerca el cilindro metálico de cualquier objetivo de microscopio, verás una inscripción como \"40/0.65\" o \"100/1.25 Oil\". El primer número (40 o 100) indica el aumento propio del objetivo; el segundo número (0,65 o 1,25) es su Apertura Numérica (NA), y determina la calidad real de lo que vas a ver.",
+        "La fórmula física es NA = n · sen(α), donde \"n\" es el índice de refracción del medio que hay entre la lente frontal y el cubreobjetos (1,00 para el aire y 1,515 para el aceite de inmersión), y \"α\" es la mitad del ángulo máximo del cono de luz que logra entrar en el objetivo."
+      ],
+      "bullets": [
+        "Un objetivo 40x con NA 0,65 recoge un cono de luz mucho más ancho que un 40x barato con NA 0,40, capturando detalles más finos y una imagen más luminosa.",
+        "Por geometría óptica, sen(α) nunca puede llegar a 1, así que ningún objetivo \"seco\" (en aire) puede superar nunca una NA de 0,95."
+      ]
+    },
+    {
+      "id": "limite-de-abbe-y-difraccion-de-la-luz",
+      "heading": "La barrera de Ernst Abbe: por qué la luz no puede enfocarlo todo",
+      "level": 2,
+      "paragraphs": [
+        "En 1873 el físico Ernst Abbe demostró que los microscopios ópticos están limitados por la difracción de la propia onda de luz, sin importar lo perfecto que sea el pulido del cristal. La distancia mínima \"d\" a la que dos puntos se ven separados y no como una sola mancha sigue la ecuación d = λ / (2 × NA).",
+        "Para luz verde-amarilla en el centro del espectro visible (λ ≈ 550 nanómetros), un objetivo 40x de NA 0,65 resuelve detalles de hasta 0,42 micras. Solo cuando pasamos a un objetivo 100x de inmersión en aceite (NA 1,25) bajamos el límite hasta unas 0,22 micras (220 nanómetros), el umbral físico máximo de un microscopio óptico convencional."
+      ],
+      "callout": {
+        "label": "Por qué se usa aceite en el objetivo 100x",
+        "text": "Al salir del cubreobjetos hacia el aire, los rayos más inclinados rebotan por reflexión interna y se pierden. El aceite de inmersión tiene el mismo índice de refracción que el vidrio (1,515), eliminando el salto óptico y permitiendo alcanzar NA 1,25–1,40."
+      }
+    },
+    {
+      "id": "aumento-vacio-la-trampa-del-2000x",
+      "heading": "Aumento vacío: por qué \"2000x\" con ocular 20x es puro marketing",
+      "level": 2,
+      "paragraphs": [
+        "En microscopía existe una regla de oro llamada rango de aumento útil, situada entre 500 × NA y 1000 × NA. Por debajo de 500 × NA tu ojo no aprovecha todo el detalle que el objetivo ya resolvió; por encima de 1000 × NA entras en lo que se denomina \"aumento vacío\": haces la imagen más grande y oscura sin añadir ni un ápice de información nueva.",
+        "Por ejemplo, muchos microscopios económicos anuncian \"1600x\" o \"2000x\" combinando un objetivo 40x (NA 0,65) con un ocular 20x y una lente Barlow 2x. Dado que 1000 × 0,65 = 650x, cualquier aumento por encima de 650x con ese objetivo solo agranda la borrosidad de la difracción y oscurece el campo visual."
+      ]
+    },
+    {
+      "id": "papel-del-condensador-abbe",
+      "heading": "El condensador olvidado: de nada sirve NA 1,25 si la luz entra a NA 0,65",
+      "level": 3,
+      "paragraphs": [
+        "La resolución real del sistema depende de la suma de la NA del objetivo y la NA del condensador situado bajo la platina: d = λ / (NA_objetivo + NA_condensador). Por eso los microscopios de gama media y laboratorio montan un condensador Abbe de NA 1,25 con diafragma iris regulable.",
+        "Si un microscopio barato incluye un objetivo 100x de aceite pero solo lleva un disco de plástico con agujeros bajo la platina (NA efectiva ~0,65), nunca obtendrás el contraste ni la nitidez real para la que fue diseñado ese objetivo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conviene comprar oculares de 20x o 25x para ver más grande?",
+      "answer": "Casi nunca. Un ocular de 10x de campo amplio (WF10x) suele aprovechar por completo la Apertura Numérica de objetivos 4x, 10x, 40x y 100x. Pasar a 20x o 25x reduce drásticamente el campo visual, oscurece la imagen y genera aumento vacío."
+    },
+    {
+      "question": "¿Qué NA mínima debería tener un microscopio escolar decente?",
+      "answer": "Los valores estándar DIN son 0,10 en el 4x, 0,25 en el 10x y 0,65 en el 40x. Si un microscopio no indica la NA en sus objetivos o declara cifras inferiores en el 40x, la calidad óptica suele ser de juguete."
+    },
+    {
+      "question": "¿Puedo usar aceite de oliva o aceite de bebé en lugar de aceite de inmersión?",
+      "answer": "No es recomendable: su índice de refracción es distinto al 1,515 del vidrio, se oxidan, pueden disolver el cemento de la lente frontal del objetivo y son muy difíciles de limpiar sin dejar residuos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

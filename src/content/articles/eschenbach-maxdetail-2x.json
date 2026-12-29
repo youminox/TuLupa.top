@@ -1,0 +1,228 @@
+{
+  "id": 32,
+  "slug": "eschenbach-maxdetail-2x",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Eschenbach maxDETAIL (2x a 40 cm): Análisis de las Gafas Lupa",
+  "metaDescription": "Análisis de las gafas-lupa galileanas alemanas Eschenbach maxDETAIL con ajuste de dioptrías independiente por ojo y gran distancia de trabajo de 40 cm.",
+  "primaryKeyword": "eschenbach maxdetail",
+  "secondaryKeywords": [
+    "eschenbach maxdetail opiniones",
+    "gafas lupa galileanas 2x",
+    "maxdetail 40 cm distancia trabajo",
+    "eschenbach maxdetail baja vision"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir eschenbach maxdetail con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Eschenbach maxDETAIL",
+    "Eschenbach laboMED",
+    "Donegan OptiVISOR DA-4"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x fijo (sistema telescópico galileano)",
+    "workingDistanceMm": "400 mm (40 cm constantes)",
+    "lensType": "Óptica galileana PXM ligera de precisión alemana",
+    "illumination": "Sin LED integrado (luz ambiente o lámpara de mesa)",
+    "outputOrMount": "Montura de gafa (49 g) con ajuste independiente de -3 a +3 D por ojo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1287,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las Eschenbach maxDETAIL son unas gafas-lupa galileanas alemanas únicas por ofrecer 2 aumentos reales a una distancia de trabajo comodísima de 40 cm, lo que evita encorvar el cuello durante horas. Con solo 49 gramos y ajuste independiente de -3 a +3 dioptrías en cada ojo, son ideales para odontología ligera, electrónica, modelismo, lectura en baja visión y música; su único límite es un campo visual más estrecho que el de una visera abierta y un precio cercano a los 110 euros.",
+  "comparisonTable": {
+    "caption": "Eschenbach maxDETAIL frente a Eschenbach laboMED y Donegan OptiVISOR DA-4",
+    "headers": [
+      "Modelo",
+      "Diseño óptico",
+      "Aumento",
+      "Distancia de trabajo",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Eschenbach maxDETAIL",
+        "Galileano en gafa (49 g)",
+        "2x",
+        "40 cm",
+        "Ajuste dioptrías independiente (-3/+3 D)"
+      ],
+      [
+        "Eschenbach laboMED",
+        "Lupa binocular en gafa",
+        "2x / 2,5x / 3x",
+        "13 – 25 cm",
+        "Mayor campo visual, distancia más corta"
+      ],
+      [
+        "Donegan OptiVISOR DA-4",
+        "Visera binocular vidrio",
+        "2x",
+        "25 cm",
+        "Más barata y con campo amplio, menor distancia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach maxDETAIL",
+      "badge": "Referencia Galileana 40 cm",
+      "bestFor": "Trabajo sentado recto (40 cm), baja visión, electrónica, maquetas y lectura",
+      "category": "Gafas lupa galileanas de precisión",
+      "magnificationSpec": "2x fijo",
+      "workingDistanceSpec": "400 mm (40 cm)",
+      "priceRange": "95 – 125 € / $85 – $115",
+      "keySpecs": [
+        "Sistema telescópico galileano fabricado en Alemania",
+        "Compensación independiente por ojo de -3,00 a +3,00 dioptrías",
+        "Peso ultraligero de 49 gramos con patillas moldeables sin herramientas",
+        "Estuche rígido de transporte incluido"
+      ],
+      "pros": [
+        "Postura ergonómica natural a 40 cm sin doblar la espalda ni acercarse",
+        "Imagen nítida, plana y sin distorsión geométrica",
+        "Muchos usuarios con miopía o presbicia leve no necesitan gafas debajo"
+      ],
+      "cons": [
+        "Campo de visión más reducido (~15 cm a 40 cm) que una visera abierta",
+        "No corrige astigmatismos fuertes ni gradúa por encima de +/-3 D"
+      ],
+      "analysis": "La genialidad de las Eschenbach maxDETAIL está en sustituir la lupa convexa tradicional por un par de pequeños telescopios de Galileo integrados en una montura de 49 gramos. En una lupa normal de 2x (+4 dioptrías), la física te obliga a acercarte a 20 o 25 cm del objeto. Con las maxDETAIL obtienes ese mismo aumento de 2x trabajando a 40 cm de distancia: puedes soldar sin respirar humo de flux, tocar un instrumento leyendo partituras o pintar miniaturas manteniendo la espalda apoyada en el respaldo de la silla. Cada ocular gira de forma independiente para ajustar de -3 a +3 dioptrías, logrando un enfoque nítido para cada ojo.",
+      "queryES": "Eschenbach maxDETAIL gafas lupa 2x",
+      "queryUS": "Eschenbach maxDETAIL 2x magnifying glasses"
+    },
+    {
+      "name": "Eschenbach laboMED",
+      "badge": "Alternativa Mayor Campo",
+      "bestFor": "Quien necesita más campo visual lateral dentro de la misma marca",
+      "category": "Gafas lupa binoculares de trabajo",
+      "magnificationSpec": "2x, 2,5x o 3x (según versión)",
+      "workingDistanceSpec": "130 – 250 mm",
+      "priceRange": "110 – 145 € / $115 – $150",
+      "keySpecs": [
+        "Lentes binoculares PXM amplias en montura ligera de gafa",
+        "Disponible en versiones de pinza (clip) para gafas graduadas",
+        "Mayor campo visual lateral que el sistema galileano",
+        "Fabricación alemana con estuche"
+      ],
+      "pros": [
+        "Campo visual más amplio para ver toda la mesa de trabajo",
+        "Disponible hasta 3x si 2x se te queda corto"
+      ],
+      "cons": [
+        "Distancia de trabajo mucho más corta (25 cm en 2x, 13 cm en 3x)",
+        "Sin rueda de ajuste dióptrico independiente"
+      ],
+      "analysis": "Dentro del propio catálogo profesional de Eschenbach, la gama laboMED (y laboCLIP) responde a quienes priorizan ver un área más ancha de golpe antes que mantener los 40 cm de distancia. Al usar lentes binoculares convencionales PXM en lugar de tubos galileanos, ofrece un campo visual más abierto y alcanza 2,5x o 3x, a cambio de exigir que te acerques más al objeto.",
+      "queryES": "Eschenbach laboMED gafas lupa",
+      "queryUS": "Eschenbach laboMED binocular loupe"
+    },
+    {
+      "name": "Donegan OptiVISOR DA-4",
+      "badge": "Alternativa Económica Vidrio",
+      "bestFor": "Uso con gafas graduadas complejas a mitad de precio",
+      "category": "Visera binocular de vidrio óptico",
+      "magnificationSpec": "2x fijo",
+      "workingDistanceSpec": "250 mm (25 cm)",
+      "priceRange": "48 – 65 € / $42 – $55",
+      "keySpecs": [
+        "Placa óptica de vidrio crown rectificado de gran anchura",
+        "Compatible con cualquier gafa graduada debajo",
+        "Visera abatible hacia arriba",
+        "Fabricada en EE. UU."
+      ],
+      "pros": [
+        "Cuesta prácticamente la mitad que las maxDETAIL",
+        "Funciona perfecta con gafas progresivas o astigmatismo alto"
+      ],
+      "cons": [
+        "Distancia de trabajo de 25 cm (15 cm más cerca que las Eschenbach)",
+        "Más voluminosa y pesada en la cabeza"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-4 ofrece el mismo aumento 2x en vidrio óptico de alta calidad por la mitad de precio que las Eschenbach maxDETAIL. ¿Por qué pagaría alguien el doble por las alemanas? Por tres motivos concretos: 40 cm de distancia libre frente a 25 cm, apenas 49 gramos sobre la cara frente a una visera completa en la cabeza, y ajuste dióptrico individual sin necesidad de llevar gafas debajo.",
+      "queryES": "Donegan OptiVISOR DA-4",
+      "queryUS": "Donegan OptiVISOR DA-4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sistema-galileano",
+      "heading": "Por qué las Eschenbach maxDETAIL logran 2x a 40 cm de distancia",
+      "level": 2,
+      "paragraphs": [
+        "En óptica simple, una lupa de +4 dioptrías amplía aproximadamente 2x pero te obliga a situar el objeto en su plano focal, alrededor de 20–25 cm. Si te alejas a 40 cm, la imagen se desenfoca.",
+        "Las Eschenbach maxDETAIL funcionan como un par de binoculares galileanos en miniatura: combinan una lente objetivo positiva delante y una lente ocular negativa detrás. Esa pareja proyecta una imagen virtual ampliada al doble de tamaño justo a 40 cm de distancia, permitiéndote trabajar con los brazos relajados sobre el escritorio."
+      ],
+      "bullets": [
+        "Distancia focal óptima: ~40 cm (con margen útil entre 35 y 45 cm).",
+        "Campo visual a 40 cm: aproximadamente 15 cm de diámetro.",
+        "Ajuste pupilar: distancia interpupilar fija de 60–68 mm adecuada para la mayoría de adultos."
+      ]
+    },
+    {
+      "id": "ajuste-dioptrias-y-baja-vision",
+      "heading": "Ajuste independiente de -3 a +3 dioptrías y uso en baja visión",
+      "level": 2,
+      "paragraphs": [
+        "Cada cilindro óptico incorpora un anillo moleteado que permite corregir desde -3,00 hasta +3,00 dioptrías por separado en el ojo izquierdo y en el derecho. Esto significa que si tienes presbicia (vista cansada) o una miopía moderada, simplemente giras cada rueda hasta ver el texto o la pieza perfectamente nítida sin llevar tus gafas de diario.",
+        "Por esa misma facilidad de enfoque y su peso mínimo de 49 gramos, muchos optometristas recomiendan las maxDETAIL para personas con baja visión que necesitan leer el periódico, etiquetas, partituras o pantallas de ordenador manteniendo una distancia cómoda."
+      ],
+      "callout": {
+        "label": "Limitación si tienes astigmatismo",
+        "text": "El ajuste cilíndrico de las maxDETAIL solo compensa esfera (miopía o hipermetropía/presbicia). Si tienes un astigmatismo superior a 1,5 dioptrías, notarás que no queda tan nítido sin tus gafas graduadas."
+      }
+    },
+    {
+      "id": "campo-visual-y-adaptacion",
+      "heading": "El periodo de adaptación: qué tener en cuenta los primeros días",
+      "level": 2,
+      "paragraphs": [
+        "Como ocurre con cualquier lupa galileana (incluidas las lupas quirúrgicas y dentales), al mirar por dos pequeños cilindros se reduce la visión periférica inmediata a través de la lente, aunque puedes mirar por encima o por debajo de la montura para coger herramientas de la mesa sin quitártelas.",
+        "Los dos primeros días conviene usarlas sentado frente a una buena lámpara de mesa hasta que tus ojos fusionen sin esfuerzo el círculo central de 15 cm."
+      ]
+    },
+    {
+      "id": "diferencia-con-maxtv",
+      "heading": "No confundir Eschenbach maxDETAIL con Eschenbach maxTV",
+      "level": 3,
+      "paragraphs": [
+        "Eschenbach fabrica otro modelo estéticamente casi idéntico llamado maxTV. Aunque por fuera parecen iguales, las maxTV están calibradas para enfocar a 3 metros de distancia (ver la televisión o teatro), mientras que las maxDETAIL están calibradas exclusivamente para 40 cm (trabajo de cerca). Verifica siempre el nombre exacto antes de comprar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿para quién merecen la pena las Eschenbach maxDETAIL?",
+    "paragraphs": [
+      "Las Eschenbach maxDETAIL son una compra sobresaliente si trabajas sentado muchas horas haciendo electrónica, modelismo, relojería ligera, odontología básica o lectura técnica y notas que las lupas de 20 euros te obligan a encorvar el cuello a 20 cm de la mesa.",
+      "En cambio, si necesitas aumentos superiores a 2x (3x o más), tienes un astigmatismo marcado que te obliga a usar tus propias gafas graduadas, o solo buscas una lupa puntual por menos de 30 euros, te resultará más práctica una visera Donegan OptiVISOR o unas gafas lupa económicas como las YOCTOSUN."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden usar las Eschenbach maxDETAIL si llevo gafas graduadas?",
+      "answer": "No están diseñadas para ponerse encima de otras gafas, ya que el ajuste integrado de -3 a +3 dioptrías sustituye a las gafas de lectura o miopía leve. Solo si tienes astigmatismo fuerte echarás en falta tus lentes graduadas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre las maxDETAIL y las maxTV?",
+      "answer": "Las maxDETAIL enfocan a 40 cm (trabajo manual, lectura, electrónica) y ofrecen 2x. Las maxTV enfocan a unos 3 metros (televisión, cine, pizarra) y ofrecen 2,1x."
+    },
+    {
+      "question": "¿Llevan luz LED integrada?",
+      "answer": "No. Las Eschenbach maxDETAIL no incluyen batería ni LED para mantener su peso en 49 gramos, aunque Eschenbach vende un clip de luz LED acoplable por separado si lo necesitas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

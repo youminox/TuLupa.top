@@ -1,0 +1,239 @@
+{
+  "id": 195,
+  "slug": "bausch-lomb-coddington-10x",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Bausch & Lomb Coddington (10x/14x/20x): Análisis y Diferencias",
+  "metaDescription": "Cómo funciona el diseño óptico Coddington de una pieza con diafragma tallado de Bausch & Lomb, sus pros frente a la Hastings Triplet y qué aumento elegir.",
+  "primaryKeyword": "bausch lomb coddington 10x",
+  "secondaryKeywords": [
+    "lupa coddington vs hastings",
+    "bausch lomb coddington opiniones",
+    "lupa cilindro optico coddington",
+    "coddington 10x 14x 20x"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir bausch lomb coddington 10x con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Bausch & Lomb Coddington 10x",
+    "Bausch & Lomb Hastings Triplet 10x",
+    "BelOMO 10x Triplet"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x / 14x / 20x según modelo",
+    "workingDistanceMm": "12 mm – 25 mm",
+    "lensType": "Cilindro de vidrio grueso con ranura diafragma central",
+    "illumination": "Luz ambiental sin LED integrado",
+    "outputOrMount": "Cuerpo metálico plegable con ojal para cordón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1561,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Bausch & Lomb Coddington 10x destaca por su diseño de bloque único de vidrio con diafragma tallado en el centro, una solución robusta que corrige gran parte de la aberración esférica a menor precio que un triplete acromático. Frente a la Hastings Triplet o la BelOMO 10x, pierde algo de planitud en los bordes y campo visual, pero sigue siendo una referencia clásica para botánica, numismática y joyería diaria.",
+  "comparisonTable": {
+    "caption": "Comparativa óptica de la Bausch & Lomb Coddington 10x frente a tripletes de referencia",
+    "headers": [
+      "Modelo",
+      "Diseño óptico",
+      "Diámetro útil",
+      "Distancia focal",
+      "Corrección de color"
+    ],
+    "rows": [
+      [
+        "Bausch & Lomb Coddington 10x",
+        "Cilindro monolítico con ranura",
+        "19,8 mm",
+        "25,4 mm (1 pulgada)",
+        "Buena en el centro; ligera franja en borde"
+      ],
+      [
+        "Bausch & Lomb Hastings Triplet 10x",
+        "3 lentes cementadas acromáticas",
+        "15,8 mm",
+        "25,4 mm",
+        "Excelente de borde a borde"
+      ],
+      [
+        "BelOMO 10x Triplet",
+        "3 lentes cementadas con revestimiento",
+        "21 mm",
+        "25 mm",
+        "Muy alta, campo amplio y luminoso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bausch & Lomb Coddington 10x",
+      "badge": "Clásico Monolítico",
+      "bestFor": "Botánica, geología de campo, sellos y revisión rápida de monedas",
+      "category": "Lupa de joyero Coddington 10x",
+      "magnificationSpec": "10x reales (40 dioptrías)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "42 – 58 € / $38 – $52",
+      "keySpecs": [
+        "Lente gruesa de una sola pieza con surco diafragma perimetral",
+        "Carcasa metálica cromada plegable que protege el vidrio en el bolsillo",
+        "Diámetro de lente de 19,8 mm con buena entrada de luz",
+        "Fabricación estadounidense con tolerancias mecánicas muy firmes"
+      ],
+      "pros": [
+        "Sin adhesivos entre lentes: no se delamina con humedad o calor extremo",
+        "Más económica que la gama Hastings Triplet de la misma marca",
+        "Cuerpo compacto y resistente a golpes en salidas al campo"
+      ],
+      "cons": [
+        "Ligera curvatura de campo y aberración cromática en el tercio exterior",
+        "Su carcasa cromada refleja luz si trabajas bajo focos muy intensos"
+      ],
+      "analysis": "La Bausch & Lomb Coddington 10x utiliza un principio óptico inventado en el siglo XIX que sigue vigente por pura física: en lugar de unir tres cristales distintos con bálsamo o resina óptica, talla una esfera gruesa de vidrio y mecaniza un surco opaco alrededor de su ecuador. Ese surco actúa como diafragma interno, bloqueando los rayos marginales que provocan el desenfoque esférico. En la mano se nota pesada y sólida, con una bisagra que mantiene la tensión tras años de abrir y cerrar. En el centro del campo ofrece una nitidez muy limpia para contar tricomas en plantas, revisar marcas de ceca o detectar inclusiones grandes en gemas. Si eres geólogo o botánico y trabajas bajo lluvia o calor húmedo, su construcción monolítica evita cualquier riesgo de separación de lentes.",
+      "queryES": "Bausch Lomb Coddington 10x lupa",
+      "queryUS": "Bausch Lomb Coddington 10x magnifier"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Estándar Cromático",
+      "bestFor": "Tasación de diamantes, relojería de precisión y numismática exigente",
+      "category": "Lupa Triplet acromática 10x",
+      "magnificationSpec": "10x reales",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "58 – 78 € / $52 – $68",
+      "keySpecs": [
+        "Tres elementos de vidrio flint y crown cementados",
+        "Corrección completa de aberración cromática y esférica",
+        "Carcasa metálica plegable compacta de 15,8 mm de apertura",
+        "Distancia de trabajo estándar de 25,4 mm"
+      ],
+      "pros": [
+        "Imagen plana hasta el último milímetro del borde",
+        "Cero halos violetas o amarillos al observar metales brillantes",
+        "Referencia aceptada en laboratorios gemológicos"
+      ],
+      "cons": [
+        "Diámetro de visión más estrecho (15,8 mm) que la BelOMO o la Coddington",
+        "Precio superior al diseño Coddington"
+      ],
+      "analysis": "Cuando comparas lado a lado la Coddington 10x con la Bausch & Lomb Hastings Triplet 10x, la diferencia salta a la vista en objetos con líneas rectas o reflejos metálicos. La Hastings combina tres vidrios de distinto índice de refracción para anular los halos de color en los bordes y aplanar el plano focal. Aunque su ventana de 15,8 mm resulta algo más pequeña y obliga a acercar bien el ojo, la fidelidad cromática es impecable para clasificar el color de gemas o evaluar el lustre original de una moneda sin engañar a la vista.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    },
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Mejor Campo Visual",
+      "bestFor": "Uso prolongado con máximo brillo y amplitud de visión",
+      "category": "Lupa Triplet 10x recubierta",
+      "magnificationSpec": "10x reales",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "45 – 62 € / $40 – $55",
+      "keySpecs": [
+        "Triple lente acromática de 21 mm de diámetro útil",
+        "Recubrimiento antirreflejos que mejora el contraste",
+        "Cuerpo metálico negro mate que evita reflejos parásitos",
+        "Incluye cordón de cuello en la mayoría de lotes"
+      ],
+      "pros": [
+        "Campo visual notablemente más amplio que las Bausch & Lomb",
+        "Acabado negro mate ideal para joyería y fotografía macro rápida",
+        "Excelente relación entre calidad óptica y precio"
+      ],
+      "cons": [
+        "Ligeramente más voluminosa en el bolsillo que la Coddington",
+        "Disponibilidad irregular según temporada en Amazon España"
+      ],
+      "analysis": "La BelOMO 10x Triplet bielorrusa es la rival natural de la Coddington cuando buscas el mismo presupuesto pero prefieres un triplete acromático. Con 21 mm de diámetro, deja pasar mucha más luz y permite abarcar monedas medianas o placas pequeñas con menos fatiga ocular. Además, su carcasa anodizada en negro mate elimina los destellos molestos que a veces produce el acabado cromado de Bausch & Lomb bajo lámparas de escritorio.",
+      "queryES": "BelOMO 10x Triplet lupa",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-lente-coddington",
+      "heading": "Cómo funciona la lente Coddington y por qué lleva una ranura central",
+      "level": 2,
+      "paragraphs": [
+        "Si miras de perfil una Bausch & Lomb Coddington, verás que el cristal es mucho más grueso que el de una lupa convencional y tiene un surco oscuro tallado en todo su perímetro. No es un defecto de fabricación ni un simple adorno: ese canal relleno de pintura negra mate actúa como un diafragma interno.",
+        "En una esfera de vidrio sencilla, los rayos de luz que entran por el centro enfocan en un punto distinto que los rayos que atraviesan los bordes curvos. Al estrechar el paso de luz justo en el ecuador del cilindro óptico, el diseño Coddington elimina los rayos oblicuos más problemáticos y entrega una imagen central sorprendentemente limpia usando una única pieza de vidrio."
+      ],
+      "bullets": [
+        "No requiere cemento óptico entre múltiples lentes.",
+        "Resiste cambios bruscos de temperatura y humedad en exteriores.",
+        "Ofrece mayor claridad que un doblete económico de plástico o vidrio fino."
+      ]
+    },
+    {
+      "id": "coddington-vs-hastings-triplet",
+      "heading": "Coddington vs Hastings Triplet: diferencias reales al ojo",
+      "level": 2,
+      "paragraphs": [
+        "La pregunta más habitual al comprar una lupa Bausch & Lomb es si merece la pena pagar el extra por la Hastings Triplet frente a la Coddington. La respuesta depende de qué inspecciones y de si necesitas precisión cromática en los bordes del campo.",
+        "La Coddington no corrige la aberración cromática porque está hecha de un único tipo de vidrio. En el centro de la lente apenas lo notarás, pero al mirar el contorno de una letra impresa o el canto de una moneda cerca del borde, aparecerá una sutil franja azulada o amarillenta y cierta distorsión tipo barril. La Hastings Triplet, al unir tres vidrios con dispersiones opuestas, mantiene las líneas rectas y los colores neutros en toda la superficie."
+      ],
+      "callout": {
+        "label": "Cuándo gana la Coddington",
+        "text": "Para salidas de geología, entomología, silvicultura o revisión rápida de tejidos y sellos donde la lupa va en el bolsillo expuesta a polvo y humedad, la Coddington es más robusta y suficiente."
+      }
+    },
+    {
+      "id": "que-aumento-elegir-10x-14x-20x",
+      "heading": "Qué aumento elegir en la serie Coddington: 10x, 14x o 20x",
+      "level": 2,
+      "paragraphs": [
+        "Bausch & Lomb comercializa la línea Coddington en varios aumentos, siendo 10x, 14x y 20x los más buscados. Muchos compradores novatos eligen 20x pensando que verán el doble de bien, y terminan frustrados en cinco minutos.",
+        "Al duplicar el aumento de 10x a 20x, el diámetro de la lente se reduce drásticamente, la profundidad de campo cae a menos de medio milímetro y la distancia de trabajo baja hasta obligarte a casi tocar el objeto con el metal de la lupa. Cualquier mínimo temblor del pulso desenfoca la muestra."
+      ],
+      "bullets": [
+        "10x (lente ~19,8 mm, enfoque a ~25 mm): el estándar universal para joyería, monedas y campo.",
+        "14x (lente ~15 mm, enfoque a ~18 mm): punto intermedio para grabados finos o microfósiles.",
+        "20x (lente ~10 mm, enfoque a ~12 mm): solo para detalles muy puntuales con apoyo firme sobre mesa."
+      ]
+    },
+    {
+      "id": "como-usar-coddington-sin-fatiga",
+      "heading": "Técnica correcta para enfocar con una lupa de 10x a 20x",
+      "level": 3,
+      "paragraphs": [
+        "El error más común con lupas Coddington es sujetarlas lejos del rostro como si fueran lupas de lectura de 3x. Para aprovechar su campo visual completo, pega la carcasa metálica casi al arco de la ceja (o al cristal de tus gafas) y acerca el objeto hacia la lupa hasta que entre en foco, apoyando ambas manos entre sí para estabilizar el pulso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: cuándo elegir la Bausch & Lomb Coddington 10x",
+    "paragraphs": [
+      "La Bausch & Lomb Coddington 10x es la opción más equilibrada si buscas una lupa de bolsillo duradera, de óptica americana contrastada y sin el sobrecoste de un triplete de laboratorio. Su construcción en un solo bloque de vidrio la hace prácticamente inmune a la delaminación y muy cómoda para trabajo de campo, botánica, minerales y coleccionismo general.",
+      "Si tu actividad principal es tasar diamantes, evaluar gradaciones altas de monedas o fotografiar detalles por la lente, da el salto a la Bausch & Lomb Hastings Triplet 10x o a la BelOMO 10x Triplet por su corrección cromática total. Y dentro de la propia familia Coddington, quédate con el modelo de 10x salvo que tengas una necesidad muy específica para 14x o 20x."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Bausch & Lomb Coddington 10x tiene luz LED integrada?",
+      "answer": "No. Es una lupa óptica puramente mecánica sin electrónica ni pilas, diseñada para usarse con luz natural o bajo una lámpara de escritorio orientando la muestra."
+    },
+    {
+      "question": "¿Sirve la Coddington 10x para tasar diamantes y gemas?",
+      "answer": "Para identificar inclusiones evidentes sí funciona, pero los gemólogos prefieren la Hastings Triplet 10x porque su corrección acromática no altera el matiz de color de la piedra."
+    },
+    {
+      "question": "¿Puedo usar la Bausch & Lomb Coddington si llevo gafas graduadas?",
+      "answer": "Sí, aunque al tener una distancia focal de 25 mm es recomendable quitarse las gafas si solo tienes miopía o hipermetropía leve y ajustar el enfoque acercando el objeto."
+    },
+    {
+      "question": "¿Cuál es mejor entre 10x y 20x en la serie Coddington?",
+      "answer": "Para el 90% de los usuarios es mucho mejor la 10x. La 20x tiene una lente diminuta, exige pegar demasiado el objeto y resulta muy incómoda para inspecciones de más de unos segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

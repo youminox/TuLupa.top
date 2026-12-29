@@ -1,0 +1,184 @@
+{
+  "id": 102,
+  "slug": "como-hacer-fotos-nitidas-movil-por-ocular-microscopio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Cómo Hacer Fotos Nítidas con el Móvil por el Ocular (Digiscoping)",
+  "metaDescription": "Alineación del eje óptico, bloqueo de enfoque/exposición, desactivación del cambio automático de lente macro y uso de adaptadores 3 ejes.",
+  "primaryKeyword": "como sacar fotos con el movil por un microscopio",
+  "secondaryKeywords": [
+    "como sacar fotos con el movil por un microscopio guia",
+    "como sacar fotos con el movil por un microscopio explicacion",
+    "como sacar fotos con el movil por un microscopio consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como sacar fotos con el movil por un microscopio con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Compatible con oculares 10x – 20x (23,2 mm / 30 mm)",
+    "workingDistanceMm": "Relieve ocular óptimo 10 mm – 20 mm",
+    "lensType": "Alineación afocal cámara principal 1x + ocular",
+    "illumination": "Luz LED difusa o polarizada sin parpadeo PWM",
+    "outputOrMount": "Adaptador universal 3 ejes para smartphone"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1016,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer fotos nítidas con el móvil a través del ocular de un microscopio debes alinear la cámara principal (1x) exactamente a la distancia de la pupila de salida, desactivar el cambio automático a lente macro en los ajustes del teléfono, bloquear enfoque y exposición (AE/AF) y usar un adaptador de 3 ejes para evitar viñeteo en forma de media luna negra.",
+  "comparisonTable": {
+    "caption": "Problemas típicos al fotografiar por el ocular del microscopio y su solución técnica",
+    "headers": [
+      "Fallo en la foto",
+      "Causa óptica o de software",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Media luna negra o círculo diminuto",
+        "Móvil descentrado o demasiado lejos del ocular",
+        "Ajustar eje Z al relieve ocular y centrar X/Y"
+      ],
+      [
+        "La imagen salta y se pone negra",
+        "El móvil cambia solo a cámara ultra gran angular macro",
+        "Desactivar control macro automático y fijar 1x"
+      ],
+      [
+        "Centro quemado sin textura",
+        "Medición automática sobre fondo oscuro del ocular",
+        "Bajar exposición manual (-1 a -2 EV) o usar polarizador"
+      ],
+      [
+        "Foto movida en 400x/1000x",
+        "Trepidación al pulsar el botón en pantalla",
+        "Usar temporizador de 2 s o botón de volumen/auriculares"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Luz Uniforme",
+      "bestFor": "Iluminar muestras bajo estereomicroscopios sin bandas negras en la cámara",
+      "category": "Anillo de luz LED para microscopio",
+      "magnificationSpec": "Compatible con objetivos de 48 mm (hasta 61 mm con anillo)",
+      "workingDistanceSpec": "40 – 160 mm",
+      "priceRange": "35 – 55 € / $35 – $50",
+      "keySpecs": [
+        "144 LED blancos de alta intensidad con regulación continua",
+        "Iluminación de 360° sin sombras duras",
+        "Controlador independiente de brillo constante"
+      ],
+      "pros": [
+        "Permite bajar la potencia para que el sensor del móvil no queme los blancos",
+        "Cubre todo el campo visual sin dejar zonas oscuras en las esquinas"
+      ],
+      "cons": [
+        "Sobre metales muy pulidos puede generar reflejo anular si no usas difusor"
+      ],
+      "analysis": "Gran parte de las fotos borrosas con el móvil se deben a falta de luz (que obliga al teléfono a subir el ISO y bajar la velocidad). El anillo AmScope LED-144B-ZK aporta luz limpia y regulable para disparar a velocidades rápidas sin ruido.",
+      "queryES": "AmScope LED-144B-ZK anillo LED microscopio",
+      "queryUS": "AmScope LED-144B-ZK 144 LED ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Cero Reflejos",
+      "bestFor": "Fotografiar monedas, minerales, insectos brillantes y placas de circuito",
+      "category": "Anillo LED con filtro polarizador integrado",
+      "magnificationSpec": "Rosca estándar de estereomicroscopio",
+      "workingDistanceSpec": "50 – 150 mm",
+      "priceRange": "55 – 80 € / $55 – $75",
+      "keySpecs": [
+        "64 LED con polarizador y analizador giratorio integrado",
+        "Elimina reflejos especulares en estaño, gemas y metal pulido",
+        "Regulador de intensidad integrado"
+      ],
+      "pros": [
+        "Mejora drásticamente el contraste y el color real en las fotos del móvil",
+        "Evita el anillo blanco reflejado sobre soldaduras o cápsulas"
+      ],
+      "cons": [
+        "El filtro polarizador reduce ligeramente la luz máxima disponible"
+      ],
+      "analysis": "Si fotografías placas electrónicas o minerales a través del ocular con el móvil, el AmScope LED-64S con polarizador cruzado elimina los brillos metálicos que suelen volver loco al fotómetro del teléfono.",
+      "queryES": "AmScope LED-64S polarizado microscopio",
+      "queryUS": "AmScope LED-64S polarized ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alineacion-eje-optico-y-relieve",
+      "heading": "Alineación del eje óptico y el punto exacto de la pupila de salida",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras por un ocular, tu pupila no se pega al cristal: se sitúa unos milímetros por encima, en el punto llamado pupila de salida o relieve ocular (habitualmente entre 10 y 18 mm). La lente de tu smartphone debe colocarse exactamente en ese mismo plano.",
+        "Si acercas demasiado el móvil, aparece un círculo pequeño rodeado de negro. Si lo alejas demasiado o lo inclinas dos grados, surgen sombras en forma de media luna que recortan la imagen. Por eso los adaptadores universales de 3 ejes (que ajustan arriba/abajo, izquierda/derecha y profundidad Z con tornillos) superan por goleada a intentar sujetar el teléfono a pulso."
+      ],
+      "bullets": [
+        "Pliega o retira la copa de goma del ocular si el adaptador no alcanza la distancia focal correcta.",
+        "En teléfonos con tres o cuatro cámaras traseras, identifica cuál es la lente principal 1x tapando las otras con el dedo antes de fijar la pinza."
+      ]
+    },
+    {
+      "id": "desactivar-macro-automatico-movil",
+      "heading": "El culpable oculto en móviles modernos: el cambio automático a lente macro",
+      "level": 2,
+      "paragraphs": [
+        "En iPhone (modelos Pro desde el 13 en adelante) y muchos Samsung Galaxy o Xiaomi recientes, el sistema operativo detecta que hay un objeto muy cerca de la lente (el ocular del microscopio) y salta automáticamente de la cámara principal 1x a la cámara ultra gran angular para hacer enfoque macro.",
+        "Al ocurrir ese salto físico de una lente a otra que está dos centímetros más abajo, la cámara queda apuntando al plástico negro del tubo del ocular y la pantalla se vuelve negra o borrosa. Desactiva el control macro automático en los ajustes de cámara y bloquea siempre el sensor 1x."
+      ],
+      "callout": {
+        "label": "Truco rápido para llenar la pantalla",
+        "text": "Una vez centrada la imagen en 1x con el círculo completo visible, aplica un ligero zoom digital de 1.2x a 1.5x en el móvil para recortar el borde negro circular y llenar el encuadre sin apenas pérdida."
+      }
+    },
+    {
+      "id": "bloqueo-ae-af-y-exposicion",
+      "heading": "Bloqueo de enfoque y exposición (AE/AF) y control de brillos",
+      "level": 3,
+      "paragraphs": [
+        "El software automático del móvil mide la luz de toda la pantalla, incluido el marco negro que rodea al círculo del ocular. Como interpreta que la escena está oscura, dispara el brillo al máximo y quema por completo la muestra iluminada del centro.",
+        "Mantén el dedo pulsado sobre el centro brillante de la muestra hasta que aparezca 'Bloqueo AE/AF' y desliza el icono del sol hacia abajo para bajar la exposición hasta que recuperes todas las texturas. En microscopios ópticos biológicos, ajusta también el diafragma del condensador para ganar contraste."
+      ]
+    },
+    {
+      "id": "disparo-sin-vibraciones",
+      "heading": "Cómo disparar sin mover la imagen a altos aumentos",
+      "level": 2,
+      "paragraphs": [
+        "A 400x o 1000x, el simple toque de tu dedo sobre la pantalla del móvil hace vibrar toda la columna del microscopio. Activa el temporizador de 2 segundos en la app de cámara, o utiliza unos auriculares con cable/Bluetooth o el reloj inteligente como disparador remoto para capturar fotografías perfectamente congeladas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se ve un círculo pequeño en medio de la pantalla al usar el móvil?",
+      "answer": "Es normal porque la imagen proyectada por el ocular es circular. Puedes acercar ligeramente el teléfono al plano de la pupila de salida y usar un zoom de 1.3x–1.5x en la cámara principal para encuadrar sin bordes negros."
+    },
+    {
+      "question": "¿Es mejor sacar fotos por el ocular con el móvil o comprar una cámara USB de microscopio?",
+      "answer": "Un buen móvil actual con adaptador de 3 ejes suele tener mejor sensor y rango dinámico que las cámaras USB económicas de 2 MP, aunque una cámara dedicada es mucho más cómoda para trabajar en directo en un monitor."
+    },
+    {
+      "question": "¿Qué hago si mi móvil cambia de lente solo cuando lo acerco al ocular?",
+      "answer": "Entra en los ajustes de cámara del teléfono y desactiva la opción 'Control macro' o 'Enfoque macro automático' (o usa una app de cámara manual como ProCam / Open Camera fijando la lente 1x)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

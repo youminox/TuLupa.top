@@ -1,0 +1,198 @@
+{
+  "id": 54,
+  "slug": "cristal-optico-prismatico-vs-acrilico-viseras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Cristal Óptico Prismático vs Acrílico en Lupas de Diadema",
+  "metaDescription": "Por qué las placas de vidrio prismático como OptiVISOR reducen la convergencia forzada y el dolor de cabeza frente a placas acrílicas baratas.",
+  "primaryKeyword": "lentes cristal optico vs acrilico lupas diadema",
+  "secondaryKeywords": [
+    "lentes cristal optico vs acrilico lupas diadema guia",
+    "lentes cristal optico vs acrilico lupas diadema explicacion",
+    "lentes cristal optico vs acrilico lupas diadema consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre lentes cristal optico vs acrilico lupas diadema con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.5x – 3.5x binocular",
+    "workingDistanceMm": "100 mm – 350 mm según placa",
+    "lensType": "Vidrio crown prismático vs acrílico PMMA",
+    "illumination": "Sin LED integrado (vidrio) / LED frontal (acrílico)",
+    "outputOrMount": "Visera de diadema ajustable"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las viseras con placas de cristal óptico prismático —como las Donegan OptiVISOR— incorporan un tallado en cuña que desvía los rayos de luz hacia el centro, permitiendo que tus ojos enfoquen un objeto cercano sin forzar los músculos de convergencia. Las placas acrílicas económicas ofrecen ligereza, múltiples aumentos intercambiables y luz LED integrada, pero suelen carecer de corrección prismática real, se rayan con facilidad y provocan fatiga visual tras 30–45 minutos de uso continuo.",
+  "comparisonTable": {
+    "caption": "Comparativa óptica y mecánica: cristal prismático frente a placas acrílicas en viseras",
+    "headers": [
+      "Propiedad",
+      "Cristal óptico prismático",
+      "Acrílico (PMMA) estándar",
+      "Impacto en el trabajo diario"
+    ],
+    "rows": [
+      [
+        "Índice de refracción y Abbe",
+        "~1,52 (Abbe ~58–60)",
+        "~1,49 (Abbe ~57, menor uniformidad en moldeado)",
+        "El vidrio tallado mantiene bordes nítidos sin halos cromáticos"
+      ],
+      [
+        "Tallado prismático binocular",
+        "Sí (base interna integrada)",
+        "Raramente en modelos económicos",
+        "Evita visión doble y cefalea tensional en sesiones largas"
+      ],
+      [
+        "Resistencia a arañazos",
+        "Alta (dureza Mohs ~5,5–6)",
+        "Baja (se marca con polvo o paños secos)",
+        "El vidrio conserva la transparencia años en taller"
+      ],
+      [
+        "Peso en la frente",
+        "Mayor (~140–180 g conjunto)",
+        "Ligero (~85–115 g con batería)",
+        "El acrílico cansa menos el cuello en usos breves"
+      ],
+      [
+        "Coste de reemplazo",
+        "25 – 35 € por placa única",
+        "15 – 25 € el kit completo con 5 placas",
+        "El acrílico es más barato si cambias mucho de aumento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Referencia Profesional",
+      "bestFor": "Joyería, relojería, modelismo y sesiones de más de una hora",
+      "category": "Lupa de diadema con cristal prismático",
+      "magnificationSpec": "2.5x binocular (placa n.º 5)",
+      "workingDistanceSpec": "200 mm (8 pulgadas)",
+      "priceRange": "55 – 75 € / $55 – $70",
+      "keySpecs": [
+        "Lentes gemelas de vidrio crown óptico tallado y pulido",
+        "Corrección prismática calibrada para convergencia a 20 cm",
+        "Diadema acolchada con ajuste por dial trasero y visera abatible"
+      ],
+      "pros": [
+        "Cero fatiga ocular incluso tras jornadas de 3 o 4 horas",
+        "Compatible con gafas graduadas debajo de la visera"
+      ],
+      "cons": [
+        "No incluye luz LED de serie (se vende módulo lateral aparte)",
+        "Cada placa de distinto aumento se compra por separado"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 es el estándar de taller por una razón concreta: sus placas de cristal prismático permiten mirar a 20 centímetros como si los ojos convergieran de forma relajada a media distancia. Si pasas horas engastando piedras, reparando calibres mecánicos o pintando miniaturas, esa diferencia física se traduce en terminar la tarde sin escozor ocular ni dolor en el entrecejo.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa diadema",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Mejor Económica",
+      "bestFor": "Bricolaje ocasional, lectura de etiquetas y soldadura puntual",
+      "category": "Lupa de diadema acrílica con LED",
+      "magnificationSpec": "1.0x, 1.5x, 2.0x, 2.5x y 3.5x intercambiables",
+      "workingDistanceSpec": "120 mm – 350 mm según placa",
+      "priceRange": "18 – 26 € / $19 – $28",
+      "keySpecs": [
+        "5 placas acrílicas con recubrimiento antirrayado básico",
+        "Foco frontal recargable por USB con 2 niveles de brillo",
+        "Puente nasal engomado y correa elástica intercambiable"
+      ],
+      "pros": [
+        "Incluye cinco aumentos e iluminación directa por menos de 25 €",
+        "Muy ligera para trabajos rápidos de 15 o 20 minutos"
+      ],
+      "cons": [
+        "Sin tallado prismático real: a 3.5x exige forzar la vista",
+        "El plástico óptico pierde nitidez en los extremos laterales"
+      ],
+      "analysis": "La YOCTOSUN LED Recargable resuelve muy bien el uso esporádico en casa o taller ligero. Al traer cinco placas acrílicas y foco recargable integrado, puedes pasar de 1.5x a 3.5x en segundos sin gastar en accesorios adicionales, asumiendo que no está pensada para maratones de precisión diaria.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN rechargeable LED head magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-convergencia-binocular",
+      "heading": "El problema oculto de mirar a 15 cm: la convergencia forzada",
+      "level": 2,
+      "paragraphs": [
+        "Cuando enfocas un objeto a 15 o 20 centímetros de tu nariz con una lupa de diadema sin prisma, tus dos ojos tienen que girar hacia adentro en un ángulo pronunciado para fusionar la imagen en una sola. Ese esfuerzo continuo recae sobre los músculos rectos mediales y el músculo ciliar.",
+        "Durante los primeros diez minutos apenas lo notas, pero a partir de la media hora aparecen los síntomas clásicos: sensación de presión entre las cejas, ligera visión doble al levantar la cabeza de la mesa y dolor de cabeza frontal. Muchas personas culpan al aumento elegido cuando el origen real es la falta de corrección prismática."
+      ],
+      "bullets": [
+        "A 40 cm (distancia de lectura normal), los ojos convergen unos 8,5 grados.",
+        "A 15 cm (distancia de una lupa 3.5x), el ángulo se dispara por encima de los 22 grados.",
+        "Sin prisma, el cerebro trabaja el doble para mantener una imagen estereoscópica única."
+      ]
+    },
+    {
+      "id": "como-actua-cristal-prismatico",
+      "heading": "Cómo resuelve esto el cristal óptico prismático",
+      "level": 2,
+      "paragraphs": [
+        "Una placa de cristal prismático —como las fabricadas en vidrio crown por Donegan o Eschenbach— no es una simple lente convexa plana. Cada mitad de la placa está tallada con un ligero ángulo en cuña (prisma de base interna) que desvía los rayos luminosos procedentes de la pieza hacia afuera antes de que entren en tus pupilas.",
+        "Gracias a esa desviación controlada, tus ojos pueden permanecer en una posición de convergencia mucho más relajada, equivalente a mirar a unos 35 o 40 centímetros, mientras disfrutan de la ampliación y la distancia de trabajo de 15 o 20 centímetros. Además, el vidrio óptico rectificado mantiene una curvatura homogénea de centro a borde, evitando el efecto de onda o distorsión lateral."
+      ],
+      "callout": {
+        "label": "Dato clave en taller",
+        "text": "Si quitas una visera prismática y miras a través de ella hacia un marco de puerta lejano, notarás que la imagen de cada ojo se desplaza lateralmente. Esa geometría intencionada es exactamente la que protege tu vista de cerca."
+      }
+    },
+    {
+      "id": "acrilico-cuando-pierde-y-cuando-gana",
+      "heading": "Placas acrílicas (PMMA): ventajas reales y dónde muestran sus límites",
+      "level": 2,
+      "paragraphs": [
+        "Las viseras económicas de Amazon utilizan lentes moldeadas por inyección en polimetilmetacrilato (PMMA). Este material pesa aproximadamente la mitad que el vidrio mineral y resiste golpes sin astillarse, lo que resulta muy práctico si guardas la lupa en una caja de herramientas.",
+        "El inconveniente aparece en dos frentes: la precisión del molde y la dureza superficial. El moldeado por inyección introduce pequeñas tensiones internas que reducen el contraste en los bordes del campo visual, sobre todo a partir de 2.5x o 3.5x. Por otro lado, la superficie acrílica se microaraña con el polvo de lijado, las virutas metálicas o al limpiarla con la camiseta, generando reflejos blanquecinos bajo la luz LED."
+      ]
+    },
+    {
+      "id": "como-elegir-segun-tu-uso",
+      "heading": "Cuál elegir según tus horas de uso y tipo de trabajo",
+      "level": 3,
+      "paragraphs": [
+        "Si trabajas más de una hora seguida en joyería, relojería, microelectrónica o restauración, invierte desde el principio en cristal óptico prismático con una sola placa calibrada a tu distancia cómoda (normalmente 2.0x a 25 cm o 2.5x a 20 cm). Si solo necesitas manos libres diez minutos para sacar una astilla, enhebrar una aguja o revisar un componente puntual, una visera acrílica con LED recargable cumple perfectamente por una fracción del precio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las lupas de diadema acrílicas dañan la vista de forma permanente?",
+      "answer": "No producen daño orgánico permanente, pero la ausencia de corrección prismática y las distorsiones periféricas sí provocan astenopía (fatiga ocular), lagrimeo y cefaleas tensionales si se usan durante sesiones prolongadas."
+    },
+    {
+      "question": "¿Puedo usar una visera OptiVISOR si llevo gafas graduadas?",
+      "answer": "Sí. Tanto las viseras de cristal prismático como la mayoría de modelos acrílicos de diadema dejan espacio suficiente para llevar tus gafas graduadas debajo. Si usas gafas progresivas, conviene mirar a través de la zona superior o intermedia según la distancia de la placa."
+    },
+    {
+      "question": "¿Cómo se limpian las placas acrílicas sin rayarlas?",
+      "answer": "Sopla primero el polvo con una pera de aire o agua tibia con una gota de jabón neutro y seca con una gamuza de microfibra limpia. Nunca frotes en seco con papel de cocina o ropa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

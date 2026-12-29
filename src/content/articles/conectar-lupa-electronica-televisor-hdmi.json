@@ -1,0 +1,192 @@
+{
+  "id": 228,
+  "slug": "conectar-lupa-electronica-televisor-hdmi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Cómo Conectar una Lupa Electrónica Portátil al Televisor",
+  "metaDescription": "Convierte la pantalla de tu salón en un televisor-lupa de 32\" a 55\" mediante cable HDMI/AV para leer correo, fotos y facturas.",
+  "primaryKeyword": "conectar lupa electronica a television",
+  "secondaryKeywords": [
+    "conectar lupa electronica a television guia",
+    "conectar lupa electronica a television explicacion",
+    "conectar lupa electronica a television consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre conectar lupa electronica a television con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "MagniPros 3X Página Completa SMD LED",
+    "Eschenbach Mobilux LED 3.5x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x – 32x digital en pantalla (escalado hasta 80x+ en TV 43\")",
+    "workingDistanceMm": "Contacto directo o soporte inclinado de lectura",
+    "lensType": "Sensor CMOS macro + salida HDMI / AV analógica",
+    "illumination": "LED blanco difuso antirreflejo integrado",
+    "outputOrMount": "Mini/Micro HDMI o RCA amarillo hacia televisor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 954,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar una lupa electrónica portátil al televisor, verifica si su salida es HDMI (digital Full HD) o AV/RCA (clavija amarilla analógica en modelos antiguos). Conecta el cable al televisor, selecciona esa entrada HDMI o AV con el mando y activa el modo de alto contraste (fondo negro con letra blanca o amarilla) en la lupa para evitar deslumbramientos.",
+  "comparisonTable": {
+    "caption": "Tipos de conexión entre lupas electrónicas y televisores actuales",
+    "headers": [
+      "Salida de la lupa",
+      "Conector en TV",
+      "Nitidez de texto",
+      "Retardo al mover",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "HDMI / Mini HDMI / USB-C DP",
+        "Puerto HDMI estándar",
+        "Alta (720p / 1080p)",
+        "Muy bajo (fluido)",
+        "Opción ideal para lectura diaria"
+      ],
+      [
+        "Salida AV (jack 3,5 mm a RCA)",
+        "Entrada amarilla Vídeo",
+        "Baja (480i / 576i)",
+        "Bajo",
+        "Solo si tu TV o lupa carece de HDMI"
+      ],
+      [
+        "Sin salida de vídeo (solo lectura)",
+        "No conectable",
+        "N/A",
+        "N/A",
+        "Requiere lupa óptica clásica o modelo con TV-Out"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MagniPros 3X Página Completa SMD LED",
+      "badge": "Alternativa Sin Cables",
+      "bestFor": "Leer libros o periódicos en el sofá sin encender la televisión",
+      "category": "Lupa óptica página completa LED",
+      "magnificationSpec": "3x ópticos reales (Fresnel rígida)",
+      "workingDistanceSpec": "100 mm – 180 mm sobre el texto",
+      "priceRange": "18 – 26 € / $19 – $27",
+      "keySpecs": [
+        "Lente de página completa 19 x 11,5 cm sin cables",
+        "12 LED SMD con 3 temperaturas de color regulables",
+        "Mango plegable ultraligero para sostener con una mano"
+      ],
+      "pros": [
+        "Cero latencia y cero configuración de entradas HDMI",
+        "Permite leer columnas enteras sin desplazar la mano cada dos palabras"
+      ],
+      "cons": [
+        "Insuficiente para baja visión severa que requiera más de 6x"
+      ],
+      "analysis": "Aunque una lupa electrónica conectada al televisor es imbatible para facturas o correo puntual, muchos usuarios con presbicia moderada terminan abandonando los cables para leer novelas. La MagniPros 3X de página completa ofrece una alternativa inmediata y descansada en el sofá.",
+      "queryES": "MagniPros 3X lupa pagina completa LED",
+      "queryUS": "MagniPros 3X full page magnifying glass LED"
+    },
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Calidad Óptica Alemana",
+      "bestFor": "Lectura de letras pequeñas y etiquetas sin distorsión cromática",
+      "category": "Lupa de mano asférica LED",
+      "magnificationSpec": "3,5x ópticos (10 Dioptrías) asféricos",
+      "workingDistanceSpec": "80 mm – 110 mm",
+      "priceRange": "55 – 75 € / $59 – $79",
+      "keySpecs": [
+        "Lente asférica PXM con revestimiento cera-tec antirrayado",
+        "Incluye 3 filtros de temperatura de luz intercambiables",
+        "Ergonomía pensada para personas mayores con poca fuerza"
+      ],
+      "pros": [
+        "Nitidez clínica sin bordes curvos frente a lupas económicas",
+        "Ahorra tiempo frente a encender la TV para consultas rápidas"
+      ],
+      "cons": [
+        "No tiene salida de vídeo para televisor"
+      ],
+      "analysis": "Para complementar un sistema de telelupa en el salón, la Eschenbach Mobilux LED 3.5x cubre las lecturas rápidas diarias (prospectos, precios, pantalla del móvil) con una claridad óptica que ninguna pantalla barata iguala.",
+      "queryES": "Eschenbach Mobilux LED 3.5x",
+      "queryUS": "Eschenbach Mobilux LED 3.5x magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comprobar-puertos-antes-de-conectar",
+      "heading": "Qué cable necesitas según el modelo de lupa electrónica",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un cable nuevo, revisa el lateral o la parte trasera de tu lupa electrónica portátil (como modelos de 4,3 o 5 pulgadas). Casi todas las lupas modernas incluyen una salida Mini HDMI o Micro HDMI junto al puerto de carga USB, mientras que los modelos con más años usan un conector jack de 3,5 mm etiquetado como TV-Out.",
+        "Ten en cuenta una regla importante: el puerto USB-C o Micro-USB de muchas lupas económicas sirve exclusivamente para cargar la batería, no transmite vídeo al televisor. Si la ficha técnica no menciona explícitamente salida HDMI o TV-Out, no podrás ver la imagen en la tele."
+      ],
+      "bullets": [
+        "Cable HDMI a Mini/Micro HDMI: ofrece letras definidas y sin parpadeos en televisores planos.",
+        "Cable Jack 3,5 mm a RCA (amarillo): requiere seleccionar la entrada AV/Vídeo compuesto en la TV."
+      ]
+    },
+    {
+      "id": "pasos-conexion-televisor",
+      "heading": "Pasos para proyectar la lupa en la pantalla del salón",
+      "level": 2,
+      "paragraphs": [
+        "Conectar el sistema lleva menos de un minuto y no requiere instalar aplicaciones ni configurar Wi-Fi. Solo asegúrate de tener el cable adecuado a mano y sigue esta secuencia para que la tele reconozca la señal a la primera:"
+      ],
+      "bullets": [
+        "1. Enciende la lupa electrónica y asegúrate de que tiene batería suficiente o déjala conectada a la corriente.",
+        "2. Enchufa el cable HDMI en el puerto libre del televisor (anota si es HDMI 1, HDMI 2 o HDMI 3).",
+        "3. Pulsa el botón Source, Input o Fuentes del mando de tu televisor y elige ese número de HDMI.",
+        "4. La pantalla de la lupa suele apagarse automáticamente al transferir la imagen al televisor."
+      ]
+    },
+    {
+      "id": "ajustar-contraste-y-nitidez",
+      "heading": "Ajustes clave en el televisor para no cansar la vista",
+      "level": 2,
+      "paragraphs": [
+        "Proyectar una hoja blanca en un televisor LED de 50 pulgadas a todo brillo resulta molesto a los diez minutos. Para leer cómodo en personas con degeneración macular o baja visión, pulsa el botón de modo de color de la lupa y selecciona fondo negro con texto amarillo o blanco de alto contraste.",
+        "En el propio televisor, desactiva cualquier suavizado de movimiento o nitidez artificial excesiva (pon la nitidez al 20–30 %) para que los bordes de las letras no muestren halos blancos."
+      ],
+      "callout": {
+        "label": "Distancia al sofá",
+        "text": "Un cable HDMI de 3 metros te permite sentarte cómodamente en tu sillón habitual con el periódico o las facturas sobre una bandeja en las rodillas mientras lees en la TV."
+      }
+    },
+    {
+      "id": "limitaciones-frente-a-telelupas",
+      "heading": "Limitaciones frente a una telelupa de escritorio fija",
+      "level": 3,
+      "paragraphs": [
+        "Aunque usar el televisor del salón ahorra cientos de euros respecto a una telelupa médica fija, tiene una limitación física: debes deslizar la lupa manualmente sobre el papel sin perder el renglón. Si necesitas escribir cheques, rellenar formularios, hacer crucigramas o firmar documentos mirando la pantalla, necesitarás un soporte de mesa elevado que deje espacio suficiente para el bolígrafo bajo la cámara."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no se ve nada en la tele al conectar mi lupa por USB?",
+      "answer": "En la inmensa mayoría de lupas electrónicas portátiles, el puerto USB solo sirve para cargar la batería o descargar fotos guardadas al PC, no para enviar vídeo en directo a un televisor. Necesitas un puerto dedicado HDMI o TV-Out."
+    },
+    {
+      "question": "¿Qué longitud máxima de cable HDMI puedo usar sin perder señal?",
+      "answer": "Hasta 3 o 5 metros cualquier cable HDMI estándar funciona sin pérdida de calidad ni retardo perceptible, distancia más que suficiente para leer desde el sofá."
+    },
+    {
+      "question": "¿Se puede usar una Smart TV inalámbricamente sin cables?",
+      "answer": "Casi ninguna lupa electrónica médica o de lectura incluye Miracast o AirPlay por la latencia que generan al mover la mano sobre el texto. La conexión por cable HDMI sigue siendo la más rápida y fiable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

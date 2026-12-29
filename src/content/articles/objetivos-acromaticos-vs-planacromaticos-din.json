@@ -1,0 +1,189 @@
+{
+  "id": 172,
+  "slug": "objetivos-acromaticos-vs-planacromaticos-din",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Objetivos Acromáticos vs Planacromáticos (Estándar DIN)",
+  "metaDescription": "Qué significan los números grabados en cada objetivo (40/0.65 160/0.17), cómo corrigen la curvatura de campo y si puedes mejorar tus lentes.",
+  "primaryKeyword": "objetivos acromaticos vs planacromaticos",
+  "secondaryKeywords": [
+    "objetivos acromaticos vs planacromaticos guia",
+    "objetivos acromaticos vs planacromaticos explicacion",
+    "objetivos acromaticos vs planacromaticos consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre objetivos acromaticos vs planacromaticos con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "Bresser Junior Biolux SEL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "4x, 10x, 40x y 100x estándar DIN",
+    "workingDistanceMm": "0,13 mm (100x) – 18 mm (4x)",
+    "lensType": "Objetivos Acromáticos vs Planacromáticos (160 mm / infinito)",
+    "illumination": "Luz transmitida con condensador Abbe o disco",
+    "outputOrMount": "Rosca estándar RMS (20,32 mm) / longitud 160 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 977,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los objetivos acromáticos corrigen la aberración cromática en dos colores, pero dejan los bordes del campo visual ligeramente desenfocados por curvatura de campo. Los planacromáticos (marcados como \"Plan\" o \"PL\") añaden lentes correctoras para aplanar toda la imagen de centro a esquina, algo clave al fotografiar muestras con cámara, aunque resultan bastante más caros.",
+  "comparisonTable": {
+    "caption": "Diferencias ópticas y prácticas entre objetivos Acromáticos y Planacromáticos DIN",
+    "headers": [
+      "Característica",
+      "Acromático estándar",
+      "Planacromático (Plan)",
+      "Impacto real"
+    ],
+    "rows": [
+      [
+        "Nitidez en el centro (~65 %)",
+        "Muy buena",
+        "Excelente",
+        "Casi iguales mirando el centro del campo"
+      ],
+      [
+        "Nitidez en los bordes (35 %)",
+        "Curvatura visible (desenfoque)",
+        "Plano y nítido de borde a borde",
+        "Clave en fotografía con cámara ocular"
+      ],
+      [
+        "Corrección de color",
+        "2 longitudes de onda (rojo/azul)",
+        "2–3 longitudes según gama",
+        "Mínimos halos de color en alto contraste"
+      ],
+      [
+        "Coste por objetivo suelto",
+        "15 – 45 €",
+        "55 – 160 €",
+        "Sube mucho el precio en 40x y 100x"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope M150C-I",
+      "badge": "Estándar DIN 160",
+      "bestFor": "Estudiantes y aficionados que quieren óptica DIN intercambiable y mejorable",
+      "category": "Microscopio biológico monocular",
+      "magnificationSpec": "40x – 1000x con objetivos 4x, 10x, 40x",
+      "workingDistanceSpec": "Estándar biológico con platina",
+      "priceRange": "95 – 125 € / $99 – $130",
+      "keySpecs": [
+        "Objetivos acromáticos DIN 160/0.17 intercambiables con rosca RMS",
+        "Estructura metálica completa con enfoque grueso y fino coaxial",
+        "Iluminación LED regulable con condensador de lente única"
+      ],
+      "pros": [
+        "Admite actualizar objetivos sueltos a planacromáticos en el futuro",
+        "Enfoque fino real indispensable a 400x y 1000x"
+      ],
+      "cons": [
+        "Cabezal monocular (sin salida trinocular dedicada)"
+      ],
+      "analysis": "El AmScope M150C-I sigue el estándar DIN de 160 mm con rosca RMS universal, lo que significa que puedes empezar con sus objetivos acromáticos de serie y, si más adelante haces microfotografía, sustituir el 10x o el 40x por un objetivo Plan DIN compatible.",
+      "queryES": "AmScope M150C-I microscopio",
+      "queryUS": "AmScope M150C-I compound microscope"
+    },
+    {
+      "name": "Bresser Junior Biolux SEL",
+      "badge": "Iniciación Escolar",
+      "bestFor": "Primer contacto escolar con maletín completo de accesorios",
+      "category": "Microscopio educativo",
+      "magnificationSpec": "40x – 1600x (con lente Barlow 2x)",
+      "workingDistanceSpec": "Platina de pinzas estándar",
+      "priceRange": "85 – 115 € / $90 – $120",
+      "keySpecs": [
+        "Tres objetivos acromáticos básicos en revólver giratorio",
+        "Incluye adaptador de smartphone y juego de portaobjetos",
+        "Luz dual transmitida e incidente para muestras opacas a 40x"
+      ],
+      "pros": [
+        "Kit muy completo listo para regalar y usar desde el primer minuto",
+        "Doble luz útil para observar monedas o insectos pequeños a bajo aumento"
+      ],
+      "cons": [
+        "Óptica más cerrada a ampliaciones de estudio sin estándar DIN avanzado"
+      ],
+      "analysis": "El Bresser Junior Biolux SEL ilustra el segmento de entrada escolar: sus objetivos acromáticos cumplen para observar células de cebolla o agua de charca en casa, aunque no está pensado para intercambiar lentes por objetivos planacromáticos profesionales.",
+      "queryES": "Bresser Junior Biolux SEL microscopio",
+      "queryUS": "Bresser Biolux SEL microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-grabado-objetivo-din",
+      "heading": "Cómo descifrar los números grabados en un objetivo (ej. 40/0.65 160/0.17)",
+      "level": 2,
+      "paragraphs": [
+        "Cada objetivo de microscopio biológico lleva grabada su ficha técnica en el barrilete metálico. Entender esos cuatro números evita comprar lentes incompatibles para tu revólver:",
+        "En un grabado típico como \"40/0.65 160/0.17\", el primer número (40) es el aumento propio del objetivo. El segundo (0.65) es la Apertura Numérica (NA), que mide cuánta luz y detalle fino es capaz de resolver: a mayor NA, mejor definición. El tercer número (160) indica la longitud mecánica del tubo en milímetros para la que fue diseñado (si pone \"∞\", es un objetivo infinito no compatible con tubos de 160 mm). Por último, \"0.17\" indica que está calibrado para trabajar con cubreobjetos de vidrio de 0,17 mm de grosor."
+      ],
+      "bullets": [
+        "Código de color universal DIN: rojo (4x), amarillo (10x), azul (40x) y blanco (100x inmersión).",
+        "Rosca estándar RMS: 20,32 mm de diámetro (0,8 pulgadas, 36 TPI), compatible entre la mayoría de marcas escolares y de laboratorio."
+      ]
+    },
+    {
+      "id": "que-es-curvatura-de-campo",
+      "heading": "Qué es la curvatura de campo y por qué solo molesta en los bordes",
+      "level": 2,
+      "paragraphs": [
+        "En un objetivo acromático estándar, cuando enfocas con nitidez una célula justo en el centro del ocular, notarás que las estructuras situadas en el anillo exterior del círculo visual se ven ligeramente borrosas. Si giras un pelo el tornillo micrométrico, los bordes se aclaran pero se desenfoca el centro.",
+        "Esto ocurre porque la imagen proyectada por lentes esféricas simples tiene forma de cuenco curvo en lugar de ser plana. Al observar con el ojo humano solemos centrar la atención en el medio y apenas molesta, pero al hacer una fotografía con cámara ocular o smartphone toda la periferia aparece blanda."
+      ],
+      "callout": {
+        "label": "Cuándo vale la pena pagar por objetivos Plan",
+        "text": "Si observas directamente por los oculares por afición o estudio, los objetivos acromáticos te ofrecen el 90 % del rendimiento por una fracción del precio. Solo necesitas objetivos Plan si haces microfotografía frecuente, mediciones en toda la pantalla o hematología clínica."
+      }
+    },
+    {
+      "id": "puedo-mejorar-objetivos-de-mi-microscopio",
+      "heading": "¿Puedes actualizar tu microscopio cambiando los objetivos?",
+      "level": 2,
+      "paragraphs": [
+        "Sí, siempre que tu microscopio cumpla el estándar DIN 160 mm con rosca RMS (20,32 mm) y longitud parafocal de 45 mm (casi todos los AmScope, Swift, OMAX y modelos universitarios clásicos). Basta desenroscar el objetivo 40x acromático y enroscar un 40x Plan DIN 160/0.17.",
+        "Ten en cuenta una precaución: si mejoras el objetivo a Plan pero tu microscopio tiene un condensador fijo de lente única sin diafragma iris (común en equipos de menos de 100 €), no aprovecharás toda su resolución a 400x y 1000x. Para sacarle jugo a un objetivo Plan 40x o 100x conviene contar con condensador Abbe de NA 1.25."
+      ]
+    },
+    {
+      "id": "semiplan-el-punto-intermedio",
+      "heading": "Objetivos Semi-Plan: el punto medio más inteligente",
+      "level": 3,
+      "paragraphs": [
+        "Entre el acromático básico (60–65 % de campo plano) y el planacromático puro (95 % plano), existen objetivos denominados Semi-Plan o \"SP\" que aplanan alrededor del 80–85 % del campo visual a un precio intermedio. Son una mejora muy popular en microscopios trinoculares como el Swift SW380T cuando se quiere fotografiar sin gastar el triple en óptica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner un objetivo infinito (∞) en un microscopio DIN 160?",
+      "answer": "No. Los objetivos marcados con ∞ requieren una lente de tubo interna adicional en el cabezal del microscopio. Si los montas en un microscopio estándar de 160 mm, la imagen saldrá desenfocada o con severa aberración."
+    },
+    {
+      "question": "¿Qué objetivo conviene actualizar primero a Planacromático?",
+      "answer": "El de 10x o el de 40x, porque son los que más se usan para fotografía general de tejidos, hongos, algas y preparados biológicos."
+    },
+    {
+      "question": "¿Los objetivos acromáticos sirven para observar sangre o bacterias?",
+      "answer": "Sí, un objetivo acromático 40x (NA 0.65) y 100x inmersión (NA 1.25) resuelven perfectamente glóbulos rojos y bacterias teñidas en el centro del campo; el Plan simplemente añade nitidez uniforme hasta las esquinas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 160,
+  "slug": "combinar-dos-lentes-en-diadema-led-ventajas-limites",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Combinar Dos Lentes en Lupas de Diadema: Ventajas y Límites",
+  "metaDescription": "Qué ocurre con la nitidez, las reflexiones internas y la distancia focal cuando apilas dos placas acrílicas en gafas lupa multiposición.",
+  "primaryKeyword": "combinar lentes en lupa diadema led",
+  "secondaryKeywords": [
+    "combinar lentes en lupa diadema led guia",
+    "combinar lentes en lupa diadema led explicacion",
+    "combinar lentes en lupa diadema led consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre combinar lentes en lupa diadema led con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.0x – 3.5x (simples) / hasta 6x–10x (combinadas)",
+    "workingDistanceMm": "250 mm (1.5x) – 45 mm (combinación alta)",
+    "lensType": "Placas acrílicas intercambiables vs vidrio óptico OptiVISOR",
+    "illumination": "Barra LED frontal inclinable",
+    "outputOrMount": "Visera de diadema con doble ranura + lupa auxiliar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 961,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Combinar dos placas acrílicas en una lupa de diadema LED suma sus dioptrías aproximadas y eleva el aumento sin comprar otro visor, pero reduce drásticamente la distancia de trabajo y multiplica las reflexiones internas entre superficies sin tratamiento antirreflejo. Es un recurso útil para inspecciones breves, aunque para trabajar horas seguidas resulta más cómodo usar una sola lente de vidrio óptico.",
+  "comparisonTable": {
+    "caption": "Efecto óptico real al pasar de una placa individual a dos lentes apiladas en diadema",
+    "headers": [
+      "Configuración en visera",
+      "Aumento típico",
+      "Distancia de trabajo",
+      "Nitidez en bordes",
+      "Fatiga y reflejos"
+    ],
+    "rows": [
+      [
+        "1 placa baja (1.5x – 2.0x)",
+        "1.5x – 2.0x",
+        "25 – 35 cm",
+        "Buena en todo el campo",
+        "Mínima, postura natural"
+      ],
+      [
+        "2 placas apiladas (ej. 2.5x + 3.5x)",
+        "~4.5x – 5.0x",
+        "8 – 12 cm",
+        "Caída notable fuera del centro",
+        "Reflejos dobles y cuello inclinado"
+      ],
+      [
+        "Placa + monóculo abatible",
+        "6x – 10x (un ojo)",
+        "4 – 7 cm",
+        "Aceptable solo en eje central",
+        "Cierra el otro ojo; uso muy puntual"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Óptica de Vidrio",
+      "bestFor": "Modelismo, relojería y electrónica que priorizan nitidez sin apilar plásticos",
+      "category": "Visera de vidrio óptico 2.5x",
+      "magnificationSpec": "2.5x reales (lente de vidrio pulido)",
+      "workingDistanceSpec": "200 mm (8 pulgadas) cómodos",
+      "priceRange": "48 – 68 € / $42 – $58",
+      "keySpecs": [
+        "Placa binocular de vidrio óptico rectificado (no acrílico)",
+        "Diadema acolchada con ajuste por dial trasero",
+        "Permite acoplar lupa auxiliar OptiLOUPE de 2.5x en un ojo"
+      ],
+      "pros": [
+        "Cero distorsión y sin rayaduras rápidas al limpiar",
+        "Distancia de trabajo muy cómoda para soldar o pintar miniaturas"
+      ],
+      "cons": [
+        "No incluye luz LED integrada de serie"
+      ],
+      "analysis": "El Donegan OptiVISOR DA-5 demuestra por qué una sola placa de vidrio óptico de 2.5x supera en claridad a cualquier combinación de dos placas acrílicas baratas. Al mantener 20 cm de distancia de trabajo, no fuerzas la convergencia ocular y conservas una imagen limpia en todo el campo visual.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa visera",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Doble Ranura LED",
+      "bestFor": "Quien necesita versatilidad de aumentos combinados y luz integrada",
+      "category": "Lupa diadema multiposición LED",
+      "magnificationSpec": "1.0x a 3.5x en placas individuales (combinables hasta ~6x)",
+      "workingDistanceSpec": "80 mm – 350 mm según combinación",
+      "priceRange": "22 – 32 € / $21 – $29",
+      "keySpecs": [
+        "5 placas acrílicas intercambiables (1.0x, 1.5x, 2.0x, 2.5x, 3.5x)",
+        "Doble ranura frontal para montar dos lentes a la vez",
+        "Foco de 2 LED recargable por USB con dos niveles de brillo"
+      ],
+      "pros": [
+        "Incluye todas las combinaciones en una sola caja económica",
+        "Iluminación frontal directa sobre la zona de trabajo"
+      ],
+      "cons": [
+        "Al apilar dos placas de 2.5x y 3.5x aparece algo de reflejo fantasma"
+      ],
+      "analysis": "La YOCTOSUN LED Recargable está pensada precisamente para aprovechar la doble ranura frontal: trabajas con 1.5x o 2.0x para tareas generales y añades una segunda placa solo cuando necesitas revisar un pin diminuto o una astilla. Su luz LED recargable compensa la pérdida de luminosidad que se produce al atravesar dos plásticos.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN rechargeable head mount magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-apilar-dos-lentes",
+      "heading": "Qué pasa ópticamente cuando combinas dos placas en la visera",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lupas de diadema económicas traen dos ranuras paralelas en el frontal para que puedas insertar dos lentes acrílicas al mismo tiempo. En términos ópticos, al colocar dos lentes delgadas muy juntas sus potencias en dioptrías se suman de forma aproximada.",
+        "Por ejemplo, si montas la placa de 2.0x (4 dioptrías) y la de 3.5x (10 dioptrías), obtienes unas 14 dioptrías totales, que equivalen a unos 4.5x efectivos (no 5.5x exactos, porque el cálculo parte de la fórmula D/4 + 1). El aumento sube, pero cada superficie añadida introduce pérdidas y aberraciones."
+      ],
+      "bullets": [
+        "4 superficies aire-acrílico en lugar de 2: mayor pérdida de contraste y reflejos.",
+        "La distancia focal cae de 20–25 cm a menos de 10 cm.",
+        "El campo nítido se estrecha y los bordes se curvan (efecto barril)."
+      ]
+    },
+    {
+      "id": "problema-distancia-trabajo-y-convergencia",
+      "heading": "El límite real: distancia de trabajo y fatiga de convergencia",
+      "level": 2,
+      "paragraphs": [
+        "El mayor inconveniente de apilar dos lentes potentes en una visera no es solo óptico, sino ergonómico. Al acortar la distancia focal a 8 o 10 centímetros de tu nariz, tus ojos tienen que converger con mucha fuerza hacia el centro para fusionar la imagen de ambas mitades de la placa.",
+        "Si intentas soldar con cautín o pintar una figura a 8 centímetros de la cara, apenas cabe el pincel o el soldador y el humo de flux sube directo hacia los ojos. Por eso, en viseras binoculares rara vez resulta práctico superar los 3.5x de forma continua."
+      ],
+      "callout": {
+        "label": "Cuándo usar solo la ranura delantera",
+        "text": "Si notas doble imagen o dolor en el entrecejo al usar dos lentes apiladas, retira una placa inmediatamente: tu distancia interpupilar no tolera tanta convergencia en esa combinación."
+      }
+    },
+    {
+      "id": "reflejos-internos-y-polvo",
+      "heading": "Reflejos fantasmas y suciedad entre placas acrílicas",
+      "level": 2,
+      "paragraphs": [
+        "Las placas acrílicas de las diademas multiposición no suelen llevar recubrimiento antirreflejo multicapa. Cuando apilas dos lentes y enciendes el LED frontal o trabajas bajo una lámpara de techo, parte de la luz rebota entre la cara interna de la primera placa y la externa de la segunda.",
+        "El resultado es un velo blanquecino o una imagen fantasma tenue sobre fondos oscuros. Además, cualquier mota de polvo o microarañazo atrapado entre ambas ranuras queda justo dentro del plano visual y distrae la vista."
+      ]
+    },
+    {
+      "id": "cuando-si-compensa-combinar",
+      "heading": "Cuándo sí merece la pena combinar lentes (y cuándo cambiar a lupa de mano)",
+      "level": 3,
+      "paragraphs": [
+        "Combinar dos placas tiene todo el sentido para comprobaciones rápidas de 30 segundos: leer el código minúsculo de un chip SMD, localizar una grieta en una joya o sacar una astilla sin soltar las pinzas. En cuanto el trabajo requiera más de 5 minutos seguidos a 5x–10x, es mucho más sano usar una lupa de joyero en un solo ojo o un microscopio digital."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si pongo una lente de 2.5x y otra de 3.5x consigo 6x reales?",
+      "answer": "No exactamente 6x; el aumento resultante ronda los 4.5x–5.0x porque la fórmula óptica suma dioptrías (D/4 + 1) y no multiplica ni suma directamente el número comercial grabado en el plástico."
+    },
+    {
+      "question": "¿En qué orden se colocan las dos lentes en la diadema?",
+      "answer": "Coloca siempre la lente de menor aumento más cerca de los ojos (ranura trasera) y la de mayor aumento en la ranura delantera para minimizar ligeramente la distorsión periférica."
+    },
+    {
+      "question": "¿Puedo combinar lentes si llevo gafas graduadas debajo?",
+      "answer": "Sí en diademas amplias como la YOCTOSUN o el OptiVISOR, pero al apilar dos placas la distancia focal se reduce tanto que tendrás que acercar mucho el objeto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

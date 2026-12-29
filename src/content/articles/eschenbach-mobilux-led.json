@@ -1,0 +1,241 @@
+{
+  "id": 38,
+  "slug": "eschenbach-mobilux-led",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Eschenbach Mobilux LED (PXM): Análisis de la Lupa Clínica",
+  "metaDescription": "Review completa de la serie Eschenbach Mobilux LED con óptica asférica PXM endurecida y filtros intercambiables de color. Qué aumento elegir (3.5x a 12.5x).",
+  "primaryKeyword": "eschenbach mobilux led",
+  "secondaryKeywords": [
+    "eschenbach mobilux led opiniones",
+    "lupa alemana eschenbach pxm",
+    "mobilux 3.5x 5x 7x 10x",
+    "lupa optica baja vision"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir eschenbach mobilux led con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Eschenbach Mobilux LED 3.5x",
+    "Eschenbach Mobilux LED 5x",
+    "MagniPros 5X Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "3.5x (10D) hasta 12.5x (50D) según variante",
+    "workingDistanceMm": "40 mm – 140 mm (según dioptrías elegidas)",
+    "lensType": "Lente asférica ligera PXM con recubrimiento Cera-Tec",
+    "illumination": "LED SMD de alta eficiencia + 3 filtros de temperatura intercambiables",
+    "outputOrMount": "Lupa de mano ergonómica con base opcional Mobase"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1395,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eschenbach Mobilux LED es la lupa de mano de referencia en gabinetes de optometría y baja visión: combina lentes asféricas alemanas PXM con recubrimiento Cera-Tec antirrayaduras (ligeras como el acrílico pero nítidas como el cristal) y tres capuchones de filtro para adaptar la luz al ojo del paciente. El modelo de 3.5x (10D) es el más equilibrado para lectura diaria, mientras que el de 5x (20D) cubre necesidades de mayor aumento sin perder estabilidad.",
+  "comparisonTable": {
+    "caption": "Comparativa de las variantes Eschenbach Mobilux LED frente a la MagniPros 5X",
+    "headers": [
+      "Modelo",
+      "Aumento / Dioptrías",
+      "Tamaño de lente",
+      "Óptica y recubrimiento",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Eschenbach Mobilux LED 3.5x",
+        "3.5x real (10D)",
+        "75 x 50 mm rectangular",
+        "Asférica PXM + Cera-Tec",
+        "Lectura fluida de libros, cartas y facturas"
+      ],
+      [
+        "Eschenbach Mobilux LED 5x",
+        "5x real (20D)",
+        "58 mm / Ø 60 mm",
+        "Asférica PXM + Cera-Tec",
+        "Baja visión moderada, prospectos y etiquetas"
+      ],
+      [
+        "Eschenbach Mobilux LED 7x–12.5x",
+        "7x (28D) a 12.5x (50D)",
+        "35 mm (diámetro compacto)",
+        "Biconvexa / Asférica PXM",
+        "Lectura puntual de cifras en DMAE severa"
+      ],
+      [
+        "MagniPros 5X Recargable",
+        "5x comercial (~3x–4x real)",
+        "100 mm acrílica",
+        "Acrílica estándar",
+        "Presbicia leve con presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Más Equilibrada",
+      "bestFor": "Lectura prolongada con máximo campo visual y nitidez clínica sin deformar las líneas",
+      "category": "Lupa asférica clínica 3.5x",
+      "magnificationSpec": "3.5x reales (10 dioptrías)",
+      "workingDistanceSpec": "100 mm",
+      "priceRange": "95 – 125 € / $105 – $135",
+      "keySpecs": [
+        "Lente rectangular asférica PXM de 75 x 50 mm",
+        "Recubrimiento duro Cera-Tec resistente a arañazos",
+        "3 filtros acoplables para variar la temperatura de color LED",
+        "Interruptor grande de dos posiciones y mango con ojal para cordón"
+      ],
+      "pros": [
+        "Formato rectangular aprovechamiento total del renglón sin distorsión lateral",
+        "Mucho más ligera que una lupa de cristal equivalente",
+        "Los filtros amarillo y naranja reducen el deslumbramiento en cataratas y DMAE"
+      ],
+      "cons": [
+        "Funciona con 2 pilas AA (no incluye batería recargable USB)",
+        "Precio elevado frente a lupas de consumo general"
+      ],
+      "analysis": "La versión de 3.5x (10 dioptrías) de la Eschenbach Mobilux LED es la favorita de los especialistas en baja visión por una razón geométrica: su lente rectangular de 75 x 50 mm aprovecha toda la anchura útil para mostrar varias palabras seguidas con total planitud óptica. Al ser asférica y estar fabricada en material PXM con tratamiento Cera-Tec, pesa muy poco en la mano pero resiste limpiezas diarias sin rayarse como el plástico barato. Además, el convertidor electrónico interno mantiene constante la intensidad del LED casi hasta que se agotan las pilas AA.",
+      "queryES": "Eschenbach Mobilux LED 3.5x 15113",
+      "queryUS": "Eschenbach Mobilux LED 3.5x magnifier"
+    },
+    {
+      "name": "Eschenbach Mobilux LED 5x",
+      "badge": "Baja Visión Media",
+      "bestFor": "Letra muy pequeña (prospectos médicos, ingredientes, relojes) o baja visión moderada",
+      "category": "Lupa asférica clínica 5x",
+      "magnificationSpec": "5x reales (20 dioptrías)",
+      "workingDistanceSpec": "50 mm – 75 mm",
+      "priceRange": "100 – 130 € / $110 – $140",
+      "keySpecs": [
+        "Lente asférica PXM de ~58 mm con 20 dioptrías reales",
+        "Incluye funda rígida y 3 filtros de color intercambiables",
+        "Compatible con soporte de apoyo Mobase para usarla sobre mesa",
+        "Iluminación LED blanca fría enfocada exactamente en el punto focal"
+      ],
+      "pros": [
+        "Aumento real de 20 dioptrías sin aberración cromática en los bordes",
+        "Compacta para llevar en el bolsillo o bolso",
+        "El ángulo del LED evita reflejos directos en el ojo del usuario"
+      ],
+      "cons": [
+        "Campo visual más reducido que la de 3.5x",
+        "Exige mantener la lupa más cerca del papel"
+      ],
+      "analysis": "Cuando 3.5x ya no bastan para descifrar fechas de caducidad, dosis de medicamentos o columnas finas de extractos bancarios, la Eschenbach Mobilux LED 5x (20D) da el salto necesario sin llegar a las lentes diminutas de 10x. La clave de Eschenbach en este aumento está en la precisión de su curvatura asférica: incluso mirando texto cerca del borde de la lente, las letras no se estiran ni se curvan como ocurre en lupas económicas de 5x.",
+      "queryES": "Eschenbach Mobilux LED 5x 15115",
+      "queryUS": "Eschenbach Mobilux LED 5x magnifier"
+    },
+    {
+      "name": "MagniPros 5X Recargable",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presbicia normal, lectura puntual en casa o quien prefiere carga USB-C sin gastar 100 €",
+      "category": "Lupa de mano LED económica",
+      "magnificationSpec": "5x comercial (~3x–3.5x reales)",
+      "workingDistanceSpec": "80 mm – 120 mm",
+      "priceRange": "18 – 26 € / $17 – $24",
+      "keySpecs": [
+        "Lente acrílica grande de 100 mm con luz LED regulable",
+        "Batería interna recargable por USB-C",
+        "3 modos de temperatura de color integrados",
+        "Peso ligero y mango antideslizante"
+      ],
+      "pros": [
+        "Cuesta una quinta parte que la Eschenbach",
+        "Recargable por USB-C con regulador de brillo",
+        "Lente amplia para uso doméstico ocasional"
+      ],
+      "cons": [
+        "El aumento real es inferior al anunciado y presenta distorsión periférica",
+        "No tiene recubrimiento endurecido Cera-Tec ni calibración óptica médica"
+      ],
+      "analysis": "Si no tienes una patología retiniana y simplemente buscas una lupa con luz para leer etiquetas de vez en cuando, la MagniPros 5X recargable cumple por una fracción del precio. Sin embargo, al ponerla junto a una Eschenbach Mobilux LED la diferencia óptica es evidente: la MagniPros curva las líneas en los bordes y su aumento efectivo real equivale más bien a un 3x–3.5x, mientras que la Eschenbach entrega dioptrías calibradas con nitidez uniforme.",
+      "queryES": "MagniPros 5X lupa mano recargable LED",
+      "queryUS": "MagniPros 5X rechargeable magnifying glass"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-optica-pxm-y-cera-tec",
+      "heading": "Qué es la óptica PXM con recubrimiento Cera-Tec de Eschenbach",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca una lupa de calidad suele pensar que el cristal mineral siempre es mejor que el plástico. El problema del cristal en aumentos altos (10D o 20D) es que pesa muchísimo y resulta difícil tallar superficies asféricas complejas a precio razonable.",
+        "Eschenbach desarrolló su polímero óptico PXM de altísima pureza: pesa la mitad que el vidrio, permite moldear lentes asféricas planas hasta el borde y, gracias al baño duro Cera-Tec en ambas caras, alcanza una dureza superficial muy cercana al cristal para resistir arañazos."
+      ],
+      "bullets": [
+        "Nitidez de borde a borde gracias al diseño asférico.",
+        "Peso reducido para evitar fatiga en personas mayores o con artritis.",
+        "Transmisión luminosa superior sin tintes verdosos."
+      ]
+    },
+    {
+      "id": "como-elegir-aumento-mobilux-led",
+      "heading": "Qué aumento elegir en la serie Mobilux LED (3.5x, 5x, 7x o 10x)",
+      "level": 2,
+      "paragraphs": [
+        "En óptica de baja visión existe una regla de oro: elige siempre el menor aumento con el que leas cómodo, nunca el mayor por si acaso. Cuanto más sube el aumento, más pequeño es el diámetro de la lente y menor la distancia de trabajo.",
+        "La Mobilux LED 3.5x (10D) es la más vendida para lectura de libros y prensa. La 5x (20D) es el punto dulce para prospectos y baja visión moderada. Los modelos de 7x (28D), 10x (38D) y 12.5x (50D) tienen lentes de solo 35 mm y requieren acercar casi la lupa al ojo y al papel, pensadas para tareas puntuales o visión muy reducida."
+      ],
+      "callout": {
+        "label": "Accesorio muy recomendable: Mobase",
+        "text": "Eschenbach vende por separado unos soportes de plástico translúcido llamados Mobase donde encaja la Mobilux LED. Convierten la lupa de mano en una lupa de apoyo fijo sobre la mesa, eliminando el temblor del pulso."
+      }
+    },
+    {
+      "id": "filtros-de-color-intercambiables",
+      "heading": "Para qué sirven los 3 filtros acoplables incluidos",
+      "level": 2,
+      "paragraphs": [
+        "Cada Mobilux LED incluye tres capuchones de filtro que se encajan sobre el diodo LED: uno transparente (luz blanca fría estándar), uno amarillo cálido y uno naranja.",
+        "En pacientes con cataratas incipientes, fotofobia o degeneración macular, la luz blanca azulada dispersa más dentro del ojo y produce sensación de niebla. Colocar el filtro amarillo o naranja suaviza el haz y mejora notablemente la comodidad."
+      ]
+    },
+    {
+      "id": "pilas-aa-y-control-de-brillo",
+      "heading": "Autonomía con pilas AA y mantenimiento",
+      "level": 3,
+      "paragraphs": [
+        "Eschenbach mantiene el uso de dos pilas AA estándar en lugar de baterías internas selladas para que la lupa pueda durar 15 o 20 años sin quedar inservible cuando una batería de litio muere. El compartimento tiene una tapa fácil de abrir y un muelle preparado para pilas recargables NiMH si prefieres no usar alcalinas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo invertir en una Eschenbach Mobilux LED",
+    "paragraphs": [
+      "Si buscas una lupa para toda la vida para leer sin fatiga visual, o si un oftalmólogo u optometrista te ha recomendado una ayuda óptica real para baja visión, la Eschenbach Mobilux LED vale cada euro que cuesta. Su claridad asférica, sus filtros intercambiables y la ligereza del PXM la sitúan muy por encima de las lupas genéricas.",
+      "Para lectura diaria de textos normales elige la versión 3.5x (75 x 50 mm); si necesitas leer letra minúscula o tienes pérdida de agudeza visual moderada, ve a por la 5x (20D)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre 3.5x (10D) y 5x (20D) en Eschenbach?",
+      "answer": "La de 3.5x tiene una lente rectangular grande (75 x 50 mm) muy cómoda para leer libros y periódicos. La de 5x tiene una lente más pequeña (~58 mm) pero amplía mucho más, ideal para prospectos de medicamentos o baja visión más acentuada."
+    },
+    {
+      "question": "¿Por qué no es recargable por USB la Mobilux LED?",
+      "answer": "Porque está diseñada como equipo clínico duradero: usar pilas AA permite reemplazarlas al instante en cualquier lugar y garantiza que el producto no quede obsoleto cuando se degrade una batería interna."
+    },
+    {
+      "question": "¿Se puede usar con gafas puestas?",
+      "answer": "Sí, debes usarla con tus gafas de lectura habituales o de lejos según la graduación indicada por tu optometrista, manteniendo la lupa a su distancia focal respecto al texto."
+    },
+    {
+      "question": "¿Qué significa que la lente sea asférica?",
+      "answer": "Significa que su curvatura varía del centro hacia los bordes para corregir la aberración esférica, logrando que las letras se vean rectas y nítidas en toda la superficie de la lente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "lupas-degeneracion-macular-dmae"
+  ]
+}

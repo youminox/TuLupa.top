@@ -1,0 +1,230 @@
+{
+  "id": 139,
+  "slug": "amscope-ps100a-100-muestras-preparadas",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "AmScope PS100A (100 Muestras): Análisis del Set en Caja de Madera",
+  "metaDescription": "Review del set AmScope PS100A con 100 muestras biológicas teñidas y selladas en vidrio óptico (botánica, zoología e histología) para colegios y aficionados.",
+  "primaryKeyword": "amscope ps100a",
+  "secondaryKeywords": [
+    "amscope 100 muestras biologia",
+    "caja madera portaobjetos preparados",
+    "amscope ps100a opiniones",
+    "muestras preparadas estudiantes"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir amscope ps100a con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "AmScope PS100A 100 Muestras",
+    "National Geographic Kit 25 Muestras",
+    "AmScope PS25"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Óptimo para objetivos 4x, 10x, 40x y 100x",
+    "workingDistanceMm": "Portaobjetos estándar 75 x 25 x 1 mm",
+    "lensType": "Vidrio óptico pulido con cubreobjetos sellado en bálsamo",
+    "illumination": "Requiere microscopio biológico con luz transmitida inferior",
+    "outputOrMount": "Estuche de madera con ranuras numeradas e índice impreso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1298,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AmScope PS100A es uno de los sets de preparaciones microscópicas más completos y equilibrados para estudiantes, institutos y aficionados a la biología. Sus 100 portaobjetos de vidrio óptico vienen teñidos, sellados bajo cubreobjetos de cristal y guardados en un estuche de madera resistente con muestras variadas de botánica, zoología, tejidos animales e histología humana.",
+  "comparisonTable": {
+    "caption": "AmScope PS100A frente a AmScope PS25 y National Geographic Kit 25 Muestras",
+    "headers": [
+      "Set de muestras",
+      "Cantidad",
+      "Material y estuche",
+      "Temática incluida",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "AmScope PS100A",
+        "100 portaobjetos",
+        "Vidrio óptico en caja de madera",
+        "Botánica, zoología, insectos e histología",
+        "La mejor relación precio por muestra y gran variedad"
+      ],
+      [
+        "AmScope PS25",
+        "25 portaobjetos",
+        "Vidrio óptico en caja de madera",
+        "Selección básica de plantas, insectos y tejidos",
+        "Misma calidad en formato reducido y económico"
+      ],
+      [
+        "National Geographic 25",
+        "25 portaobjetos",
+        "Vidrio en caja plástica / madera",
+        "Iniciación escolar general",
+        "Enfocado al público infantil y primer contacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope PS100A 100 Muestras",
+      "badge": "Estándar Académico",
+      "bestFor": "Estudiantes de secundaria/universidad, homeschooling y aficionados exigentes",
+      "category": "Set de 100 muestras preparadas",
+      "magnificationSpec": "Apto de 40x a 1000x (según muestra)",
+      "workingDistanceSpec": "Estándar universal 75 x 25 mm",
+      "priceRange": "38 – 55 € / $32 – $45",
+      "keySpecs": [
+        "100 preparaciones permanentes en vidrio óptico con bordes biselados",
+        "Cubreobjetos sellado con resina transparente de grado óptico",
+        "Caja rígida de madera con cierre metálico y lista numerada",
+        "Tinción clásica (hematoxilina-eosina, safranina) para resaltar núcleos"
+      ],
+      "pros": [
+        "Sale a menos de 0,55 € por muestra preparada y teñida",
+        "Gran equilibrio entre botánica, anatomía animal, insectos y tejidos humanos",
+        "Vidrio auténtico con buena planitud para objetivos 40x"
+      ],
+      "cons": [
+        "Las etiquetas vienen impresas en inglés (ej. 'Onion Epidermis')",
+        "Algunas muestras puntuales pueden variar ligeramente según lote de fábrica"
+      ],
+      "analysis": "El AmScope PS100A resuelve la mayor frustración de quien estrena un microscopio biológico compuesto: tener el equipo en la mesa y no saber qué observar más allá de un pelo o una hoja de cebolla sin teñir. Al abrir su caja de madera encuentras un catálogo sólido que abarca desde cortes transversales de tallo de maíz o pino hasta frotis de sangre humana, músculo cardíaco, epitelio escamoso, dafnias y piezas bucales de insectos. La tinción es limpia y permite distinguir paredes celulares, núcleos y fibras musculares incluso con microscopios escolares básicos de 40x a 400x.",
+      "queryES": "AmScope PS100A 100 muestras preparadas",
+      "queryUS": "AmScope PS100A 100 prepared microscope slides"
+    },
+    {
+      "name": "AmScope PS25",
+      "badge": "Selección Compacta",
+      "bestFor": "Regalo inicial junto a un primer microscopio sin gastar de más",
+      "category": "Set de 25 muestras preparadas",
+      "magnificationSpec": "Apto de 40x a 1000x",
+      "workingDistanceSpec": "Estándar 75 x 25 mm",
+      "priceRange": "18 – 26 € / $16 – $24",
+      "keySpecs": [
+        "25 muestras seleccionadas en vidrio óptico",
+        "Caja de madera de cedro con ranuras individuales",
+        "Etiquetado individual y bordes seguros sin aristas cortantes"
+      ],
+      "pros": [
+        "Calidad idéntica al PS100A en tamaño manejable",
+        "Precio bajo para complementar un regalo"
+      ],
+      "cons": [
+        "Se queda corto rápido si usas el microscopio todas las semanas",
+        "Mayor coste unitario por portaobjetos que el pack de 100"
+      ],
+      "analysis": "El AmScope PS25 es básicamente una versión resumida del PS100A con sus 25 preparaciones más populares (epidermis de cebolla, pata de abeja, tallo de dicotiledónea, sangre de rana o músculo esquelético). Si compras un microscopio para un niño que quizá lo use un par de tardes al mes, este set evita tener 75 muestras acumulando polvo. Eso sí, en cuanto hay verdadero interés por la biología, la diferencia de precio frente al PS100A es tan pequeña que casi siempre compensa ir directo al de 100.",
+      "queryES": "AmScope PS25 25 muestras preparadas",
+      "queryUS": "AmScope PS25 25 prepared microscope slides"
+    },
+    {
+      "name": "National Geographic Kit 25 Muestras",
+      "badge": "Opción Escolar",
+      "bestFor": "Niños pequeños que buscan un estuche atractivo en español",
+      "category": "Set infantil 25 muestras",
+      "magnificationSpec": "Apto de 40x a 400x",
+      "workingDistanceSpec": "Estándar 75 x 25 mm",
+      "priceRange": "20 – 30 € / $20 – $28",
+      "keySpecs": [
+        "25 portaobjetos de vidrio preparados",
+        "Estuche de transporte con índice",
+        "Mezcla de tejidos vegetales, fibras e insectos"
+      ],
+      "pros": [
+        "Fácil de encontrar en Amazon España con envío rápido",
+        "Selección amigable para primeros proyectos escolares"
+      ],
+      "cons": [
+        "Menos variedad histológica y anatómica que AmScope",
+        "Precio por muestra superior al de PS100A"
+      ],
+      "analysis": "El kit de 25 muestras de National Geographic cumple bien como primera toma de contacto para primaria, con preparaciones vistosas de insectos, polen y tejidos vegetales fáciles de enfocar a 40x y 100x. Sin embargo, cuando pasas a objetivos de 40x (400x totales) o estudias anatomía e histología de secundaria, la calidad de corte y la amplitud del catálogo del AmScope PS100A juegan en otra liga.",
+      "queryES": "National Geographic 25 muestras preparadas microscopio",
+      "queryUS": "National Geographic 25 prepared microscope slides"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-incluye-ps100a",
+      "heading": "Qué trae exactamente la caja del AmScope PS100A",
+      "level": 2,
+      "paragraphs": [
+        "El set se divide en tres grandes bloques biológicos: botánica (algas, helechos, raíces, hojas y tallos), zoología e invertebrados (protozoos, hidra, dafnias, alas y patas de abeja o mosquito) e histología animal y humana (epitelios, tejido nervioso, hueso compacto, pulmón, riñón y frotis sanguíneo).",
+        "Todas las muestras vienen montadas sobre portaobjetos estándar de 75 x 25 mm con bordes esmerilados y esquinas recortadas a 45 grados para evitar cortes al manipularlas. La caja de madera dispone de ranuras numeradas y un índice impreso en la tapa interior."
+      ],
+      "bullets": [
+        "Muestras de corte fino (histología/botánica): ideales para objetivos 10x y 40x (100x–400x reales).",
+        "Organismos completos (insectos, hidra, dafnia): lucen mejor a 40x (objetivo 4x) o en microscopio estereoscópico.",
+        "Bacterias y frotis sanguíneos: requieren objetivo 40x o 100x con aceite de inmersión para apreciar detalles finos."
+      ]
+    },
+    {
+      "id": "vidrio-optico-vs-plastico",
+      "heading": "Por qué debes huir de los portaobjetos de plástico infantiles",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon abundan cajas coloridas de 30 o 50 muestras muy baratas fabricadas íntegramente en plástico acrílico. Aunque parecen seguras para niños, el plástico se raya con el primer pañuelo, acumula electricidad estática que atrae pelusas y presenta birrefringencia y deformaciones ópticas que vuelven borrosa la imagen al pasar de 100x.",
+        "El AmScope PS100A utiliza vidrio óptico plano y cubreobjetos sellados con resina, el mismo estándar de laboratorio que permite enfocar con nitidez hasta el límite de difracción de un objetivo acromático de 40x o 100x."
+      ],
+      "callout": {
+        "label": "Compatibilidad con microscopios digitales",
+        "text": "Ten en cuenta que estas preparaciones están diseñadas para microscopios biológicos con luz inferior (transmitida). Si las pones bajo un microscopio digital USB de electrónica con luz superior, apenas verás reflejos; necesitarías colocarlas sobre una pequeña mesa de luz blanca."
+      }
+    },
+    {
+      "id": "como-cuidar-y-enfocar-muestras",
+      "heading": "Consejos de enfoque y conservación para que duren años",
+      "level": 2,
+      "paragraphs": [
+        "Empieza siempre enfocando con el objetivo más corto (4x) y sube progresivamente a 10x y 40x usando el tornillo micrométrico. Nunca bajes el objetivo 40x mirando por el ocular mientras giras el tornillo grueso, porque puedes partir el cubreobjetos de cristal.",
+        "Guarda la caja de madera cerrada en un lugar seco y alejado de la luz solar directa, ya que el sol prolongado decolora los tintes biológicos (especialmente la eosina y el azul de metileno) con el paso de los años."
+      ]
+    },
+    {
+      "id": "amscope-ps100a-vs-ps100b",
+      "heading": "Diferencia entre AmScope PS100A, PS100B y PS50",
+      "level": 3,
+      "paragraphs": [
+        "Dentro de AmScope existen varias referencias de 100 piezas. El PS100A es el set generalista más equilibrado para uso escolar y doméstico. El PS100B suele orientarse algo más a histología médica y tejidos animales, mientras que el PS50 ofrece 50 muestras intermedias en caja de madera si buscas un punto medio en precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿es el AmScope PS100A el mejor set para empezar?",
+    "paragraphs": [
+      "Si ya tienes un microscopio óptico biológico (como un AmScope, Swift, Bresser o Celestron) y quieres horas reales de descubrimiento sin perder tardes preparando tinciones desde cero, el AmScope PS100A es la compra más rentable del mercado.",
+      "Por un coste muy contenido por unidad te llevas vidrio óptico real, tinciones nítidas y una caja de madera duradera. Solo tiene sentido bajar al AmScope PS25 si es un complemento puntual para niños muy pequeños o si tu presupuesto es estrictamente inferior a 25 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el AmScope PS100A para cualquier microscopio óptico?",
+      "answer": "Sí, todos los portaobjetos miden 75 x 25 x 1 mm, la medida estándar universal compatible con cualquier microscopio biológico compuesto con platina de pinzas o platina mecánica X-Y."
+    },
+    {
+      "question": "¿Vienen las etiquetas de las muestras en español?",
+      "answer": "No, las etiquetas impresas en cada cristal y la hoja índice de AmScope vienen en inglés (con el nombre científico o anatómico), aunque son muy fáciles de traducir o identificar."
+    },
+    {
+      "question": "¿Incluye portaobjetos vacíos para hacer mis propias muestras?",
+      "answer": "No, el modelo PS100A trae 100 muestras ya preparadas y selladas. Si quieres fabricar tus propias preparaciones necesitarás un pack aparte de portaobjetos limpios y cubreobjetos."
+    },
+    {
+      "question": "¿Puedo usar estas muestras con un microscopio de bolsillo Carson MicroBrite?",
+      "answer": "Sí, al tener el Carson iluminación LED inferior o traslúcida en la base, puedes apoyar el portaobjetos sobre una superficie blanca iluminada y observar detalles grandes a 60x–120x, aunque el manejo más cómodo es en un microscopio de sobremesa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

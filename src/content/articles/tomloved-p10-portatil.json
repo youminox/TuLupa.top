@@ -1,0 +1,232 @@
+{
+  "id": 191,
+  "slug": "tomloved-p10-portatil",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-usb-wifi-portatiles",
+  "title": "TOMLOV P10: Análisis del Microscopio Portátil con Pantalla 2\"",
+  "metaDescription": "Review del TOMLOV P10 de bolsillo con pantalla LCD integrada, luz LED y captura en tarjeta SD sin depender del teléfono móvil. Ideal para campo y niños.",
+  "primaryKeyword": "tomlov p10",
+  "secondaryKeywords": [
+    "tomlov p10 microscopio portatil",
+    "tomlov p10 opiniones",
+    "microscopio de mano con pantalla",
+    "tomlov p10 monedas"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir tomlov p10 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "TOMLOV P10",
+    "Carson MicroBrite Plus MM-300",
+    "Skybasic WiFi 1000x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Hasta 100x en pantalla (fijo + zoom digital)",
+    "workingDistanceMm": "Contacto directo / 0 – 15 mm con cúpula espaciadora",
+    "lensType": "Lente macro de bolsillo con enfoque manual por rueda",
+    "illumination": "8 LEDs blancos regulables integrados",
+    "outputOrMount": "Pantalla LCD 2\" integrada + batería USB-C + ranura SD"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1418,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TOMLOV P10 es un microscopio de bolsillo autónomo con pantalla LCD de 2 pulgadas, batería recargable por USB-C y captura en tarjeta SD que elimina por completo la necesidad de emparejar el móvil por WiFi o mirar por un ocular estrecho. Resulta ideal para salidas al campo, niños y revisión rápida de monedas o plantas, aunque su aumento es más modesto que el de un microscopio óptico de bolsillo como el Carson MicroBrite Plus.",
+  "comparisonTable": {
+    "caption": "TOMLOV P10 frente a los microscopios portátiles más populares de Amazon",
+    "headers": [
+      "Modelo",
+      "Modo de visualización",
+      "Aumento real útil",
+      "Captura de fotos",
+      "Depende del móvil"
+    ],
+    "rows": [
+      [
+        "TOMLOV P10",
+        "Pantalla LCD 2\" integrada",
+        "~15x – 80x efectivos",
+        "Sí (microSD / memoria)",
+        "No (100 % autónomo)"
+      ],
+      [
+        "Carson MicroBrite Plus MM-300",
+        "Ocular óptico directo",
+        "60x – 120x ópticos reales",
+        "No (solo visual)",
+        "No (1 pila AA)"
+      ],
+      [
+        "Skybasic WiFi 1000x",
+        "App en smartphone/tablet",
+        "~30x – 200x en pantalla",
+        "Sí (en el teléfono)",
+        "Sí (requiere WiFi y app)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV P10",
+      "badge": "Bolsillo con Pantalla",
+      "bestFor": "Niños, excursiones al campo, revisión rápida de monedas, sellos, piel y tricomas sin usar el móvil",
+      "category": "Microscopio de mano con LCD",
+      "magnificationSpec": "100x fijo + zoom digital en pantalla 2\"",
+      "workingDistanceSpec": "Contacto directo con cúpula transparente",
+      "priceRange": "28 – 42 € / $29 – $45",
+      "keySpecs": [
+        "Pantalla LCD IPS de 2 pulgadas integrada en un cuerpo de apenas 120 g",
+        "Anillo de 8 LEDs con dos niveles de brillo",
+        "Batería interna recargable por USB-C (aprox. 2 horas)",
+        "Memoria interna / ranura microSD + conexión USB a PC"
+      ],
+      "pros": [
+        "Encender y mirar al instante sin apps WiFi ni entornar un ojo en el ocular",
+        "Muy fácil de usar para niños pequeños o personas con gafas",
+        "Incluye cúpula transparente que fija la distancia exacta de enfoque"
+      ],
+      "cons": [
+        "Aumento real moderado (inferior al de un microscopio óptico 120x o de sobremesa)",
+        "La pantalla de 2 pulgadas muestra detalle básico; mejor pasar las fotos al PC"
+      ],
+      "analysis": "El TOMLOV P10 resuelve el mayor engorro de los microscopios portátiles clásicos: tener que abrir una app WiFi inestable en el móvil cada vez que quieres ver una hoja o una moneda en el campo. Al integrar una pantalla de 2 pulgadas en un cuerpo ligero tipo cámara compacta, basta pulsar el botón de encendido y apoyar la cúpula transparente sobre la muestra. La rueda de enfoque responde suave y los 8 LEDs iluminan sin sombras el área de contacto. Eso sí, conviene ajustar las expectativas: está pensado para macrofotografía portátil (~15x a 80x efectivos en esa pantallita, ampliable al abrir las fotos de 2 MP en el ordenador), no para observar bacterias ni hacer microsoldadura en placas.",
+      "queryES": "TOMLOV P10 microscopio portatil",
+      "queryUS": "TOMLOV P10 handheld digital microscope"
+    },
+    {
+      "name": "Carson MicroBrite Plus MM-300",
+      "badge": "Óptico Puro 120x",
+      "bestFor": "Quien busca máxima nitidez óptica de 60x–120x en el bolsillo gastando menos de 20 euros",
+      "category": "Microscopio óptico de bolsillo",
+      "magnificationSpec": "60x – 120x óptico real",
+      "workingDistanceSpec": "Contacto directo sobre muestra",
+      "priceRange": "15 – 22 € / $14 – $19",
+      "keySpecs": [
+        "Sistema de lentes asféricas con zoom óptico continuo 60x–120x",
+        "Peso pluma (~55 gramos) con 1 pila AA",
+        "Luz LED brillante integrada en la base",
+        "Sin pantallas, sin baterías de litio ni firmware"
+      ],
+      "pros": [
+        "Nitidez óptica muy superior a cualquier pantalla LCD de 2 pulgadas",
+        "Cuesta casi la mitad que el TOMLOV P10 y cabe en cualquier bolsillo"
+      ],
+      "cons": [
+        "No guarda fotos ni vídeos por sí mismo",
+        "Requiere pegar el ojo al ocular (incómodo para niños muy pequeños)"
+      ],
+      "analysis": "El Carson MicroBrite Plus MM-300 sigue siendo el rey indiscutible en claridad óptica portátil por debajo de 20 euros. Donde el TOMLOV P10 muestra píxeles en una pantalla de 2 pulgadas, el Carson entrega 120x ópticos puros directamente a tu retina, permitiendo ver incluso células vegetales grandes o estomas con nitidez cristalina. Pierde frente al TOMLOV en comodidad compartida (solo mira una persona a la vez) y en captura de fotos.",
+      "queryES": "Carson MicroBrite Plus MM-300 microscopio",
+      "queryUS": "Carson MicroBrite Plus MM-300 pocket microscope"
+    },
+    {
+      "name": "Skybasic WiFi 1000x",
+      "badge": "Pantalla Móvil",
+      "bestFor": "Ver muestras en una pantalla grande de tablet o teléfono sin comprar un microscopio de mesa",
+      "category": "Microscopio portátil WiFi",
+      "magnificationSpec": "50x – 1000x en pantalla del móvil",
+      "workingDistanceSpec": "10 mm – 80 mm con soporte",
+      "priceRange": "28 – 38 € / $29 – $39",
+      "keySpecs": [
+        "Transmisión inalámbrica WiFi a iOS y Android + USB para PC",
+        "Incluye pequeño soporte metálico plegable",
+        "8 LEDs regulables en el frontal",
+        "Sensor CMOS de 2 MP"
+      ],
+      "pros": [
+        "Aprovecha la pantalla de 6–11 pulgadas de tu móvil o tablet",
+        "Permite alejar la lente varios centímetros gracias a su soporte"
+      ],
+      "cons": [
+        "Depende de una app de terceros y ocupa el WiFi del teléfono",
+        "Algo engorroso para sacar rápido en medio de una excursión"
+      ],
+      "analysis": "El Skybasic WiFi representa la alternativa tradicional de mano: en lugar de pantalla propia, envía el vídeo a tu smartphone. En casa o en clase sobre una tablet resulta más cómodo para ver detalles grandes que la pantalla de 2 pulgadas del TOMLOV P10, pero en exteriores exige conectar el WiFi manual y sostener dos dispositivos a la vez.",
+      "queryES": "Skybasic microscopio WiFi portatil",
+      "queryUS": "Skybasic WiFi digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "experiencia-uso-tomlov-p10",
+      "heading": "Cómo funciona el TOMLOV P10 en mano y por qué gusta tanto a niños",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya probado a enseñarle a un niño de 6 o 7 años una hormiga por el ocular de un microscopio óptico conoce la frustración: cierran el ojo equivocado, mueven el aparato y pierden el enfoque en dos segundos.",
+        "El TOMLOV P10 elimina esa barrera de golpe. Su pantalla LCD de 2 pulgadas permite que dos o tres personas miren a la vez desde una distancia natural, sin pegar la cara al aparato. Además, la cúpula de plástico transparente en la punta actúa como separador físico: apoyas el microscopio directamente sobre una moneda, una hoja o la piel y giras suavemente la rueda hasta clavar el foco."
+      ],
+      "bullets": [
+        "Encendido en 2 segundos sin emparejamientos ni contraseñas WiFi.",
+        "Peso ligero (~120 g) pensado para manos pequeñas y mochilas.",
+        "Carga USB-C estándar compatible con cualquier cargador de móvil o powerbank."
+      ]
+    },
+    {
+      "id": "calidad-imagen-pantalla-2-pulgadas",
+      "heading": "Qué esperar de la pantalla de 2\" y las fotos guardadas en SD",
+      "level": 2,
+      "paragraphs": [
+        "Una pantalla de 2 pulgadas tiene limitaciones obvias de resolución física: sirve perfectamente para encuadrar, localizar detalles y disfrutar observando texturas en tiempo real, pero no esperes la nitidez de un monitor IPS de 10 pulgadas.",
+        "Lo interesante es que las fotografías guardadas en la tarjeta microSD (o transferidas por cable USB al ordenador) se capturan a la resolución del sensor (hasta 2 MP / 1080p según formato), mostrando más detalle al abrirlas en grande en el portátil que en la propia pantallita del dispositivo."
+      ],
+      "callout": {
+        "label": "Uso con plantas y monedas",
+        "text": "En jardinería funciona muy bien para revisar plagas (araña roja, pulgón) o tricomas en hojas. En monedas sirve para fechas y marcas de ceca concretas, pero la cúpula fija impide alejarlo lo suficiente para encuadrar una moneda entera."
+      }
+    },
+    {
+      "id": "p10-vs-microscopio-mesa",
+      "heading": "¿Sirve el TOMLOV P10 para electrónica o sustituir a un microscopio de mesa?",
+      "level": 3,
+      "paragraphs": [
+        "No. Al no tener columna ni brazo articulado y estar diseñado para apoyar la cúpula sobre la superficie, no deja espacio libre para trabajar con un soldador ni unas pinzas. Si tu objetivo es reparar placas o catalogar colecciones completas de monedas en casa, te compensa dar el salto a un modelo de sobremesa con soporte como el TOMLOV DM4W o el DM9."
+      ]
+    },
+    {
+      "id": "comparativa-portatiles-campo",
+      "heading": "TOMLOV P10 vs Carson MicroBrite Plus: pantalla frente a óptica pura",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre ambos modelos portátiles depende de quién lo vaya a usar y si necesitas guardar fotos. Si buscas el mejor regalo educativo para un niño curioso o quieres llevar un detector rápido en el bolsillo sin sacar el teléfono, el TOMLOV P10 es mucho más divertido y cómodo.",
+        "Si eres botánico, entomólogo aficionado o coleccionista y priorizas la máxima definición óptica real por menos de 20 euros sin depender de baterías, el Carson MicroBrite Plus MM-300 ofrece una imagen mucho más nítida a 120x."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿para quién es el TOMLOV P10?",
+    "paragraphs": [
+      "El TOMLOV P10 acierta de lleno como microscopio portátil de iniciación y exploración al aire libre. Su gran virtud no está en batir récords de aumento, sino en hacer la microscopía inmediata: lo sacas del bolsillo, lo apoyas sobre un insecto, una piedra o un tejido y lo ves al instante en su pantalla a color.",
+      "Cómpralo si buscas un regalo STEM práctico para niños de 5 a 12 años o una herramienta rápida de campo sin cables ni apps. Evítalo si necesitas soldar placas electrónicas, ver monedas grandes enteras o alcanzar aumentos biológicos reales de laboratorio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TOMLOV P10 necesita tarjeta microSD para hacer fotos?",
+      "answer": "Algunas versiones incluyen memoria interna básica para unas pocas capturas, pero para grabar vídeos o guardar decenas de fotos en alta calidad conviene insertar una tarjeta microSD (hasta 32 GB en FAT32)."
+    },
+    {
+      "question": "¿Se puede conectar el TOMLOV P10 al ordenador?",
+      "answer": "Sí, mediante su puerto USB-C puedes conectarlo a un ordenador Windows o Mac tanto para descargar las fotos almacenadas como para usarlo en modo cámara web en pantalla grande."
+    },
+    {
+      "question": "¿Cuánto dura la batería del TOMLOV P10?",
+      "answer": "Con una carga completa por USB-C ofrece alrededor de 1,5 a 2 horas de uso continuo con la pantalla y los LEDs encendidos."
+    },
+    {
+      "question": "¿Sirve para ver células o bacterias?",
+      "answer": "No. Su aumento óptico efectivo es de macrofotografía portátil (ideal para insectos, hojas, monedas, textiles o piel), muy por debajo de los 400x–1000x necesarios para microorganismos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-usb-wifi-pc-movil",
+    "plugable-usb2-micro-250x",
+    "mejores-microscopios-portatiles-bolsillo",
+    "dino-lite-am2111"
+  ]
+}

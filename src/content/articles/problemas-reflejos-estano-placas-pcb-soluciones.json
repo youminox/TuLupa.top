@@ -1,0 +1,194 @@
+{
+  "id": 232,
+  "slug": "problemas-reflejos-estano-placas-pcb-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Cómo Eliminar los Reflejos del Estaño Bajo el Microscopio",
+  "metaDescription": "Técnicas probadas con difusores translúcidos, luz oblicua de doble cuello y polarización cruzada para ver soldaduras frías sin deslumbramiento.",
+  "primaryKeyword": "quitar reflejos estano microscopio soldadura",
+  "secondaryKeywords": [
+    "quitar reflejos estano microscopio soldadura guia",
+    "quitar reflejos estano microscopio soldadura explicacion",
+    "quitar reflejos estano microscopio soldadura consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre quitar reflejos estano microscopio soldadura con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "15x – 150x efectivos en inspección de PCB",
+    "workingDistanceMm": "60 mm – 220 mm",
+    "lensType": "Objetivo digital con anillo LED / filtro polarizador CPL",
+    "illumination": "Anillo LED superior + focos laterales oblicuos",
+    "outputOrMount": "Pantalla LCD IPS / HDMI a monitor externo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los reflejos quemados sobre el estaño y el flux ocurren cuando los LED del objetivo inciden perpendiculares (90°) sobre la placa y rebotan hacia el sensor. Para eliminarlos sin perder detalle, apaga el anillo LED frontal, ilumina con dos focos laterales en ángulo oblicuo de 35°–45°, usa un difusor translúcido o añade un filtro polarizador CPL en la lente.",
+  "comparisonTable": {
+    "caption": "Eficacia de cada técnica para eliminar reflejos metálicos en placas PCB",
+    "headers": [
+      "Técnica",
+      "Coste aproximado",
+      "Reducción de reflejos",
+      "Mantiene color del PCB",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Luz oblicua (doble cuello lateral)",
+        "0 € (si ya viene en base)",
+        "Alta (80 %)",
+        "Sí",
+        "Ver grietas en pines y soldaduras frías"
+      ],
+      [
+        "Difusor translúcido (vaso / lámina)",
+        "< 2 € (casero)",
+        "Media-Alta (70 %)",
+        "Sí",
+        "Suavizar brillos del anillo LED integrado"
+      ],
+      [
+        "Polarización cruzada (CPL + lámina)",
+        "12 – 25 €",
+        "Casi total (95 %)",
+        "Ligero oscurecimiento",
+        "Inspección extrema de pistas y BGA con flux"
+      ],
+      [
+        "Bajar exposición / ángulo placa",
+        "0 €",
+        "Media (50 %)",
+        "Sí",
+        "Comprobaciones rápidas sin accesorios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Doble Foco Base",
+      "bestFor": "Controlar reflejos en placas gracias a sus dos luces laterales independientes",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x marketing (~180x óptico efectivo)",
+      "workingDistanceSpec": "20 mm – 160 mm",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Dos focos LED de cuello de ganso en la base con regulador propio",
+        "Anillo principal con atenuador independiente para poder apagarlo",
+        "Pantalla IPS de 10,1\" con buen rango dinámico"
+      ],
+      "pros": [
+        "Permite trabajar solo con luz rasante lateral y eliminar el reflejo del anillo",
+        "Columna alta de 260 mm que reduce el rebote directo"
+      ],
+      "cons": [
+        "No incluye filtro polarizador de serie"
+      ],
+      "analysis": "El TOMLOV DM9 Max resuelve de fábrica el principal fallo de los microscopios económicos con un solo anillo LED: puedes bajar al mínimo el anillo de la lente y orientar los dos focos laterales de la base a 45 grados para leer serigrafías de chips y revisar soldaduras sin deslumbramiento.",
+      "queryES": "TOMLOV DM9 Max microscopio digital",
+      "queryUS": "TOMLOV DM9 Max digital microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "Óptica con Rosca UV",
+      "bestFor": "Microsoldadura avanzada con posibilidad de acoplar filtros en el barrilete",
+      "category": "Microscopio digital HDMI Pro",
+      "magnificationSpec": "Hasta 270x en monitor 27\"",
+      "workingDistanceSpec": "50 mm – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Doble barra LED regulable en la base con amplia separación",
+        "Filtro protector UV roscado frente a la lente contra humo de flux",
+        "Sensor de amplio rango dinámico con salida HDMI 60 fps"
+      ],
+      "pros": [
+        "Las luces laterales separadas evitan reflejos en el centro de la placa",
+        "Mejor gestión de altas luces en el sensor que modelos básicos"
+      ],
+      "cons": [
+        "Precio más elevado orientado a taller frecuente"
+      ],
+      "analysis": "En el Andonstar AD407 Pro, la combinación de una gran distancia de trabajo con tiras LED laterales separadas de la lente reduce drásticamente el reflejo especular sobre el estaño fundido y facilita distinguir soldaduras frías.",
+      "queryES": "Andonstar AD407 Pro microscopio",
+      "queryUS": "Andonstar AD407 Pro microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-quema-el-estano",
+      "heading": "Por qué el estaño y el flux queman la imagen del sensor",
+      "level": 2,
+      "paragraphs": [
+        "Una junta de estaño brillante o una gota de flux líquido actúan como un espejo convexo diminuto. Si el anillo LED está montado justo alrededor del objetivo, sus diodos apuntan directamente hacia abajo en el mismo eje que la cámara.",
+        "Cuando el sensor intenta medir la exposición media de una placa verde o negra oscura, sube la ganancia electrónica y los puntos de luz reflejados en el estaño superan el límite blanco (clipping). El resultado es una mancha blanca ciega que oculta justo lo que quieres ver: si el pin del integrado está soldado o flotando."
+      ]
+    },
+    {
+      "id": "solucion-luz-oblicua-y-difusor",
+      "heading": "Luz oblicua y difusor casero: dos soluciones en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "La primera medida gratuita es apagar el anillo LED frontal del objetivo (o taparlo con un trozo de cinta opaca si no tiene regulador independiente) y usar exclusivamente los dos focos laterales de la base inclinados a 40 grados respecto a la placa.",
+        "Al entrar la luz de lado, el reflejo rebota hacia el lado opuesto en lugar de entrar en la lente. Si tu microscopio solo tiene anillo superior, corta un cono de vaso de plástico blanco translúcido (o papel vegetal en cilindro) y colócalo alrededor de la zona de trabajo para convertir la luz puntual en una cúpula suave."
+      ],
+      "bullets": [
+        "Ángulo óptimo de los focos laterales: entre 35° y 45° respecto al plano de la PCB.",
+        "Materiales difusores efectivos: polipropileno blanco lechoso, papel de horno o tela difusora."
+      ]
+    },
+    {
+      "id": "polarizacion-cruzada-profesional",
+      "heading": "Polarización cruzada: el truco definitivo para placas con mucho flux",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas grabar vídeos limpios o inspeccionar microfisuras en pistas bañadas en flux brillante, la polarización cruzada elimina casi el 95 % de los reflejos sin perder nitidez.",
+        "Consiste en colocar una lámina polarizadora lineal sobre los LED de iluminación y un filtro polarizador circular (CPL) frente a la lente del microscopio. Al girar el filtro de la lente a 90 grados respecto al de la luz, bloqueas la luz reflejada especularmente por el metal y el flux, dejando pasar únicamente la luz difusa que revela los colores y texturas reales."
+      ],
+      "callout": {
+        "label": "Ajuste rápido en pantalla",
+        "text": "Baja ligeramente la compensación de exposición (EV -0.7 o -1.0) en el menú del microscopio digital. Verás la placa un poco más oscura, pero recuperarás el contorno exacto de cada bola de estaño."
+      }
+    },
+    {
+      "id": "inclinacion-sutil-de-la-placa",
+      "heading": "Inclinar la placa 5 grados con una cuña",
+      "level": 3,
+      "paragraphs": [
+        "Cuando inspeccionas un conector USB o un chip grande con luz fija desde arriba, basta calzar un extremo de la placa con una moneda o una pinza cerrada para inclinarla apenas 5 grados. Ese mínimo cambio de ángulo desvía el haz reflejado fuera del objetivo al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no sirve solo bajar el brillo del anillo LED frontal?",
+      "answer": "Bajar el brillo reduce la intensidad total, pero la luz sigue entrando en el mismo eje perpendicular de la cámara. Sigue habiendo puntos brillantes molestos sobre el estaño mientras el resto de la placa queda demasiado oscuro."
+    },
+    {
+      "question": "¿Un filtro UV normal quita los reflejos del estaño?",
+      "answer": "No. Un filtro UV transparente solo protege la lente contra el humo caliente del cautín y salpicaduras de flux. Para eliminar reflejos necesitas un filtro polarizador (CPL) combinado idealmente con luz polarizada."
+    },
+    {
+      "question": "¿Qué temperatura de color va mejor para ver soldaduras frías?",
+      "answer": "Una luz blanca neutra entre 4500K y 5500K permite distinguir mejor los tonos grisáceos mates de una soldadura fría frente al brillo plateado limpio de una buena unión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

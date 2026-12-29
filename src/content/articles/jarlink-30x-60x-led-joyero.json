@@ -1,0 +1,231 @@
+{
+  "id": 163,
+  "slug": "jarlink-30x-60x-led-joyero",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "JARLINK 30x 60x LED: Análisis Honesto de la Lupa Superventas",
+  "metaDescription": "Evaluamos la lupa plegable JARLINK 30x/60x con luz LED de menos de 15 €/$: aumento real frente al anunciado, distancia focal y para qué usos sí compensa.",
+  "primaryKeyword": "jarlink 30x 60x lupa joyero",
+  "secondaryKeywords": [
+    "jarlink lupa led opiniones",
+    "lupa joyero barata amazon",
+    "jarlink 30x 60x analisis",
+    "lupa doble lente luz led"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir jarlink 30x 60x lupa joyero con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "JARLINK 30x 60x LED",
+    "JEYUME 40x Metal LED+UV",
+    "BelOMO 10x Triplet"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "30x + 60x anunciados (~10x y ~20x reales efectivos)",
+    "workingDistanceMm": "15 mm – 25 mm (lente principal) / ~8 mm (secundaria)",
+    "lensType": "Doble lente acrílica plegable en carcasa aluminio/ABS",
+    "illumination": "2 LED independientes (uno por lente)",
+    "outputOrMount": "Plegable de bolsillo con pilas LR1130"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1461,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lupa JARLINK 30x 60x LED es un superventas de menos de 15 euros muy práctico para revisar sellos, monedas, plantas o joyería básica en cualquier lugar, pero sus cifras están infladas: la lente principal rinde alrededor de 10x reales y la pequeña cerca de 20x. Si buscas fidelidad cromática profesional o gemología seria, conviene saltar al BelOMO 10x Triplet.",
+  "comparisonTable": {
+    "caption": "JARLINK 30x 60x LED frente a alternativas económicas y profesionales en Amazon",
+    "headers": [
+      "Modelo",
+      "Aumento real aprox.",
+      "Tipo de lente",
+      "Iluminación",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "JARLINK 30x 60x LED",
+        "~10x (lente grande) / ~20x (pequeña)",
+        "Acrílica simple",
+        "2 LED blancos",
+        "Bolsillo, plantas, monedas ocasionales"
+      ],
+      [
+        "JEYUME 40x Metal LED+UV",
+        "~10x – 12x efectivos",
+        "Vidrio simple 25 mm",
+        "LED blanco + luz UV",
+        "Billetes, sellos y minerales fluorescentes"
+      ],
+      [
+        "BelOMO 10x Triplet",
+        "10x reales calibrados",
+        "Triplete de vidrio acromático",
+        "Sin luz (óptica pura)",
+        "Gemología, numismática seria y peritaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "JARLINK 30x 60x LED",
+      "badge": "Superventas < 15 €",
+      "bestFor": "Uso ocasional en bolsillo, jardinería, lectura de grabados y monedas sin gastar mucho",
+      "category": "Lupa plegable doble lente LED",
+      "magnificationSpec": "30x / 60x anunciados (~10x / ~20x reales)",
+      "workingDistanceSpec": "15 – 25 mm en lente principal; <10 mm en secundaria",
+      "priceRange": "10 – 15 € / $9 – $14",
+      "keySpecs": [
+        "Doble lente de 22 mm (principal) y 12 mm (secundaria)",
+        "Luz LED dedicada para cada lente con interruptor deslizante",
+        "Cuerpo compacto plegable de aluminio y plástico ABS",
+        "Funciona con 3 pilas botón LR1130 incluidas (a menudo viene en pack de 2)"
+      ],
+      "pros": [
+        "Precio imbatible y muy ligera para llevar en el bolsillo o mochila",
+        "La luz LED integrada permite mirar dentro de grietas o en zonas oscuras",
+        "Adecuada para comprobar tricomas, plagas, contrastes de plata o sellos"
+      ],
+      "cons": [
+        "El aumento real dista mucho del 30x y 60x anunciados en la caja",
+        "Lentes acrílicas propensas a rayarse si se limpian en seco y con distorsión en bordes"
+      ],
+      "analysis": "La JARLINK 30x 60x LED domina las listas de más vendidos en Amazon porque cuesta menos que una entrada de cine (a veces incluso en pack de dos unidades) y resuelve el 80 % de las necesidades cotidianas de aumento. Su lente grande de 22 mm equivale en la práctica a una buena lupa de 10x: tiene un diámetro cómodo, se enfoca a unos 2 cm del objeto y su LED ilumina justo la zona que estás mirando. La lente pequeña etiquetada como 60x ronda realmente los 20x y exige pegar casi tanto la lente a la pieza como el ojo al cristal; sirve para confirmar un detalle minúsculo durante diez segundos, pero resulta incómoda para uso prolongado. ¿Dónde falla frente a lupas de verdad? Al ser lentes acrílicas simples sin corrección cromática, los bordes de la imagen se curvan y muestran halos azulados en metales brillantes. Aun así, por 12 euros es difícil pedirle más si sabes exactamente lo que estás comprando.",
+      "queryES": "JARLINK 30x 60x lupa joyero LED",
+      "queryUS": "JARLINK 30x 60x illuminated jewelers loupe"
+    },
+    {
+      "name": "JEYUME 40x Metal LED+UV",
+      "badge": "Con Luz UV",
+      "bestFor": "Coleccionistas de billetes, sellos y minerales que quieren luz ultravioleta además de LED",
+      "category": "Lupa metálica 40x con UV",
+      "magnificationSpec": "40x comercial (~10x – 12x reales)",
+      "workingDistanceSpec": "~20 mm",
+      "priceRange": "11 – 16 € / $10 – $15",
+      "keySpecs": [
+        "Lente única de vidrio de 25 mm de diámetro",
+        "Doble iluminación: 2 LED blancos + 1 LED ultravioleta",
+        "Carcasa metálica plegable con estuche plástico",
+        "Incluye llave para cambiar las pilas LR1130"
+      ],
+      "pros": [
+        "Añade detector UV útil para marcas de seguridad en billetes y sellos",
+        "Lente de vidrio de 25 mm más amplia y resistente a rayaduras que el acrílico"
+      ],
+      "cons": [
+        "Su aumento real también es cercano a 10x–12x, no 40x",
+        "Algo más pesada que la JARLINK"
+      ],
+      "analysis": "La JEYUME 40x Metal LED+UV compite directamente en el mismo rango de precios que la JARLINK, pero cambia la segunda lente diminuta por un diodo ultravioleta y monta una lente única de vidrio de 25 mm. Si coleccionas billetes, sellos con fosforescencia o minerales fluorescentes, ese LED UV extra marca la diferencia. En aumento real ambas se mueven en el entorno de 10x–12x, pero el vidrio de la JEYUME resiste mejor el paso del tiempo.",
+      "queryES": "JEYUME 40x lupa joyero metal LED UV",
+      "queryUS": "JEYUME 40x metal jewelers loupe LED UV"
+    },
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Calidad Óptica Real",
+      "bestFor": "Joyeros, gemólogos y numismáticos que no quieren distorsión ni aberración",
+      "category": "Lupa triplete acromática 10x",
+      "magnificationSpec": "10x reales exactos (21 mm de lente)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "38 – 52 € / $39 – $49",
+      "keySpecs": [
+        "Tres lentes de vidrio óptico cementadas (triplete acromático)",
+        "Cuerpo metálico resistente con revestimiento antirreflejo interno",
+        "Campo visual plano y nítido de borde a borde",
+        "Sin pilas ni electrónica que pueda fallar"
+      ],
+      "pros": [
+        "Supera en claridad y contraste a cualquier lupa LED barata de 30x/60x",
+        "No distorsiona líneas ni añade falsos colores en gemas o monedas"
+      ],
+      "cons": [
+        "Cuesta unas tres veces más que la JARLINK",
+        "No incluye luz integrada (requiere buena luz ambiente o flexo)"
+      ],
+      "analysis": "Poner la JARLINK al lado del BelOMO 10x Triplet aclara al instante por qué existe tanta diferencia de precio. Aunque el BelOMO marca \"solo\" 10x y la JARLINK promete 30x/60x, en la práctica la lente grande de ambas amplía prácticamente lo mismo, pero el BelOMO entrega una imagen cristalina, plana hasta el mismo borde del aro y libre de halos de color. Si trabajas evaluando inclusiones en diamantes o pátinas de monedas caras, merece cada euro de diferencia.",
+      "queryES": "BelOMO 10x Triplet lupa joyero",
+      "queryUS": "BelOMO 10x Triplet jewelers loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aumento-real-vs-anunciado-jarlink",
+      "heading": "Por qué una lupa de 12 € dice 30x y 60x cuando en realidad da 10x y 20x",
+      "level": 2,
+      "paragraphs": [
+        "En las lupas plegables económicas de Amazon es habitual ver cifras como 30x, 40x o 60x grabadas en el metal. Si alguna vez has mirado por una lupa gemológica real de 10x (como un triplete Hastings), notarás inmediatamente que la lente \"30x\" de la JARLINK ofrece prácticamente el mismo tamaño de imagen.",
+        "Esto ocurre porque muchos fabricantes genéricos calculan el aumento de forma optimista o miden la distancia focal con fórmulas erróneas en lugar de usar el estándar óptico de 250 mm de distancia mínima de visión distinta. En la práctica, la lente de 22 mm de la JARLINK tiene una distancia focal de unos 25 mm (~10x reales) y la de 12 mm ronda los 12–13 mm (~20x reales)."
+      ],
+      "bullets": [
+        "Lente grande (etiquetada 30x): ~10x reales, campo amplio y cómodo.",
+        "Lente pequeña (etiquetada 60x): ~20x reales, campo muy estrecho.",
+        "Para ver a 60x reales haría falta un microscopio de bolsillo con foco de apenas 4 mm."
+      ]
+    },
+    {
+      "id": "como-usar-correctamente-lupa-plegable",
+      "heading": "Cómo sujetar la JARLINK para enfocar sin mareo ni sombras",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente con esta lupa es estirarla con el brazo lejos de la cara como si fuera una lupa de lectura de 2x. A 10x o 20x, si alejas la lente del ojo, el campo visual se encoge hasta convertirse en un círculo diminuto y borroso.",
+        "La técnica correcta es acercar la carcasa de la lupa a apenas 2 o 3 centímetros de tu ojo (apoyando el dedo pulgar en el pómulo para estabilizar) y mover después la moneda, joya o planta hacia la lente hasta que entre en foco a unos 15–20 mm."
+      ],
+      "callout": {
+        "label": "Cuidado con las pilas LR1130",
+        "text": "Si dejas el interruptor encendido por error dentro del bolsillo, las tres pilas botón LR1130 se agotarán en pocas horas. Gira la lupa cerrada y comprueba que la luz queda apagada."
+      }
+    },
+    {
+      "id": "para-que-usos-si-compensa",
+      "heading": "Para qué tareas sí merece la pena la JARLINK 30x 60x LED",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de sus cifras infladas y su óptica acrílica simple, la JARLINK es tremendamente útil en tareas donde la portabilidad y la luz integrada importan más que la perfección cromática. Funciona muy bien para revisar tricomas en cultivo, identificar insectos en el jardín, leer números de serie diminutos en electrónica, comprobar marcas de contraste en plata u oro y enseñar detalles a niños en excursiones."
+      ]
+    },
+    {
+      "id": "limpieza-lentes-acrilicas",
+      "heading": "Cómo limpiar las lentes sin rayarlas el primer mes",
+      "level": 3,
+      "paragraphs": [
+        "Al ser lentes de resina acrílica en lugar de vidrio mineral, limpiarla con la esquina de la camiseta o papel higiénico deja microarañazos circulares que enturbian la vista bajo la luz LED. Sopla primero el polvo y pasa suavemente un paño de microfibra para gafas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿compro la JARLINK 30x 60x LED?",
+    "paragraphs": [
+      "Compra la JARLINK 30x 60x LED si buscas una lupa barata, ligera y con luz incorporada para llevar en el bolsillo o tener en el cajón de herramientas para comprobaciones rápidas de monedas, plantas, sellos o electrónica. Por menos de 15 euros cumple sobradamente si asumes que su aumento real es de unos 10x y 20x.",
+      "Por el contrario, si eres joyero, gemólogo o coleccionista numismático exigente y pasas tiempo evaluando inclusiones o pátinas auténticas, ahórrate las lupas LED económicas e invierte directamente en una lente triplete de vidrio como el BelOMO 10x."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la JARLINK 30x 60x para ver tricomas o plagas en plantas?",
+      "answer": "Sí, es uno de sus usos más populares. La lente principal (~10x) permite localizar araña roja o trips, y la secundaria (~20x) sirve para distinguir el color de los tricomas con el LED encendido."
+    },
+    {
+      "question": "¿Qué pilas utiliza y son fáciles de encontrar?",
+      "answer": "Utiliza 3 pilas botón LR1130 (también llamadas AG10 o SR1130). Suelen venir instaladas de fábrica y los repuestos se venden en paquetes muy baratos en Amazon o ferreterías."
+    },
+    {
+      "question": "¿Tiene luz ultravioleta (UV) para billetes?",
+      "answer": "El modelo estándar JARLINK 30x 60x solo lleva LED blancos. Si necesitas luz UV para billetes o sellos, elige alternativas como la JEYUME 40x Metal LED+UV."
+    },
+    {
+      "question": "¿Es mejor la lente de vidrio o la acrílica de la JARLINK?",
+      "answer": "El vidrio óptico ofrece mayor transparencia, menor distorsión en bordes y mucha más resistencia a los arañazos. El acrílico de la JARLINK permite mantener el precio muy bajo y aligerar el peso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

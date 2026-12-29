@@ -1,0 +1,265 @@
+{
+  "id": 215,
+  "slug": "lamparas-lupa-costura-lectura-manualidades",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Mejores Lámparas Lupa para Costura, Bordado y Lectura",
+  "metaDescription": "Modelos con índice cromático CRI > 90 para distinguir hilos oscuros, sin parpadeo y con gran lente de 5\" a 7\" para leer o coser con ambos ojos.",
+  "primaryKeyword": "lamparas lupa de pie y mesa para costura y lectura",
+  "secondaryKeywords": [
+    "flexo lupa leer libros",
+    "lampara lupa coser tela oscura",
+    "lupa escritorio alto cri",
+    "lampara lectura mayores lupa"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir lamparas lupa de pie y mesa para costura y lectura con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Daylight Omega 7",
+    "Brightech LightView Pro Flex",
+    "Neatfi XL Bifocal 1200lm",
+    "Carson DeskBrite 300 LM-30"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.75x (3 dioptrías) a 2.25x (5 dioptrías) con inserto 4x–5x",
+    "workingDistanceMm": "180 mm – 330 mm según dioptría",
+    "lensType": "Lente biconvexa de cristal óptico o acrílico de 127 mm a 178 mm",
+    "illumination": "Anillo LED SMD sin parpadeo (CRI 80 a >95)",
+    "outputOrMount": "Pinza de mesa, base pesada o soporte de pie articulado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1615,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para coser tela oscura, bordar punto de cruz o leer libros durante horas sin fatiga visual, la mejor opción es una lámpara lupa con lente de cristal de al menos 5 pulgadas (127 mm), 3 dioptrías reales (1.75x) y un índice de reproducción cromática CRI > 90. Modelos como la Daylight Omega 7 o la Neatfi XL Bifocal permiten mirar con ambos ojos a la vez y distinguir matices de azul marino, negro y gris sin parpadeos.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores lámparas lupa para costura, bordado y lectura en Amazon",
+    "headers": [
+      "Modelo",
+      "Diámetro de lente",
+      "Aumento (dioptrías)",
+      "Luz y CRI",
+      "Montaje"
+    ],
+    "rows": [
+      [
+        "Daylight Omega 7",
+        "175 mm (7\") acrílico ligero",
+        "1.75x (3D) + lente abatible 3x",
+        "CRI > 95 (6000K, 4 niveles)",
+        "Pinza metálica / pie opcional"
+      ],
+      [
+        "Brightech LightView Pro Flex",
+        "105 mm – 127 mm cristal",
+        "2.25x (5D) o 1.75x (3D)",
+        "CRI ~85 (6000K, 800 lm)",
+        "Base pesada + pinza 2 en 1"
+      ],
+      [
+        "Neatfi XL Bifocal 1200lm",
+        "178 mm (7\") cristal óptico",
+        "2.25x (5D) + inserto 5x (20D)",
+        "CRI > 85 (1200 lm regulables)",
+        "Pinza escritorio reforzada"
+      ],
+      [
+        "Carson DeskBrite 300 LM-30",
+        "107 mm (4.2\") acrílico",
+        "2x + inserto puntual 5x",
+        "2 LED blancos (a pilas o USB)",
+        "Base compacta de sobremesa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Daylight Omega 7",
+      "badge": "Mejor Precisión Cromática",
+      "bestFor": "Costura profesional, acolchado, bordado fino y lectura prolongada",
+      "category": "Lámpara lupa de brazo articulado 7\"",
+      "magnificationSpec": "1.75x (3 dioptrías) + lupa abatible de 3x (8D)",
+      "workingDistanceSpec": "280 mm – 330 mm",
+      "priceRange": "180 – 230 € / $195 – $245",
+      "keySpecs": [
+        "Lente gigante de 175 mm (7\") con tratamiento antirrayado",
+        "60 LED de alta fidelidad con CRI superior a 95",
+        "Regulador táctil de 4 intensidades sin parpadeo (flicker-free)",
+        "Brazo interno con muelles ocultos de largo alcance (115 cm)"
+      ],
+      "pros": [
+        "Reproducción de color impecable: diferencia hilos negros, azul noche y marrón oscuro",
+        "Cero distorsión en los bordes y campo visual amplísimo para ambos ojos",
+        "El brazo se queda exactamente donde lo sueltas sin ceder con el peso"
+      ],
+      "cons": [
+        "Precio claramente superior al de las lámparas genéricas de Amazon",
+        "El soporte de pie rodante se vende por separado"
+      ],
+      "analysis": "La Daylight Omega 7 juega en otra liga frente a los flexos económicos. Su lente de 7 pulgadas ofrece 3 dioptrías reales (1.75x) para leer páginas enteras o bordar sin encorvar la espalda. Lo que justifica su coste es el índice CRI > 95: bajo una luz barata de CRI 75 los hilos oscuros se empastan, mientras que con la Omega 7 distingues negro, azul marino y marrón al instante, sin parpadeo.",
+      "queryES": "Daylight Omega 7 lampara lupa",
+      "queryUS": "Daylight Omega 7 magnifying lamp"
+    },
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Mayor Lente de Cristal",
+      "bestFor": "Lectura de letra pequeña, maquetismo y costura en mesa fija",
+      "category": "Lámpara lupa pinza 7\"",
+      "magnificationSpec": "2.25x (5 dioptrías) + zona bifocal de 5x (20D)",
+      "workingDistanceSpec": "200 mm – 250 mm",
+      "priceRange": "75 – 95 € / $79 – $99",
+      "keySpecs": [
+        "Lente de vidrio óptico real de 178 mm (7 pulgadas)",
+        "Flujo luminoso de 1200 lúmenes con 4 niveles de atenuación",
+        "Zona bifocal integrada para enhebrar agujas o leer prospectos",
+        "Brazo metálico con muelles externos y pinza de hasta 6 cm"
+      ],
+      "pros": [
+        "Gran relación tamaño de lente/precio por debajo de 100 euros",
+        "Cristal óptico resistente a arañazos y fácil de limpiar",
+        "Mucha potencia lumínica útil en habitaciones poco iluminadas"
+      ],
+      "cons": [
+        "La lente de cristal de 7\" pesa bastante y exige apretar bien las palomillas",
+        "La ventana bifocal de 5x puede distraer un poco al leer párrafos largos"
+      ],
+      "analysis": "Si buscas una lente enorme de vidrio auténtico por menos de 100 euros, la Neatfi XL Bifocal de 1200 lúmenes es una de las opciones más sólidas de Amazon. Pasar de 5 a 7 pulgadas te permite abarcar más texto o tela sin recolocar el brazo cada dos minutos. Sus 5 dioptrías (2.25x) acercan el detalle para ganchillo fino o baja visión moderada, y la ventana bifocal facilita enhebrar la aguja.",
+      "queryES": "Neatfi XL Bifocal lampara lupa",
+      "queryUS": "Neatfi XL Bifocal 1200lm magnifying lamp"
+    },
+    {
+      "name": "Brightech LightView Pro Flex",
+      "badge": "Más Versátil (Base + Pinza)",
+      "bestFor": "Alternar entre el sillón de lectura y la mesa de costura",
+      "category": "Lámpara lupa cuello de cisne 2 en 1",
+      "magnificationSpec": "2.25x (5 dioptrías) en lente de cristal genuino",
+      "workingDistanceSpec": "180 mm – 230 mm",
+      "priceRange": "50 – 70 € / $49 – $69",
+      "keySpecs": [
+        "Incluye base circular pesada y pinza de escritorio intercambiables",
+        "Lente de vidrio dióptrico de 105–127 mm según versión",
+        "Anillo LED frío de 6000K y 800 lúmenes de bajo consumo",
+        "Cuello flexible engomado de fácil colocación con una mano"
+      ],
+      "pros": [
+        "Se adapta tanto a una mesita auxiliar sin borde para pinza como a un escritorio",
+        "Ocupa muy poco espacio visual cuando no se está usando",
+        "Cristal transparente que no amarillea con los años"
+      ],
+      "cons": [
+        "El cuello flexible tiene algo menos de alcance que un brazo pantógrafo",
+        "Sin regulador de temperatura de color (solo luz blanca fría)"
+      ],
+      "analysis": "La Brightech LightView Pro Flex resuelve un problema habitual en casa: muchas mesillas de salón no tienen borde para atornillar una pinza. Al incluir base lastrada y pinza en la caja, la mueves fácilmente del sofá al escritorio. Su lente de vidrio genuino de 5 dioptrías ofrece buena nitidez central para leer novelas o revisar costuras.",
+      "queryES": "Brightech LightView Pro Flex lampara lupa",
+      "queryUS": "Brightech LightView Pro Flex magnifying lamp"
+    },
+    {
+      "name": "Carson DeskBrite 300 LM-30",
+      "badge": "Compacta y Portátil",
+      "bestFor": "Escritorios pequeños, viajes o lectura puntual junto al sillón",
+      "category": "Lámpara lupa de sobremesa compacta",
+      "magnificationSpec": "2x lente principal + inserto puntual de 5x",
+      "workingDistanceSpec": "160 mm – 210 mm",
+      "priceRange": "30 – 45 € / $29 – $39",
+      "keySpecs": [
+        "Lente acrílica cristalina de 107 mm (4.2\")",
+        "Funciona con cable USB incluido o con 3 pilas AA",
+        "Cuello flexible corto para ajustar altura sobre el libro",
+        "Peso ligero de unos 360 gramos sin pilas"
+      ],
+      "pros": [
+        "Cero cables si la usas con pilas para llevarla a cualquier rincón",
+        "Muy económica y con buena calidad óptica de marca especializada",
+        "Apenas ocupa sitio en una mesita de noche"
+      ],
+      "cons": [
+        "Iluminación de 2 LED laterales, menos envolvente que un anillo completo",
+        "Lente acrílica requiere limpieza suave con microfibra para no rayarse"
+      ],
+      "analysis": "La Carson DeskBrite 300 está pensada para quien lee revistas, hace pasatiempos o repasa un dobladillo de vez en cuando y quiere guardarla en un cajón al terminar. Al alimentarse con tres pilas AA o por USB, la llevas a cualquier rincón sin cables, con un campo cómodo de 2x y un inserto puntual de 5x.",
+      "queryES": "Carson DeskBrite 300 LM-30 lupa",
+      "queryUS": "Carson DeskBrite 300 LM-30 magnifying lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dioptrias-costura-lectura",
+      "heading": "3 dioptrías (1.75x) frente a 5 dioptrías (2.25x): cuál cansa menos",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar una lámpara lupa para leer o coser es pensar que más aumento siempre es mejor. En óptica de sobremesa ocurre justo lo contrario: a mayor dioptría, más corta es la distancia focal y más estrecha la zona enfocada.",
+        "Una lente de 3 dioptrías (1.75x) enfoca cómodamente a unos 30–33 cm de tus manos. Ese margen te deja espacio de sobra para mover las agujas de tricotar, pasar las páginas de un libro o manejar tijeras sin chocar con el cristal, manteniendo un campo visual plano y relajado para ambos ojos. Las de 5 dioptrías (2.25x) acercan más el detalle para bordado muy fino o baja visión moderada, pero reducen la distancia libre a unos 20 cm."
+      ],
+      "bullets": [
+        "Lectura diaria y costura general: 3 dioptrías (1.75x) con lente de 127 a 178 mm.",
+        "Bordado miniatura, punto de cruz sobre lino fino o baja visión: 5 dioptrías (2.25x).",
+        "Enhebrar agujas o revisar nudos: usa un inserto puntual de 4x–5x sin sacrificar toda la lente."
+      ]
+    },
+    {
+      "id": "cri-temperatura-color",
+      "heading": "Por qué el CRI > 90 importa tanto al coser telas oscuras",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas con hilos de colores parecidos —azul marino frente a negro, verde botella frente a gris marengo— la potencia en lúmenes no basta. Lo que decide si distingues los matices es el índice de reproducción cromática (CRI), medido de 0 a 100.",
+        "Las tiras LED genéricas suelen rondar un CRI de 75 a 80: apagan los rojos y empastan los tonos oscuros bajo una luz azulada plana. Un anillo LED con CRI > 90 (y mejor aún CRI > 95 como en la gama Daylight) devuelve el espectro completo y evita forzar la vista buscando la trama de la tela."
+      ],
+      "callout": {
+        "label": "Consejo para lectura nocturna",
+        "text": "Si vas a usar la lámpara lupa principalmente para leer en cama o antes de dormir, busca un modelo con regulador de brillo o temperatura neutra (4000K–5000K). La luz fría de 6500K al 100% sobre papel blanco brillante genera deslumbramiento."
+      }
+    },
+    {
+      "id": "cristal-vs-acrilico-tamano",
+      "heading": "Lente de cristal o acrílico y diámetro mínimo recomendado",
+      "level": 2,
+      "paragraphs": [
+        "Para usar con ambos ojos abiertos sin mareos ni sensación de túnel, el diámetro mínimo recomendable es de 5 pulgadas (127 mm). Si lees libros grandes o trabajas sobre bastidores anchos, pasar a 7 pulgadas (175–178 mm) marca una diferencia enorme porque reduce las veces que tienes que recolocar el brazo.",
+        "Respecto al material, el cristal óptico pesa más (exige mejores muelles en el brazo), pero no se raya al limpiarlo con un paño seco y conserva su transparencia intacta durante décadas. El acrílico aligera mucho el cabezal —ideal en lámparas de pie altas—, aunque debe limpiarse siempre con microfibra húmeda."
+      ]
+    },
+    {
+      "id": "mesa-o-pie-ergonomia",
+      "heading": "Soporte de pinza, base pesada o lámpara de pie: cómo elegir",
+      "level": 3,
+      "paragraphs": [
+        "Si tienes una mesa estable con canto plano de 2 a 6 cm, la pinza metálica ahorra espacio y aguanta mejor el brazo extendido. Para leer o coser en el sofá del salón, una base lastrada o un pie con ruedas da libertad total sin depender de muebles."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu lámpara lupa sin equivocarte",
+    "paragraphs": [
+      "Si buscas la mejor calidad óptica y cromática para coser, bordar o hacer patchwork durante horas, la Daylight Omega 7 es la inversión más segura gracias a su lente de 7 pulgadas, su CRI > 95 y un brazo que no cede ni vibra.",
+      "Si prefieres mantener el presupuesto por debajo de 100 euros, elige la Neatfi XL Bifocal 1200lm para escritorio fijo con pinza, o la Brightech LightView Pro Flex si necesitas moverla entre el sillón y la mesa usando su base pesada incluida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede mirar por una lámpara lupa de 5\" o 7\" con los dos ojos a la vez?",
+      "answer": "Sí. A diferencia de las lupas de bolsillo o de relojero, una lente de 127 a 178 mm permite visión binocular natural, manteniendo la percepción de profundidad necesaria para enhebrar, cortar y coser."
+    },
+    {
+      "question": "¿Las lámparas lupa LED producen calor sobre las manos o la cara?",
+      "answer": "No. Al usar diodos LED SMD en lugar de los antiguos tubos fluorescentes circulares, el cabezal apenas se templa incluso tras varias horas encendido, algo muy de agradecer al trabajar cerca del rostro."
+    },
+    {
+      "question": "¿Por qué algunas lámparas lupa económicas me producen dolor de cabeza al leer?",
+      "answer": "Suele deberse a dos causas: un driver LED barato con parpadeo invisible (flicker) a 100 Hz o una lente de plástico con distorsión esférica en los bordes. Elegir un modelo regulado sin parpadeo y de 3 dioptrías elimina casi siempre esa fatiga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

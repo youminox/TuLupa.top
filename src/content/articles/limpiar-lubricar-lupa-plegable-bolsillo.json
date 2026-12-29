@@ -1,0 +1,206 @@
+{
+  "id": 270,
+  "slug": "limpiar-lubricar-lupa-plegable-bolsillo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Cómo Limpiar y Ajustar una Lupa Plegable de Joyero sin Rayarla",
+  "metaDescription": "Soplado previo de polvo mineral abrasivo, líquidos ópticos seguros y ajuste del tornillo de bisagra para que no se afloje en el bolsillo.",
+  "primaryKeyword": "como limpiar lupa de joyero sin rayar",
+  "secondaryKeywords": [
+    "como limpiar lupa de joyero sin rayar guia",
+    "como limpiar lupa de joyero sin rayar explicacion",
+    "como limpiar lupa de joyero sin rayar consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como limpiar lupa de joyero sin rayar con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 20x (lupas triplete acromáticas de bolsillo)",
+    "workingDistanceMm": "15 mm – 25 mm (muy expuestas a grasa de pestañas y dedos)",
+    "lensType": "Triplete de vidrio óptico cementado (3 lentes pegadas)",
+    "illumination": "Sin LED o anillo LED lateral",
+    "outputOrMount": "Carcasa metálica plegable en gota con tornillo de tensión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1111,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar una lupa plegable de joyero sin rayar el cristal ni dañar el cemento óptico de un triplete, primero sopla el polvo mineral con una pera de aire (nunca frotes en seco), limpia suavemente con microfibra y líquido óptico sin amoníaco ni acetona (sin sumergir la lente) y ajusta el tornillo de la bisagra con un destornillador de precisión si la carcasa baila.",
+  "comparisonTable": {
+    "caption": "Productos y materiales seguros frente a los peligrosos al limpiar una lupa triplete",
+    "headers": [
+      "Material o producto",
+      "Seguridad en vidrio óptico",
+      "Riesgo en cemento de triplete",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Pera de aire / pincel pelo camello",
+        "Total (cero fricción)",
+        "Ninguno",
+        "Siempre como primer paso obligatorio"
+      ],
+      [
+        "Microfibra óptica + spray sin alcohol/amoníaco",
+        "Muy segura",
+        "Ninguno aplicado en el paño",
+        "Huellas dactilares y grasa de pestañas"
+      ],
+      [
+        "Alcohol isopropílico (IPA) al 70 %",
+        "Segura con moderación",
+        "Riesgo si entra por los bordes",
+        "Solo unas gotas en bastoncillo o paño, nunca sumergir"
+      ],
+      [
+        "Acetona, amoníaco o limpiacristales hogar",
+        "Daña recubrimientos AR",
+        "Alto (disuelve bálsamo/cemento)",
+        "Prohibido en lupas triplete y doblete"
+      ],
+      [
+        "Camiseta, papel cocina o kleenex",
+        "Micro-rayaduras",
+        "Ninguno",
+        "Evitar siempre (fibras de madera y polvo atrapado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Estándar Robusto",
+      "bestFor": "Joyeros, geólogos y coleccionistas que buscan vidrio acromático duradero",
+      "category": "Lupa triplete 10x 21 mm",
+      "magnificationSpec": "10x acromático y aplanático",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "35 – 48 € / $39 – $49",
+      "keySpecs": [
+        "Lente triplete de 21 mm de gran luminosidad",
+        "Cuerpo metálico negro antirreflejos con arandela para cordón",
+        "Recubrimiento óptico antirreflejo de alta transparencia",
+        "Tornillo de bisagra accesible para reajuste mecánico"
+      ],
+      "pros": [
+        "Cristal amplio fácil de limpiar con bastoncillo o microfibra",
+        "Carcasa metálica muy resistente al trote diario en bolsillo",
+        "Fidelidad de color real en gemas y monedas"
+      ],
+      "cons": [
+        "Sin funda rígida puede acumular pelusa en el hueco de la bisagra"
+      ],
+      "analysis": "La BelOMO 10x Triplet ofrece una lente generosa de 21 mm montada en un barrilete metálico sólido con tornillo de pivote tradicional. Gracias a su apertura amplia, llegar hasta el borde interior de la montura con un bastoncillo humedecido resulta mucho más fácil que en lupas estrechas de 14 mm, siempre que retires antes el polvo de campo con aire.",
+      "queryES": "BelOMO 10x Triplet lupa joyero",
+      "queryUS": "BelOMO 10x Triplet Loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Precisión Clásica",
+      "bestFor": "Uso profesional en gemología, botánica e inspección técnica con máximo cuidado",
+      "category": "Lupa triplete sellada 10x",
+      "magnificationSpec": "10x (lente de 15,8 mm)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "55 – 75 € / $55 – $69",
+      "keySpecs": [
+        "Diseño óptico Hastings de tres lentes cementadas",
+        "Carcasa plegable metálica cromada ultra compacta",
+        "Resistencia mecánica alta al abrir y cerrar miles de veces",
+        "Funda de cuero o polipiel incluida"
+      ],
+      "pros": [
+        "Bisagra suave de fábrica con tolerancias muy finas",
+        "Nitidez absoluta sin aberración cromática",
+        "El estuche incluido la protege de llaves y monedas en el bolsillo"
+      ],
+      "cons": [
+        "Diámetro menor (15,8 mm) requiere bastoncillos finos para limpiar esquinas"
+      ],
+      "analysis": "En la Bausch & Lomb Hastings Triplet 10x, las tres lentes están unidas con cemento óptico de precisión. Guardar la lupa en su funda protectora tras cada uso evita que partículas de cuarzo o arena del bolsillo rayen las caras externas, y mantener su bisagra limpia garantiza que cierre con firmeza durante décadas.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x",
+      "queryUS": "Bausch & Lomb Hastings Triplet 10x Loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-rayan-lupas-bolsillo",
+      "heading": "El enemigo invisible: polvo mineral en el bolsillo",
+      "level": 2,
+      "paragraphs": [
+        "Una lupa plegable de 10x pasa el día en el bolsillo del pantalón, la mochila de geología o el cajón de herramientas. Aunque la carcasa se cierre en forma de gota, el espacio lateral deja entrar motas de polvo, restos de cuarzo o partículas metálicas diminutas.",
+        "El cuarzo y la sílice presentes en el polvo común tienen una dureza de 7 en la escala de Mohs, superior a la de la mayoría de los vidrios ópticos y muy superior a los recubrimientos antirreflejos. Si sacas la lupa y la limpias directamente con la camiseta o un pañuelo de papel, arrastras esos microgranos contra el cristal como si fuera papel de lija."
+      ],
+      "bullets": [
+        "Nunca soples con la boca: las microgotas de saliva dejan sales y marcas ácidas.",
+        "Usa siempre una pera de goma fotográfica antes de tocar el cristal con ningún paño.",
+        "Evita guardar la lupa suelta junto a llaves, monedas o muestras de roca."
+      ]
+    },
+    {
+      "id": "paso-a-paso-limpieza-segura",
+      "heading": "Método seguro en 4 pasos para limpiar lentes triplete",
+      "level": 2,
+      "paragraphs": [
+        "Una lupa triplete consta de tres lentes de vidrio diferentes pegadas entre sí con resina o cemento óptico transparente. Si sumerges la lupa en líquido o empapas demasiado los bordes, el disolvente puede filtrarse por capilaridad entre los cristales y crear una nube blanquecina irreversible en el perímetro (delaminación).",
+        "Sigue este orden sencillo para dejarla impecable sin riesgos:"
+      ],
+      "bullets": [
+        "Paso 1 (Soplado): orienta la lente hacia abajo y aplica varios chorros con una pera de aire para expulsar partículas sólidas.",
+        "Paso 2 (Pincel suave): si queda pelusa pegada por estática, bárrela suavemente con un pincel óptico limpio sin presionar.",
+        "Paso 3 (Humedecer el paño, nunca la lente): echa una sola pulsación de líquido limpiagafas sin amoníaco sobre una microfibra limpia o un bastoncillo de algodón.",
+        "Paso 4 (Movimiento espiral): limpia desde el centro hacia el borde metálico en círculos suaves y seca con una zona seca del paño."
+      ],
+      "callout": {
+        "label": "Alerta con las lupas sumergidas",
+        "text": "Jamás pongas una lupa triplete o doblete bajo el grifo ni la metas en limpiadores ultrasónicos de joyería. El agua y la cavitación despegan el cemento óptico interno y arruinan la lente."
+      }
+    },
+    {
+      "id": "ajustar-lubricar-bisagra",
+      "heading": "Cómo ajustar y lubricar la bisagra cuando se afloja",
+      "level": 2,
+      "paragraphs": [
+        "Con cientos de aperturas, el tornillo pasante que une la carcasa metálica exterior con el barrilete de la lente tiende a aflojarse. Cuando ocurre, la lupa se abre sola dentro del bolsillo dejando el cristal desprotegido.",
+        "Para corregirlo, utiliza un destornillador plano de relojero que encaje exactamente en la ranura (un destornillador demasiado estrecho mellaría el metal). Aprieta un cuarto de vuelta hasta notar resistencia firme al abrir. Si la bisagra rasca por suciedad acumulada, limpia el eje con un bastoncillo seco y aplica apenas la punta de un palillo con grasa seca de silicona o PTFE; nunca uses aceites líquidos tipo 3-en-1 o WD-40, porque migran hacia el cristal y lo engrasan durante semanas."
+      ]
+    },
+    {
+      "id": "cuando-aplicar-fijador-roscas",
+      "heading": "Truco si el tornillo se afloja cada semana",
+      "level": 3,
+      "paragraphs": [
+        "Si el tornillo de tu lupa se suelta constantemente en campo, desatorníllalo por completo sobre una mesa despejada, limpia la rosca con alcohol y aplica una microgota de fijador de roscas suave (azul de resistencia media-baja, nunca rojo permanente) en el último hilo antes de volver a ajustarlo a tu gusto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar alcohol isopropílico para limpiar mi lupa de joyero?",
+      "answer": "Sí, en vidrio óptico sin recubrimientos delicados puedes usar alcohol isopropílico diluido aplicándolo en muy poca cantidad sobre la microfibra (nunca directo sobre la lente) para que no se filtre por los bordes hacia el cemento del triplete."
+    },
+    {
+      "question": "¿Por qué no debo usar limpiacristales doméstico como Cristasol?",
+      "answer": "Los limpiacristales domésticos suelen contener amoníaco, tensioactivos agresivos o fragancias que dejan películas aceitosas y atacan los recubrimientos antirreflejos y el cemento óptico de las lentes."
+    },
+    {
+      "question": "¿Se puede meter una lupa de joyero en la máquina de ultrasonidos del taller?",
+      "answer": "No. Las vibraciones del baño ultrasónico y el líquido caliente fracturan o despegan las capas cementadas de una lupa Hastings o BelOMO en segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

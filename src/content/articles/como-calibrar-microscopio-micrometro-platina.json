@@ -1,0 +1,201 @@
+{
+  "id": 150,
+  "slug": "como-calibrar-microscopio-micrometro-platina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Cómo Calibrar tu Microscopio con un Micrómetro de Platina 0.01 mm",
+  "metaDescription": "Procedimiento exacto paso a paso para asociar píxeles a micras reales en cada objetivo y obtener mediciones fiables en fotos y vídeos.",
+  "primaryKeyword": "como usar micrometro de platina calibracion",
+  "secondaryKeywords": [
+    "como usar micrometro de platina calibracion guia",
+    "como usar micrometro de platina calibracion explicacion",
+    "como usar micrometro de platina calibracion consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como usar micrometro de platina calibracion con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Calibración por objetivo (4x, 10x, 40x, 100x o zoom digital)",
+    "workingDistanceMm": "Según objetivo (estándar 1 mm dividido en 100 partes = 0,01 mm)",
+    "lensType": "Portaobjetos patrón con escala grabada de 0,01 mm (10 µm)",
+    "illumination": "Luz transmitida o reflejada bien contrastada (anillo LED)",
+    "outputOrMount": "Software de cámara (ImageJ, AmScope, ToupView, S-EYE)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 1036,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar tu microscopio con un micrómetro de platina de 0,01 mm, enfoca la regla patrón (donde 100 divisiones equivalen a 1 mm = 1000 µm), traza la línea de calibración en tu software sobre un número exacto de divisiones e introduce su longitud real en micras. Debes repetir el proceso para cada objetivo o altura fija de zoom y guardar cada perfil por separado.",
+  "comparisonTable": {
+    "caption": "Referencia de escala típica al calibrar un micrómetro de platina de 0,01 mm (10 µm/división)",
+    "headers": [
+      "Objetivo / Aumento",
+      "Divisiones visibles típicas",
+      "Longitud patrón sugerida",
+      "Equivalencia real",
+      "Error típico si no calibras"
+    ],
+    "rows": [
+      [
+        "4x (40x total)",
+        "100 divisiones completas",
+        "100 div (toda la regla)",
+        "1000 µm (1,00 mm)",
+        "±15% – 30% según sensor"
+      ],
+      [
+        "10x (100x total)",
+        "40 – 80 divisiones",
+        "50 divisiones",
+        "500 µm (0,50 mm)",
+        "±10% – 20% por tubo"
+      ],
+      [
+        "40x (400x total)",
+        "10 – 20 divisiones",
+        "10 divisiones",
+        "100 µm (0,10 mm)",
+        "Medición inválida sin patrón"
+      ],
+      [
+        "100x inmersión (1000x)",
+        "5 – 10 divisiones",
+        "5 divisiones",
+        "50 µm (0,05 mm)",
+        "Imposible estimar micras a ojo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Luz Uniforme Estéreo",
+      "bestFor": "Iluminar micrómetros metálicos y reglas patrón en estereomicroscopios y digitales",
+      "category": "Anillo de luz LED para microscopio",
+      "magnificationSpec": "Compatible con objetivos de 40 mm a 64 mm de diámetro",
+      "workingDistanceSpec": "40 mm – 160 mm",
+      "priceRange": "32 – 45 € / $30 – $42",
+      "keySpecs": [
+        "144 LED de luz blanca fría con regulador de intensidad continuo",
+        "Montaje universal con tornillos de nailon que no rayan el cabezal",
+        "Iluminación circular sin sombras sobre escalas grabadas"
+      ],
+      "pros": [
+        "Resalta con nitidez las rayas grabadas del micrómetro de platina",
+        "Regulador evita reflejos quemados sobre vidrio o metal"
+      ],
+      "cons": [
+        "Solo aporta luz superior (no sustituye al condensador en biológicos)"
+      ],
+      "analysis": "Al calibrar un estereomicroscopio o un microscopio digital con una regla patrón de 0,01 mm, una iluminación lateral desigual genera sombras en el grabado. El anillo AmScope LED-144B-ZK rodea la lente con 144 diodos regulables para leer cada división de 10 micras con alto contraste.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK 144 LED ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Cero Reflejos en Vidrio",
+      "bestFor": "Calibrar micrómetros reflectantes y fotografiar circuitos o minerales sin brillo",
+      "category": "Anillo LED con filtro polarizador",
+      "magnificationSpec": "Compatible con cabezales de microscopio estándar",
+      "workingDistanceSpec": "45 mm – 150 mm",
+      "priceRange": "55 – 75 € / $52 – $72",
+      "keySpecs": [
+        "64 LED con polarizador y analizador giratorio integrado",
+        "Elimina reflejos especulares en portaobjetos de vidrio y PCB",
+        "Carcasa metálica compacta con regulador de brillo"
+      ],
+      "pros": [
+        "Evita el destello blanco sobre la lámina de calibración",
+        "Mejora drásticamente el contraste en soldaduras y cristales"
+      ],
+      "cons": [
+        "Menor potencia bruta que el modelo de 144 LED sin polarizar"
+      ],
+      "analysis": "Cuando iluminas desde arriba un micrómetro de platina de vidrio, la luz directa suele rebotar como un espejo hacia la cámara. El AmScope LED-64S con polarización cruzada suprime ese reflejo dejando visibles únicamente las líneas negras de la escala.",
+      "queryES": "AmScope LED-64S anillo polarizado microscopio",
+      "queryUS": "AmScope LED-64S polarized ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-micrometro-platina-001mm",
+      "heading": "Qué es exactamente un micrómetro de platina de 0,01 mm",
+      "level": 2,
+      "paragraphs": [
+        "Un micrómetro de platina es un portaobjetos de vidrio (o lámina metálica para luz reflejada) que lleva grabada con láser una regla diminuta de 1 milímetro de longitud total, dividida en 100 partes iguales. Cada división pequeña mide 0,01 mm, es decir, 10 micras (10 µm).",
+        "No sirve para medir la muestra directamente colocándola encima, sino como patrón de referencia para decirle al software de tu cámara o a tu ocular reticulado cuántos píxeles equivalen a 10 micras reales bajo una configuración óptica concreta."
+      ],
+      "bullets": [
+        "1 mm total = 1000 micras (µm).",
+        "1 división pequeña (0,01 mm) = 10 micras (µm).",
+        "10 divisiones (un tramo numerado) = 0,1 mm = 100 micras (µm)."
+      ]
+    },
+    {
+      "id": "paso-a-paso-calibracion-software",
+      "heading": "Procedimiento paso a paso para calibrar en ImageJ, AmScope o ToupView",
+      "level": 2,
+      "paragraphs": [
+        "El método es idéntico en casi todos los programas de microscopía (ImageJ/Fiji, AmScope, ToupView, S-EYE o HiView). Sigue este orden para evitar errores de escala:"
+      ],
+      "bullets": [
+        "1. Fija la resolución de cámara que usarás habitualmente (por ejemplo, 1920x1080). Si cambias la resolución luego, la calibración deja de valer.",
+        "2. Coloca el micrómetro en la platina, empieza con el objetivo más bajo (4x) y enfoca las líneas negras con nitidez.",
+        "3. Alinea la regla en horizontal usando la platina o girando la cámara, y captura una foto o congela la vista.",
+        "4. En el software, abre la herramienta 'Calibrate' (o 'Set Scale' en ImageJ) y traza una línea desde el centro exacto de la primera raya hasta el centro de la última raya visible (cuantas más divisiones abarques, menor será el error porcentual).",
+        "5. Introduce la distancia real en micras (por ejemplo, 50 divisiones × 10 µm = 500 µm) y guarda el perfil con el nombre del objetivo y resolución (ej. '10x_1080p')."
+      ],
+      "callout": {
+        "label": "Error clásico de centrado",
+        "text": "Mide siempre de centro de línea a centro de línea (o de borde izquierdo a borde izquierdo), nunca desde el borde interior al exterior, porque el grosor de la raya grabada falsearía varias micras a 40x o 100x."
+      }
+    },
+    {
+      "id": "calibracion-microscopio-digital-columna",
+      "heading": "Cómo calibrar un microscopio digital USB o con pantalla",
+      "level": 2,
+      "paragraphs": [
+        "En un microscopio biológico de objetivos fijos (4x, 10x, 40x, 100x) solo tienes cuatro aumentos posibles, así que bastan cuatro perfiles guardados. En un microscopio digital con columna deslizante o zoom continuo, en cambio, cada milímetro que subes o bajas el cabezal cambia el aumento real.",
+        "Para poder medir con fiabilidad en un microscopio digital, haz marcas físicas con rotulador o cinta en la columna a dos o tres alturas fijas de trabajo (por ejemplo, 50 mm y 100 mm), calibra el software en cada marca y no toques el zoom digital mientras mides."
+      ]
+    },
+    {
+      "id": "verificacion-y-errores-frecuentes",
+      "heading": "Comprobación rápida tras calibrar",
+      "level": 3,
+      "paragraphs": [
+        "Antes de medir tus muestras biológicas o pistas de cobre, usa la herramienta de regla del programa sobre un tramo distinto del mismo micrómetro (por ejemplo, mide 20 divisiones) y comprueba que el resultado marca 200 µm con un margen de error inferior al 1–2%. Si da el doble o la mitad, revisa que no hayas confundido milímetros con micras al guardar la escala."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Tengo que recalibrar cada vez que cambio de objetivo?",
+      "answer": "Sí, cada objetivo tiene su propia escala de píxeles por micra, aunque una vez calibrados y guardados los perfiles para 4x, 10x, 40x y 100x en el software ya solo tienes que seleccionar el perfil correspondiente en el menú."
+    },
+    {
+      "question": "¿Sirve el mismo micrómetro para un microscopio biológico y uno digital de electrónica?",
+      "answer": "Un micrómetro de vidrio transparente funciona muy bien en biológicos con luz desde abajo. En digitales con luz superior también se ve si pones debajo un papel blanco mate, aunque existen patrones opacos metálicos específicos para luz reflejada."
+    },
+    {
+      "question": "¿Por qué cambia la medición si cambio la resolución de la foto?",
+      "answer": "Porque la calibración asigna un número concreto de píxeles a una distancia real. Si pasas de capturar a 1920x1080 a capturar a 1280x720, los píxeles por micra cambian y debes crear otro perfil de calibración."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

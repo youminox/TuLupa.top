@@ -1,0 +1,233 @@
+{
+  "id": 129,
+  "slug": "national-geographic-estereoscopico-20x",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "National Geographic Estereoscópico 20x: Análisis para Niños",
+  "metaDescription": "Probamos la lupa binocular estereoscópica National Geographic 20x (fabricada por Bresser): ideal para observar minerales, insectos y monedas en 3D sin preparación.",
+  "primaryKeyword": "national geographic microscopio estereoscopico 20x",
+  "secondaryKeywords": [
+    "lupa binocular national geographic",
+    "microscopio 20x bresser opiniones",
+    "estereomicroscopio niños minerales",
+    "national geographic 20x analisis"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir national geographic microscopio estereoscopico 20x con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "National Geographic Estereoscópico 20x",
+    "AmScope SE306R-P",
+    "Celestron Labs S20"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "20x fijo (oculares WF10x + objetivo estéreo 2x)",
+    "workingDistanceMm": "65 mm – 75 mm aprox.",
+    "lensType": "Doble tren óptico binocular Greenough",
+    "illumination": "Luz LED incidente superior a pilas (2x AA)",
+    "outputOrMount": "Cabezal binocular recto con ajuste interpupilar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1353,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El National Geographic Estereoscópico 20x (fabricado por Bresser) es una excelente puerta de entrada a la microscopía real para niños y aficionados a minerales o insectos. A diferencia de los kits biológicos de plástico que exigen preparar portaobjetos, ofrece visión en relieve 3D directa sobre rocas, hojas o monedas sin cables ni pantallas.",
+  "comparisonTable": {
+    "caption": "Comparativa de lupas binoculares de iniciación 20x en Amazon",
+    "headers": [
+      "Modelo",
+      "Aumentos",
+      "Iluminación",
+      "Construcción",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "National Geographic 20x (Bresser)",
+        "20x fijo",
+        "LED superior (pilas AA)",
+        "Compacta, ligera, incluye 12 minerales",
+        "Niños (7–14 años) y salidas de campo"
+      ],
+      [
+        "Celestron Labs S20",
+        "20x fijo",
+        "LED superior (pilas AA)",
+        "Cuerpo metálico/plástico robusto",
+        "Uso escolar básico y rocas"
+      ],
+      [
+        "AmScope SE306R-P",
+        "20x y 40x dual",
+        "LED superior e inferior (corriente)",
+        "Chasis metálico de laboratorio",
+        "Adultos, electrónica y estudiantes mayores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "National Geographic Estereoscópico 20x",
+      "badge": "Favorito Infantil",
+      "bestFor": "Niños y principiantes que quieren explorar rocas, insectos y monedas en 3D",
+      "category": "Estereomicroscopio binocular 20x",
+      "magnificationSpec": "20x real (2x objetivo x 10x oculares)",
+      "workingDistanceSpec": "~70 mm",
+      "priceRange": "55 – 75 € / $59 – $79",
+      "keySpecs": [
+        "Oculares dobles WF10x con distancia interpupilar regulable",
+        "Platina reversible blanco/negro con pinzas de sujeción",
+        "Iluminación LED superior alimentada por 2 pilas AA (sin cables)",
+        "Incluye set de 12 muestras minerales de regalo en la caja"
+      ],
+      "pros": [
+        "Visión estereoscópica real en 3D sin fatigar un solo ojo",
+        "Funciona con pilas: se puede llevar al jardín o al campo",
+        "No requiere cortar ni teñir muestras; pones la piedra y miras"
+      ],
+      "cons": [
+        "Aumento único fijo de 20x (no tiene selector 40x)",
+        "No incluye luz transmitida inferior para muestras translúcidas"
+      ],
+      "analysis": "Fabricado en Alemania bajo el respaldo óptico de Bresser, este National Geographic Estereoscópico 20x acierta de lleno en lo que falla la mayoría de microscopios infantiles baratos: la facilidad de éxito inmediato. En un microscopio biológico de juguete con 1200x de plástico, el niño suele frustrarse porque la luz no atraviesa objetos sólidos y enfocar portaobjetos resulta difícil. Aquí ocurre lo contrario: colocas una piña, un escarabajo, una moneda o cualquiera de los 12 minerales incluidos sobre la platina, giras la rueda de enfoque y aparece una imagen tridimensional nítida y luminosa. Los 20x reales son perfectos para apreciar cristales de cuarzo, alas de insecto o fibras de papel. Al funcionar con dos pilas AA y pesar poco más de 600 gramos, es totalmente portátil. Eso sí, si buscas ver células o bacterias, este no es el tipo de microscopio adecuado.",
+      "queryES": "National Geographic microscopio estereoscopico 20x Bresser",
+      "queryUS": "National Geographic 20x stereo microscope Bresser"
+    },
+    {
+      "name": "AmScope SE306R-P",
+      "badge": "Salto en Calidad",
+      "bestFor": "Estudiantes de secundaria, electrónica y aficionados exigentes",
+      "category": "Estereomicroscopio dual 20x/40x",
+      "magnificationSpec": "20x y 40x óptico real",
+      "workingDistanceSpec": "53 mm – 75 mm",
+      "priceRange": "135 – 170 € / $145 – $180",
+      "keySpecs": [
+        "Torreta giratoria con objetivos 2x y 4x (20x y 40x con WF10x)",
+        "Doble iluminación LED: incidente superior y transmitida inferior",
+        "Cabezal binocular inclinado a 45° para postura ergonómica",
+        "Estructura totalmente metálica con columna robusta"
+      ],
+      "pros": [
+        "Ofrece 40x reales para detalles mucho más pequeños",
+        "Cabezal inclinado a 45° mucho más cómodo para sesiones largas",
+        "Luz inferior permite ver alas, hojas finas y preparados translúcidos"
+      ],
+      "cons": [
+        "Pesa más del triple y cuesta más del doble",
+        "Dependiente de cable de corriente en la versión estándar"
+      ],
+      "analysis": "El AmScope SE306R-P es el paso lógico si el presupuesto llega a los 150 euros o si el usuario es un adolescente o adulto que quiere un instrumento para muchos años. Su torreta dual 20x/40x y la inclinación ergonómica a 45 grados superan claramente al National Geographic en comodidad y versatilidad, además de incluir luz inferior. Para niños pequeños (7–10 años), el National Geographic sigue siendo más manejable y directo.",
+      "queryES": "AmScope SE306R-P microscopio estereoscopico",
+      "queryUS": "AmScope SE306R-P stereo microscope"
+    },
+    {
+      "name": "Celestron Labs S20",
+      "badge": "Rival Directo",
+      "bestFor": "Alternativa muy similar si no hay stock del National Geographic",
+      "category": "Estereomicroscopio binocular 20x",
+      "magnificationSpec": "20x fijo",
+      "workingDistanceSpec": "~70 mm",
+      "priceRange": "60 – 85 € / $65 – $89",
+      "keySpecs": [
+        "Cabezal binocular recto con ajuste interpupilar",
+        "Iluminación LED superior a pilas",
+        "Incluye dos muestras de insectos en resina",
+        "Platina reversible blanco/negro"
+      ],
+      "pros": [
+        "Cuerpo metálico resistente al uso escolar",
+        "Óptica limpia de 20x con buena profundidad de campo"
+      ],
+      "cons": [
+        "También limitado a 20x fijos y sin luz inferior",
+        "Menos muestras incluidas que el pack National Geographic"
+      ],
+      "analysis": "El Celestron Labs S20 compite palmo a palmo con el National Geographic 20x en especificaciones, aumento y portabilidad. Ofrece una óptica muy limpia para su rango de precio y un chasis algo más sobrio. Frente al National Geographic, suele costar ligeramente más y trae menos minerales de serie, por lo que conviene elegir el que esté mejor de precio en el momento de la compra.",
+      "queryES": "Celestron Labs S20 microscopio estereoscopico",
+      "queryUS": "Celestron Labs S20 stereo microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-20x-estereo-mejor-que-1200x",
+      "heading": "Por qué 20x estereoscópicos reales superan a los kits de \"1200x\"",
+      "level": 2,
+      "paragraphs": [
+        "Cuando padres y madres buscan un primer microscopio para niños, suelen verse atraídos por maletines escolares que prometen 600x o 1200x. Sin embargo, esos equipos monoculares de iniciación tienen lentes de plástico, campos diminutos y exigen muestras tan finas que la luz pueda atravesarlas.",
+        "Un estereomicroscopio de 20x funciona como dos pequeños telescopios enfocados al mismo punto desde ángulos distintos. Cada ojo recibe una perspectiva diferente y el cerebro construye una imagen en tres dimensiones reales. Puedes observar una moneda, una flor, un fósil o una hormiga tal como están, manteniendo una gran profundidad de campo."
+      ],
+      "bullets": [
+        "Cero preparación previa: apoya la muestra y enfoca en cinco segundos.",
+        "Visión binocular: reduce la fatiga visual al no tener que guiñar un ojo.",
+        "Imagen derecha: al mover la piedra hacia la derecha, en el ocular también se mueve a la derecha."
+      ]
+    },
+    {
+      "id": "iluminacion-y-platina-reversible",
+      "heading": "Platina reversible blanco/negro y luz LED sin cables",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle muy práctico heredado de los equipos de laboratorio Bresser es la platina circular reversible: blanca por una cara y negra por la otra. Si observas un mineral oscuro o un insecto negro, colocas la cara blanca para generar contraste; si miras cristales de sal, cuarzo blanco o una flor clara, giras el disco hacia la cara negra.",
+        "La lámpara LED superior funciona con dos pilas AA estándar y proyecta una luz fría que no recalienta ni daña muestras delicadas como hojas frescas o pequeños insectos vivos que luego quieras liberar."
+      ],
+      "callout": {
+        "label": "Nota sobre la distancia interpupilar",
+        "text": "Antes de que mire un niño pequeño, ajusta la separación entre ambos oculares deslizando los tubos hacia dentro hasta que vea un único círculo luminoso perfecto en lugar de dos círculos solapados."
+      }
+    },
+    {
+      "id": "limitaciones-objetos-altos",
+      "heading": "Qué tamaño de piedras y objetos caben bajo la lente",
+      "level": 2,
+      "paragraphs": [
+        "La columna del National Geographic 20x tiene un recorrido pensado para objetos planos o de altura moderada (hasta unos 30–35 mm de grosor). Cabe sin problemas una moneda, una nuez partida, placas electrónicas pequeñas o los 12 minerales del estuche.",
+        "Si intentas colocar una geoda grande de 6 o 7 centímetros de altura, la cremallera no subirá lo suficiente para enfocar la parte superior. Para rocas voluminosas o tallado de joyas es necesario un brazo articulado o una columna alta como la de los estereomicroscopios de taller."
+      ]
+    },
+    {
+      "id": "cuando-elegir-biologico-o-digital",
+      "heading": "¿Cuándo elegir este frente a un microscopio digital o biológico?",
+      "level": 3,
+      "paragraphs": [
+        "Elige el National Geographic 20x si quieres fomentar la observación científica real en exteriores o escritorio sin depender de pantallas ni baterías recargables. Si el objetivo es ver microorganismos de agua de charca, necesitarás un microscopio biológico compuesto (40x–400x); si quieres hacer fotos fácilmente para deberes escolares, un microscopio digital con pantalla o WiFi será más cómodo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿merece la pena el National Geographic 20x?",
+    "paragraphs": [
+      "Por entre 55 y 75 euros, el National Geographic Estereoscópico 20x de Bresser es uno de los mejores regalos educativos que puedes comprar en óptica real. Evita la frustración habitual de los microscopios escolares baratos gracias a su visión en 3D inmediata y al estuche de 12 minerales incluido.",
+      "Solo conviene estirarse hasta el AmScope SE306R-P si buscas un equipo metálico para un adolescente o adulto que quiera 40x de aumento, luz inferior y cabezal inclinado a 45 grados para sesiones largas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden ver bacterias o células con el National Geographic 20x?",
+      "answer": "No. 20x es un aumento pensado para macroscopía en relieve (minerales, insectos, plantas, monedas, sellos). Para ver células o bacterias se requieren entre 400x y 1000x en un microscopio biológico con luz inferior."
+    },
+    {
+      "question": "¿Es adecuado para niños de 6 a 8 años?",
+      "answer": "Sí, es muy fácil de usar a partir de 6 o 7 años con una breve explicación inicial para ajustar la separación de los ojos y girar la rueda de enfoque."
+    },
+    {
+      "question": "¿Se puede acoplar un teléfono móvil para hacer fotos?",
+      "answer": "No trae adaptador de serie, pero puedes acercar la cámara del móvil a uno de los oculares (manualmente o con un adaptador universal de ocular de 30 mm) para capturar las muestras."
+    },
+    {
+      "question": "¿Las pilas vienen incluidas en la caja?",
+      "answer": "Dependiendo del lote de distribución en Amazon, a veces no incluye las 2 pilas AA. Conviene tener un par de pilas alcalinas o recargables preparadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

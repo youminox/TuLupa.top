@@ -1,0 +1,232 @@
+{
+  "id": 179,
+  "slug": "jeyume-40x-metal-led-uv",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "JEYUME 40x Metal LED + UV: Análisis de la Lupa con Luz UV",
+  "metaDescription": "Review de la lupa metálica de 25 mm con doble iluminación LED blanca y luz ultravioleta para revisar billetes, sellos y joyería con presupuesto económico.",
+  "primaryKeyword": "jeyume 40x lupa led uv",
+  "secondaryKeywords": [
+    "lupa 40x luz ultravioleta",
+    "lupa joyero metalica uv billetes",
+    "jeyume 40x opiniones",
+    "lupa 25mm led uv"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir jeyume 40x lupa led uv con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "JEYUME 40x Metal LED+UV",
+    "JARLINK 30x 60x LED",
+    "BelOMO 10x Triplet"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "40x nominal en caja (~10x – 15x aumento óptico efectivo típico)",
+    "workingDistanceMm": "10 mm – 18 mm hasta el ojo/muestra",
+    "lensType": "Lente simple/doblete de vidrio 25 mm con carcasa plegable",
+    "illumination": "2 LED blancos + 1 LED ultravioleta (pilas de botón LR1130)",
+    "outputOrMount": "Cuerpo metálico abatible de bolsillo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1570,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La JEYUME 40x Metal LED + UV es una lupa cuentahílos económica y resistente pensada para llevar en el bolsillo y revisar billetes, sellos, monedas o contrastes de joyería sin gastar demasiado. Conviene saber antes de comprarla que su \"40x\" comercial equivale en la práctica a unos 10x–15x ópticos reales: más que suficiente para uso general, aunque por debajo de un triplete acromático profesional como el BelOMO 10x.",
+  "comparisonTable": {
+    "caption": "JEYUME 40x LED+UV frente a la JARLINK dual y el triplete óptico BelOMO 10x",
+    "headers": [
+      "Modelo",
+      "Aumento real aprox.",
+      "Diámetro lente",
+      "Luz LED / UV",
+      "Corrección óptica"
+    ],
+    "rows": [
+      [
+        "JEYUME 40x Metal LED+UV",
+        "10x – 15x real (40x nominal)",
+        "25 mm",
+        "Sí (2 LED + 1 UV)",
+        "Básica (nitidez central buena)"
+      ],
+      [
+        "JARLINK 30x 60x LED",
+        "~10x / ~20x reales",
+        "22 mm + 12 mm",
+        "Sí (LED por lente, sin UV en base)",
+        "Doble lente acrílico/vidrio"
+      ],
+      [
+        "BelOMO 10x Triplet",
+        "10x reales certificados",
+        "21 mm",
+        "No (requiere luz externa)",
+        "Triplete acromático y aplanático"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "JEYUME 40x Metal LED+UV",
+      "badge": "Económica con UV",
+      "bestFor": "Revisar billetes, sellos, monedas, tricomas y marcas de joyería con bajo presupuesto",
+      "category": "Lupa de joyero plegable con LED y UV",
+      "magnificationSpec": "40x comercial (~12x óptico efectivo)",
+      "workingDistanceSpec": "12 mm – 18 mm",
+      "priceRange": "10 – 16 € / $9 – $15",
+      "keySpecs": [
+        "Lente de vidrio de 25 mm de diámetro con buena entrada de luz",
+        "Carcasa metálica abatible con estuche rígido de plástico",
+        "Interruptor deslizante de 3 posiciones (apagado / LED blanco / UV)",
+        "Alimentación con 3 pilas de botón LR1130 (incluidas con llave de tapa)"
+      ],
+      "pros": [
+        "Precio imbatible con chasis metálico que protege la lente en el bolsillo",
+        "La lente de 25 mm resulta mucho más cómoda que los ojalillos de 12 mm",
+        "Luz ultravioleta práctica para tintas de seguridad y fluorescencia"
+      ],
+      "cons": [
+        "El aumento real no es 40x (ronda los 10x–15x reales)",
+        "Ligera distorsión en los bordes extremos de la lente"
+      ],
+      "analysis": "La JEYUME 40x Metal LED+UV es un clásico de Amazon en la gama de entrada por una razón sencilla: por unos 12 euros ofrece una carcasa metálica sólida, una lente de vidrio de 25 mm amplia para no forzar el ojo y doble iluminación LED blanca y UV. Eso sí, en el sector de las lupas económicas es habitual inflar la cifra de aumento: al medir su distancia focal real (unos 18–20 mm), su aumento óptico efectivo se sitúa entre 10x y 15x reales, no 40x. Lejos de ser un defecto en el uso diario, ese rango real es precisamente el más útil para ver una marca de ceca en una moneda, leer contrastes 925/750 en plata y oro o revisar la trama de un sello sin perder el campo visual ni pegar las pestañas a la pieza.",
+      "queryES": "JEYUME 40x lupa joyero metal LED UV",
+      "queryUS": "JEYUME 40x illuminated jeweler loupe LED UV"
+    },
+    {
+      "name": "JARLINK 30x 60x LED",
+      "badge": "Doble Lente",
+      "bestFor": "Quien quiere dos aumentos distintos en una sola pieza plegable",
+      "category": "Lupa de joyero doble lente LED",
+      "magnificationSpec": "30x / 60x comercial (~10x / ~20x reales)",
+      "workingDistanceSpec": "10 mm – 20 mm",
+      "priceRange": "11 – 16 € / $10 – $15",
+      "keySpecs": [
+        "Lente principal de 22 mm (30x nominal) + secundaria de 12 mm (60x nominal)",
+        "LED independiente para cada una de las dos lentes",
+        "Construcción ligera en aluminio y plástico ABS",
+        "Funciona con pilas LR1130 incluidas"
+      ],
+      "pros": [
+        "Permite alternar entre campo amplio y detalle extremo en segundos",
+        "Muy compacta y ligera para llevar con llaves o en riñonera"
+      ],
+      "cons": [
+        "No incluye luz UV para billetes o sellos",
+        "La lente pequeña de 12 mm exige acercar muchísimo el ojo"
+      ],
+      "analysis": "La JARLINK 30x 60x compite euro a euro con la JEYUME, pero cambia la luz ultravioleta por una segunda lente más pequeña y potente en el mismo chasis. En la práctica, usarás la lente grande de 22 mm el 90 % del tiempo porque es cómoda y luminosa, reservando la lente pequeña de 12 mm para inspecciones muy puntuales donde necesites ese extra de aumento. Si revisas billetes o minerales fluorescentes, la JEYUME es más completa; si solo buscas doble aumento para relojería o tricomas, la JARLINK cumple muy bien.",
+      "queryES": "JARLINK 30x 60x lupa joyero LED",
+      "queryUS": "JARLINK 30x 60x jeweler loupe LED"
+    },
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Referencia Óptica",
+      "bestFor": "Gemólogos, numismáticos exigentes y geólogos que buscan cero distorsión",
+      "category": "Lupa triplete acromática 10x",
+      "magnificationSpec": "10x reales certificados",
+      "workingDistanceSpec": "25 mm",
+      "priceRange": "40 – 55 € / $38 – $50",
+      "keySpecs": [
+        "Óptica triplete (3 lentes pegadas) acromática y aplanática",
+        "Campo plano nítido de borde a borde sin halos de color",
+        "Lente de 21 mm en cuerpo metálico antirreflejo negro",
+        "Sin pilas ni componentes electrónicos que puedan fallar"
+      ],
+      "pros": [
+        "Nitidez profesional muy superior a cualquier lupa LED de 12 euros",
+        "Cero aberración cromática al evaluar inclusiones en diamantes o cuños"
+      ],
+      "cons": [
+        "Cuesta casi cuatro veces más que la JEYUME",
+        "No lleva luz LED ni UV integrada"
+      ],
+      "analysis": "Incluimos la BelOMO 10x Triplet en esta comparativa para despejar una duda habitual: ¿por qué una lupa de 10x sin luz cuesta 45 euros frente a una de \"40x\" con LED y UV por 12 euros? La respuesta está en los tres elementos de vidrio cementados del triplete, que corrigen la curvatura de campo y los halos azulados/amarillos en los bordes. Si evalúas gemas de alto valor o haces graduación numismática profesional, la inversión en el triplete BelOMO se nota al instante. Para uso cotidiano, campo, bricolaje o comprobación rápida de billetes, la JEYUME 40x resuelve el trabajo por una fracción del precio.",
+      "queryES": "BelOMO 10x Triplet lupa joyero",
+      "queryUS": "BelOMO 10x triplet loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "verdad-sobre-40x-en-lupas-bolsillo",
+      "heading": "La verdad sobre el \"40x\" en lupas de joyero económicas",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has usado una lupa de relojero real de 10x y luego compras la JEYUME 40x esperando ver cuatro veces más grande, notarás que el tamaño en el ojo es muy similar. Esto ocurre en prácticamente todas las lupas plegables económicas de Amazon: los fabricantes etiquetan aumentos comerciales de 30x o 40x cuando la distancia focal física de una lente de 25 mm solo permite entre 10x y 15x reales.",
+        "¿Es eso un problema? En absoluto, siempre que lo sepas antes de comprar. Un aumento real de 40x en una lupa de mano tendría un diámetro diminuto (menos de 5 mm) y exigiría pegar el ojo y la muestra a 4 milímetros de distancia, haciéndola casi inusable sin soporte. Los ~12x reales de la JEYUME con su lente de 25 mm son el punto óptimo para inspeccionar detalles sin perder luz ni campo visual."
+      ],
+      "bullets": [
+        "Diámetro de 25 mm: campo visual amplio y entrada de luz generosa.",
+        "Distancia focal práctica (~18 mm): permite sujetar la pieza cómodamente.",
+        "Zona dulce de nitidez: el 75 % central de la lente ofrece imagen clara."
+      ]
+    },
+    {
+      "id": "doble-iluminacion-led-y-uv",
+      "heading": "Cómo rinden los 2 LED blancos y el diodo UV en uso real",
+      "level": 2,
+      "paragraphs": [
+        "La JEYUME incorpora un pequeño selector lateral de tres posiciones: apagado, dos LED blancos situados junto al borde de la lente y un diodo ultravioleta en el extremo opuesto. Los LED blancos tienen potencia suficiente para iluminar monedas en habitaciones con poca luz o detalles en zonas oscuras sin depender de una lámpara externa.",
+        "El LED UV funciona en torno a 395 nm. Al acercar la lupa a unos centímetros de billetes de euro, dólar o tarjetas de identidad, las fibras de seguridad y hologramas fluorescentes brillan con claridad. También resulta práctico en filatelia para detectar papeles fosforescentes o reparaciones con pegamentos modernos en sellos antiguos."
+      ],
+      "callout": {
+        "label": "Mantenimiento de las pilas LR1130",
+        "text": "La lupa usa 3 pilas de botón LR1130 que van alojadas bajo una pequeña tapa con dos agujeros (incluye una llavecita metálica en la caja). No tires esa llave: sin ella cuesta abrir el compartimento, y recuerda no dejar el interruptor encendido en el bolsillo porque se descargan en pocas horas."
+      }
+    },
+    {
+      "id": "construccion-y-ergonomia",
+      "heading": "Construcción metálica abatible y comodidad de uso",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo de aleación metálica gira sobre un pivote que queda protegido dentro de la funda rígida cuando la cierras. Aunque pesa algo más que las lupas de plástico, la sensación en mano es firme y resiste caídas accidentales sobre la mesa.",
+        "Para obtener la imagen más nítida con cualquier lupa de joyero, el truco es acercar la lupa a unos 2 centímetros de tu ojo primero y luego ir acercando la moneda, joya o planta hacia la lente hasta que entre en foco, manteniendo ambos ojos abiertos para reducir la tensión."
+      ]
+    },
+    {
+      "id": "cuando-subir-a-triplete",
+      "heading": "Cuándo te basta la JEYUME y cuándo necesitas un triplete 10x",
+      "level": 3,
+      "paragraphs": [
+        "Quédate con la JEYUME 40x LED+UV si buscas una herramienta económica todo terreno para billetes, sellos, botánica, bricolaje o revisar monedas de forma ocasional. Da el salto a un triplete acromático como el BelOMO 10x o el Bausch & Lomb Hastings si vas a graduar gemas, buscar errores de acuñación sutiles o pasar más de 20 minutos seguidos mirando por la lupa sin fatiga en los bordes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿merece la pena la JEYUME 40x Metal LED + UV?",
+    "paragraphs": [
+      "Por poco más de 10–15 euros, la JEYUME 40x Metal LED + UV ofrece exactamente lo que busca el usuario medio: una lupa de bolsillo robusta, con lente amplia de 25 mm, luz blanca potente y un LED UV funcional que añade valor real para billetes y coleccionismo.",
+      "Solo ten presente que su aumento real ronda los 10x–15x ópticos y que en los extremos del círculo hay ligera curvatura de campo. Si aceptas esa realidad física propia de las lupas simples económicas, es difícil encontrar mejor relación utilidad-precio en Amazon."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el aumento óptico real de la lupa JEYUME 40x?",
+      "answer": "Alrededor de 10x a 15x reales. El \"40x\" es una cifra comercial habitual en lupas de bolsillo económicas, pero su aumento real de ~12x con lente de 25 mm es mucho más práctico y luminoso para el uso diario."
+    },
+    {
+      "question": "¿Qué pilas usa la JEYUME 40x y vienen incluidas?",
+      "answer": "Utiliza 3 pilas de botón LR1130 (también compatibles con AG10). Suelen venir preinstaladas de fábrica junto con una pequeña llave metálica para abrir la tapa del compartimento."
+    },
+    {
+      "question": "¿La luz UV sirve para detectar billetes falsos?",
+      "answer": "Sí, permite comprobar las tintas fluorescentes y fibras de seguridad de euros, dólares y otros billetes oficiales a corta distancia."
+    },
+    {
+      "question": "¿Es buena para ver tricomas o plagas en hojas?",
+      "answer": "Sí, su aumento real de ~12x–15x y la luz LED integrada permiten distinguir la madurez de los tricomas y detectar insectos diminutos sin necesidad de llevar móvil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

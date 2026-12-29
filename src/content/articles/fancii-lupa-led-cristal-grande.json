@@ -1,0 +1,234 @@
+{
+  "id": 185,
+  "slug": "fancii-lupa-led-cristal-grande",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Fancii Lupa LED de Cristal Grande (2x/4x): Análisis y Opiniones",
+  "metaDescription": "Evaluamos la lupa de mano Fancii con lente de cristal real, aro de 12 LEDs regulables y agarre ergonómico para lectura nocturna, sellos y monedas.",
+  "primaryKeyword": "fancii lupa con luz led",
+  "secondaryKeywords": [
+    "fancii lupa cristal 2x 4x",
+    "fancii lupa lectura opiniones",
+    "lupa vidrio optico mano amazon",
+    "fancii vs magnipros"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir fancii lupa con luz led con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Fancii Lupa LED Cristal",
+    "Carson MagniShine MG-88",
+    "MagniPros 5X Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x lente principal (110 mm) + 4x inserto bifocal",
+    "workingDistanceMm": "110 mm – 180 mm",
+    "lensType": "Vidrio óptico de borosilicato resistente a arañazos",
+    "illumination": "Aro perimetral de 12 LEDs con 2 niveles de brillo",
+    "outputOrMount": "Mango ergonómico antideslizante (3 pilas AAA)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1519,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lupa de mano Fancii con lente de cristal grande (2x principal y 4x bifocal) destaca en Amazon por ofrecer vidrio óptico auténtico resistente a los arañazos y un aro de 12 LEDs bien repartidos sin sombras molestas. Es una opción muy equilibrada para lectura prolongada, prospectos médicos y filatelia, aunque su peso en cristal exige compararla con alternativas acrílicas más ligeras como Carson o MagniPros.",
+  "comparisonTable": {
+    "caption": "Fancii Lupa LED de Cristal frente a sus rivales directos de lectura en Amazon",
+    "headers": [
+      "Modelo",
+      "Material de lente",
+      "Aumento real",
+      "Iluminación",
+      "Peso aproximado"
+    ],
+    "rows": [
+      [
+        "Fancii Lupa LED Cristal",
+        "Vidrio óptico (110 mm)",
+        "2x + 4x bifocal",
+        "12 LEDs (2 modos, AAA)",
+        "295 g (con pilas)"
+      ],
+      [
+        "Carson MagniShine MG-88",
+        "Acrílico asférico (90 mm)",
+        "2x + 5x inserto",
+        "LED integrado (AAA)",
+        "155 g"
+      ],
+      [
+        "MagniPros 5X Recargable",
+        "Acrílico óptico (114 mm)",
+        "5x uniforme (página)",
+        "12 LEDs recargables USB-C",
+        "190 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fancii Lupa LED Cristal",
+      "badge": "Cristal Real",
+      "bestFor": "Lectura de libros, revisión de mapas, sellos y usuarios que prefieren vidrio sin arañazos",
+      "category": "Lupa de mano con luz LED",
+      "magnificationSpec": "2x lente principal + 4x lupa secundaria",
+      "workingDistanceSpec": "110 mm – 180 mm",
+      "priceRange": "20 – 28 € / $22 – $29",
+      "keySpecs": [
+        "Lente de vidrio óptico real de 110 mm de diámetro",
+        "Aro de 12 LEDs SMD con interruptor de 2 intensidades",
+        "Mango de goma suave con equilibrio de peso centrado",
+        "Incluye funda de microfibra y paño limpiador"
+      ],
+      "pros": [
+        "El vidrio óptico no se raya con el roce diario ni amarillea con los años",
+        "Iluminación perimetral uniforme que evita reflejos puntuales en papel satinado",
+        "Campo visual muy amplio para abarcar columnas enteras de periódico"
+      ],
+      "cons": [
+        "Pesa casi el doble que una lupa acrílica equivalente en sesiones de más de 20 minutos",
+        "Funciona con 3 pilas AAA en lugar de batería recargable por USB"
+      ],
+      "analysis": "La propuesta de Fancii apuesta por un material que cada vez cuesta más encontrar en lupas económicas: vidrio óptico pulido de 110 mm. Al sostenerla sobre una novela o un prospecto farmacéutico, la nitidez en el centro es limpia y el contraste se mantiene alto gracias al aro de 12 LEDs. El pequeño inserto de 4x en la base de la lente resulta práctico para leer fechas de caducidad, marcas en monedas o dientes de sellos sin cambiar de herramienta. Su único peaje físico es el peso: casi 300 gramos con pilas instaladas, algo que notarás en la muñeca si lees durante una hora seguida sin apoyar el codo. Si priorizas claridad óptica duradera y resistencia a rayaduras frente a ligereza extrema, sigue siendo una de las referencias más fiables de su segmento.",
+      "queryES": "Fancii lupa con luz LED cristal grande",
+      "queryUS": "Fancii large magnifying glass with light glass lens"
+    },
+    {
+      "name": "Carson MagniShine MG-88",
+      "badge": "Ligereza Diaria",
+      "bestFor": "Personas mayores o con artritis que necesitan una lupa muy ligera para leer a diario",
+      "category": "Lupa de mano acrílica LED",
+      "magnificationSpec": "2x principal + 5x inserto",
+      "workingDistanceSpec": "100 mm – 160 mm",
+      "priceRange": "18 – 25 € / $19 – $26",
+      "keySpecs": [
+        "Lente acrílica asférica de 90 mm de alta transparencia",
+        "Peso ultraligero de unos 155 gramos",
+        "Iluminación LED de bajo consumo alimentada por pilas AAA",
+        "Diseño ergonómico con agarre estrecho"
+      ],
+      "pros": [
+        "Casi la mitad de peso que las lupas de cristal tradicional",
+        "Lente asférica que reduce la distorsión en los bordes",
+        "Muy cómoda para llevar en el bolso o mesilla de noche"
+      ],
+      "cons": [
+        "El acrílico es más sensible a microarañazos si no se guarda en funda",
+        "Menor diámetro efectivo (90 mm frente a 110 mm)"
+      ],
+      "analysis": "La Carson MagniShine MG-88 resuelve el principal inconveniente del modelo de Fancii: la fatiga en la mano. Al sustituir el vidrio por acrílico de grado óptico y reducir el diámetro a 90 mm, baja a unos 155 gramos que apenas cargan la muñeca. Su óptica asférica mantiene rectas las líneas de texto cerca del marco, y el inserto de 5x da un plus de detalle para letra muy pequeña. Es la elección lógica cuando la ergonomía y el peso ligero pesan más que la resistencia superficial del cristal.",
+      "queryES": "Carson MagniShine MG-88 lupa LED",
+      "queryUS": "Carson MagniShine LED magnifying glass"
+    },
+    {
+      "name": "MagniPros 5X Recargable",
+      "badge": "Sin Pilas (USB-C)",
+      "bestFor": "Lectura nocturna frecuente sin gastar en pilas desechables",
+      "category": "Lupa de lectura recargable",
+      "magnificationSpec": "5x lente acrílica grande",
+      "workingDistanceSpec": "75 mm – 120 mm",
+      "priceRange": "22 – 30 € / $23 – $32",
+      "keySpecs": [
+        "Batería interna recargable por cable USB",
+        "Aro de 12 LEDs con tres temperaturas o niveles de brillo",
+        "Lente acrílica grande de enfoque rápido",
+        "Estuche rígido o bolsa de transporte según pack"
+      ],
+      "pros": [
+        "Olvidas comprar pilas AAA gracias a la carga por USB",
+        "Mayor aumento base para usuarios con baja visión moderada",
+        "Peso contenido pese al gran tamaño de lente"
+      ],
+      "cons": [
+        "Aumento real efectivo cercano a 3x–3,5x en uso cómodo, inferior al 5x nominal",
+        "Abertura más sensible a rayaduras si se apoya boca abajo"
+      ],
+      "analysis": "MagniPros compite directamente con Fancii atacando dos puntos prácticos: elimina las pilas AAA mediante batería recargable por USB y reduce el peso total usando lente acrílica. Para lectura nocturna en cama o sofá, poder regular el brillo sin deslumbrar resulta muy cómodo. Eso sí, conviene saber que su aumento práctico cómodo ronda 3x reales a distancia normal de lectura, aunque la marca lo etiquete como 5x. Si buscas autonomía recargable y poco peso, es la alternativa directa más popular.",
+      "queryES": "MagniPros lupa LED recargable lectura",
+      "queryUS": "MagniPros rechargeable LED magnifying glass"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cristal-vs-acrilico-fancii",
+      "heading": "Lente de cristal real vs acrílico: qué ganas y qué pierdes en la Fancii",
+      "level": 2,
+      "paragraphs": [
+        "El argumento central de la Fancii de gran tamaño es su lente de vidrio óptico de 110 mm. Frente al acrílico (PMMA) que montan la mayoría de lupas de Amazon, el cristal ofrece una dureza superficial muy superior: puedes limpiarla con un paño seco sin generar telarañas de microarañazos con el paso de los meses.",
+        "La contrapartida es puramente física. El vidrio tiene más del doble de densidad que el acrílico, de modo que una lente biconvexa de 110 mm dispara el peso en la punta del mango hasta rondar los 295 gramos con las tres pilas AAA puestas."
+      ],
+      "bullets": [
+        "Durabilidad óptica: el vidrio mantiene su transparencia original durante años.",
+        "Distorsión periférica: al ser lente biconvexa clásica de 2x, los bordes curvan ligeramente si te acercas demasiado al margen.",
+        "Fatiga en muñeca: ideal para consultas de 5 a 15 minutos; algo pesada para leer capítulos largos sin apoyo."
+      ],
+      "callout": {
+        "label": "Consejo de uso para evitar peso en la muñeca",
+        "text": "Apoya el antebrazo sobre la mesa o un cojín mientras sostienes la Fancii a unos 12–15 cm del libro. A esa distancia logras el campo máximo sin forzar el tendón."
+      }
+    },
+    {
+      "id": "iluminacion-12-leds-lectura",
+      "heading": "Rendimiento del aro de 12 LEDs en papel brillante y lectura nocturna",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lupas baratas montan dos o tres LEDs en un lateral del mango, lo que proyecta un punto brillante molesto justo en el centro de la página. Fancii resuelve esto repartiendo 12 diodos alrededor de todo el anillo interior de la lente.",
+        "Al encender el primer nivel de potencia obtienes luz blanca neutra suficiente para leer un menú de restaurante o un prospecto en penumbra. El segundo nivel duplica el flujo lumínico, útil para revisar marcas de agua en sellos, placas base pequeñas o astillas en la piel. Eso sí, al usar 3 pilas AAA alcalinas conviene llevar recargables NiMH si la usas a diario."
+      ]
+    },
+    {
+      "id": "para-que-sirve-inserto-4x",
+      "heading": "Cómo aprovechar el inserto bifocal 4x sin marearte",
+      "level": 3,
+      "paragraphs": [
+        "La lupa secundaria de 4x integrada en la parte inferior de la lente mide unos 22 mm de diámetro. No está pensada para leer párrafos enteros, sino para inspecciones puntuales: números de serie en cargadores, ingredientes diminutos en envases o detalles de acuñación en monedas. Para enfocarla bien, acerca la lupa a unos 6–7 cm del objeto manteniendo el ojo alineado con el círculo pequeño."
+      ]
+    },
+    {
+      "id": "fancii-vs-alternativas-baja-vision",
+      "heading": "¿Es suficiente para baja visión o conviene dar el salto a 3x–5x?",
+      "level": 2,
+      "paragraphs": [
+        "El aumento 2x de la lente principal amplía el texto lo justo para cansancio visual leve, presbicia o lectura cómoda con buena iluminación. Si la persona sufre degeneración macular, glaucoma avanzado o baja visión moderada, 2x se quedará corto en poco tiempo.",
+        "En esos casos conviene pasar a una lupa asférica de 3x–3,5x con apoyo sobre la página (como la Eschenbach Mobilux) o directamente a una lupa electrónica portátil con pantalla LCD de alto contraste."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿merece la pena comprar la lupa Fancii de cristal?",
+    "paragraphs": [
+      "La lupa LED de cristal grande de Fancii es una compra excelente si buscas una herramienta robusta para tener en el escritorio, el taller doméstico o junto al sillón para consultas frecuentes. Su vidrio óptico de 110 mm resiste mucho mejor el paso del tiempo que el plástico y el aro de 12 LEDs ilumina de manera homogénea sin sombras.",
+      "Solo la descartaríamos en dos escenarios claros: si quien la va a usar tiene poca fuerza en las manos o artritis (en ese caso elige la ligera Carson MagniShine MG-88) o si no quieres depender de pilas AAA desechables (donde la MagniPros recargable por USB resulta más práctica)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La lente de la lupa Fancii es de vidrio auténtico o de plástico?",
+      "answer": "El modelo de cristal grande utiliza vidrio óptico real de 110 mm de diámetro en su lente principal, lo que aporta mayor peso pero evita los rayones típicos del acrílico."
+    },
+    {
+      "question": "¿Qué pilas necesita la Fancii LED y cuánto duran?",
+      "answer": "Funciona con 3 pilas AAA (normalmente no incluidas en la caja). Con pilas alcalinas o recargables NiMH de buena capacidad ofrece entre 15 y 25 horas de iluminación continua según el nivel de brillo."
+    },
+    {
+      "question": "¿Sirve la lupa Fancii 2x/4x para revisar monedas y sellos?",
+      "answer": "Sí, el campo amplio de 2x permite inspeccionar álbumes enteros rápidamente y el inserto de 4x ayuda a comprobar detalles concretos, aunque para errores minúsculos de acuñación conviene complementar con una lupa triplete 10x."
+    },
+    {
+      "question": "¿A qué distancia del libro hay que colocarla para que no desenfoque?",
+      "answer": "La lente principal de 2x trabaja cómoda entre 11 y 18 cm de distancia respecto al papel; si te alejas mucho más de 20 cm empezarás a notar curvatura e inversión en los bordes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

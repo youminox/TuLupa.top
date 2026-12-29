@@ -1,0 +1,188 @@
+{
+  "id": 112,
+  "slug": "aumento-ideal-pintar-miniaturas-modelismo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Qué Aumento Elegir para Pintar Miniaturas y Maquetas con Detalle",
+  "metaDescription": "Por qué 2x y 2.5x superan a 3.5x al pintar ojos, luces y perfilados en miniaturas de 28 mm: equilibrio entre zoom y espacio para el pincel.",
+  "primaryKeyword": "que aumento usar para pintar miniaturas",
+  "secondaryKeywords": [
+    "que aumento usar para pintar miniaturas guia",
+    "que aumento usar para pintar miniaturas explicacion",
+    "que aumento usar para pintar miniaturas consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre que aumento usar para pintar miniaturas con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2.0x a 2.5x (punto dulce en 28–32 mm)",
+    "workingDistanceMm": "200 mm (2.5x) a 250 mm (2.0x)",
+    "lensType": "Visera binocular de vidrio óptico o lentes intercambiables",
+    "illumination": "Lámpara de arco/escritorio neutra 5000K + LED frontal opcional",
+    "outputOrMount": "Diadema abierta manos libres compatible con gafas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 971,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El aumento ideal para pintar miniaturas de 28 mm, Warhammer o maquetas a escala es 2.0x o 2.5x, nunca 3.5x como primera opción. A 2.5x trabajas a unos 20 cm de distancia cómoda, conservando percepción de profundidad con ambos ojos y espacio libre para maniobrar el pincel sin golpear la visera ni cansar la vista tras sesiones largas.",
+  "comparisonTable": {
+    "caption": "Relación entre aumento, distancia de trabajo y comodidad al pintar miniaturas",
+    "headers": [
+      "Aumento",
+      "Dioptrías aprox.",
+      "Distancia focal de trabajo",
+      "Espacio para pincel",
+      "Uso recomendado en modelismo"
+    ],
+    "rows": [
+      [
+        "1.5x – 1.75x",
+        "2 – 3 D",
+        "35 – 50 cm",
+        "Muy amplio",
+        "Capas base, aerógrafo, montaje de piezas grandes"
+      ],
+      [
+        "2.0x – 2.5x (Ideal)",
+        "4 – 6 D",
+        "20 – 25 cm",
+        "Cómodo y natural",
+        "Perfilados, ojos, gemas, NMM y detalle en 28–35 mm"
+      ],
+      [
+        "3.5x",
+        "10 D",
+        "10 – 12 cm",
+        "Muy estrecho",
+        "Solo micropuntos extremos o escalas 1:72 / 15 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5 (2.5x)",
+      "badge": "Estándar Pro",
+      "bestFor": "Pintores de miniaturas que buscan visión binocular de cristal sin distorsión",
+      "category": "Visera lupa de diadema profesional",
+      "magnificationSpec": "2.5x (Placa n.º 5)",
+      "workingDistanceSpec": "203 mm (8 pulgadas)",
+      "priceRange": "52 – 68 € / $45 – $59",
+      "keySpecs": [
+        "Lentes prismáticas de vidrio óptico rectificado",
+        "Distancia de trabajo fija muy cómoda de 20 cm",
+        "Compatible con gafas graduadas debajo sin rozar"
+      ],
+      "pros": [
+        "Mantiene la visión estereoscópica real para calcular dónde toca la punta del pincel",
+        "No se raya ni amarillea con el paso de los años"
+      ],
+      "cons": [
+        "No incluye luz integrada (mejor combinarla con buena lámpara de mesa)"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 (2.5x) es la visera de referencia entre pintores profesionales de figuras y modelistas. Su distancia focal de 20 cm deja margen de sobra para sujetar el soporte de la miniatura con los codos apoyados en la mesa y manejar un pincel del 00 sin chocar nunca con la visera.",
+      "queryES": "Donegan OptiVISOR DA-5 2.5x",
+      "queryUS": "Donegan OptiVISOR DA-5 2.5x headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Económica Multi-Lente",
+      "bestFor": "Empezar en modelismo probando varias lentes (1.5x, 2.0x, 2.5x, 3.5x) por poco dinero",
+      "category": "Gafas lupa de diadema con LED",
+      "magnificationSpec": "1.0x, 1.5x, 2.0x, 2.5x y 3.5x intercambiables",
+      "workingDistanceSpec": "100 – 350 mm según lente montada",
+      "priceRange": "20 – 28 € / $19 – $27",
+      "keySpecs": [
+        "5 placas acrílicas intercambiables en estuche",
+        "Doble LED frontal recargable por USB con dos intensidades",
+        "Patillas intercambiables por banda elástica"
+      ],
+      "pros": [
+        "Permite probar qué aumento (2.0x o 2.5x) te resulta más cómodo",
+        "Muy ligera y barata para empezar"
+      ],
+      "cons": [
+        "Lentes acrílicas más propensas a microarañazos que el vidrio"
+      ],
+      "analysis": "Si nunca has pintado con lupa de diadema y no sabes si prefieres 2.0x o 2.5x, el kit YOCTOSUN LED te permite probar ambos aumentos desde el primer día por menos de 28 euros, dejando la lente de 3.5x guardada para momentos puntuales.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN rechargeable LED headband magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-2x-y-25x-ganan-a-35x",
+      "heading": "El error de comprar 3.5x para pintar miniaturas: distancia focal y pincel",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar una lupa para pintar ojos en figuras de 28 o 32 mm, la intuición suele decir \"cuanto más aumento mejor\". En la práctica ocurre lo contrario: con una lente de 3.5x, la distancia focal cae a unos 10–12 centímetros de tu cara.",
+        "Pintar con la miniatura a un palmo de la nariz obliga a doblar los hombros hacia delante y apenas deja hueco para que el mango largo de un pincel entre en ángulo sin rozar la visera. En cambio, con 2.0x (25 cm) o 2.5x (20 cm), mantienes los codos apoyados sobre la mesa, la espalda recta y ves el rostro de la miniatura enorme sin perder control motor."
+      ],
+      "bullets": [
+        "A 2.0x (25 cm): ves la miniatura entera y la paleta húmeda con apenas bajar la vista.",
+        "A 2.5x (20 cm): punto dulce para pupilas, luces de perfilado y detalles de armadura.",
+        "A 3.5x (10 cm): campo visual diminuto y fatiga cervical rápida."
+      ]
+    },
+    {
+      "id": "lupa-diadema-vs-lampara-lupa-mesa",
+      "heading": "Por qué las lupas de diadema superan a las lámparas lupa de mesa en modelismo",
+      "level": 2,
+      "paragraphs": [
+        "Las lámparas lupa articuladas con lente circular grande tienen dos inconvenientes al pintar miniaturas: te obligan a mantener las manos inmóviles detrás de un cristal fijo y muchas veces distorsionan la percepción de profundidad entre un ojo y otro si miras en ángulo.",
+        "Con una visera de diadema binocular (como una OptiVISOR o gafas lupa), el cristal acompaña el giro natural de tu cabeza. Puedes inclinar la figura bajo la luz principal de tu escritorio y mirar por debajo de la visera al instante para coger pintura de la paleta húmeda sin quitar ni mover nada."
+      ],
+      "callout": {
+        "label": "Iluminación de mesa vs LED frontal",
+        "text": "El LED frontal de las gafas lupa es práctico como apoyo, pero puede aplanar las sombras de la miniatura. Para pintar volúmenes con fidelidad, usa siempre una lámpara de escritorio neutra (5000K–5500K, CRI >90) encima de tus manos."
+      }
+    },
+    {
+      "id": "combinar-dos-lentes-segun-fase",
+      "heading": "Cuándo usar cada aumento durante el pintado de una figura",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas llevar la lupa puesta durante todo el proceso. Para imprimar, dar capas base con pincel grueso o aplicar lavados, trabajar a ojo desnudo (o 1.5x si tienes presbicia) es más rápido y natural.",
+        "Baja la visera de 2.0x o 2.5x únicamente en la fase de detalle fino: ojos, hebillas, perfilados de aristas (edge highlighting), calcomanías y degradados en metal no metálico (NMM). Si pintas escalas diminutas de 6 mm o 15 mm, puedes reservar la lente de 3.5x para los últimos toques."
+      ]
+    },
+    {
+      "id": "adaptacion-primeros-dias",
+      "heading": "Periodo de adaptación y descanso visual",
+      "level": 3,
+      "paragraphs": [
+        "Los primeros 15 minutos con una lupa de diadema es normal fallar ligeramente al calcular a qué distancia está la punta del pincel respecto al plástico. Haz pausas de cinco minutos cada hora mirando a lo lejos por la ventana para relajar la acomodación ocular y evitar dolores de cabeza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué aumento es mejor si pinto Warhammer 40K o Age of Sigmar (28–32 mm)?",
+      "answer": "El aumento 2.5x (como la placa DA-5 de Donegan) es el más equilibrado para 28–32 mm porque amplía de sobra ojos y filigranas manteniendo 20 cm cómodos de distancia."
+    },
+    {
+      "question": "¿Puedo usar lupa de diadema si ya llevo gafas graduadas para ver de cerca?",
+      "answer": "Sí. Tanto las viseras tipo OptiVISOR como las gafas lupa abiertas están diseñadas para colocarse por delante de tus gafas habituales."
+    },
+    {
+      "question": "¿Es mejor lente de vidrio óptico o de plástico acrílico?",
+      "answer": "El vidrio óptico (Donegan) ofrece mayor nitidez en los bordes y no se raya al limpiarlo, pero es más pesado y no lleva luz integrada. El acrílico (YOCTOSUN) es muy ligero y barato para probar varios aumentos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

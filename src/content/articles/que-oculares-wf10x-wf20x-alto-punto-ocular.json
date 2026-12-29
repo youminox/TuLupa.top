@@ -1,0 +1,207 @@
+{
+  "id": 292,
+  "slug": "que-oculares-wf10x-wf20x-alto-punto-ocular",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Oculares WF10x de Alto Punto Ocular: Comodidad con Gafas",
+  "metaDescription": "Qué significan las siglas WF10x/20 mm y el icono de gafas en los oculares de microscopio, y por qué amplían el campo visible.",
+  "primaryKeyword": "oculares wf10x alto punto ocular gafas",
+  "secondaryKeywords": [
+    "oculares wf10x alto punto ocular gafas guia",
+    "oculares wf10x alto punto ocular gafas explicacion",
+    "oculares wf10x alto punto ocular gafas consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre oculares wf10x alto punto ocular gafas con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 20x en ocular (100x – 2000x total según objetivo)",
+    "workingDistanceMm": "18 mm – 22 mm de relieve ocular (high eyepoint)",
+    "lensType": "Ocular gran angular (Wide Field) con barrilete 23,2 mm o 30 mm",
+    "illumination": "Compatible con iluminación transmitida o incidente",
+    "outputOrMount": "Tubo estándar DIN 23,2 mm (biológico) o 30 mm (estereo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los oculares WF10x de alto punto ocular (marcados con el icono de unas gafas) proyectan la pupila de salida entre 18 y 22 mm por encima de la lente superior, frente a los 8–10 mm de un ocular estándar. Esto permite observar el campo visual completo sin quitarse las gafas graduadas ni pegar las pestañas al cristal, reduciendo la fatiga en sesiones largas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre oculares estándar, WF10x alto punto ocular y WF20x",
+    "headers": [
+      "Especificación",
+      "Ocular estándar 10x/18",
+      "WF10x/20 Alto Punto Ocular",
+      "WF20x/10 Gran Aumento",
+      "Impacto práctico"
+    ],
+    "rows": [
+      [
+        "Aumento del ocular",
+        "10x",
+        "10x",
+        "20x",
+        "Duplica el aumento pero reduce luz"
+      ],
+      [
+        "Número de campo (FN)",
+        "18 mm",
+        "20 mm – 22 mm",
+        "10 mm – 12 mm",
+        "Mayor FN = más muestra visible de golpe"
+      ],
+      [
+        "Relieve ocular (Eye Relief)",
+        "8 – 10 mm",
+        "18 – 22 mm",
+        "7 – 11 mm",
+        "Con gafas necesitas mínimo 17–18 mm"
+      ],
+      [
+        "Diámetro de montaje",
+        "23,2 mm",
+        "23,2 mm o 30 mm",
+        "23,2 mm o 30 mm",
+        "Verifica el tubo antes de comprar"
+      ],
+      [
+        "Uso con gafas",
+        "Recorta los bordes",
+        "Campo completo sin viñeteo",
+        "Incómodo con gafas",
+        "WF10x/20 evita sombras negras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Iluminación complementaria",
+      "bestFor": "Compensar la pérdida de brillo al usar oculares WF20x o trabajar con alto punto ocular",
+      "category": "Anillo de luz LED para estereomicroscopio",
+      "magnificationSpec": "Compatible con cabezales de 48–64 mm de diámetro",
+      "workingDistanceSpec": "40 mm – 160 mm de alcance útil",
+      "priceRange": "35 – 50 € / $38 – $55",
+      "keySpecs": [
+        "144 LED de luz blanca fría 6000K regulables en intensidad",
+        "Anillo adaptador metálico de 48 mm incluido",
+        "Sin parpadeo perceptible al trabajar con cámara o vista directa"
+      ],
+      "pros": [
+        "Compensa la caída de luminosidad de los oculares 20x",
+        "Iluminación uniforme sin sombras duras sobre placas o minerales"
+      ],
+      "cons": [
+        "Diseñado para microscopios estereoscópicos, no biológicos de luz transmitida"
+      ],
+      "analysis": "Cuando montas oculares de mayor aumento o trabajas con distancia ocular ampliada, mantener una buena reserva de luz evita forzar la vista. El AmScope LED-144B-ZK aporta 144 LED regulables que mantienen el contraste nítido en muestras opacas sin generar calor sobre el ojo.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK 144 LED ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Control de reflejos",
+      "bestFor": "Eliminar brillos especulares al observar metales o minerales con oculares WF10x",
+      "category": "Anillo LED compacto de 64 diodos",
+      "magnificationSpec": "Compatible con diámetros de hasta 61 mm",
+      "workingDistanceSpec": "35 mm – 130 mm",
+      "priceRange": "28 – 42 € / $30 – $45",
+      "keySpecs": [
+        "64 LED con regulador continuo de brillo",
+        "Carcasa compacta que no estorba en distancias cortas",
+        "Bajo consumo y temperatura fría de trabajo"
+      ],
+      "pros": [
+        "Ligero y fácil de acoplar en microscopios binoculares de banco",
+        "Reduce deslumbramientos molestos al mirar con gafas graduadas"
+      ],
+      "cons": [
+        "Menor potencia máxima que el modelo de 144 LED"
+      ],
+      "analysis": "Si usas gafas graduadas bajo oculares WF10x de alto punto ocular, los reflejos intensos de una placa brillante pueden resultar cansados. Este anillo compacto de AmScope permite atenuar con precisión el flujo luminoso para trabajar cómodo durante horas.",
+      "queryES": "AmScope LED-64S anillo microscopio",
+      "queryUS": "AmScope LED-64S 64 LED ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-wf10x-20mm",
+      "heading": "Qué significan las siglas WF10x/20 mm y el icono de gafas",
+      "level": 2,
+      "paragraphs": [
+        "Si miras la carcasa metálica de un ocular moderno verás grabados como «WF10x/20», «WF10x/22» o un pequeño símbolo de gafas junto a las cifras. Cada código describe una propiedad óptica concreta que determina cuánto ves y a qué distancia debes situar el ojo.",
+        "«WF» corresponde a Wide Field (campo amplio). Indica que el diseño interno emplea lentes de mayor diámetro y corrección óptica para mostrar un círculo de imagen más ancho que los antiguos oculares Huygens o Ramsden. El «10x» marca el factor de aumento propio del ocular, y el «20» o «22» expresa el Número de Campo (FN) en milímetros."
+      ],
+      "bullets": [
+        "Fórmula del campo real observado = Número de Campo (FN) / Aumento del objetivo.",
+        "Con objetivo 4x y ocular WF10x/20 ves un círculo real de 5 mm (20 / 4).",
+        "El icono de gafas certifica un relieve ocular alto (High Eyepoint), normalmente de 18 a 22 mm."
+      ]
+    },
+    {
+      "id": "por-que-importa-alto-punto-ocular",
+      "heading": "Cómo funciona el relieve ocular y por qué evita el efecto túnel",
+      "level": 2,
+      "paragraphs": [
+        "La pupila de salida es el punto exacto en el aire, por encima de la lente del ocular, donde convergen todos los rayos de luz que forman la imagen. En un ocular convencional sin alto punto ocular, ese punto se sitúa a apenas 8 o 10 milímetros del cristal.",
+        "Si llevas gafas graduadas para corregir miopía o astigmatismo, el grosor de la montura y tus propias lentes te impiden acercar el ojo a menos de 15 milímetros. Como resultado, el borde del campo visual se oscurece formando un anillo negro (efecto túnel o «kidney bean») y pierdes hasta el 40 % del área visible. Un ocular de alto punto ocular desplaza esa pupila de salida hasta los 18–22 mm para que veas el círculo completo de borde a borde con las gafas puestas."
+      ],
+      "callout": {
+        "label": "Nota sobre astigmatismo",
+        "text": "La rueda de enfoque del microscopio corrige la miopía y la hipermetropía sin gafas, pero NO corrige el astigmatismo. Si tienes astigmatismo moderado o alto, necesitas llevar tus gafas puestas y usar oculares de alto punto ocular."
+      }
+    },
+    {
+      "id": "wf10x-frente-a-wf20x",
+      "heading": "WF10x frente a WF20x: por qué más aumento en el ocular suele empeorar la imagen",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un par de oculares WF20x pensando que duplicarán la capacidad de su microscopio biológico o estereoscópico de forma gratuita. En la práctica, pasar de 10x a 20x en el ocular reduce drásticamente el Número de Campo (de 20 mm a unos 10–12 mm) y acorta el relieve ocular.",
+        "Además, la regla óptica del límite de aumento útil establece que no conviene superar 1000 veces la Apertura Numérica (NA) del objetivo. Con un objetivo 40x de NA 0,65, el límite útil es 650x: un ocular 10x da 400x nítidos, mientras que un 20x entrega 800x borrosos (aumento vacío) y mucho más oscuros."
+      ],
+      "bullets": [
+        "Usa WF10x/20 o WF10x/22 para el 90 % del trabajo diario y máxima comodidad.",
+        "Reserva los WF15x o WF20x solo para mediciones puntuales con objetivos de baja potencia y alta iluminación.",
+        "Asegúrate de usar protectores de goma abatibles si trabajas sin gafas para apoyar la ceja y bloquear luz parásita."
+      ]
+    },
+    {
+      "id": "compatibilidad-diametros-tubo",
+      "heading": "Cómo comprobar la compatibilidad de diámetro antes de cambiar oculares",
+      "level": 3,
+      "paragraphs": [
+        "Antes de pedir un juego de oculares WF10x de alto punto ocular, mide con un pie de rey el diámetro interior del tubo portaocular de tu microscopio. Los microscopios biológicos estándar DIN utilizan tubos de 23,2 mm, mientras que casi todos los estereomicroscopios trinoculares modernos emplean 30 mm (o 30,5 mm en modelos antiguos). También existen reductores de 30 mm a 23,2 mm si quieres compartir oculares de medición con retícula."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar oculares de alto punto ocular si no llevo gafas?",
+      "answer": "Sí, perfectamente. De hecho resultan más cómodos porque tus pestañas no rozan la lente superior y la suciedad tarda más en acumularse. Basta con desplegar las copas de goma para mantener la distancia exacta."
+    },
+    {
+      "question": "¿Qué diferencia hay entre WF10x/18 y WF10x/20?",
+      "answer": "El aumento es idéntico (10x), pero el WF10x/20 tiene un campo visual más ancho (20 mm frente a 18 mm de diámetro de diafragma de campo), lo que equivale a ver aproximadamente un 23 % más de superficie de muestra en cada vistazo."
+    },
+    {
+      "question": "¿Sirve un ocular de 23,2 mm en un microscopio estereoscópico de 30 mm?",
+      "answer": "No directamente, porque quedará suelto dentro del tubo. Necesitarías un casquillo adaptador de 23,2 mm a 30 mm, aunque lo más recomendable es comprar el ocular nativo de 30 mm para no perder diámetro de campo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

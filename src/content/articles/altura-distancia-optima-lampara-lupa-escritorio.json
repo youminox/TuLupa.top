@@ -1,0 +1,188 @@
+{
+  "id": 210,
+  "slug": "altura-distancia-optima-lampara-lupa-escritorio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Cómo Posicionar una Lámpara Lupa para No Forzar la Espalda",
+  "metaDescription": "Colocación lateral frente a frontal, distancia ojo-lente y lente-objeto para aprovechar el 100% del campo binocular sin encorvarte.",
+  "primaryKeyword": "como posicionar lampara lupa escritorio",
+  "secondaryKeywords": [
+    "como posicionar lampara lupa escritorio guia",
+    "como posicionar lampara lupa escritorio explicacion",
+    "como posicionar lampara lupa escritorio consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como posicionar lampara lupa escritorio con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1,75x (3 dioptrías) y 2,25x (5 dioptrías)",
+    "workingDistanceMm": "180 mm – 330 mm (lente a objeto según dioptrías)",
+    "lensType": "Lente biconvexa de vidrio de 125–175 mm (5\" a 7\")",
+    "illumination": "Anillo LED perimetral (1200 a 2200 lúmenes, sin sombras)",
+    "outputOrMount": "Brazo pantógrafo articulado con mordaza lateral o frontal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1055,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar una lámpara lupa sin encorvar el cuello, fija la mordaza en el lateral opuesto a tu mano dominante, inclina la lente hacia ti y respeta su distancia focal: unos 25–30 cm entre lente y objeto en modelos de 3 dioptrías (1,75x) o 18–20 cm en los de 5 dioptrías (2,25x), mirando desde 25–35 cm.",
+  "comparisonTable": {
+    "caption": "Distancias de trabajo y ergonomía según la potencia de la lámpara lupa",
+    "headers": [
+      "Potencia óptica",
+      "Distancia lente – objeto",
+      "Distancia ojo – lente ideal",
+      "Espacio libre para manos",
+      "Postura recomendada"
+    ],
+    "rows": [
+      [
+        "3 Dioptrías (1,75x)",
+        "25 – 33 cm",
+        "25 – 35 cm",
+        "Muy amplio (cautín, pincel)",
+        "Espalda recta en respaldo, cabeza inclinada 15–20°"
+      ],
+      [
+        "5 Dioptrías (2,25x)",
+        "18 – 22 cm",
+        "22 – 30 cm",
+        "Medio (pinzas, manicura, SMD)",
+        "Subir silla o usar apoyabrazos para no bajar hombros"
+      ],
+      [
+        "8 Dioptrías (3,0x)",
+        "11 – 13 cm",
+        "15 – 22 cm",
+        "Reducido (inspección puntual)",
+        "Solo sesiones cortas; riesgo de choque con herramientas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Gran Campo 7\"",
+      "bestFor": "Escritorios donde necesitas ver un área amplia sin mover el brazo constantemente",
+      "category": "Lámpara lupa brazo articulado",
+      "magnificationSpec": "5 dioptrías (2,25x) con recuadro bifocal",
+      "workingDistanceSpec": "180 – 220 mm",
+      "priceRange": "85 – 115 € / $89 – $119",
+      "keySpecs": [
+        "Lente de vidrio de 7 pulgadas (178 mm) con visión binocular cómoda",
+        "1200 lúmenes regulables en 4 niveles sin parpadeo",
+        "Brazo metálico largo con muelles internos ocultos"
+      ],
+      "pros": [
+        "El diámetro de 7\" evita tener que centrar la cabeza milimétricamente",
+        "Mordaza firme que aguanta el peso sin cabecear al extender el brazo"
+      ],
+      "cons": [
+        "Requiere un borde de mesa sólido de al menos 2–3 cm para sujetar la pinza"
+      ],
+      "analysis": "Cuanto mayor es el diámetro de la lente, menos tienes que torcer el cuello para buscar el centro óptico. La Neatfi XL de 7 pulgadas permite trabajar con ambos ojos relajados y ofrece un brazo largo que llega cómodamente desde el lateral de la mesa.",
+      "queryES": "Neatfi XL lampara lupa escritorio",
+      "queryUS": "Neatfi XL magnifying lamp 1200 lumens"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "Máxima Luz 2200 lm",
+      "bestFor": "Electrónica, relojería y pintura donde la luz intensa mejora el contraste sin acercarte",
+      "category": "Lámpara lupa profesional 2200 lm",
+      "magnificationSpec": "5 dioptrías (2,25x) en vidrio HD",
+      "workingDistanceSpec": "180 – 220 mm",
+      "priceRange": "125 – 155 € / $129 – $159",
+      "keySpecs": [
+        "2200 lúmenes reales con atenuador continuo",
+        "Lente acrílica o de vidrio HD de gran diámetro según versión",
+        "Brazo articulado de largo alcance con bloqueo de cabezal"
+      ],
+      "pros": [
+        "La alta luminosidad contrae la pupila y aumenta la profundidad de campo",
+        "Te permite sentarte más erguido manteniendo total nitidez"
+      ],
+      "cons": [
+        "A máxima potencia puede reflejar en mesas blancas brillantes si no regulas el ángulo"
+      ],
+      "analysis": "Una iluminación pobre obliga inconscientemente a acercar la nariz a la lupa. Con los 2200 lúmenes de la Neatfi Elite HD XL, el ojo trabaja con menos esfuerzo y puedes mantener la postura erguida.",
+      "queryES": "Neatfi Elite HD XL 2200 lampara lupa",
+      "queryUS": "Neatfi Elite HD XL 2200 lumens magnifying lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-de-colocar-la-mordaza-en-el-centro",
+      "heading": "Por qué nunca debes fijar la mordaza justo enfrente de ti",
+      "level": 2,
+      "paragraphs": [
+        "El fallo ergonómico más común al estrenar una lámpara lupa de brazo pantógrafo es sujetar la pinza en el borde trasero de la mesa, justo frente al pecho. Al extender el brazo hacia ti, los codos del soporte chocan con tu campo visual o te obligan a apartar el cuerpo hacia un lado.",
+        "La colocación correcta es **lateral**: si eres diestro, fija la mordaza en el lateral izquierdo de la mesa (o en la esquina trasera izquierda) a unos 35–45 cm del centro. De ese modo el brazo cruza en diagonal desde tu izquierda, dejando totalmente despejada tu mano derecha para manejar el soldador, el pincel o las pinzas sin tropezar con la estructura."
+      ]
+    },
+    {
+      "id": "regla-de-las-dos-distancias-foco-y-ojos",
+      "heading": "La regla de las dos distancias: lente-objeto y ojo-lente",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente pega la cabeza a 10 centímetros del cristal pensando que verá más grande, lo que provoca dolor cervical en veinte minutos y además genera mareo por distorsión periférica. Una lámpara lupa de 125–175 mm está calculada para trabajar **con ambos ojos a una distancia cómoda**.",
+        "Primero ajusta la altura entre la lente y la pieza sobre la mesa hasta que veas el objeto nítido y sin deformación (unos 20 cm en lentes de 5 dioptrías). Solo después, inclina ligeramente el cabezal hacia ti unos 15 grados para que tu línea de visión atraviese el cristal de forma perpendicular sin tener que doblar el cuello hacia delante."
+      ],
+      "bullets": [
+        "Si ves los bordes de la pieza estirados o borrosos, estás demasiado lejos de la distancia focal o mirando muy en oblicuo.",
+        "Si tus hombros se suben hacia las orejas al trabajar, baja el tablero o sube la altura de la silla y apoya los antebrazos sobre la mesa.",
+        "Si el aro de LED te deslumbra por reflejo en el cristal, inclina el cabezal 5° adicionales hacia la pieza."
+      ]
+    },
+    {
+      "id": "altura-de-mesa-y-apoyo-de-antebrazos",
+      "heading": "Cómo ajustar silla y mesa para trabajos de precisión prolongados",
+      "level": 2,
+      "paragraphs": [
+        "En electrónica, relojería o manicura, la estabilidad de la mano depende de que los antebrazos reposen sobre la mesa, no en el aire. Si tu silla está demasiado baja, acabarás encorvado sobre la lupa; si está demasiado alta, bajarás la cabeza en picado.",
+        "Ajusta la silla hasta que tus codos formen un ángulo de entre **90 y 100 grados** con los antebrazos apoyados en el borde del escritorio. Luego acerca la pieza sobre un tapete antideslizante o un soporte elevador (como una tercera mano) para subir el objeto hacia la lupa, en lugar de bajar tú hacia el objeto."
+      ],
+      "callout": {
+        "label": "Truco del soporte elevador",
+        "text": "Colocar un bloque o mordaza de sujeción de 8–10 cm de altura bajo la placa o miniatura que estás pintando reduce drásticamente la flexión cervical, porque acerca el punto de enfoque a tu altura natural de visión."
+      }
+    },
+    {
+      "id": "elegir-3d-o-5d-segun-ergonomia",
+      "heading": "3 dioptrías vs 5 dioptrías: qué potencia cansa menos la espalda",
+      "level": 3,
+      "paragraphs": [
+        "Aunque 5 dioptrías (2,25x) es el estándar más vendido, si haces trabajos que requieren herramientas largas o movimientos amplios (soldadura con pistola de aire, bordado en bastidor, maquetas grandes), una lente de **3 dioptrías (1,75x)** te da casi 30 cm de distancia libre bajo el cristal y exige mucha menos precisión postural que una lente de 8 dioptrías."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué altura debe estar la lámpara lupa respecto al objeto?",
+      "answer": "Depende de las dioptrías de la lente: unos 25 a 33 cm para lentes de 3 dioptrías (1,75x) y entre 18 y 22 cm para lentes de 5 dioptrías (2,25x)."
+    },
+    {
+      "question": "¿Es mejor una lámpara lupa con base pesada o con mordaza a la mesa?",
+      "answer": "La mordaza (pinza C) es mucho más ergonómica porque no ocupa espacio útil delante de tus manos y permite extender el brazo desde un lateral sin riesgo de que la lámpara vuelque hacia delante."
+    },
+    {
+      "question": "¿Por qué me mareo cuando miro por la lámpara lupa con los dos ojos?",
+      "answer": "Suele ocurrir cuando la lente está demasiado alta respecto al objeto (fuera del punto focal) o cuando miras por el borde curvo del cristal en lugar de centrar la cabeza perpendicularmente al anillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

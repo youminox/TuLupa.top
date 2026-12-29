@@ -1,0 +1,269 @@
+{
+  "id": 211,
+  "slug": "lupas-cuentahilos-artes-graficas-textil",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Mejores Lupas Cuentahílos para Textil, Impresión y Filatelia",
+  "metaDescription": "Comparamos lupas cuentahílos plegables de metal y lupas métricas Peak con escala en milímetros y luz LED para artes gráficas, bordado y sellos.",
+  "primaryKeyword": "mejores lupas cuentahilos",
+  "secondaryKeywords": [
+    "lupa cuentahilos metalica",
+    "lupa trama impresion serigrafia",
+    "lupa cuentahilos con escala",
+    "lupa textil hilos por pulgada"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores lupas cuentahilos con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Peak Scale Lupe 10x 1983",
+    "Carson LinenTest LT-10",
+    "Eschenbach Cuentahílos Metal",
+    "Carson LumiLoupe LL-10"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "6x – 10x reales (aprox. 24 a 40 dioptrías)",
+    "workingDistanceMm": "Distancia fija por base plegable o faldón acrílico (20 – 40 mm)",
+    "lensType": "Lente acromática o doblete/triplete de vidrio o PXM",
+    "illumination": "Luz ambiente (base abierta) o LED integrado en faldón",
+    "outputOrMount": "Base métrica en mm/pulgadas o retícula de cristal intercambiable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1705,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lupa cuentahílos apoya directamente sobre la tela, el papel o el sello para mantener el plano de enfoque fijo y ofrecer una escala de medición sin que tiemble el pulso. Para artes gráficas y control de trama profesional, la Peak Scale Lupe 10x 1983 es el estándar de imprenta; para textil y bordado clásico, destacan las metálicas plegables de Eschenbach y la Carson LinenTest LT-10.",
+  "comparisonTable": {
+    "caption": "Comparativa de lupas cuentahílos y lupas métricas de apoyo en Amazon",
+    "headers": [
+      "Modelo",
+      "Aumento",
+      "Escala / Medición",
+      "Construcción",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Peak Scale Lupe 10x 1983",
+        "10x (acromática)",
+        "Retícula de cristal (mm / 0,1 mm)",
+        "Metal + base acrílica fija",
+        "Artes gráficas, imprenta, PCB"
+      ],
+      [
+        "Eschenbach Cuentahílos Metal",
+        "6x / 8x / 10x",
+        "Ventana graduada mm y pulgadas",
+        "Latón/zinc plegable de bolsillo",
+        "Textil, hilos por pulgada, filatelia"
+      ],
+      [
+        "Carson LinenTest LT-10",
+        "11,5x (base plegable)",
+        "Escala en mm y pulgadas en base",
+        "Metal plegable + LED integrado",
+        "Textil con poca luz, serigrafía"
+      ],
+      [
+        "Carson LumiLoupe LL-10",
+        "10x (doble lente)",
+        "Sin retícula (faldón transparente)",
+        "Acrílico transparente de apoyo",
+        "Filatelia, numismática, fotografía"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Peak Scale Lupe 10x 1983",
+      "badge": "Estándar de Imprenta",
+      "bestFor": "Preimpresión, serigrafía, control de trama CMYK y medición de precisión",
+      "category": "Lupa métrica acromática 10x",
+      "magnificationSpec": "10x reales con enfoque helicoidal ajustable",
+      "workingDistanceSpec": "Fija por faldón acrílico transparente (enfoque fino en barrilete)",
+      "priceRange": "55 – 75 € / $59 – $79",
+      "keySpecs": [
+        "Lente acromática japonesa de 4 elementos (2 grupos) sin aberración cromática",
+        "Retícula de vidrio estándar incluida con escala de 30 mm en pasos de 0,1 mm",
+        "Anillo de enfoque helicoidal para compensar gafas o miopía del usuario",
+        "Faldón acrílico de 360° que deja entrar la luz ambiente desde todos los ángulos"
+      ],
+      "pros": [
+        "Nitidez plana de borde a borde, imprescindible para revisar rosetas de impresión",
+        "La retícula de 0,1 mm permite medir grosores de línea y registro de color",
+        "Construcción japonesa duradera con retículas intercambiables"
+      ],
+      "cons": [
+        "No se pliega plana como un cuentahílos clásico de bolsillo",
+        "No lleva luz LED integrada (depende de la luz de la mesa)"
+      ],
+      "analysis": "La Peak Scale Lupe 10x (modelo 1983) es un icono en talleres de offset, flexografía, serigrafía y laboratorios electrónicos. A diferencia de una lupa cuentahílos plegable económica, monta un sistema óptico acromático de cuatro lentes que corrige los halos de color en los bordes de los puntos de tinta. Además, su retícula de cristal reposa directamente sobre el papel o la tela, eliminando el error de paralaje al medir en décimas de milímetro. Su anillo giratorio superior permite enfocar la retícula exactamente a tu vista, algo clave si trabajas con o sin gafas.",
+      "queryES": "Peak Scale Lupe 10x 1983 lupa",
+      "queryUS": "Peak 1983 10x Scale Lupe magnifier"
+    },
+    {
+      "name": "Eschenbach Cuentahílos Metal",
+      "badge": "Clásico Textil Alemán",
+      "bestFor": "Conteo de urdimbre/trama en tejidos, bordado y coleccionismo de sellos",
+      "category": "Lupa cuentahílos metálica plegable",
+      "magnificationSpec": "6x, 8x o 10x según versión (ventana de 15 a 25 mm)",
+      "workingDistanceSpec": "Fija por patas plegables de metal",
+      "priceRange": "32 – 55 € / $35 – $59",
+      "keySpecs": [
+        "Cuerpo metálico plegable en tres piezas con bisagras de precisión",
+        "Base con ventana abierta y grabados en milímetros y pulgadas",
+        "Lente de vidrio silicato o acrílico PXM con tratamiento antirrayado",
+        "Se pliega completamente plana en su funda para el bolsillo de la camisa"
+      ],
+      "pros": [
+        "Ocupa poquísimo espacio plegada y resiste golpes en taller textil",
+        "La ventana abierta deja pasar un alfiler o aguja para ir contando hilos",
+        "Óptica alemana mucho más limpia que los cuentahílos chinos de 8 euros"
+      ],
+      "cons": [
+        "Sin iluminación propia integrada",
+        "Las bisagras pueden coger algo de polvo si se guarda sin funda"
+      ],
+      "analysis": "En el sector textil y de sastrería, la lupa cuentahílos plegable de tres patas sigue siendo insustituible por una razón práctica: su base es un marco abierto, no un vaso cerrado. Eso permite apoyar la lupa sobre una tela y pasar la punta de una aguja o alfiler por el hueco lateral para ir contando hilos por centímetro cuadrado o por pulgada sin perder la cuenta. Los modelos metálicos de Eschenbach (en 6x con ventana grande de 25 mm o en 10x de 15 mm) destacan frente a copias baratas porque sus bisagras no ceden con el tiempo —manteniendo la lente paralela a la tela— y su cristal no distorsiona las líneas rectas.",
+      "queryES": "Eschenbach lupa cuentahilos metal",
+      "queryUS": "Eschenbach metal linen tester magnifier"
+    },
+    {
+      "name": "Carson LinenTest LT-10",
+      "badge": "Plegable con LED",
+      "bestFor": "Tejidos oscuros, serigrafía e inspección en lugares con poca luz",
+      "category": "Cuentahílos plegable con luz",
+      "magnificationSpec": "11,5x reales",
+      "workingDistanceSpec": "Fija por marco plegable",
+      "priceRange": "18 – 26 € / $18 – $25",
+      "keySpecs": [
+        "Aumento potente de 11,5x con lente asférica",
+        "Luz LED integrada en el marco superior con pilas de botón incluidas",
+        "Base graduada en milímetros y pulgadas con ventana de 20x20 mm",
+        "Diseño plegable compacto con estuche protector"
+      ],
+      "pros": [
+        "El LED integrado resuelve el problema clásico de sombra sobre telas negras",
+        "Muy económica y ligera para llevar a ferias textiles o imprentas",
+        "Buen aumento de 11,5x sin sacrificar demasiado el campo de visión"
+      ],
+      "cons": [
+        "Cuerpo de plástico/metal ligero menos robusto que un Eschenbach macizo",
+        "Las pilas de botón requieren recambio periódico si dejas el LED encendido"
+      ],
+      "analysis": "Uno de los defectos típicos de los cuentahílos metálicos clásicos es que, al inclinarte sobre la tela para mirar por la lente, tu propia cabeza tapa la luz del techo y deja la muestra en penumbra. El Carson LinenTest LT-10 soluciona este problema integrando un pequeño LED orientado hacia la ventana de medición. Con 11,5x reales y marcas en milímetros y pulgadas en la base, resulta muy práctico para revisar telas oscuras, tramas de serigrafía sobre camisetas negras o matasellos difíciles sin necesitar una lámpara de escritorio adicional.",
+      "queryES": "Carson LinenTest LT-10 cuentahilos",
+      "queryUS": "Carson LinenTest LT-10 LED linen tester"
+    },
+    {
+      "name": "Carson LumiLoupe LL-10",
+      "badge": "Para Filatelia y Fotos",
+      "bestFor": "Sellos, negativos, monedas y revisión rápida de impresiones sin medir",
+      "category": "Lupa de apoyo 10x",
+      "magnificationSpec": "10x reales",
+      "workingDistanceSpec": "Fija por base acrílica transparente",
+      "priceRange": "16 – 24 € / $16 – $24",
+      "keySpecs": [
+        "Sistema de doble lente acrílica preenfocada a la base",
+        "Faldón completamente transparente para captar máxima luz lateral",
+        "Muy ligera (apenas unos gramos) para deslizar sobre álbumes",
+        "Anillo de enfoque superior ajustable"
+      ],
+      "pros": [
+        "No raya superficies delicadas como negativos o sellos con goma",
+        "Muy cómoda para deslizarla por una hoja entera de álbum filatélico",
+        "Precio muy accesible con buena claridad central"
+      ],
+      "cons": [
+        "No incluye escala milimetrada en la base",
+        "Menos nítida en los extremos que la lente acromática de vidrio Peak"
+      ],
+      "analysis": "Si tu trabajo no consiste en contar hilos con aguja ni medir décimas de milímetro, sino en revisar decenas de sellos postales, negativos fotográficos o pruebas de impresión sobre una mesa de luz, el Carson LumiLoupe LL-10 es más cómodo que un cuentahílos plegable de metal. Su base acrílica lisa se desliza suavemente sin engancharse en el papel ni rayar emulsiones fotográficas, y al ser transparente deja entrar mucha luz ambiente desde los lados.",
+      "queryES": "Carson LumiLoupe LL-10 lupa 10x",
+      "queryUS": "Carson LumiLoupe LL-10 10x stand magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-diferencia-cuentahilos-de-lupa-joyero",
+      "heading": "Qué diferencia a una lupa cuentahílos de una lupa de joyero normal",
+      "level": 2,
+      "paragraphs": [
+        "Una lupa de joyero (como un triplete 10x) se sujeta en el aire cerca del ojo y te obliga a mantener el pulso quieto mientras acercas la mano con el objeto. En cambio, una lupa cuentahílos lleva una base o marco rígido que apoya directamente sobre la superficie plana (tela, papel, chapa o sello).",
+        "Al apoyar la base, la distancia entre la lente y la muestra queda bloqueada exactamente en el plano focal. Esto elimina el temblor de la mano, te permite medir con la escala impresa en la base y deja libre tu otra mano para señalar hilos o anotar datos."
+      ]
+    },
+    {
+      "id": "aumento-ideal-segun-disciplina",
+      "heading": "Qué aumento elegir: 6x, 8x o 10x en textil, imprenta y filatelia",
+      "level": 2,
+      "paragraphs": [
+        "En lupas cuentahílos no siempre más aumento es mejor. Al subir de 6x a 10x o 12x, la ventana de medición se hace más pequeña y resulta más incómodo contar hilos en telas gruesas o revisar sellos enteros.",
+        "Para telas de tapicería, lino o punto grueso, una cuentahílos de **6x u 8x** con ventana de 20–25 mm es mucho más cómoda. En cambio, para tejido fino de camisería (popelín, seda), control de roseta en imprenta offset o detección de reimpresiones en filatelia, necesitas **10x**."
+      ],
+      "bullets": [
+        "6x – 8x (ventana 20–25 mm): textil general, bordado, lona y tapicería.",
+        "10x con retícula de 0,1 mm: artes gráficas, flexografía, serigrafía fina y PCB.",
+        "10x con faldón acrílico: revisión de negativos, fotografía y sellos postales."
+      ]
+    },
+    {
+      "id": "base-abierta-metalica-vs-faldon-acrilico",
+      "heading": "Marco metálico plegable vs faldón acrílico cerrado",
+      "level": 2,
+      "paragraphs": [
+        "El diseño clásico plegable de tres piezas en metal (como el Eschenbach o el Carson LT-10) tiene una ventaja irremplazable en textil: el hueco lateral queda abierto para meter una aguja cuentahílos y además se guarda plano en cualquier bolsillo.",
+        "Por el contrario, las lupas tipo vaso con faldón acrílico transparente (como la Peak 1983 o la Carson LumiLoupe) protegen la muestra del viento, reparten mejor la luz ambiental alrededor y permiten montar retículas de cristal grabadas con precisión micrométrica sin que se doblen."
+      ],
+      "callout": {
+        "label": "Evita los cuentahílos plásticos sin marca de 5 euros",
+        "text": "Las copias plásticas muy baratas suelen tener lentes con fuerte distorsión de cojín en los bordes: las líneas rectas de una tela o una regla se curvan, lo que hace imposible contar hilos con fiabilidad."
+      }
+    },
+    {
+      "id": "como-contar-hilos-por-pulgada-o-cm",
+      "heading": "Cómo contar hilos por pulgada o centímetro correctamente",
+      "level": 3,
+      "paragraphs": [
+        "Coloca la tela sobre una superficie plana y bien iluminada (o usa una mesa de luz debajo si el tejido es denso y oscuro). Apoya el cuentahílos alineando uno de los bordes de la escala en milímetros o pulgadas paralelo a la dirección de la urdimbre, y cuenta los hilos visibles en 10 mm (multiplicando por 10 para obtener hilos por cm, o midiendo directamente el tramo de 1/2 pulgada o 1 pulgada según el tamaño de la ventana)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: qué lupa cuentahílos comprar",
+    "paragraphs": [
+      "Si trabajas en artes gráficas, imprenta, serigrafía técnica o inspección de placas electrónicas y necesitas precisión óptica real con escala de 0,1 mm, invierte en la **Peak Scale Lupe 10x 1983**: su lente acromática japonesa está muy por encima de cualquier cuentahílos convencional.",
+      "Para trabajo textil diario, sastrería o bordado donde necesitas meter la punta de una aguja y llevarla en el bolsillo, elige la **Eschenbach Cuentahílos Metal** por durabilidad, o la **Carson LinenTest LT-10** si sueles trabajar sobre telas oscuras y agradeces el LED integrado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no sirven las lupas cuentahílos para mirar objetos curvos o irregulares?",
+      "answer": "Porque su foco es fijo al plano de la base. Si colocas una moneda gruesa o una piedra debajo, la superficie queda por encima del plano focal y se verá borrosa; para objetos 3D necesitas una lupa de joyero sin base."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la retícula de la Peak 1983 y la escala de una cuentahílos metálica?",
+      "answer": "La cuentahílos metálica lleva muescas grabadas en el marco exterior (precisión de ~0,5–1 mm), útiles para contar hilos en una ventana. La Peak 1983 proyecta una retícula de vidrio graduada en 0,1 mm justo encima del objeto, sin error de paralaje."
+    },
+    {
+      "question": "¿Puedo usar una lupa cuentahílos con gafas puestas?",
+      "answer": "Sí, especialmente modelos con anillo de enfoque ajustable como la Peak 1983 o la Carson LumiLoupe, que permiten compensar tu graduación para mirar cómodamente incluso si te quitas las gafas."
+    },
+    {
+      "question": "¿Qué aumento es mejor para filatelia (sellos)?",
+      "answer": "Un 10x es el estándar en filatelia para detectar perforaciones manipuladas, tipos de papel o errores de plancha, siendo muy cómodas las de base acrílica transparente como la Carson LumiLoupe LL-10."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

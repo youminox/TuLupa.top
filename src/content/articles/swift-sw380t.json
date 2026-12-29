@@ -1,0 +1,235 @@
+{
+  "id": 10,
+  "slug": "swift-sw380t",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Swift SW380T: Análisis del Microscopio Trinocular 40x-2500x",
+  "metaDescription": "Review técnica del Swift SW380T con cabezal trinocular Siedentopf, enfoque micrométrico de precisión y condensador Abbe para universidad y laboratorio.",
+  "primaryKeyword": "swift sw380t",
+  "secondaryKeywords": [
+    "swift sw380t analisis",
+    "swift sw380t opiniones",
+    "microscopio trinocular swift",
+    "swift sw380t vs amscope b120c"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir swift sw380t con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Swift SW380T",
+    "AmScope B120C",
+    "AmScope T490B"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "40x – 2500x (óptica útil real hasta 1000x inmersión)",
+    "workingDistanceMm": "Estándar DIN 160 mm (0,13 mm – 18 mm según objetivo)",
+    "lensType": "4 objetivos acromáticos DIN (4x, 10x, 40xS, 100xS aceite)",
+    "illumination": "LED transmitida 1W regulable con condensador Abbe N.A. 1.25",
+    "outputOrMount": "Cabezal trinocular Siedentopf + platina mecánica XY + enfoque coaxial"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1476,
+  "requiresImage": true,
+  "image": "/images/articles/swift-sw380t.webp",
+  "imageAlt": "Microscopio biológico compuesto trinocular Swift SW380T blanco con platina mecánica XY y cuatro objetivos plateados sobre mesa de laboratorio",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Swift SW380T es uno de los microscopios trinoculares compuestos más recomendados en Amazon para estudiantes universitarios, prácticas de veterinaria, laboratorios escolares y aficionados avanzados. Combina cabezal Siedentopf giratorio, enfoque micrométrico ultra suave, condensador Abbe 1.25 con diafragma iris y un tercer puerto dedicado para cámara digital, superando en ergonomía al clásico AmScope B120C.",
+  "comparisonTable": {
+    "caption": "Swift SW380T frente a sus dos rivales directos de laboratorio en Amazon",
+    "headers": [
+      "Modelo",
+      "Cabezal",
+      "Objetivos",
+      "Condensador",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Swift SW380T",
+        "Trinocular Siedentopf",
+        "4x, 10x, 40x, 100x (aceite)",
+        "Abbe N.A. 1.25 con iris",
+        "Puerto de cámara + asa integrada + enfoque fino"
+      ],
+      [
+        "AmScope B120C",
+        "Binocular Siedentopf",
+        "4x, 10x, 40x, 100x (aceite)",
+        "Abbe N.A. 1.25 con iris",
+        "Más económico, pero sin tercer tubo para cámara"
+      ],
+      [
+        "AmScope T490B",
+        "Trinocular simul-focal",
+        "4x, 10x, 40x, 100x (aceite)",
+        "Abbe N.A. 1.25 con iris",
+        "Cabezal simul-focal y chasis más pesado, precio mayor"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Swift SW380T",
+      "badge": "Top Trinocular Calidad-Precio",
+      "bestFor": "Universidad, prácticas de biología/veterinaria y fotografía microscópica",
+      "category": "Microscopio trinocular de investigación",
+      "magnificationSpec": "40x – 2500x (óptico útil 40x, 100x, 400x, 1000x con WF10x)",
+      "workingDistanceSpec": "Estándar DIN (objetivos 40x y 100x retráctiles)",
+      "priceRange": "265 – 325 € / $280 – $345",
+      "keySpecs": [
+        "Cabezal trinocular Siedentopf 30° con ajuste interpupilar de 48 a 75 mm",
+        "Tercer tubo vertical de 23,2 mm con montura C para cámaras",
+        "Enfoque coaxial macro y micrométrico ultra fino de gran suavidad",
+        "Platina mecánica de doble capa X-Y y condensador Abbe N.A. 1.25"
+      ],
+      "pros": [
+        "Enfoque micrométrico muy preciso sin holguras al usar 400x y 1000x",
+        "Tercer puerto permite dejar instalada la cámara USB o réflex de forma fija",
+        "Asa trasera integrada facilita moverlo con seguridad"
+      ],
+      "cons": [
+        "Los oculares WF25x incluidos para llegar a 2500x ofrecen campo reducido y menor nitidez que los 10x",
+        "No incluye cámara digital en el paquete estándar (se compra aparte)"
+      ],
+      "analysis": "El Swift SW380T destaca por encima de la mayoría de microscopios compuestos de menos de 350 euros gracias a su equilibrio mecánico y óptico. Su cabezal trinocular Siedentopf permite ajustar la distancia entre pupilas sin que cambie el enfoque, y el tercer puerto superior está listo para recibir una cámara ocular USB de 5 o 10 MP (o un adaptador para cámara sin espejo) sin tener que estar quitando uno de los oculares cada vez que quieres hacer una foto. En la práctica, la joya del conjunto es el tren de enfoque coaxial: el mando micrométrico responde con suavidad quirúrgica a 400x y a 1000x con aceite de inmersión, sin saltos ni deriva vertical cuando sueltas la rueda. El condensador Abbe 1.25 con cremallera y diafragma iris permite ajustar el contraste con precisión al observar bacterias, esporas, parásitos fecales en veterinaria o sedimentos urinarios. Un equipo serio que rinde muy por encima de su precio.",
+      "queryES": "Swift SW380T microscopio trinocular",
+      "queryUS": "Swift SW380T trinocular compound microscope"
+    },
+    {
+      "name": "AmScope B120C",
+      "badge": "Alternativa Binocular",
+      "bestFor": "Quien busca la misma capacidad óptica sin necesitar puerto de cámara",
+      "category": "Microscopio binocular compuesto",
+      "magnificationSpec": "40x – 2500x (oculares WF10x y WF25x)",
+      "workingDistanceSpec": "Estándar DIN",
+      "priceRange": "205 – 255 € / $215 – $265",
+      "keySpecs": [
+        "Cabezal binocular Siedentopf inclinado a 30°",
+        "Cuatro objetivos acromáticos DIN (4x, 10x, 40x, 100x)",
+        "Platina mecánica X-Y de doble capa",
+        "Condensador Abbe 1.25 con diafragma iris"
+      ],
+      "pros": [
+        "Ahorra entre 50 y 70 € frente al SW380T con óptica equivalente",
+        "Muy contrastado en aulas universitarias",
+        "Compacto y robusto"
+      ],
+      "cons": [
+        "Carece de tercer tubo trinocular para cámara dedicada",
+        "Sin asa de transporte integrada en el cuerpo"
+      ],
+      "analysis": "El AmScope B120C es el rival clásico del Swift SW380T en Amazon y comparte prácticamente la misma receta óptica: cuatro objetivos acromáticos DIN (4x, 10x, 40x, 100x), platina mecánica X-Y y condensador Abbe 1.25. ¿Dónde está la diferencia real? En dos aspectos prácticos: el B120C es estrictamente binocular (dos oculares, sin tubo superior para cámara) y el SW380T suele ofrecer un acabado algo más refinado con asa de transporte trasera y enfoque fino ligeramente más suave. Si nunca vas a grabar vídeo ni acoplar una cámara fija porque solo quieres mirar por los oculares, el AmScope B120C (o el Swift SW350B) te ahorra unos 60 euros. Si en algún momento planeas documentar tus hallazgos en ordenador, el puerto trinocular del SW380T vale cada euro extra.",
+      "queryES": "AmScope B120C microscopio binocular",
+      "queryUS": "AmScope B120C binocular compound microscope"
+    },
+    {
+      "name": "AmScope T490B",
+      "badge": "Salto Simul-Focal",
+      "bestFor": "Clínicas y laboratorios que usan cámara y oculares al mismo tiempo",
+      "category": "Microscopio trinocular simul-focal",
+      "magnificationSpec": "40x – 2000x",
+      "workingDistanceSpec": "Estándar DIN",
+      "priceRange": "390 – 480 € / $410 – $495",
+      "keySpecs": [
+        "Sistema óptico simul-focal (oculares y cámara activos simultáneamente)",
+        "Cuerpo metálico pesado de grado clínico",
+        "Platina mecánica grande con mandos bajos",
+        "Condensador Abbe 1.25 y luz halógena/LED según versión"
+      ],
+      "pros": [
+        "No requiere desviar el prisma al alternar entre ojos y cámara",
+        "Chasis de laboratorio aún más pesado y estable",
+        "Muy usado en clínicas veterinarias y docencia"
+      ],
+      "cons": [
+        "Cuesta bastante más que el Swift SW380T",
+        "Más voluminoso y pesado para uso doméstico"
+      ],
+      "analysis": "El AmScope T490B sube un escalón de presupuesto y peso respecto al Swift SW380T, aportando una ventaja técnica concreta: su cabezal es simul-focal. En el Swift SW380T, la luz se reparte o desvía al activar el puerto trinocular (aunque puedes ver en pantalla y trabajar cómodo), mientras que en el T490B el flujo óptico alimenta al mismo tiempo ambos oculares y el sensor superior sin conmutar palancas. Para clínicas veterinarias que muestran análisis en vivo en un monitor mientras el técnico ajusta la muestra, o para docencia continua, es muy práctico. Sin embargo, para uso universitario, estudio en casa o fotografía esporádica, el Swift SW380T ofrece la misma nitidez óptica por más de 120 euros menos.",
+      "queryES": "AmScope T490B microscopio trinocular",
+      "queryUS": "AmScope T490B simul-focal trinocular microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "puerto-trinocular-y-camaras",
+      "heading": "Cómo funciona el puerto trinocular del Swift SW380T con cámaras",
+      "level": 2,
+      "paragraphs": [
+        "El tercer tubo vertical situado sobre el cabezal Siedentopf acepta cámaras oculares estándar de 23,2 mm (como las de 5 MP o 10 MP de Swift y AmScope) así como adaptadores C-mount con lente reductora 0.5x.",
+        "Al añadir una lente reductora 0.5x en el puerto de cámara, el campo capturado en el ordenador coincide mucho mejor con lo que ves por tus ojos en los oculares 10x, evitando que la imagen digital salga demasiado recortada."
+      ],
+      "callout": {
+        "label": "Consejo para fotografía sin cámara dedicada",
+        "text": "Si aún no compras la cámara trinocular, puedes empezar usando el SW380T en modo binocular normal o con un adaptador de smartphone sobre uno de los oculares 10x."
+      }
+    },
+    {
+      "id": "objetivos-40x-100x-y-2500x",
+      "heading": "De 40x a 2500x: qué aumentos se usan de verdad en el laboratorio",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la caja anuncia hasta 2500x combinando el objetivo de 100x con los oculares WF25x incluidos, en microscopía óptica el límite físico de resolución útil ronda los 1000x–1200x. Por encima de ahí entras en ampliación vacía: ves más grande pero no más nítido.",
+        "En la práctica diaria trabajarás el 95 % del tiempo con los oculares WF10x (que ofrecen un campo mucho más amplio y cómodo para las pestañas), logrando 40x, 100x, 400x en seco y 1000x con una gota de aceite de inmersión."
+      ],
+      "bullets": [
+        "40x y 100x: búsqueda general de muestras, parásitos, tejidos vegetales y hongos.",
+        "400x (objetivo retráctil): glóbulos rojos, levaduras, protozoos y detalle celular.",
+        "1000x (inmersión en aceite): bacterias teñidas (Gram) y morfología fina."
+      ]
+    },
+    {
+      "id": "condensador-abbe-y-platina-xy",
+      "heading": "Condensador Abbe 1.25 y platina XY: precisión mecánica real",
+      "level": 3,
+      "paragraphs": [
+        "El condensador Abbe situado bajo la platina concentra la luz LED hacia el objetivo y dispone de un diafragma iris que regula el ángulo de iluminación. Cerrar ligeramente el iris cuando observas muestras transparentes sin teñir multiplica el contraste al instante.",
+        "Por su parte, la platina mecánica de doble capa sujeta el portaobjetos con una pinza de resorte lateral y permite barrer la muestra milímetro a milímetro con dos mandos coaxiales derechos."
+      ]
+    },
+    {
+      "id": "mantenimiento-aceite-inmersion",
+      "heading": "Cuidados básicos al usar el objetivo de 100x con aceite",
+      "level": 2,
+      "paragraphs": [
+        "El Swift SW380T incluye un frasco de aceite de inmersión necesario para el objetivo de 100x. Recuerda colocar solo una gota mínima sobre el cubreobjetos y bajar el objetivo hasta que toque el aceite.",
+        "Al terminar la sesión, limpia siempre la punta del objetivo de 100x con papel especial para lentes (nunca papel higiénico seco ni alcohol puro sin diluir en exceso) para evitar que el aceite reseco enturbie el cristal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿es el Swift SW380T el microscopio adecuado para ti?",
+    "paragraphs": [
+      "El Swift SW380T es difícil de superar por debajo de los 330 euros si quieres un microscopio biológico compuesto con óptica DIN real, enfoque micrométrico de laboratorio y capacidad para montar una cámara dedicada en su puerto trinocular.",
+      "Es la compra ideal para estudiantes de carreras biosanitarias, criadores o aficionados avanzados a la micología y microbiología, así como para clínicas pequeñas. Si estás seguro de que nunca usarás cámara ni grabarás muestras, puedes ahorrar algo de dinero optando por el binocular Swift SW350B o el AmScope B120C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Swift SW380T incluye cámara digital en la caja?",
+      "answer": "La versión estándar SW380T incluye el microscopio completo con los oculares WF10x y WF25x, aceite de inmersión y funda, pero la cámara trinocular se vende aparte (aunque existen packs en Amazon que sí la incluyen, como con cámara de 5 MP)."
+    },
+    {
+      "question": "¿Se pueden ver bacterias con el Swift SW380T?",
+      "answer": "Sí. Utilizando el objetivo de 100x con aceite de inmersión y oculares 10x (1000x reales), especialmente con muestras teñidas, se distinguen claramente cocos, bacilos y espirilos."
+    },
+    {
+      "question": "¿Sirve para ver monedas, insectos enteros o soldar placas?",
+      "answer": "No. Al ser un microscopio biológico compuesto de luz transmitida inferior y gran aumento, solo sirve para muestras finas y translúcidas montadas en portaobjetos de cristal. Para objetos opacos en 3D necesitas un estereomicroscopio."
+    },
+    {
+      "question": "¿Qué tal es el servicio técnico y compatibilidad de objetivos?",
+      "answer": "Utiliza rosca y longitud de tubo estándar DIN (160 mm / 23,2 mm en oculares), por lo que puedes intercambiar o ampliar en el futuro con objetivos plan-acromáticos o oculares estándar de otras marcas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "carson-microbrite-plus-mm-300",
+    "amscope-m150c-i"
+  ]
+}

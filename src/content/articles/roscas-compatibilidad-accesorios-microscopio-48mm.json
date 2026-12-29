@@ -1,0 +1,194 @@
+{
+  "id": 86,
+  "slug": "roscas-compatibilidad-accesorios-microscopio-48mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Guía de Roscas y Diámetros (48 mm, C-Mount, 23.2 mm) en Óptica",
+  "metaDescription": "Mide el diámetro exacto de tu objetivo o tubo ocular antes de comprar anillos LED, lentes Barlow o cámaras USB y evita incompatibilidades.",
+  "primaryKeyword": "rosca 48mm lente barlow anillo led compatibilidad",
+  "secondaryKeywords": [
+    "rosca 48mm lente barlow anillo led compatibilidad guia",
+    "rosca 48mm lente barlow anillo led compatibilidad explicacion",
+    "rosca 48mm lente barlow anillo led compatibilidad consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre rosca 48mm lente barlow anillo led compatibilidad con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Estándares de acoplamiento óptico y mecánico",
+    "workingDistanceMm": "Según rosca inferior (M48 / M42) y adaptador C-Mount",
+    "lensType": "Roscas métricas finas y tubos portaoculares lisos",
+    "illumination": "Anillos LED de collarín 58–64 mm",
+    "outputOrMount": "M48x0.75, C-Mount 25.4mm, 23.2mm / 30mm / 30.5mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1076,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de comprar una lente Barlow, un anillo LED o una cámara HDMI para tu microscopio, debes medir tres zonas distintas con un pie de rey: la rosca inferior del objetivo (M48 x 0,75 mm en casi todos los estereomicroscopios modernos), el diámetro exterior del cabezal donde aprietan los tornillos del anillo de luz (habitualmente 60–64 mm) y el tubo portaocular o puerto trinocular (23,2 mm en biológicos, 30 mm o 30,5 mm en estéreo, y C-Mount de 1 pulgada en cámaras industriales).",
+  "comparisonTable": {
+    "caption": "Estándares de roscas y diámetros más habituales en microscopía óptica y de taller",
+    "headers": [
+      "Estándar / Medida",
+      "Tipo de unión",
+      "Dónde se encuentra",
+      "Accesorios compatibles",
+      "Error frecuente"
+    ],
+    "rows": [
+      [
+        "M48 x 0,75 mm",
+        "Rosca fina hembra/macho",
+        "Base del objetivo estéreo",
+        "Lentes Barlow 0.5x/0.7x/2x, filtros",
+        "Confundir con 42 mm o 50 mm"
+      ],
+      [
+        "60 – 64 mm exterior",
+        "Collarín liso con 3 tornillos",
+        "Contorno inferior del cabezal",
+        "Anillos LED (56 a 144 LED)",
+        "No incluir aro adaptador de 48 mm"
+      ],
+      [
+        "C-Mount (25,4 mm / 32 TPI)",
+        "Rosca en pulgadas",
+        "Cámaras HDMI/USB industriales",
+        "Adaptadores 0.5x / 0.35x CTV",
+        "Confundir con CS-Mount (distancia focal)"
+      ],
+      [
+        "23,2 mm / 30 mm / 30,5 mm",
+        "Tubo liso deslizante",
+        "Portaoculares de microscopio",
+        "Oculares WF, cámaras USB oculares",
+        "Pedir cámara 23,2 mm sin casquillo 30 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Anillo Estándar",
+      "bestFor": "Iluminar estereomicroscopios con cuello de hasta 64 mm incluyendo anillo adaptador de 48 mm",
+      "category": "Anillo de luz LED para microscopio",
+      "magnificationSpec": "Compatible con objetivos 7x–45x y Barlow 0.5x",
+      "workingDistanceSpec": "Óptimo entre 50 mm y 165 mm",
+      "priceRange": "32 – 48 € / $30 – $45",
+      "keySpecs": [
+        "144 LED de luz blanca neutra con regulador de intensidad continuo",
+        "Diámetro interior máximo de 64 mm con tres tornillos de fijación",
+        "Incluye anillo reductor roscado de 48 mm en la caja"
+      ],
+      "pros": [
+        "Encaja en la gran mayoría de cabezales AmScope, Swift, Eakins y Relife",
+        "Potencia sobrada incluso al usar lente Barlow 0.5x a 165 mm"
+      ],
+      "cons": [
+        "Si tu objetivo es más estrecho (ej. 42 mm) sin aro adaptador queda holgado"
+      ],
+      "analysis": "El AmScope LED-144B-ZK resuelve el problema más común al comprar anillos de luz: incluye de serie el adaptador roscado de 48 mm además del collarín directo de 64 mm, garantizando un ajuste firme tanto en cabezales estándar como sobre lentes auxiliares.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK 144 LED ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Sin Reflejos",
+      "bestFor": "Eliminar brillos metálicos en soldaduras, monedas y minerales con rosca M48",
+      "category": "Anillo LED con polarizador",
+      "magnificationSpec": "Para objetivos con diámetro de 48–60 mm",
+      "workingDistanceSpec": "40 mm – 130 mm",
+      "priceRange": "48 – 68 € / $45 – $65",
+      "keySpecs": [
+        "64 LED con filtro polarizador giratorio y analizador integrado",
+        "Anillo adaptador M48 incluido para montaje rápido",
+        "Control de brillo independiente"
+      ],
+      "pros": [
+        "Anula reflejos especulares en estaño brillante y piedras pulidas",
+        "Compacto y ligero bajo el cabezal"
+      ],
+      "cons": [
+        "El filtro polarizador reduce ligeramente la luz total disponible"
+      ],
+      "analysis": "El AmScope LED-64S Polarizado combina el sistema de fijación universal con un doble filtro polarizador cruzado, ideal cuando trabajas sobre superficies metálicas o gemas donde un anillo convencional quema los detalles.",
+      "queryES": "AmScope LED-64S anillo LED polarizado",
+      "queryUS": "AmScope LED-64S polarized ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rosca-48mm-objetivos-barlow",
+      "heading": "La rosca M48 x 0,75 mm: el estándar de las lentes Barlow y filtros",
+      "level": 2,
+      "paragraphs": [
+        "En la parte inferior del cabezal de casi cualquier microscopio estereoscópico binocular o trinocular moderno (series AmScope SM/ZM, Swift S7, Eakins, Hayear, Mechanic o Relife) encontrarás una rosca interna de 48 mm de diámetro con paso fino de 0,75 mm (M48x0,75).",
+        "Esa rosca sirve para acoplar lentes auxiliares Barlow (0.5x para alejar la distancia de trabajo en soldadura, 0.7x como punto medio o 2.0x para doblar el aumento) y cristales planos protectores contra el humo de flux. Ojo con los estereomicroscopios compactos de gama escolar (como muchos Bresser o AmScope SE): suelen tener objetivos de 42 mm o 50 mm sin rosca M48 estándar."
+      ],
+      "bullets": [
+        "Mide el diámetro interior de la rosca del objetivo con un calibre antes de pedir una Barlow.",
+        "Comprueba que la Barlow tenga rosca macho M48 arriba y rosca hembra M48 abajo si planeas añadir un filtro protector."
+      ]
+    },
+    {
+      "id": "diametro-anillos-led",
+      "heading": "Cómo encajan los anillos LED: collarín liso vs rosca",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las lentes Barlow, la mayoría de anillos de luz LED de 56 o 144 diodos no se enroscan en el vidrio, sino que abrazan el cilindro exterior del cabezal mediante tres tornillos prisioneros de punta plástica o metálica.",
+        "El diámetro interior habitual de estos anillos es de 61 a 64 mm. Si tu microscopio tiene un cilindro más estrecho (por ejemplo 50 o 55 mm), los tornillos pueden llegar al tope sin apretar o descentrar la luz. Por eso muchos kits incluyen un aro adaptador de 48 mm que se enrosca en el objetivo y ofrece un labio exterior perfecto para sujetar el anillo."
+      ],
+      "callout": {
+        "label": "Precaución al apretar tornillos",
+        "text": "Si montas un anillo LED directamente sobre la carcasa de una lente Barlow 0.5x, no aprietes los tornillos con fuerza excesiva: podrías deformar el aluminio fino e impedir luego desenroscar la Barlow del microscopio."
+      }
+    },
+    {
+      "id": "c-mount-vs-cs-mount",
+      "heading": "C-Mount vs CS-Mount en cámaras HDMI y USB industriales",
+      "level": 2,
+      "paragraphs": [
+        "En la parte superior de los microscopios trinoculares se conecta la cámara mediante un adaptador llamado CTV (0.35x, 0.5x o 1x según el tamaño del sensor). Ese adaptador termina en una rosca estándar de origen cinematográfico llamada C-Mount: 1 pulgada de diámetro (25,4 mm) y 32 hilos por pulgada.",
+        "Aunque CS-Mount comparte exactamente la misma rosca física de 25,4 mm, su distancia focal trasera es 5 mm más corta (12,5 mm frente a 17,5 mm en C-Mount). Si montas una cámara CS en un adaptador C sin un anillo espaciador de 5 mm, la imagen nunca quedará enfocada al mismo tiempo que los oculares (pierde parfocalidad)."
+      ]
+    },
+    {
+      "id": "tubos-oculares-23-30-305",
+      "heading": "Tubos portaoculares: 23,2 mm, 30 mm y 30,5 mm",
+      "level": 3,
+      "paragraphs": [
+        "Si vas a comprar oculares de repuesto (WF15x, WF20x) o una cámara USB que se inserta en el tubo del ocular, mide el diámetro interno del tubo metálico. Los microscopios biológicos compuestos utilizan casi siempre 23,2 mm. Los microscopios estereoscópicos utilizan 30 mm o 30,5 mm. Muchas cámaras USB para ocular vienen en 23,2 mm e incluyen dos casquillos adaptadores de goma o metal para encajar en tubos de 30 mm y 30,5 mm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una lente Barlow de 48 mm sirve para un microscopio digital con pantalla LCD?",
+      "answer": "Casi nunca. Los microscopios digitales de sobremesa (como TOMLOV o Andonstar) usan objetivos fotográficos propios con roscas más pequeñas de 30 mm, 37 mm o bayonetas propietarias, no la rosca M48 de los estereomicroscopios."
+    },
+    {
+      "question": "¿Qué adaptador C-Mount (0.5x o 1x) debo elegir para mi cámara trinocular?",
+      "answer": "Depende del tamaño del sensor CMOS de la cámara. Para sensores pequeños de 1/2,8\" o 1/3\" (los más comunes en cámaras 1080p/4K económicas), un adaptador 0.5x evita que la imagen en pantalla salga demasiado recortada y la iguala al campo de los oculares 10x."
+    },
+    {
+      "question": "¿Puedo usar un anillo LED de 64 mm en un objetivo de 48 mm sin adaptador?",
+      "answer": "Quedará muy holgado y los tornillos apenas alcanzarán a sujetarlo de forma centrada. Necesitarás el aro reductor de 48 mm o un anillo LED específico para diámetros menores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "como-funciona-polarizacion-cruzada-microscopia"
+  ]
+}

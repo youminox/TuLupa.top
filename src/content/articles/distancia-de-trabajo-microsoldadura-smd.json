@@ -1,0 +1,195 @@
+{
+  "id": 42,
+  "slug": "distancia-de-trabajo-microsoldadura-smd",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Distancia de Trabajo en Microsoldadura SMD: Cuántos mm Necesitas",
+  "metaDescription": "Guía técnica sobre la altura libre exacta (WD) entre lente y placa PCB para trabajar con cautín, pinzas y tobera de aire caliente sin quemar el objetivo.",
+  "primaryKeyword": "distancia de trabajo para microsoldadura smd",
+  "secondaryKeywords": [
+    "distancia de trabajo para microsoldadura smd guia",
+    "distancia de trabajo para microsoldadura smd explicacion",
+    "distancia de trabajo para microsoldadura smd consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre distancia de trabajo para microsoldadura smd con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "15x – 150x óptico efectivo según altura",
+    "workingDistanceMm": "90 mm – 220 mm recomendados para SMD",
+    "lensType": "Objetivo de focal larga + filtro UV protector roscado",
+    "illumination": "Focos laterales cuello de ganso + anillo LED",
+    "outputOrMount": "Columna alta (260+ mm) o brazo articulado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1053,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para microsoldadura SMD cómoda necesitas una distancia de trabajo (WD) real de al menos 90 a 110 mm si solo usas cautín y pinzas, y de 130 a 180 mm si trabajas con tobera de aire caliente y placas grandes. Por debajo de 70 mm, el calor y el flux dañan el objetivo y te obligan a inclinar las herramientas.",
+  "comparisonTable": {
+    "caption": "Distancia de trabajo (WD) mínima recomendada según el tipo de herramienta y tarea SMD",
+    "headers": [
+      "Tarea o herramienta",
+      "WD mínima (mm)",
+      "WD óptima (mm)",
+      "Riesgo si bajas de la mínima",
+      "Filtro UV protector"
+    ],
+    "rows": [
+      [
+        "Inspección visual / diagnóstico",
+        "20 – 40 mm",
+        "60 – 120 mm",
+        "Poca luz lateral si pegas la lente",
+        "Opcional"
+      ],
+      [
+        "Cautín fino + pinzas (0805 / 0603)",
+        "85 mm",
+        "110 – 140 mm",
+        "Golpeas el objetivo con la punta o el estaño",
+        "Muy recomendable"
+      ],
+      [
+        "Microsoldadura 0402 / 0201 / BGA",
+        "100 mm",
+        "130 – 170 mm",
+        "Humo de flux opaca el recubrimiento óptico",
+        "Imprescindible"
+      ],
+      [
+        "Estación de aire caliente (tobera)",
+        "130 mm",
+        "160 – 220 mm",
+        "Deformación de plástico LED por aire a 350 °C",
+        "Imprescindible"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Columna Alta 260 mm",
+      "bestFor": "Soldadura SMD con cautín y placas medianas aprovechando su poste de 260 mm y pantalla IPS 10,1\"",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x marketing (~180x efectivo)",
+      "workingDistanceSpec": "Hasta ~160 mm de altura útil",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Poste vertical de 260 mm (muy superior a los 170 mm de modelos básicos)",
+        "Pantalla IPS de 10,1 pulgadas que compensa el menor acercamiento",
+        "Salida HDMI 1080p y dos focos laterales flexibles"
+      ],
+      "pros": [
+        "Suficiente espacio libre para cautín y pinzas curvas sin agobios",
+        "La pantalla grande permite ver pads 0603/0402 sin bajar demasiado la lente"
+      ],
+      "cons": [
+        "La base estándar puede quedar algo justa para placas base de portátil completas"
+      ],
+      "analysis": "El TOMLOV DM9 Max resuelve el clásico problema de los microscopios de 7 pulgadas baratos: su columna de 260 mm y la pantalla de 10,1 pulgadas te permiten trabajar cómodamente entre 110 y 150 mm de distancia sin perder detalle en los pines de un puerto HDMI.",
+      "queryES": "TOMLOV DM9 Max microscopio digital",
+      "queryUS": "TOMLOV DM9 Max digital microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "Óptica Larga Distancia",
+      "bestFor": "Microsoldadura diaria con pistola de aire caliente gracias a su óptica de gran separación",
+      "category": "Microscopio digital SMD HDMI",
+      "magnificationSpec": "Hasta 270x en monitor 27\"",
+      "workingDistanceSpec": "50 mm – 220 mm reales",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Objetivo diseñado específicamente para larga distancia de trabajo",
+        "Filtro UV de cristal roscado de serie frente al humo de flux",
+        "Soporte metálico robusto con amplio margen para tobera"
+      ],
+      "pros": [
+        "Supera los 180 mm de WD manteniendo un buen aumento en monitor HDMI",
+        "El filtro UV protege la lente principal y se limpia o sustituye barato"
+      ],
+      "cons": [
+        "Su pantalla integrada es de 7 pulgadas (luce mejor conectado a monitor)"
+      ],
+      "analysis": "Andonstar diseñó la serie AD407 Pro pensando específicamente en reparadores de móviles y consolas: su lente logra enfocar chips BGA y componentes 0402 a casi 20 centímetros de altura, dejando espacio de sobra para inclinar la tobera de aire caliente sin derretir los LEDs.",
+      "queryES": "Andonstar AD407 Pro microscopio microsoldadura",
+      "queryUS": "Andonstar AD407 Pro soldering microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-distancia-de-trabajo-wd",
+      "heading": "Qué es exactamente la distancia de trabajo (WD) y por qué engaña en fichas técnicas",
+      "level": 2,
+      "paragraphs": [
+        "La distancia de trabajo (Working Distance o WD) es el espacio libre en milímetros entre la parte más baja del objetivo (o del anillo LED/filtro UV) y la superficie de la placa PCB cuando la imagen está perfectamente enfocada.",
+        "Muchos microscopios económicos anuncian \"hasta 150 mm de altura\", pero omiten un detalle crítico: a 150 mm el aumento cae tanto que apenas ves un circuito integrado en miniatura, y cuando giras el barrilete para lograr el aumento que necesitas en un conector FPC, la lente baja a solo 35 mm de la placa."
+      ],
+      "bullets": [
+        "Mide siempre la WD real al aumento que usas para soldar, no al aumento mínimo.",
+        "Resta unos 10–15 mm si instalas un filtro UV protector bajo el barrilete.",
+        "Ten en cuenta la altura de los condensadores electrolíticos o conectores vecinos en la placa."
+      ]
+    },
+    {
+      "id": "altura-necesaria-cautin-vs-aire-caliente",
+      "heading": "Cuántos milímetros exige cada herramienta sobre la PCB",
+      "level": 2,
+      "paragraphs": [
+        "Un cautín con punta curva (tipo J o cuchillo) y unas pinzas finas necesitan unos 90 a 110 mm libres para entrar con un ángulo cómodo de 45 grados sin que tus nudillos tapen la luz o golpeen el barrilete.",
+        "En cambio, una pistola de aire caliente trabaja a 350–420 °C con un caudal continuo de aire ascendente al rebotar contra la placa. Si la lente está a menos de 130 mm, ese chorro de aire caliente y vapores de flux sube directo hacia el anillo LED de plástico y las lentes internas, acortando su vida útil."
+      ],
+      "callout": {
+        "label": "Regla de oro del filtro UV",
+        "text": "Si tu microscopio tiene rosca frontal (30,5 mm o 37 mm en muchos modelos), coloca siempre un filtro UV de cámara barato. Cuando se llene de resina de flux quemada, lo desenroscas, lo limpias con alcohol isopropílico o lo cambias por 8 euros sin tocar nunca la lente original."
+      }
+    },
+    {
+      "id": "como-ganar-distancia-sin-perder-aumento",
+      "heading": "Cómo ganar distancia de trabajo sin perder aumento visual",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes un microscopio y te falta espacio debajo para el soldador, tienes tres formas reales de ganar milímetros sin perder detalle:",
+        "La primera es conectar la salida HDMI a un monitor de 24 o 27 pulgadas: al proyectar en una pantalla mucho más grande, puedes subir la lente 4 o 5 centímetros extra y seguir viendo las pistas igual de grandes. La segunda es usar un tubo extensor de columna o una lente auxiliar 0.5x (lente Barlow) si el objetivo es roscado. La tercera es usar focos laterales independientes en lugar de depender de la luz del cabezal."
+      ]
+    },
+    {
+      "id": "microscopio-digital-vs-estereo-trinocular",
+      "heading": "Cuándo dar el salto a un microscopio estéreo trinocular",
+      "level": 3,
+      "paragraphs": [
+        "Si haces microsoldadura profesional 8 horas al día sobre placas base de iPhone o portátiles, un microscopio estéreo trinocular con lente Barlow 0.5x te da unos 165 mm de distancia de trabajo fija en todo el rango de zoom (7x–45x) y percepción real de profundidad 3D, algo imposible en un objetivo digital de foco variable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la distancia de trabajo mínima para soldar con cautín?",
+      "answer": "Alrededor de 85–90 mm como mínimo absoluto, aunque el punto realmente cómodo para no tropezar con el barrilete ni manchar la lente está entre 110 y 140 mm."
+    },
+    {
+      "question": "¿El humo de flux daña la lente del microscopio digital?",
+      "answer": "Sí. Los vapores de colofonia se condensan sobre el cristal formando una película pegajosa que resta nitidez y es difícil de limpiar si entra en los bordes; por eso conviene usar extractor de humos lateral y filtro UV protector."
+    },
+    {
+      "question": "¿Una lente Barlow 0.5x sirve para microscopios digitales tipo DM9?",
+      "answer": "Solo en modelos con objetivo roscado compatible (como algunos Andonstar o microscopios con montura C). En microscopios cerrados sin rosca frontal no se puede acoplar, y hay que recurrir a un tubo extensor de columna y monitor externo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

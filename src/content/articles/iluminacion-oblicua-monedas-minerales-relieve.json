@@ -1,0 +1,191 @@
+{
+  "id": 134,
+  "slug": "iluminacion-oblicua-monedas-minerales-relieve",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Iluminación Oblicua: El Truco para Revelar Relieves y Microgrietas",
+  "metaDescription": "Cómo apagar cuadrantes en un anillo LED o inclinar un foco lateral resalta texturas, marcas de cuño y fisuras invisibles con luz cenital.",
+  "primaryKeyword": "iluminacion oblicua microscopio relieve",
+  "secondaryKeywords": [
+    "iluminacion oblicua microscopio relieve guia",
+    "iluminacion oblicua microscopio relieve explicacion",
+    "iluminacion oblicua microscopio relieve consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre iluminacion oblicua microscopio relieve con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 150x en estereomicroscopio o microscopio digital",
+    "workingDistanceMm": "45 mm – 200 mm (espacio para ángulo rasante)",
+    "lensType": "Estereomicroscopio trinocular/binocular o lente macro digital",
+    "illumination": "Anillo LED por cuadrantes o focos cuello de ganso a 15°–45°",
+    "outputOrMount": "Rosca/adaptador 48–64 mm o base lateral independiente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1002,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La iluminación oblicua consiste en iluminar la muestra desde un ángulo lateral bajo (entre 15° y 45°) en lugar de usar luz cenital uniforme de 360 grados. Al proyectar microsombras direccionales, convierte superficies aparentemente planas en paisajes tridimensionales, revelando marcas de ceca, doble acuñación, grietas en soldaduras y estrías en minerales.",
+  "comparisonTable": {
+    "caption": "Comparativa entre iluminación cenital 360° e iluminación oblicua lateral",
+    "headers": [
+      "Tipo de luz",
+      "Ángulo de incidencia",
+      "Efecto en metales y monedas",
+      "Efecto en soldadura y PCB",
+      "Herramienta recomendada"
+    ],
+    "rows": [
+      [
+        "Anillo LED completo (360°)",
+        "75° – 90° (cenital)",
+        "Aplana el relieve y crea brillo quemado",
+        "Reflejo blanco en estaño fresco",
+        "Inspección general sin brillo"
+      ],
+      [
+        "Anillo LED por cuadrantes (1–2 zonas)",
+        "45° – 65° (semilateral)",
+        "Sombra suave que define letras y bordes",
+        "Destaca fisuras en pines SMD",
+        "AmScope LED-144B-ZK"
+      ],
+      [
+        "Foco cuello de ganso rasante",
+        "10° – 35° (oblicua pura)",
+        "Máximo relieve, revela rayas de limpieza",
+        "Detecta pads levantados y puentes",
+        "Doble foco LED de fibra o brazo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "4 Cuadrantes",
+      "bestFor": "Controlar la dirección de la luz directamente desde el anillo del estereomicroscopio",
+      "category": "Anillo LED sectorizado",
+      "magnificationSpec": "Compatible con objetivos de 30–64 mm",
+      "workingDistanceSpec": "45 mm – 160 mm",
+      "priceRange": "42 – 58 € / $45 – $62",
+      "keySpecs": [
+        "144 diodos LED divididos en 4 zonas independientes",
+        "Botones para encender solo 1, 2, 3 o los 4 cuadrantes",
+        "Regulador de intensidad continuo sin parpadeo"
+      ],
+      "pros": [
+        "Permite simular luz oblicua con un solo clic sin mover lámparas externas",
+        "Muy útil para fotografía numismática y revisión de circuitos"
+      ],
+      "cons": [
+        "La inclinación sigue limitada a la altura del objetivo"
+      ],
+      "analysis": "El AmScope LED-144B-ZK es uno de los accesorios más rentables para cualquier estereomicroscopio o microscopio digital con rosca compatible. En lugar de inundar la muestra desde los 360 grados, te permite apagar tres cuadrantes y dejar encendido solo un arco de 90 grados: al instante aparecen sombras definidas en los relieves de monedas, sellos y soldaduras.",
+      "queryES": "AmScope LED-144B-ZK anillo luz 144 LED",
+      "queryUS": "AmScope LED-144B-ZK 144 LED ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Anti-Reflejos",
+      "bestFor": "Eliminar brillos especulares en monedas Proof, gemas, minerales y plásticos",
+      "category": "Anillo LED polarizado",
+      "magnificationSpec": "64 LED con polarizador y analizador giratorio",
+      "workingDistanceSpec": "50 mm – 150 mm",
+      "priceRange": "55 – 75 € / $59 – $79",
+      "keySpecs": [
+        "Filtro polarizador en los LED + analizador giratorio bajo la lente",
+        "Reduce drásticamente reflejos blancos en estaño, plata y cuarzo",
+        "Intensidad regulable"
+      ],
+      "pros": [
+        "Muestra el color real de pátinas y minerales sin puntos quemados",
+        "Indispensable en joyería y electrónica con mucho flux"
+      ],
+      "cons": [
+        "Reduce ligeramente la luminosidad total al cruzar polarizadores"
+      ],
+      "analysis": "Cuando ni siquiera la iluminación oblicua basta para domar el reflejo espejo de una moneda sin circular o de una placa cubierta de barniz, el AmScope LED-64S polarizado elimina la luz reflejada directa dejando pasar únicamente el detalle de la superficie.",
+      "queryES": "AmScope LED-64S anillo polarizado microscopio",
+      "queryUS": "AmScope LED-64S polarized LED ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-luz-cenital-oculta-defectos",
+      "heading": "Por qué la luz cenital de 360 grados oculta microgrietas y relieves",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los microscopios digitales y anillos LED de serie iluminan la muestra de forma frontal y simétrica desde todo el perímetro alrededor de la lente. Esa configuración sirve para ver colores planos, pero tiene un defecto físico inevitable: rellena todas las sombras.",
+        "Sin sombras, el cerebro y el sensor CMOS pierden la percepción de profundidad. Una grieta en la soldadura de un pin QFP, una línea de limpieza antigua en una moneda de plata o un error de doble cuño quedan lavados por el reflejo blanco directo. Basta desplazar el foco de luz hacia un lado para que un borde del surco brille y el opuesto proyecte sombra negra."
+      ],
+      "bullets": [
+        "Luz cenital (90°): minimiza sombras, aplana texturas, genera reflejo especular en metal.",
+        "Luz oblicua (15°–45°): maximiza el microcontraste y resalta cualquier cambio de altura."
+      ]
+    },
+    {
+      "id": "como-aplicar-iluminacion-oblicua-paso-a-paso",
+      "heading": "Tres formas prácticas de lograr iluminación oblicua en tu mesa",
+      "level": 2,
+      "paragraphs": [
+        "No siempre necesitas comprar equipo caro para aprovechar este principio óptico. Según el microscopio que tengas, puedes aplicar iluminación oblicua de tres maneras:"
+      ],
+      "bullets": [
+        "En anillos sectorizados (como el AmScope LED-144B-ZK): apaga tres cuadrantes y deja encendido solo uno, o dos adyacentes.",
+        "En microscopios digitales con focos cuello de ganso: apaga el anillo del objetivo por completo y baja uno de los dos focos laterales casi a ras de la mesa.",
+        "En anillos LED básicos sin sectores: tapa el 70 % del anillo con un trozo de cartulina negra mate o usa una linterna LED pequeña apoyada lateralmente sobre un bloque."
+      ]
+    },
+    {
+      "id": "aplicaciones-monedas-minerales-electronica",
+      "heading": "Qué revela la luz rasante en numismática, mineralogía y soldadura",
+      "level": 2,
+      "paragraphs": [
+        "En numismática, la luz oblicua a 20–30 grados delata al instante si una moneda ha sido pulida o limpiada con abrasivos (aparecen cientos de microestrías paralelas en el campo) y permite distinguir una doble acuñación real de un simple golpe mecánico. En mineralogía, resalta planos de exfoliación, maclas y crecimientos cristalinos sobre roca matriz.",
+        "En reparación de placas base, bajar una luz lateral hace visibles las soldaduras frías agrietadas alrededor de los terminales de carga y ayuda a comprobar si una pata de un circuito integrado está realmente soldada al pad o simplemente apoyada en el aire."
+      ],
+      "callout": {
+        "label": "Truco del papel vegetal",
+        "text": "Si el foco lateral oblicuo crea brillos demasiado duros en monedas muy brillantes, coloca un trozo de papel vegetal o difusor translúcido delante del LED. Mantendrás las sombras direccionales pero con transiciones mucho más suaves."
+      }
+    },
+    {
+      "id": "distancia-trabajo-y-angulo",
+      "heading": "Por qué necesitas suficiente distancia de trabajo para luz rasante",
+      "level": 3,
+      "paragraphs": [
+        "Para meter un haz de luz a 20 o 30 grados sin que el propio cuerpo del objetivo proyecte sombra sobre la muestra, necesitas al menos 50–80 mm de espacio libre bajo la lente. En microscopios USB baratos pegados a 10 mm del objeto es físicamente imposible usar luz externa lateral; ahí brillan los estereomicroscopios con lente Barlow 0.5x o los microscopios digitales de columna alta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el ángulo ideal para revelar relieve en monedas?",
+      "answer": "Entre 20 y 35 grados respecto a la superficie de la moneda suele dar el mejor equilibrio: crea sombras claras en las letras y el busto sin ocultar la mitad de la pieza en oscuridad total."
+    },
+    {
+      "question": "¿Se puede hacer iluminación oblicua en un microscopio biológico con portaobjetos?",
+      "answer": "Sí, pero de otra forma: en microscopía de luz transmitida se desplaza ligeramente el diafragma del condensador o se coloca un filtro de media luna bajo la platina para crear un efecto de pseudo-relieve en muestras transparentes."
+    },
+    {
+      "question": "¿Es mejor un anillo LED de 4 zonas o dos focos cuello de ganso?",
+      "answer": "Para comodidad rápida sin estorbos en la mesa, el anillo de 4 zonas (144B-ZK). Para ángulos muy rasantes (10°–20°) en numismática o minerales altos, los dos focos cuello de ganso independientes ofrecen más libertad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 246,
+  "slug": "lente-protectora-vidrio-48mm-estereomicroscopio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Lente Protectora de Vidrio 48 mm: El Seguro Barato de tu Óptica",
+  "metaDescription": "Por qué enroscar un vidrio plano protector de 10 €/$ salva objetivos de 300 €/$ contra salpicaduras de estaño, flux y polvo abrasivo.",
+  "primaryKeyword": "lente protectora microscopio soldadura 48mm",
+  "secondaryKeywords": [
+    "lente protectora microscopio soldadura 48mm guia",
+    "lente protectora microscopio soldadura 48mm explicacion",
+    "lente protectora microscopio soldadura 48mm consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre lente protectora microscopio soldadura 48mm con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.0x (vidrio plano óptico neutro sin aumento)",
+    "workingDistanceMm": "No altera la distancia de trabajo del microscopio",
+    "lensType": "Cristal óptico plano de 48 mm (rosca M48 x 0,75)",
+    "illumination": "Compatible con anillos LED de fijación externa o roscada",
+    "outputOrMount": "Rosca macho M48 en cabezal trinocular / binocular estándar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lente protectora de vidrio de 48 mm (rosca M48 x 0,75) es un cristal plano óptico neutro que se enrosca bajo el objetivo del estereomicroscopio para bloquear humos de flux, salpicaduras de estaño y polvo abrasivo. Por apenas diez euros, evita que se arruine el recubrimiento antirreflejos de objetivos que superan los trescientos euros sin restar nitidez ni distancia de trabajo.",
+  "comparisonTable": {
+    "caption": "Comparativa de opciones para proteger el objetivo de un estereomicroscopio de 48 mm",
+    "headers": [
+      "Tipo de accesorio",
+      "Rosca",
+      "Factor óptico",
+      "Protección frente a flux/estaño",
+      "Impacto en imagen"
+    ],
+    "rows": [
+      [
+        "Vidrio plano protector 1.0x",
+        "M48 x 0,75",
+        "1.0x (neutro)",
+        "Total (barrera física desechable)",
+        "Nulo si lleva tratamiento multicapa"
+      ],
+      [
+        "Lente Barlow 0.5x WD165",
+        "M48 x 0,75",
+        "0.5x (reduce aumento)",
+        "Total (actúa como escudo frontal)",
+        "Amplía campo y sube distancia a 165 mm"
+      ],
+      [
+        "Anillo LED polarizado (ej. LED-64S)",
+        "Adaptador 48 mm",
+        "Filtro polarizador",
+        "Media (protege parte central)",
+        "Elimina reflejos metálicos en placas"
+      ],
+      [
+        "Sin protección (objetivo desnudo)",
+        "M48 expuesta",
+        "N/A",
+        "Ninguna: el vapor se adhiere al objetivo",
+        "Pérdida progresiva de contraste"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Anillo 144 LED",
+      "bestFor": "Iluminar sin sombras mientras mantienes libre la rosca de 48 mm para el vidrio protector",
+      "category": "Anillo de luz LED para microscopio",
+      "magnificationSpec": "Compatible con roscas/diámetros de 48–60 mm",
+      "workingDistanceSpec": "Óptimo entre 50 mm y 165 mm",
+      "priceRange": "42 – 58 € / $45 – $65",
+      "keySpecs": [
+        "144 diodos LED blancos de alta intensidad con regulador continuo",
+        "Fijación mediante tres tornillos de nylon sin ocupar la rosca M48 interna",
+        "Iluminación fría sin parpadeo para fotografía y microsoldadura"
+      ],
+      "pros": [
+        "Deja la rosca inferior libre para enroscar vidrio protector 1.0x o Barlow 0.5x",
+        "Potencia sobrada incluso trabajando a 165 mm de altura"
+      ],
+      "cons": [
+        "Requiere un anillo adaptador si el cabezal es muy estrecho"
+      ],
+      "analysis": "El AmScope LED-144B-ZK es el compañero habitual de una lente protectora de 48 mm en mesas de microsoldadura. Al sujetarse por el collarín exterior del cabezal mediante tornillos con punta de nylon, permite enroscar el vidrio plano protector directamente en la rosca M48 sin interferencias mecánicas.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK microscope ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Antirreflejos",
+      "bestFor": "Eliminar brillos del estaño y del flux líquido además de proteger el objetivo",
+      "category": "Anillo LED con polarizador",
+      "magnificationSpec": "Analizador y polarizador integrados",
+      "workingDistanceSpec": "50 mm – 150 mm",
+      "priceRange": "55 – 75 € / $59 – $79",
+      "keySpecs": [
+        "64 LED con filtro polarizador giratorio y analizador central",
+        "Reduce drásticamente los destellos blancos sobre cobre y soldaduras",
+        "Apto para objetivos estándar de 48 mm"
+      ],
+      "pros": [
+        "Imagen mucho más descansada al trabajar sobre placas brillantes",
+        "El cristal analizador añade una capa extra frente a salpicaduras"
+      ],
+      "cons": [
+        "Menor luminosidad bruta que el modelo de 144 LED debido al filtro polarizador"
+      ],
+      "analysis": "Cuando sueldas componentes SMD brillantes o inspeccionas minerales, la luz directa genera reflejos molestos. El AmScope LED-64S Polarizado cruza la polarización de la luz para apagar esos brillos especulares y, de paso, interpone un cristal óptico entre la placa y el objetivo principal.",
+      "queryES": "AmScope LED-64S polarizado microscopio",
+      "queryUS": "AmScope LED-64S polarized microscope ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-le-pasa-a-un-objetivo-sin-protector",
+      "heading": "Qué destruye realmente un objetivo de microscopio en el taller",
+      "level": 2,
+      "paragraphs": [
+        "En un laboratorio limpio, la lente frontal de un estereomicroscopio puede durar décadas intacta. En un taller de electrónica, relojería o tallado, el enemigo es constante: el vapor ácido de la colofonia (flux) al fundirse a 350 °C asciende directamente hacia el objetivo y se condensa sobre el vidrio frío formando una película pegajosa.",
+        "El problema empeora al limpiar esa grasa. Cada vez que frotas con alcohol isopropílico y papel o bastoncillo, las microesferas de estaño y el polvo mineral en suspensión rayan el delicado recubrimiento antirreflejos (coating) de la lente principal. Reemplazar el bloque objetivo de un estereomicroscopio Greenough o trinocular cuesta fácilmente entre 180 y 350 euros."
+      ],
+      "bullets": [
+        "Salpicaduras de flux hirviendo: dejan gotas endurecidas difíciles de disolver sin frotar.",
+        "Chispas o microgotas de estaño: pueden fundir o picar la superficie del vidrio si estás cerca.",
+        "Polvo metálico y de fibra de vidrio al fresar placas: actúa como lija fina en cada limpieza."
+      ]
+    },
+    {
+      "id": "estandares-rosca-48mm",
+      "heading": "Por qué casi todos usan rosca de 48 mm (M48 x 0,75)",
+      "level": 2,
+      "paragraphs": [
+        "La gran mayoría de estereomicroscopios de taller y laboratorio —incluidos los cabezales AmScope SM/ZM, Swift, Eakins, Kaisi, Relife y multitud de modelos OEM— comparten una rosca estándar en la base del cabezal objetivo de 48 mm de diámetro con paso de 0,75 mm (M48 x 0,75).",
+        "Esa misma rosca es la que utilizan las lentes Barlow auxiliares (0.5x, 0.7x, 2.0x) y los filtros protectores planos 1.0x. Si tu microscopio ya monta una lente Barlow 0.5x para ganar altura al soldar, la propia Barlow está haciendo de escudo; si trabajas sin Barlow porque necesitas el aumento nativo, enroscar un vidrio plano de 48 mm es obligatorio."
+      ],
+      "callout": {
+        "label": "Atención a los microscopios digitales",
+        "text": "Algunos microscopios digitales con pantalla (como ciertos Andonstar o TOMLOV) tienen objetivos más estrechos (37 mm o 42 mm) o sin rosca. Mide el diámetro exterior e interior antes de pedir un filtro de 48 mm."
+      }
+    },
+    {
+      "id": "vidrio-plano-vs-filtro-uv-camara",
+      "heading": "¿Sirve un filtro UV de cámara fotográfica de 48 mm?",
+      "level": 2,
+      "paragraphs": [
+        "Es una duda frecuente, pero la respuesta técnica suele ser no: los filtros fotográficos estándar más cercanos son de 46 mm o 49 mm, no de 48 mm. Además, los filtros de fotografía económica usan roscas de paso diferente o cristales con ligera curvatura que introducen astigmatismo en un sistema óptico binocular.",
+        "Conviene comprar específicamente una lente protectora de microscopio M48 x 0,75 con vidrio plano óptico de doble caras tratadas (multi-coated). Si el cristal se llena de resina quemada tras seis meses de reparaciones intensas, lo desenroscas, lo limpias sin miedo con acetona o disolvente fuera del microscopio, o lo sustituyes por otro de 10 euros."
+      ]
+    },
+    {
+      "id": "como-limpiar-protector-48mm",
+      "heading": "Cómo limpiar la lente protectora sin dañar el tratamiento óptico",
+      "level": 3,
+      "paragraphs": [
+        "Desenrosca siempre el aro protector de 48 mm antes de limpiarlo, nunca apliques líquidos directamente hacia arriba mientras está montado en el microscopio porque podrían filtrarse por capilaridad hacia los prismas internos. Sopla primero el polvo suelto con una pera de aire, aplica unas gotas de alcohol isopropílico puro sobre una toallita óptica limpia y retira los restos de flux con movimientos circulares suaves desde el centro hacia el borde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La lente protectora de 48 mm quita luz o nitidez al microscopio?",
+      "answer": "Un vidrio plano óptico con recubrimiento antirreflejos transmite más del 98% de la luz y tiene potencia 1.0x neutra, por lo que no altera el enfoque, el aumento ni la nitidez perceptible."
+    },
+    {
+      "question": "¿Puedo montar la lente protectora de 48 mm junto con una lente Barlow 0.5x?",
+      "answer": "Depende del modelo de Barlow: muchas lentes Barlow 0.5x solo tienen rosca macho superior para acoplarse al microscopio y no traen rosca hembra inferior. En ese caso, la propia lente Barlow ya protege el objetivo principal."
+    },
+    {
+      "question": "¿Cómo sé si mi estereomicroscopio tiene rosca de 48 mm?",
+      "answer": "Mira la parte inferior del cabezal donde convergen los dos caminos ópticos. Si ves una rosca fina interior de unos 48 mm de diámetro (típica en AmScope SM, Swift S41, Eakins o Kaisi), es compatible con M48 x 0,75."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

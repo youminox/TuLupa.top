@@ -1,0 +1,194 @@
+{
+  "id": 182,
+  "slug": "espesor-cubreobjetos-017mm-por-que-importa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Por Qué los Objetivos Piden Cubreobjetos de 0.17 mm (#1.5)",
+  "metaDescription": "Cómo el grosor del cristal cubreobjetos afecta la aberración esférica en objetivos 40x y 100x y por qué conviene evitar láminas de plástico.",
+  "primaryKeyword": "espesor cubreobjetos 0.17 mm microscopio",
+  "secondaryKeywords": [
+    "espesor cubreobjetos 0.17 mm microscopio guia",
+    "espesor cubreobjetos 0.17 mm microscopio explicacion",
+    "espesor cubreobjetos 0.17 mm microscopio consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre espesor cubreobjetos 0.17 mm microscopio con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Crítico en objetivos secos 40x (NA >= 0.65) y 100x",
+    "workingDistanceMm": "0.13 mm – 0.60 mm en objetivos de alta apertura numérica",
+    "lensType": "Cubreobjetos vidrio borosilicato #1.5 (0.17 mm ±0.01 mm)",
+    "illumination": "Luz transmitida con condensador Abbe (o iluminación auxiliar)",
+    "outputOrMount": "Estándar ISO 8255-1 grabado en barrilete (ej. 160/0.17)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 972,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los objetivos biológicos grabados con \"/0.17\" están calculados ópticamente considerando un cubreobjetos de vidrio de exactamente 0,17 mm de espesor (grado #1.5) como parte del sistema de lentes. Usar cubreobjetos de plástico, cristales más gruesos o mirar sin cubreobjetos introduce aberración esférica severa en objetivos secos de 40x y 60x, dejando la imagen lechosa y sin contraste.",
+  "comparisonTable": {
+    "caption": "Estándares de espesor de cubreobjetos y su impacto en la imagen microscópica",
+    "headers": [
+      "Grado / Tipo",
+      "Espesor real (mm)",
+      "Apto para 4x–10x",
+      "Apto para 40x–60x seco",
+      "Problema óptico si se desvía"
+    ],
+    "rows": [
+      [
+        "#1 (Vidrio fino)",
+        "0.13 – 0.16 mm",
+        "Sí",
+        "Aceptable con pérdida leve",
+        "Ligera subcorrección esférica"
+      ],
+      [
+        "#1.5 (Estándar 0.17 mm)",
+        "0.16 – 0.19 mm",
+        "Sí",
+        "Óptimo (referencia de diseño)",
+        "Máximo contraste y nitidez"
+      ],
+      [
+        "#2 (Vidrio grueso)",
+        "0.19 – 0.25 mm",
+        "Sí",
+        "Malo (halo y neblina)",
+        "Sobrecorrección esférica fuerte"
+      ],
+      [
+        "Láminas de plástico (kits escolares)",
+        "0.20 – 0.35 mm",
+        "Solo educativo básico",
+        "Muy malo (deforma el frente de onda)",
+        "Astigmatismo, baja resolución y rayado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Iluminación Auxiliar",
+      "bestFor": "Complementar lupas y microscopios estereoscópicos en inspección de muestras gruesas",
+      "category": "Anillo de luz LED 144 diodos",
+      "magnificationSpec": "Compatible con objetivos de trabajo amplio",
+      "workingDistanceSpec": "40 mm – 160 mm",
+      "priceRange": "35 – 50 € / $32 – $45",
+      "keySpecs": [
+        "144 LED blancos de 6000K con intensidad regulable",
+        "Diámetro interior de 60 mm con adaptador 48 mm",
+        "Iluminación fría sin calentamiento sobre la muestra"
+      ],
+      "pros": [
+        "Luz uniforme de 360 grados para muestras opacas sin cubreobjetos",
+        "Fácil montaje en cabezales binoculares y trinoculares"
+      ],
+      "cons": [
+        "No sustituye al condensador inferior en preparados biológicos con 40x/100x"
+      ],
+      "analysis": "Cuando trabajas con muestras opacas bajo un estereomicroscopio (sin cubreobjetos), un anillo como el AmScope LED-144B-ZK entrega luz fría uniforme; en cambio, para objetivos biológicos compuestos de 40x en adelante, el control de la luz transmitida y del cubreobjetos de 0.17 mm es insustituible.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK 144 LED ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Sin Reflejos",
+      "bestFor": "Reducir brillos en superficies de cristal, minerales y preparaciones reflectantes",
+      "category": "Anillo LED con polarización",
+      "magnificationSpec": "Para microscopios de inspección y digitales",
+      "workingDistanceSpec": "50 mm – 150 mm",
+      "priceRange": "45 – 65 € / $40 – $58",
+      "keySpecs": [
+        "64 LED con control de brillo continuo",
+        "Filtro polarizador para suprimir reflejos especulares",
+        "Carcasa metálica compacta"
+      ],
+      "pros": [
+        "Elimina destellos en láminas de vidrio y objetos metálicos",
+        "Mejora el contraste aparente en muestras brillantes"
+      ],
+      "cons": [
+        "Orientado a luz incidente, no a transmisión biológica 1000x"
+      ],
+      "analysis": "El AmScope LED-64S Polarizado resulta muy útil cuando necesitas iluminación incidente sin destellos sobre portaobjetos o cristales en microscopios de inspección, complementando el trabajo de laboratorio.",
+      "queryES": "AmScope LED-64S anillo luz microscopio",
+      "queryUS": "AmScope LED-64S microscope ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-numero-017-objetivo",
+      "heading": "Qué significa el \"0.17\" grabado en el lateral de tu objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Si miras con atención el barrilete metálico de un objetivo biológico estándar, verás una inscripción parecida a \"40/0.65 160/0.17\" o \"∞/0.17\". El primer número tras la barra (0.65) es la apertura numérica (NA); el 160 o ∞ indica la longitud de tubo, y el 0.17 señala el grosor exacto en milímetros del cubreobjetos de vidrio para el que fue calculada la lente.",
+        "Lejos de ser un simple cristal protector para no manchar la lente con agua, el cubreobjetos forma parte activa de la ruta óptica. Al tener un índice de refracción cercano a 1.52, desvía los rayos de luz que salen de la muestra antes de entrar en la lente frontal del objetivo."
+      ],
+      "bullets": [
+        "Objetivos 4x y 10x (NA <= 0.25): toleran casi cualquier cubreobjetos o incluso mirar sin él.",
+        "Objetivos 40x y 60x secos (NA >= 0.65): extremadamente sensibles; cualquier desviación de ±0.03 mm degrada la nitidez."
+      ]
+    },
+    {
+      "id": "aberracion-esferica-contraste",
+      "heading": "Qué es la aberración esférica y por qué la imagen se vuelve lechosa",
+      "level": 2,
+      "paragraphs": [
+        "En un objetivo de alta apertura numérica (NA 0.65 o 0.85), los rayos luminosos que atraviesan la muestra salen formando un cono muy abierto. Los rayos centrales y los rayos periféricos atraviesan espesores distintos de vidrio al cruzar el cubreobjetos.",
+        "Los diseñadores ópticos calculan las curvaturas de las lentes internas para compensar exactamente esa refracción cuando el cristal mide 0.17 mm. Si colocas un cubreobjetos de 0.25 mm, o si olvidas poner cubreobjetos sobre una gota de agua, los rayos periféricos dejan de converger en el mismo punto focal que los centrales. El resultado visible es una imagen velada, sin contraste, con bordes dobles y que no termina de enfocar nunca aunque gires el tornillo micrométrico."
+      ],
+      "callout": {
+        "label": "Por qué el 100x con aceite sufre menos que el 40x seco",
+        "text": "En inmersión con aceite (n = 1.515), el índice de refracción del aceite coincide casi por completo con el del vidrio (1.52). La luz no sufre un salto brusco al salir del cubreobjetos, por lo que el objetivo 100x tolera pequeñas variaciones de espesor mucho mejor que un 40x seco."
+      }
+    },
+    {
+      "id": "por-que-evitar-laminas-plastico",
+      "heading": "Por qué debes tirar los cubreobjetos de plástico de los kits escolares",
+      "level": 2,
+      "paragraphs": [
+        "Muchos microscopios económicos para niños incluyen sobrecitos con cubreobjetos flexibles de plástico transparente para evitar cortes. Aunque cumplen esa función de seguridad en 4x o 10x, ópticamente son un desastre para cualquier aumento mayor.",
+        "El plástico no tiene un espesor uniforme de 0.17 mm, presenta tensiones internas que deforman el frente de onda de la luz y se raya al limpiarlo una sola vez. Si quieres aprovechar de verdad el objetivo 40x de tu microscopio escolar o de laboratorio, compra siempre cajas de cubreobjetos de vidrio borosilicato etiquetados como #1.5 (0.16–0.19 mm)."
+      ]
+    },
+    {
+      "id": "errores-comunes-preparacion",
+      "heading": "Otros dos errores que simulan un defecto del cubreobjetos",
+      "level": 3,
+      "paragraphs": [
+        "A veces usas el cubreobjetos correcto #1.5 pero sigues viendo neblina en 40x. Las dos causas más frecuentes son montar dos cubreobjetos pegados sin darte cuenta (duplicando el espesor a 0.34 mm) o poner exceso de agua/medio de montaje bajo el cristal, añadiendo una capa líquida gruesa que introduce el mismo error esférico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué número de cubreobjetos corresponde a 0.17 mm?",
+      "answer": "El grado #1.5 (estándar internacional entre 0.16 y 0.19 mm, centrado en 0.17 mm). Evita los #2 (demasiado gruesos) y los de plástico si usas objetivos 40x o superiores."
+    },
+    {
+      "question": "¿Puedo usar un objetivo 40x sin cubreobjetos sobre una muestra seca?",
+      "answer": "Si el objetivo lleva grabado \"/0.17\", verás la imagen borrosa y sin contraste. Para mirar muestras secas sin cubreobjetos necesitas objetivos metalográficos o biológicos marcados con \"/0\" o \"/-\"."
+    },
+    {
+      "question": "¿Importa el grosor del portaobjetos inferior?",
+      "answer": "Es mucho menos crítico: el estándar es de 1.0 a 1.2 mm y solo afecta ligeramente al ajuste de altura del condensador Abbe, nunca a la aberración esférica del objetivo superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

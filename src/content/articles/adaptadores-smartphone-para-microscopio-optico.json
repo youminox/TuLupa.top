@@ -1,0 +1,230 @@
+{
+  "id": 267,
+  "slug": "adaptadores-smartphone-para-microscopio-optico",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Mejores Adaptadores de Smartphone para Microscopio Óptico",
+  "metaDescription": "Cómo fotografiar y grabar muestras desde el ocular de tu microscopio biológico o estereoscópico con adaptadores de 3 ejes como el Celestron NexYZ.",
+  "primaryKeyword": "mejores adaptadores de movil para microscopio",
+  "secondaryKeywords": [
+    "soporte smartphone ocular microscopio",
+    "celestron nexyz microscopio",
+    "fotos movil microscopio optico",
+    "adaptador universal ocular"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores adaptadores de movil para microscopio con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Celestron NexYZ 3-Axis",
+    "Carson HookUpz 2.0",
+    "Gosky Adaptador Universal"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Compatible con oculares estándar (23,2 mm, 30 mm y 30,5 mm)",
+    "workingDistanceMm": "Ajuste axial Z de 5 mm a 25 mm respecto a la lente del ocular",
+    "lensType": "Soporte mecánico afocal (sin lentes intermedias que resten luz)",
+    "illumination": "Aprovecha la iluminación propia del microscopio",
+    "outputOrMount": "Abrazadera al tubo ocular + pinza para smartphone de 58 a 90 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mejor adaptador de smartphone para microscopio óptico es el Celestron NexYZ 3-Axis porque permite ajustar con precisión milimétrica los ejes X, Y y Z mediante perillas independientes, eliminando el viñeteo negro alrededor de la muestra. Si buscas algo más ligero para oculares pequeños de 23,2 mm o uso escolar ocasional, el Carson HookUpz 2.0 y el Gosky Universal cumplen a menor precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores adaptadores de móvil para ocular de microscopio en Amazon",
+    "headers": [
+      "Modelo",
+      "Ajuste de ejes",
+      "Diámetro de ocular",
+      "Peso / Construcción",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Celestron NexYZ 3-Axis",
+        "3 ejes (X, Y, Z por cremallera)",
+        "25 mm – 60 mm (con anillos 23,2 mm)",
+        "283 g / Metal y polímero",
+        "Microscopios biológicos, lupas binoculares y móviles multicámara"
+      ],
+      [
+        "Carson HookUpz 2.0",
+        "2 ejes (X, Y manual)",
+        "25 mm – 58 mm",
+        "140 g / Polímero ligero",
+        "Uso escolar rápido y oculares ligeros sin cabezal pesado"
+      ],
+      [
+        "Gosky Adaptador Universal",
+        "2 ejes (tornillo deslizante)",
+        "26 mm – 43,5 mm",
+        "180 g / Aleación + plástico",
+        "Presupuesto ajustado para fotos puntuales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Celestron NexYZ 3-Axis",
+      "badge": "El Más Preciso",
+      "bestFor": "Alinear sin esfuerzo móviles modernos con múltiples cámaras y ajustar la distancia ocular",
+      "category": "Adaptador afocal de 3 ejes",
+      "magnificationSpec": "Afocal 1:1 (depende del ocular del microscopio)",
+      "workingDistanceSpec": "Regulación continua en eje Z hasta encontrar el pupila de salida",
+      "priceRange": "55 – 75 € / $55 – $69",
+      "keySpecs": [
+        "Tres ruedas de ajuste fino X, Y y Z independientes",
+        "Incluye dos anillos adaptadores para oculares estrechos de 23,2 mm y 30 mm",
+        "Pinza con resorte compatible con teléfonos grandes incluso con funda",
+        "Chasis robusto con partes metálicas en las guías"
+      ],
+      "pros": [
+        "El ajuste en eje Z elimina el molesto círculo negro (viñeteo) en segundos",
+        "No se descentra al tocar la pantalla para enfocar o disparar",
+        "Sirve también en telescopios, prismáticos y catalejos"
+      ],
+      "cons": [
+        "Más pesado que los adaptadores simples: en microscopios muy ligeros conviene apretar bien el tornillo del ocular",
+        "Precio superior al de las pinzas genéricas"
+      ],
+      "analysis": "Quien ha intentado hacer una foto con un soporte barato de dos ejes sabe lo frustrante que es: cuando por fin centras la cámara principal del móvil sobre el círculo de luz del ocular, al apretar el tornillo todo se mueve dos milímetros y vuelves a ver media luna negra. El Celestron NexYZ 3-Axis resuelve esto con tres mandos independientes de cremallera y piñón. Colocas el teléfono en la pinza con resorte, giras las ruedas X e Y para centrar la lente y, lo más importante, giras la rueda Z para acercar o alejar el móvil del ocular hasta que el campo circular llene la pantalla. Además, incluye los anillos reductores necesarios para encajar sin holguras en oculares biológicos estándar de 23,2 mm.",
+      "queryES": "Celestron NexYZ adaptador smartphone",
+      "queryUS": "Celestron NexYZ 3-Axis Universal Smartphone Adapter"
+    },
+    {
+      "name": "Carson HookUpz 2.0",
+      "badge": "Ligero y Rápido",
+      "bestFor": "Aulas, estudiantes y microscopios ligeros donde el peso en el ocular importa",
+      "category": "Adaptador universal con abrazadera automática",
+      "magnificationSpec": "Afocal 1:1",
+      "workingDistanceSpec": "Fija según el apoyo del ocular",
+      "priceRange": "35 – 50 € / $39 – $49",
+      "keySpecs": [
+        "Abrazadera autocentrante por resorte para el ocular",
+        "Peso contenido de unos 140 gramos",
+        "Bloqueo magnético o por pestaña para cambiar de móvil rápido",
+        "Incluye espaciadores de goma para evitar pulsar botones laterales del teléfono"
+      ],
+      "pros": [
+        "Muy ligero: no inclina el tubo de microscopios escolares",
+        "Montaje en menos de 15 segundos sin apretar múltiples tornillos",
+        "Espaciadores pensados para no presionar los botones de volumen o encendido"
+      ],
+      "cons": [
+        "No tiene ajuste micrométrico en eje Z (profundidad)",
+        "Menos estable con teléfonos muy pesados tipo Pro Max"
+      ],
+      "analysis": "El Carson HookUpz 2.0 (IS-200) destaca por su ligereza y rapidez de colocación, dos cualidades muy valoradas en laboratorios escolares o cuando varias personas comparten un mismo microscopio. Su mecanismo de resorte abraza el ocular de forma rápida y centra bastante bien la bandeja del smartphone. Al carecer de eje Z mecánico, el teléfono apoya directamente sobre la goma del ocular; en la mayoría de oculares WF10x de 23,2 mm o 30 mm esto coincide bien con la pupila de salida, aunque en oculares de relieve ocular muy largo puede quedar algo de borde negro alrededor que se corrige aplicando un ligero zoom 1,2x en la cámara del móvil.",
+      "queryES": "Carson HookUpz 2.0 adaptador microscopio",
+      "queryUS": "Carson HookUpz 2.0 Smartphone Optics Adapter"
+    },
+    {
+      "name": "Gosky Adaptador Universal",
+      "badge": "Económico",
+      "bestFor": "Presupuesto ajustado y fotografías esporádicas de muestras",
+      "category": "Adaptador básico 2 ejes",
+      "magnificationSpec": "Afocal 1:1",
+      "workingDistanceSpec": "Fija (apoyo directo al ocular)",
+      "priceRange": "18 – 26 € / $19 – $25",
+      "keySpecs": [
+        "Abrazadera roscada para oculares de 26 mm a 43,5 mm",
+        "Carril deslizante con tuerca trasera para alinear la cámara",
+        "Almohadillas de espuma EVA para proteger la carcasa del teléfono",
+        "Incluye disparador remoto Bluetooth en muchos packs"
+      ],
+      "pros": [
+        "Precio muy accesible por debajo de 25 euros",
+        "El disparador Bluetooth evita vibraciones al pulsar el botón de foto",
+        "Construcción sencilla sin piezas delicadas"
+      ],
+      "cons": [
+        "En oculares finos de 23,2 mm queda flojo si no añades cinta o goma extra",
+        "Alinear teléfonos de triple cámara requiere paciencia"
+      ],
+      "analysis": "El adaptador universal Gosky es el clásico soporte económico que funciona bien siempre que conozcas sus dos requisitos previos. El primero es el diámetro: su mordaza cierra a partir de unos 26 mm, por lo que en microscopios biológicos con oculares de 23,2 mm necesitarás envolver el cuello del ocular con una vuelta de goma o cinta aislante para que muerda firme. El segundo es la paciencia al centrar: al deslizar el móvil manualmente sobre la guía antes de apretar la rosca trasera, conviene activar la cámara y bloquear el enfoque en pantalla. Una vez fijado para tu móvil concreto, el mando Bluetooth incluido permite disparar fotos nítidas sin mover el microscopio.",
+      "queryES": "Gosky adaptador smartphone microscopio",
+      "queryUS": "Gosky Universal Cell Phone Adapter Mount"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diametro-ocular-microscopio",
+      "heading": "Antes de comprar: mide el diámetro de tu ocular (23,2 mm vs 30 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos adaptadores etiquetados como \"universales\" en Amazon están pensados para oculares de telescopio de 1,25 pulgadas (31,7 mm de interior, unos 35–42 mm de diámetro exterior). Cuando los pones en un microscopio biológico estándar, bailan porque el tubo del ocular biológico mide solo 23,2 mm (o unos 27–29 mm en la carcasa superior).",
+        "Por su parte, los estereomicroscopios binoculares suelen usar oculares de 30 mm o 30,5 mm. Antes de pedir un soporte, comprueba que baje al menos hasta 25 mm o que incluya anillos reductores específicos como hace el Celestron NexYZ."
+      ],
+      "bullets": [
+        "Microscopio biológico estándar: tubo de 23,2 mm (necesita anillo reductor o goma interior).",
+        "Estereomicroscopio binocular: tubo de 30 mm o 30,5 mm (ajuste directo en casi todos).",
+        "Ocular con goma retráctil: retira o pliega la copa de goma antes de apretar la abrazadera para que no ceda."
+      ]
+    },
+    {
+      "id": "por-que-importa-eje-z",
+      "heading": "Por qué el eje Z y las múltiples cámaras del móvil complican las fotos",
+      "level": 2,
+      "paragraphs": [
+        "Los teléfonos actuales tienen tres o cuatro lentes traseras y cambian automáticamente de cámara principal a gran angular en modo macro cuando detectan algo cerca. Para fotografiar por un microscopio debes usar exclusivamente la lente principal (1x) y bloquear el cambio automático de lente en la app de cámara.",
+        "Además, cada ocular tiene una \"pupila de salida\" a una distancia concreta (normalmente entre 10 y 18 mm por encima del cristal). Si el móvil queda demasiado lejos o demasiado pegado, verás un círculo pequeño rodeado de negro. Un adaptador con eje Z regulable te permite colocar la lente del smartphone exactamente en ese plano focal óptimo."
+      ],
+      "callout": {
+        "label": "Configuración recomendada en el móvil",
+        "text": "Desactiva el modo macro automático, fija el zoom en 1,0x (o 1,2x si queda algo de viñeteo), bloquea el enfoque tocando la pantalla y usa el temporizador de 2 segundos o un disparador Bluetooth para evitar trepidación."
+      }
+    },
+    {
+      "id": "adaptador-movil-vs-camara-usb",
+      "heading": "Adaptador de móvil vs cámara ocular USB dedicada: qué compensa más",
+      "level": 2,
+      "paragraphs": [
+        "Un adaptador de smartphone aprovecha el excelente sensor, el HDR y el procesador de imagen que ya llevas en el bolsillo, logrando a menudo mejores fotos en tiempo real que las cámaras oculares USB baratas de 2 MP que rondan los 40 euros.",
+        "Sin embargo, si vas a grabar sesiones largas de una hora, medir muestras en ordenador o trabajar en un laboratorio fijo, una cámara dedicada USB o HDMI insertada en el puerto trinocular (o sustituyendo al ocular) resulta más estable porque no añade peso lateral ni consume la batería del teléfono."
+      ]
+    },
+    {
+      "id": "consejos-microscopios-binoculares",
+      "heading": "Cuidado con el peso en microscopios con inclinación libre",
+      "level": 3,
+      "paragraphs": [
+        "En microscopios escolares ligeros sin tope mecánico en el cabezal giratorio, un smartphone moderno de 220 gramos más un adaptador de 280 gramos suman medio kilo tirando hacia un lado. Coloca siempre el brazo mirando hacia atrás sobre el centro de gravedad de la base para evitar que el tubo gire solo o vuelque el equipo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: qué adaptador comprar según tu microscopio",
+    "paragraphs": [
+      "Si quieres evitar frustraciones, compatibilidad garantizada con oculares de 23,2 mm y un encuadre perfecto sin sombras en los bordes, el Celestron NexYZ 3-Axis es la compra más sólida a largo plazo, especialmente si tienes un móvil con varias cámaras traseras.",
+      "El Carson HookUpz 2.0 es una alternativa inteligente si priorizas la ligereza y la rapidez de montaje en microscopios escolares, mientras que el Gosky Universal cumple para fotos puntuales gastando lo mínimo siempre que tu ocular supere los 26 mm de diámetro exterior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Celestron NexYZ para un microscopio biológico escolar de 23,2 mm?",
+      "answer": "Sí. Aunque su mordaza principal abre de 35 a 60 mm, la caja del Celestron NexYZ incluye dos anillos adaptadores plásticos específicamente diseñados para reducir el diámetro y sujetar con firmeza oculares de microscopio de 23,2 mm y 30 mm."
+    },
+    {
+      "question": "¿Por qué cambia de cámara mi iPhone o Samsung al acercarlo al microscopio?",
+      "answer": "Muchos teléfonos activan automáticamente la lente ultra gran angular para modo macro al detectar un objeto cercano, lo que hace perder la alineación con el ocular. Desactiva el icono de flor (macro automático) o usa una app de cámara manual fijando la lente principal."
+    },
+    {
+      "question": "¿Es mejor quitar la funda del móvil al usar un adaptador?",
+      "answer": "No es obligatorio en el NexYZ o el HookUpz 2.0, pero si tu funda es muy gruesa o tiene un resalte grande alrededor del módulo de cámaras, quitarla facilita que el teléfono quede plano y cerca de la pupila de salida del ocular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

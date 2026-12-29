@@ -1,0 +1,195 @@
+{
+  "id": 72,
+  "slug": "como-proteger-lente-microscopio-humo-flux",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Cómo Proteger la Lente de tu Microscopio del Humo de Flux",
+  "metaDescription": "Evita que los vapores corrosivos del flux empañen o arruinen tu óptica: filtros UV de rosca, lentes protectoras de vidrio y ubicación del extractor.",
+  "primaryKeyword": "proteger lente microscopio humo flux soldadura",
+  "secondaryKeywords": [
+    "proteger lente microscopio humo flux soldadura guia",
+    "proteger lente microscopio humo flux soldadura explicacion",
+    "proteger lente microscopio humo flux soldadura consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre proteger lente microscopio humo flux soldadura con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Sin pérdida óptica con cristal multicapa",
+    "workingDistanceMm": "Recomendado > 110 mm para soldadura",
+    "lensType": "Filtro UV roscado (37/48/49 mm) o cristal óptico plano",
+    "illumination": "Anillo LED sellado o externo",
+    "outputOrMount": "Rosca frontal de objetivo o adaptador a presión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para proteger la lente de tu microscopio del humo ácido del flux al soldar, instala un filtro UV de cristal óptico roscado (o una lente protectora plana de 37 mm a 49 mm según tu barrilete) delante del objetivo, mantén una distancia de trabajo superior a 110 mm y coloca un extractor de humos lateral a menos de 15 cm de la placa para desviar la columna térmica antes de que ascienda.",
+  "comparisonTable": {
+    "caption": "Métodos de protección óptica frente a vapores de flux y salpicaduras de estaño",
+    "headers": [
+      "Método de protección",
+      "Coste aprox.",
+      "Pérdida de nitidez",
+      "Protege de salpicaduras",
+      "Facilidad de limpieza"
+    ],
+    "rows": [
+      [
+        "Filtro UV multicapa roscado",
+        "8 – 15 €",
+        "Nula (< 0,5% luz)",
+        "Sí (100% cristal)",
+        "Muy alta (desenroscar y lavar)"
+      ],
+      [
+        "Lente Barlow 0.5x / 0.7x",
+        "20 – 35 €",
+        "Mínima (amplía campo)",
+        "Sí + gana altura",
+        "Alta"
+      ],
+      [
+        "Extractor de humos lateral",
+        "25 – 90 €",
+        "Nula",
+        "No (solo humo)",
+        "Filtro de carbón reemplazable"
+      ],
+      [
+        "Cubreobjetos / film plástico",
+        "< 2 €",
+        "Alta (reflejos y bruma)",
+        "Parcial (se derrite)",
+        "Desechable, mala calidad óptica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "Incluye Filtro UV",
+      "bestFor": "Soldar con tranquilidad gracias a su cristal protector roscado y gran altura libre",
+      "category": "Microscopio digital HDMI Pro",
+      "magnificationSpec": "Hasta 270x en monitor",
+      "workingDistanceSpec": "50 mm – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Filtro UV frontal intercambiable incluido de fábrica",
+        "Distancia de trabajo de hasta 220 mm lejos del cautín",
+        "Doble foco lateral fuera del eje de humo"
+      ],
+      "pros": [
+        "No necesitas comprar adaptadores extra para proteger la lente",
+        "Alta distancia libre reduce drásticamente el depósito de resina"
+      ],
+      "cons": [
+        "Conviene tener un filtro UV de repuesto para cambiarlo en segundos"
+      ],
+      "analysis": "El Andonstar AD407 Pro viene preparado de serie para el entorno hostil de la microsoldadura: incorpora un cristal UV roscado justo delante del objetivo principal y permite trabajar a más de 150 mm de la placa. Si una gota de flux salta o la resina se condensa tras semanas de uso, desenroscas el filtro, lo limpias con alcohol isopropílico y la óptica interna sigue intacta.",
+      "queryES": "Andonstar AD407 Pro microscopio",
+      "queryUS": "Andonstar AD407 Pro microscope"
+    },
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Altura 160 mm",
+      "bestFor": "Alejar el cabezal de la zona caliente con columna extendida",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x en pantalla",
+      "workingDistanceSpec": "20 mm – 160 mm",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Poste de 260 mm con tubo extensor metálico",
+        "Distancia de trabajo hasta 160 mm",
+        "Pantalla IPS 10,1\" para ver sin acercar la cabeza"
+      ],
+      "pros": [
+        "Más altura libre que los microscopios estándar de 7\"",
+        "Focos laterales orientables"
+      ],
+      "cons": [
+        "No trae filtro UV de rosca incluido; requiere adaptador o pantalla protectora"
+      ],
+      "analysis": "Aunque el TOMLOV DM9 Max no incluye filtro roscado de fábrica, su columna extendida de 260 mm permite elevar el objetivo hasta 160 mm sobre la placa. Combinado con un pequeño extractor de humos lateral, reduce mucho la condensación de colofonia sobre el cristal frontal.",
+      "queryES": "TOMLOV DM9 Max microscopio digital",
+      "queryUS": "TOMLOV DM9 Max digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-flux-destruye-lente",
+      "heading": "Qué le hace exactamente el humo de flux al recubrimiento óptico",
+      "level": 2,
+      "paragraphs": [
+        "El flux de soldadura (tanto de colofonia RMA como sintético no-clean) se vaporiza entre 200 °C y 380 °C en forma de aerosol pegajoso y ligeramente ácido. Al ascender por convección térmica, impacta directamente contra el cristal frontal del microscopio, que está mucho más frío, condensándose al instante.",
+        "El problema no es solo la neblina blanca que reduce el contraste en pantalla. Si limpias esa resina pegajosa frotando en seco o con disolventes agresivos como acetona, arrancas el recubrimiento antirreflejos (coating) de la lente frontal y dejas microarañazos permanentes."
+      ],
+      "callout": {
+        "label": "Nunca uses acetona ni aire comprimido sucio",
+        "text": "La acetona ataca los plásticos del barrilete y los pegamentos ópticos internos. Usa siempre alcohol isopropílico (IPA al 99%) sobre un filtro protector desmontable, nunca directamente sobre la lente sellada si puedes evitarlo."
+      }
+    },
+    {
+      "id": "filtros-uv-y-lentes-barlow",
+      "heading": "Filtros UV de cámara vs lentes Barlow: la barrera física ideal",
+      "level": 2,
+      "paragraphs": [
+        "La solución más limpia y económica para cualquier microscopio con rosca frontal (37 mm, 48 mm o 49 mm habituales en Andonstar, trinocular y cámaras C-mount) es enroscar un filtro UV fotográfico multicapa (MRC). Deja pasar más del 99% de la luz visible sin distorsionar el enfoque.",
+        "Si tu microscopio digital económico no tiene rosca en el barrilete, puedes fijar un filtro UV mediante un anillo adaptador de goma o silicona a presión, o bien añadir una lente auxiliar Barlow 0.5x en modelos trinoculares, que además de hacer de escudo duplica la distancia de trabajo."
+      ],
+      "bullets": [
+        "Mide el diámetro interior o exterior del barrilete con un pie de rey antes de pedir el filtro.",
+        "Evita poner film transparente de cocina o plástico fino: generan reflejos dobles y se deforman con el aire caliente.",
+        "Ten dos filtros UV: mientras limpias uno en IPA, dejas puesto el de repuesto."
+      ]
+    },
+    {
+      "id": "distancia-de-trabajo-y-extractor",
+      "heading": "Distancia de trabajo y colocación correcta del extractor de humos",
+      "level": 2,
+      "paragraphs": [
+        "La física térmica juega a tu favor si ganas altura. Trabajar a 60 mm de la placa expone el objetivo a una concentración de vapor tres veces mayor que hacerlo a 140 mm.",
+        "Además, la mayoría de usuarios comete el error de colocar el extractor de carbón activo detrás de la placa pero a 30 cm de distancia. A esa distancia, un ventilador axial pierde casi toda su succión. Coloca la boca del extractor lateralmente a entre 10 y 15 cm de la punta del soldador para capturar la pluma de humo en horizontal antes de que suba hacia la lente."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-seguro",
+      "heading": "Cómo limpiar la óptica si ya se ha empañado con resina",
+      "level": 3,
+      "paragraphs": [
+        "Si ya tienes restos de flux sobre el cristal del microscopio, sopla primero con una pera de aire manual para retirar partículas metálicas de estaño que podrían rayar el vidrio. Después humedece un bastoncillo de microfibra o papel óptico con alcohol isopropílico al 99% y realiza movimientos circulares suaves del centro hacia el borde, sin presionar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un filtro UV de fotografía resta calidad o nitidez al microscopio?",
+      "answer": "Un filtro UV multicapa de vidrio óptico (como los de 8–15 € de marcas fotográficas) tiene una pérdida de transmisión inferior al 0,5%, completamente imperceptible en el sensor del microscopio."
+    },
+    {
+      "question": "¿Qué medida de filtro protector suele llevar el Andonstar AD407 o trinocular?",
+      "answer": "Muchos microscopios trinoculares estándar usan rosca M48 x 0,75 mm, mientras que varios modelos digitales de sobremesa emplean 37 mm o 49 mm con adaptador. Comprueba siempre el diámetro exacto de tu objetivo con un calibre."
+    },
+    {
+      "question": "¿Puedo limpiar el flux de la lente con alcohol isopropílico?",
+      "answer": "Sí, el alcohol isopropílico al 99% disuelve la colofonia sin dañar el vidrio ni el recubrimiento antirreflejos si lo aplicas con paño de microfibra limpio y sin ejercer presión excesiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

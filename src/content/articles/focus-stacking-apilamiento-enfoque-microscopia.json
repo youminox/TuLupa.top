@@ -1,0 +1,196 @@
+{
+  "id": 230,
+  "slug": "focus-stacking-apilamiento-enfoque-microscopia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Apilamiento de Enfoque (Focus Stacking) en Microscopía",
+  "metaDescription": "Cómo combinar varias capturas a distintas alturas focales para obtener una sola fotografía 100% enfocada de insectos, minerales o chips SMD.",
+  "primaryKeyword": "focus stacking en microscopia tutorial",
+  "secondaryKeywords": [
+    "focus stacking en microscopia tutorial guia",
+    "focus stacking en microscopia tutorial explicacion",
+    "focus stacking en microscopia tutorial consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre focus stacking en microscopia tutorial con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 100x (estéreo y macro) / 40x – 400x (biológico)",
+    "workingDistanceMm": "2 mm – 165 mm según óptica y carril",
+    "lensType": "Objetivos de microscopio / lentes macro con baja profundidad de campo",
+    "illumination": "LED continua estable sin parpadeo (flicker-free)",
+    "outputOrMount": "Cámara HDMI/USB en trinocular o DSLR en adaptador"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 988,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El focus stacking en microscopía consiste en capturar varias fotografías moviendo el enfoque paso a paso desde la cima hasta la base de la muestra, y fusionar las zonas nítidas con software (Helicon Focus, Zerene Stacker o CombineZP). Así se supera la escasa profundidad de campo física del microscopio y se obtienen imágenes completamente enfocadas de insectos, minerales o chips SMD.",
+  "comparisonTable": {
+    "caption": "Software y parámetros de captura habituales para focus stacking en microscopía",
+    "headers": [
+      "Herramienta / Software",
+      "Tipo",
+      "Número de tomas típico",
+      "Fortaleza principal",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Helicon Focus",
+        "Comercial (Win/Mac)",
+        "15 – 120 fotos",
+        "Muy rápido con GPU; métodos A, B y C",
+        "Flujo ágil en minerales, PCB e insectos"
+      ],
+      [
+        "Zerene Stacker",
+        "Comercial (Win/Mac/Linux)",
+        "20 – 200 fotos",
+        "Algoritmos PMax y DMap; mínimo halo en pelos",
+        "Entomología y fotografía macro extrema"
+      ],
+      [
+        "CombineZP / ImageJ",
+        "Gratuito / Open Source",
+        "10 – 60 fotos",
+        "Sin coste; plugins para laboratorio",
+        "Iniciación y uso académico básico"
+      ],
+      [
+        "Adobe Photoshop",
+        "Comercial",
+        "5 – 25 fotos",
+        "Fusión automática de capas sencilla",
+        "Apilados cortos de 5 a 15 planos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Luz Sin Parpadeo",
+      "bestFor": "Iluminar apilados largos de 50+ fotos sin cambios de exposición entre planos",
+      "category": "Anillo de luz LED 4 zonas",
+      "magnificationSpec": "Compatible con objetivos de 30 mm a 64 mm",
+      "workingDistanceSpec": "40 mm – 160 mm",
+      "priceRange": "42 – 58 € / $39 – $55",
+      "keySpecs": [
+        "144 LED con control independiente de 4 cuadrantes y dimmer continuo",
+        "Iluminación uniforme sin parpadeo (flicker-free) para cámara",
+        "Anillo adaptador de 48 mm incluido para microscopios estéreo"
+      ],
+      "pros": [
+        "Permite apagar sectores para crear sombras suaves y volumen 3D",
+        "Mantiene intensidad constante durante toda la secuencia de apilado"
+      ],
+      "cons": [
+        "Sin difusor añadido puede generar brillos puntuales en caparazones brillantes"
+      ],
+      "analysis": "En focus stacking, cualquier parpadeo o variación de brillo entre la foto 1 y la foto 40 arruina la fusión final con bandas de color. El anillo AmScope LED-144B-ZK ofrece corriente continua estable y control por cuadrantes para esculpir la luz sobre insectos o chips antes de iniciar la ráfaga.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK 144 LED ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Control de Brillos",
+      "bestFor": "Apilar minerales metálicos, élitros de escarabajos y placas con estaño",
+      "category": "Anillo LED con difusor/polarizador",
+      "magnificationSpec": "Diámetro estándar de cabezal estéreo",
+      "workingDistanceSpec": "50 mm – 150 mm",
+      "priceRange": "35 – 50 € / $32 – $48",
+      "keySpecs": [
+        "64 LED de luz blanca neutra con dimmer integrado",
+        "Carcasa compacta compatible con filtros difusores acoplables",
+        "Bajo calentamiento para sesiones largas con insectos delicados"
+      ],
+      "pros": [
+        "Luz más suave y fácil de difuminar con un vaso translúcido casero",
+        "Muy ligero para no sobrecargar el enfoque fino del microscopio"
+      ],
+      "cons": [
+        "Menor potencia bruta que un anillo de 144 LED a gran altura"
+      ],
+      "analysis": "Los reflejos especulares cambian de posición en cada paso de enfoque y confunden al algoritmo de apilado. Combinar el AmScope LED-64S con una lámina difusora produce transiciones limpias entre planos sin halos artificiales.",
+      "queryES": "AmScope LED-64S anillo LED microscopio",
+      "queryUS": "AmScope LED-64S ring light microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-focus-stacking",
+      "heading": "El problema físico de la profundidad de campo bajo el microscopio",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un estereomicroscopio profesional a 30x o 40x, la franja vertical que queda nítida en una sola foto mide apenas unas décimas de milímetro. Si fotografías la cabeza de una hormiga o un conector USB-C inclinado sobre una placa, verás enfocados los pines delanteros mientras el fondo queda completamente borroso.",
+        "En fotografía convencional se cierra el diafragma para ganar profundidad de campo, pero en microscopía eso introduce difracción severa y oscurece la imagen. El focus stacking resuelve este límite físico sin sacrificar nitidez: toma múltiples rebanadas nítidas a distintas alturas y las cose en un único archivo."
+      ]
+    },
+    {
+      "id": "flujo-captura-paso-a-paso",
+      "heading": "Cómo capturar la secuencia de planos paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un carril motorizado caro para empezar: puedes usar la rueda de enfoque fino de tu microscopio biológico o la cremallera de tu estereomicroscopio moviéndola en incrementos regulares y muy pequeños."
+      ],
+      "bullets": [
+        "1. Fija la exposición, el balance de blancos y el ISO en modo manual en tu cámara o software (nunca en automático).",
+        "2. Sube el enfoque hasta que solo esté nítido el punto más alto de la muestra (por ejemplo, la punta de una antena).",
+        "3. Dispara usando temporizador o cable disparador para no vibrar la mesa.",
+        "4. Baja el enfoque una fracción constante (ej. media raya de la rueda micrométrica) de forma que cada plano se solape un 20–30 % con el anterior.",
+        "5. Repite hasta superar el punto más bajo del objeto y procesa la carpeta en Helicon Focus o Zerene Stacker."
+      ]
+    },
+    {
+      "id": "iluminacion-y-estabilidad-sin-halos",
+      "heading": "Iluminación difusa y vibraciones: los dos enemigos del apilado",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de apilados borrosos o con fantasmas es la luz dura sin difuminar. Cuando un LED directo crea un punto blanco quemado sobre el caparazón de un escarabajo o una bola de soldadura, ese punto brillante se expande como un círculo desenfocado en las tomas adyacentes y genera halos alrededor de los bordes.",
+        "Coloca un cilindro de papel vegetal o un difusor de plástico translúcido entre el anillo LED y la muestra. Además, asegúrate de que la mesa no vibre al caminar ni al pulsar el botón de la cámara."
+      ],
+      "callout": {
+        "label": "Regla del solapamiento",
+        "text": "Si te saltas un paso demasiado grande entre fotos, aparecerán franjas borrosas horizontales en la imagen final. Ante la duda, da pasos más cortos aunque termines con 40 fotos en lugar de 20."
+      }
+    },
+    {
+      "id": "microscopio-greenough-vs-cmo",
+      "heading": "Nota sobre desplazamiento lateral en microscopios Greenough",
+      "level": 3,
+      "paragraphs": [
+        "En estereomicroscopios de diseño Greenough (donde cada ojo mira por un tubo ligeramente inclinado, como la mayoría de modelos de taller), al conectar la cámara a un solo tubo la imagen se desplaza levemente hacia un lado conforme bajas el enfoque. Todos los programas modernos de focus stacking compensan automáticamente ese desplazamiento al alinear las capas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas fotos hacen falta para un apilado decente en microscopía?",
+      "answer": "Depende del aumento y la altura del objeto. Para una placa SMD a 15x pueden bastar 8 a 15 fotos; para un insecto completo a 40x suelen necesitarse entre 30 y 80 tomas."
+    },
+    {
+      "question": "¿Puedo hacer focus stacking con un microscopio digital USB o HDMI económico?",
+      "answer": "Sí. Aunque su cremallera no tiene escala micrométrica, si giras la rueda de enfoque con mucha suavidad en pequeños toques y guardas las capturas en la microSD o PC, puedes apilarlas igual en CombineZP o Helicon Focus."
+    },
+    {
+      "question": "¿Por qué salen contornos fantasma alrededor de los pelos del insecto?",
+      "answer": "Es el artefacto más clásico del apilado, causado porque un pelo cercano desenfocado tapa el fondo en las tomas inferiores. En Zerene Stacker se corrige usando el método PMax o retocando manualmente desde una toma individual con el pincel de retoque."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

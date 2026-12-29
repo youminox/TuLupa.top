@@ -1,0 +1,231 @@
+{
+  "id": 117,
+  "slug": "donegan-optisight",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Donegan OptiSIGHT: Análisis de la Visera Ligera con 3 Placas",
+  "metaDescription": "Review de la Donegan OptiSIGHT, la alternativa más ligera y económica a la OptiVISOR clásica que incluye 3 placas intercambiables (1.75x, 2x y 2.5x).",
+  "primaryKeyword": "donegan optisight",
+  "secondaryKeywords": [
+    "donegan optisight opiniones",
+    "optisight 3 placas intercambiables",
+    "optisight vs optivisor",
+    "visera ligera donegan"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir donegan optisight con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Donegan OptiSIGHT",
+    "Donegan OptiVISOR DA-5",
+    "Carson MagniVisor Deluxe CP-60"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.75x (#3), 2.0x (#4) y 2.5x (#5) incluidas",
+    "workingDistanceMm": "200 mm (2.5x) – 355 mm (1.75x)",
+    "lensType": "Placas ópticas acrílicas binoculares de grado óptico",
+    "illumination": "Sin LED de serie (compatible con accesorio Quasar)",
+    "outputOrMount": "Diadema abierta ligera con ajuste por hebilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Donegan OptiSIGHT es la visera de aumento más polivalente de Donegan para aficionados exigentes: incluye de serie tres placas ópticas intercambiables (1.75x, 2x y 2.5x) en un chasis mucho más ligero y económico que la OptiVISOR clásica. No tiene la lente de vidrio ni la visera cerrada del modelo profesional DA-5, pero gana en comodidad y versatilidad de distancias.",
+  "comparisonTable": {
+    "caption": "Donegan OptiSIGHT frente a OptiVISOR DA-5 y Carson MagniVisor CP-60",
+    "headers": [
+      "Modelo",
+      "Aumentos incluidos",
+      "Material de lente",
+      "Iluminación LED",
+      "Peso y enfoque"
+    ],
+    "rows": [
+      [
+        "Donegan OptiSIGHT",
+        "1.75x, 2x y 2.5x (3 placas)",
+        "Acrílico óptico prismático",
+        "No (admite accesorio externo)",
+        "Muy ligera; 20 – 35 cm"
+      ],
+      [
+        "Donegan OptiVISOR DA-5",
+        "2.5x fijo (1 placa #5)",
+        "Vidrio óptico Crown",
+        "No (admite Quasar LED)",
+        "Robusta; 20 cm fijos"
+      ],
+      [
+        "Carson MagniVisor CP-60",
+        "1.5x, 2x, 2.5x, 3x (4 lentes)",
+        "Acrílico óptico",
+        "Sí (LED frontal integrado)",
+        "Ligera con LED; 15 – 40 cm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiSIGHT",
+      "badge": "Mejor relación versatilidad/peso",
+      "bestFor": "Modelismo, costura, relojería ligera y uso prolongado sin fatiga cervical",
+      "category": "Visera binocular de aumento ligera",
+      "magnificationSpec": "1.75x (#3), 2x (#4) y 2.5x (#5) en la caja",
+      "workingDistanceSpec": "355 mm (1.75x), 250 mm (2x) y 200 mm (2.5x)",
+      "priceRange": "32 – 45 € / $28 – $39",
+      "keySpecs": [
+        "Incluye 3 placas binoculares intercambiables con clip rápido",
+        "Compatible con gafas graduadas debajo de la visera",
+        "Diadema de plástico moldeado con banda frontal acolchada",
+        "Lentes prismáticas para evitar fatiga al converger la vista"
+      ],
+      "pros": [
+        "Tres distancias de trabajo reales desde el primer día sin comprar placas extra",
+        "Significativamente más ligera que la OptiVISOR tradicional",
+        "Óptica binocular prismática muy superior a viseras genéricas baratas"
+      ],
+      "cons": [
+        "Las placas acrílicas se rayan más fácil que el vidrio de la OptiVISOR",
+        "No incluye luz LED integrada ni bloquea la luz superior por completo"
+      ],
+      "analysis": "La Donegan OptiSIGHT nació para cubrir el hueco entre las viseras baratas de plástico y la icónica OptiVISOR de vidrio. Su gran baza comercial es incluir tres placas ópticas completas (#3 de 1.75x, #4 de 2x y #5 de 2.5x) en el mismo paquete. En modelismo o pintura de miniaturas, poder pasar de trabajar a 35 cm de distancia con la placa de 1.75x a acercarte a 20 cm con la de 2.5x para pintar ojos o soldar un cable fino resulta comodísimo. Al ser una estructura abierta y más liviana, ejerce menos presión sobre la frente que una visera cerrada y deja espacio sobrado para tus gafas graduadas. La contrapartida frente a su hermana mayor es el material acrílico de las placas: ofrece excelente transparencia inicial, pero exige guardar las lentes en su estuche cuando no están montadas.",
+      "queryES": "Donegan OptiSIGHT visera lupa",
+      "queryUS": "Donegan OptiSIGHT magnifying visor"
+    },
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Estándar Profesional",
+      "bestFor": "Joyeros, grabadores y técnicos que trabajan horas diarias a 20 cm",
+      "category": "Visera profesional con lentes de vidrio",
+      "magnificationSpec": "2.5x fijos (placa #5 de vidrio)",
+      "workingDistanceSpec": "200 mm",
+      "priceRange": "55 – 75 € / $49 – $65",
+      "keySpecs": [
+        "Lente binocular de vidrio óptico Crown pulido",
+        "Visera opaca cerrada que bloquea reflejos del techo",
+        "Banda de cuero acolchada y ajuste por dial trasero",
+        "Compatible con lupa auxiliar OptiLOUPE 2.5x"
+      ],
+      "pros": [
+        "Cristal resistente a rayaduras y vapores de soldadura",
+        "Mayor estabilidad mecánica y durabilidad de por vida"
+      ],
+      "cons": [
+        "Solo trae una placa; cada aumento adicional se vende aparte",
+        "Más pesada sobre la frente si no se ajusta bien"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 sigue siendo la referencia absoluta en talleres de joyería y electrónica. Frente a la OptiSIGHT, cambia el acrílico por vidrio óptico Crown auténtico, que no se degrada con limpiezas frecuentes ni sufre tanto con el calor cercano de un soldador. Además, su visera superior opaca elimina los reflejos molestos de los tubos fluorescentes del taller. Si ya sabes que tu distancia ideal son 20 centímetros y vas a usarla todos los días, vale cada euro extra; si solo trabajas fines de semana o necesitas cambiar entre 1.75x y 2.5x, la OptiSIGHT es más práctica.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa visera",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "Carson MagniVisor Deluxe CP-60",
+      "badge": "Con LED Integrado",
+      "bestFor": "Quien necesita luz directa en la visera sin comprar lámpara de mesa",
+      "category": "Visera binocular con 4 lentes y LED",
+      "magnificationSpec": "1.5x, 2x, 2.5x y 3x",
+      "workingDistanceSpec": "150 mm – 400 mm",
+      "priceRange": "28 – 38 € / $25 – $35",
+      "keySpecs": [
+        "4 placas acrílicas intercambiables con estuche rígido",
+        "Foco LED orientable integrado en la parte frontal (3 pilas AAA)",
+        "Cinta ajustable con velcro y almohadilla frontal"
+      ],
+      "pros": [
+        "Incluye iluminación LED propia muy útil en rincones oscuros",
+        "Añade una cuarta lente de 3x para detalles muy finos"
+      ],
+      "cons": [
+        "El módulo LED añade peso en la parte delantera",
+        "Su óptica prismática es algo menos refinada que la de Donegan"
+      ],
+      "analysis": "La Carson MagniVisor Deluxe CP-60 resuelve la principal ausencia de la Donegan OptiSIGHT: incorpora una lámpara LED orientable en el frontal y cuatro placas de aumento hasta 3x. Es una alternativa muy competitiva si sueles reparar cosas fuera de tu mesa de trabajo —como cuadros eléctricos o relojes de pared— donde no tienes un flexo cerca. Sin embargo, si ya cuentas con una buena lámpara de escritorio en tu taller, la óptica prismática de Donegan resulta más descansada para sesiones largas.",
+      "queryES": "Carson MagniVisor Deluxe CP-60",
+      "queryUS": "Carson MagniVisor Deluxe CP-60"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-optisight-vs-optivisor",
+      "heading": "OptiSIGHT vs OptiVISOR: qué cambia realmente además del precio",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores dudan entre la Donegan OptiSIGHT y la Donegan OptiVISOR porque ambas comparten fabricante estadounidense y una estética parecida. Sin embargo, están diseñadas para prioridades distintas. La OptiVISOR emplea placas de vidrio óptico pesado montadas en una visera cerrada y acolchada en piel, pensada para aguantar décadas en un banco de joyería.",
+        "La OptiSIGHT sustituye esa estructura por un armazón más abierto y liviano, con placas intercambiables de acrílico óptico que se encajan mediante pestañas laterales. Al eliminar el peso del vidrio y de la carcasa cerrada, la presión sobre el puente nasal y la frente baja notablemente, y además el paquete incluye de serie tres graduaciones distintas."
+      ],
+      "bullets": [
+        "Material: acrílico óptico en OptiSIGHT frente a vidrio Crown en OptiVISOR.",
+        "Contenido: 3 placas incluidas (#3, #4, #5) frente a 1 sola placa fija.",
+        "Ventilación: diseño más abierto que evita empañamiento si usas gafas."
+      ]
+    },
+    {
+      "id": "distancias-trabajo-tres-placas",
+      "heading": "Las 3 placas incluidas: a qué distancia enfoca cada una",
+      "level": 2,
+      "paragraphs": [
+        "En una visera binocular no puedes variar el enfoque moviendo un anillo; la distancia a la que ves nítido viene fijada por la curvatura de cada placa. Conocer estos tres rangos te evita forzar la postura:",
+        "La placa #3 (1.75x) enfoca alrededor de los 35 cm (14 pulgadas): es la más natural para bordar, leer partituras o montar maquetas medianas manteniendo los brazos relajados. La placa #4 (2x) reduce la distancia a unos 25 cm (10 pulgadas), ideal para pintura de miniaturas o montaje electrónico general. Por último, la placa #5 (2.5x) exige acercarse a unos 20 cm (8 pulgadas) y es la que usarás para soldadura SMD puntual o engaste fino."
+      ],
+      "callout": {
+        "label": "Dato clave para usuarios con gafas",
+        "text": "Si usas gafas para ver de lejos o progresivas, la OptiSIGHT se coloca por encima sin tocarlas. El ángulo de la visera permite abatir la placa hacia arriba con un toque cuando quieras mirar a distancia normal."
+      }
+    },
+    {
+      "id": "comodidad-y-ausencia-de-led",
+      "heading": "Ergonomía en sesiones largas y cómo solucionar la falta de luz",
+      "level": 2,
+      "paragraphs": [
+        "Al pesar bastante menos que las viseras con batería recargable o lentes de cristal, la OptiSIGHT se tolera bien durante sesiones de 1 o 2 horas sin generar dolor cervical. Su ajuste trasero mediante correa dentada permite adaptarla rápido a distintos tamaños de cabeza.",
+        "Su punto débil es no traer luz integrada. En lugar de verlo como un fallo grave, en taller suele ser preferible combinarla con un flexo LED articulado de mesa: la luz fija no añade peso en la frente, no genera sombras planas frontales y nunca se queda sin pilas a mitad de trabajo."
+      ]
+    },
+    {
+      "id": "cuidado-placas-acrilicas",
+      "heading": "Mantenimiento básico de las placas acrílicas",
+      "level": 3,
+      "paragraphs": [
+        "Las dos placas que no estés usando deben guardarse siempre en la bolsa compartimentada que acompaña al kit. Evita limpiar el acrílico en seco con papel de cocina o el borde de la camiseta, ya que las microfibras de celulosa acaban creando una neblina de microarañazos con los meses; usa agua tibia y gamuza limpia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿para quién es la Donegan OptiSIGHT?",
+    "paragraphs": [
+      "La Donegan OptiSIGHT es la opción más equilibrada si buscas tu primera visera de aumento seria sin gastar lo que cuesta una OptiVISOR con varias placas de vidrio. Tener 1.75x, 2x y 2.5x desde el primer día cubre prácticamente cualquier afición manual, desde modelismo hasta reparación doméstica.",
+      "Solo te conviene descartarla en dos escenarios: si trabajas en taller profesional 6 horas al día soldando cerca de la cara (ve a por la OptiVISOR DA-5 de vidrio), o si necesitas iluminación portátil en la propia cabeza porque trabajas lejos de una lámpara de escritorio (en cuyo caso la Carson MagniVisor CP-60 es más práctica)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar la Donegan OptiSIGHT con gafas graduadas?",
+      "answer": "Sí. La visera tiene suficiente separación frontal para llevar gafas de lectura o graduadas debajo sin que choquen con las placas acrílicas, y puedes abatirla hacia arriba fácilmente."
+    },
+    {
+      "question": "¿Las placas de la OptiSIGHT son compatibles con la OptiVISOR?",
+      "answer": "No. Aunque ambas son de Donegan, el sistema de anclaje y la curvatura del marco son distintos: las placas de la OptiSIGHT no encajan en la OptiVISOR ni viceversa."
+    },
+    {
+      "question": "¿Qué placa conviene usar para pintar miniaturas o maquetas?",
+      "answer": "La placa #4 (2x, a 25 cm) suele ser el punto dulce para la mayoría de modelistas porque deja espacio suficiente para mover el pincel sin golpear la visera, reservando la #5 (2.5x) para detalles muy finos."
+    },
+    {
+      "question": "¿Se puede añadir luz LED a la Donegan OptiSIGHT?",
+      "answer": "Sí, Donegan comercializa el accesorio Quasar LED que se acopla al lateral de sus viseras, aunque para trabajo en escritorio resulta más cómodo y económico usar una buena lámpara flexo LED."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

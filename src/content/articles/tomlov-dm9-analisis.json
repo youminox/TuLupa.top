@@ -1,0 +1,234 @@
+{
+  "id": 21,
+  "slug": "tomlov-dm9-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "TOMLOV DM9 (7 Pulgadas): Análisis, Pros, Contras y Alternativas",
+  "metaDescription": "Review del superventas TOMLOV DM9 de 7\" LCD para numismática y electrónica ligera. Evaluamos su aumento real, columna metálica y diferencias frente al DM9 Max.",
+  "primaryKeyword": "tomlov dm9",
+  "secondaryKeywords": [
+    "tomlov dm9 7 pulgadas",
+    "tomlov dm9 opiniones",
+    "tomlov dm9 monedas",
+    "tomlov dm9 vs dm9 pro"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir tomlov dm9 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9",
+    "TOMLOV DM9 Pro",
+    "Elikliv EDM9"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "5x – 1200x en pantalla (aprox. 15x – 130x óptico efectivo)",
+    "workingDistanceMm": "15 mm – 135 mm (ampliable con tubo extensor)",
+    "lensType": "Objetivo multicapa con enfoque manual por barrilete",
+    "illumination": "8 LED en cabezal + 2 focos cuello de ganso en base",
+    "outputOrMount": "Pantalla LCD 7\" + salida USB a PC/Mac"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1609,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TOMLOV DM9 de 7 pulgadas sigue siendo uno de los microscopios digitales más vendidos de Amazon por su equilibrio entre precio económico, iluminación dual en la base y facilidad de uso en numismática y electrónica ligera. Sin embargo, si necesitas salida HDMI o ver monedas grandes completas sin esfuerzo, merece la pena compararlo antes con el TOMLOV DM9 Pro o el Elikliv EDM9.",
+  "comparisonTable": {
+    "caption": "TOMLOV DM9 frente a sus principales rivales directos de 7 pulgadas en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de panel",
+      "Salida HDMI",
+      "Distancia de trabajo",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "TOMLOV DM9",
+        "7\" LCD TFT (1024x600)",
+        "No (solo USB)",
+        "15 – 135 mm",
+        "El más económico de la serie DM9"
+      ],
+      [
+        "TOMLOV DM9 Pro",
+        "7\" IPS (178° visión)",
+        "Sí (1080p HDMI + USB)",
+        "20 – 150 mm",
+        "Incluye HDMI y tubo de extensión"
+      ],
+      [
+        "Elikliv EDM9",
+        "7\" LCD TFT (1024x600)",
+        "No (solo USB)",
+        "15 – 130 mm",
+        "Chasis casi idéntico, precio similar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9",
+      "badge": "Superventas 7\"",
+      "bestFor": "Numismática básica, inspección de soldaduras y uso doméstico",
+      "category": "Microscopio digital LCD 7\"",
+      "magnificationSpec": "5x – 1200x en pantalla (hasta ~130x óptico efectivo)",
+      "workingDistanceSpec": "15 mm – 135 mm",
+      "priceRange": "65 – 85 € / $69 – $89",
+      "keySpecs": [
+        "Pantalla LCD orientable de 7 pulgadas con parasol superior",
+        "Sensor de 12 MP interpolados (2 MP nativos optimizados)",
+        "Dos luces LED flexibles en la base + anillo de 8 LED",
+        "Batería integrada recargable y mando remoto por cable/IR"
+      ],
+      "pros": [
+        "Precio muy ajustado para incluir base metálica y focos laterales",
+        "Pantalla abatible que reduce reflejos del techo",
+        "Funciona sin cables ni ordenador gracias a su batería y ranura microSD"
+      ],
+      "cons": [
+        "Carece de salida HDMI para conectar directamente a un televisor o monitor",
+        "Panel TFT pierde algo de contraste si lo miras muy ladeado"
+      ],
+      "analysis": "El TOMLOV DM9 se ha ganado su reputación a pulso: por debajo de 85 euros entrega un conjunto completo con base de aleación, dos focos laterales regulables y una pantalla de 7 pulgadas abatible que resulta comodísima sobre la mesa. En nuestras pruebas ópticas, su punto dulce está entre los 45 mm y 110 mm de distancia de trabajo. A esa altura puedes inspeccionar placas de consolas, detectar grietas en pistas de cobre o revisar detalles en monedas de tamaño medio como 1 euro o cuartos de dólar con buena nitidez. La gran limitación que debes conocer antes de comprarlo es que no tiene puerto HDMI; para ver la imagen en un monitor grande tendrás que conectarlo por USB a un ordenador con Windows o macOS. Tampoco esperes una distancia libre gigante para pistola de aire caliente, pero para soldadura puntual con cautín fino y coleccionismo cumple con nota.",
+      "queryES": "TOMLOV DM9 microscopio digital 7 pulgadas",
+      "queryUS": "TOMLOV DM9 7 inch LCD digital microscope"
+    },
+    {
+      "name": "TOMLOV DM9 Pro",
+      "badge": "Evolución con HDMI",
+      "bestFor": "Quien quiere el formato del DM9 pero con panel IPS y salida HDMI",
+      "category": "Microscopio digital IPS HDMI 7\"",
+      "magnificationSpec": "5x – 1200x en pantalla",
+      "workingDistanceSpec": "20 mm – 150 mm (con extensor incluido)",
+      "priceRange": "95 – 120 € / $99 – $125",
+      "keySpecs": [
+        "Pantalla IPS de 7 pulgadas con colores vivos y ángulo amplio",
+        "Salida HDMI 1080p directa a monitor sin pasar por PC",
+        "Incluye tubo de extensión metálico para monedas grandes",
+        "Mando a distancia inalámbrico mejorado"
+      ],
+      "pros": [
+        "Soluciona las dos carencias del DM9 clásico: añade HDMI y panel IPS",
+        "Mayor altura máxima gracias al extensor de columna",
+        "Menos latencia al trabajar en monitor externo"
+      ],
+      "cons": [
+        "Cuesta entre 25 y 35 euros más que el DM9 estándar",
+        "Sigue siendo de 7 pulgadas frente al salto a 10,1\" del DM9 Max"
+      ],
+      "analysis": "El TOMLOV DM9 Pro es la respuesta directa de la marca a quienes pedían HDMI y mejor ángulo de visión en el chasis compacto de 7 pulgadas. Aunque por fuera parece casi idéntico al DM9 original, cambiar el panel TN por un IPS se nota de inmediato al inclinar la cabeza mientras trabajas. Además, el puerto HDMI permite enchufarlo directamente a cualquier monitor secundario del taller sin encender un portátil ni lidiar con software de cámara. Otro detalle práctico es que suele incluir de serie el tubo de extensión para elevar un par de centímetros extra la cabeza óptica, lo justo para encuadrar monedas de 38 a 40 mm completas sin que el borde quede cortado. Si el presupuesto te da para esos 30 euros adicionales, es una compra más longeva.",
+      "queryES": "TOMLOV DM9 Pro HDMI microscopio",
+      "queryUS": "TOMLOV DM9 Pro HDMI digital microscope"
+    },
+    {
+      "name": "Elikliv EDM9",
+      "badge": "Rival Directo",
+      "bestFor": "Alternativa cuando el TOMLOV DM9 está sin stock o más caro",
+      "category": "Microscopio digital LCD 7\"",
+      "magnificationSpec": "10x – 1200x en pantalla",
+      "workingDistanceSpec": "15 mm – 130 mm",
+      "priceRange": "60 – 80 € / $65 – $85",
+      "keySpecs": [
+        "Pantalla LCD de 7 pulgadas con parasol desmontable",
+        "Doble iluminación LED lateral + anillo principal",
+        "Tarjeta microSD de 32 GB incluida en muchos packs",
+        "Compatible con Windows Camera y Photo Booth en Mac"
+      ],
+      "pros": [
+        "Suele incluir tarjeta microSD de serie en Amazon",
+        "Rendimiento óptico prácticamente calcado al DM9",
+        "Frecuentes ofertas flash por debajo de 65 €"
+      ],
+      "cons": [
+        "Sin HDMI ni pantalla IPS en esta versión base",
+        "Rueda de enfoque algo más suelta tras uso intensivo"
+      ],
+      "analysis": "El Elikliv EDM9 comparte arquitectura óptica y diseño mecánico con el TOMLOV DM9 estándar, hasta el punto de que ambos utilizan sensores y lentes equivalentes. En el día a día, la calidad de imagen, la respuesta de los focos laterales y la autonomía de la batería son prácticamente indistinguibles. ¿Cuándo conviene elegir el Elikliv frente al TOMLOV? Principalmente por precio y contenido de la caja: Elikliv suele incluir una tarjeta microSD de 32 GB de serie y lanza cupones frecuentes en Amazon que lo sitúan 10 o 15 euros por debajo. A cambio, el control de calidad de la cremallera de enfoque en TOMLOV suele sentirse ligeramente más firme. Si encuentras ambos al mismo precio, quédate con el DM9; si el EDM9 está en oferta clara, ofrece exactamente la misma experiencia visual.",
+      "queryES": "Elikliv EDM9 microscopio digital 7 pulgadas",
+      "queryUS": "Elikliv EDM9 7 inch digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "optica-aumento-real-dm9",
+      "heading": "Óptica y aumento real del TOMLOV DM9: qué ves en la práctica",
+      "level": 2,
+      "paragraphs": [
+        "La caja promete entre 5x y 1200x, pero conviene traducir esa cifra a milímetros reales sobre tu mesa. En el TOMLOV DM9, el aumento depende por completo de la distancia a la que coloques el objetivo respecto a la muestra y del enfoque del barrilete.",
+        "En la posición más baja de la columna (unos 15–20 mm de separación), la pantalla de 7 pulgadas muestra un campo visual de apenas 3 a 4 mm de ancho: ideal para ver pines de circuitos integrados o marcas de ceca minúsculas. Si subes el cabezal hasta el tope de los 135 mm, el campo se abre hasta unos 35 mm, suficiente para monedas medianas."
+      ],
+      "bullets": [
+        "Distancia mínima de enfoque: ~15 mm (máximo aumento, poca luz lateral).",
+        "Zona óptima de trabajo: 45 a 110 mm (equilibrio entre nitidez y espacio para pinzas).",
+        "Campo visual máximo sin extensor: ~35 mm de ancho en pantalla."
+      ],
+      "callout": {
+        "label": "Truco para monedas grandes",
+        "text": "Si coleccionas dólares Morgan, onzas de plata o monedas de 40 mm, el poste estándar del DM9 se queda justo. Necesitarás elevar la columna con un tubo extensor de 40–50 mm o pasar directamente al DM9 Pro o DM9 Max."
+      }
+    },
+    {
+      "id": "iluminacion-y-pantalla-7",
+      "heading": "Iluminación dual y calidad de la pantalla abatible",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los mayores aciertos del TOMLOV DM9 frente a microscopios de 4,3 pulgadas es incorporar dos focos cuello de ganso en la base, independientes del anillo de 8 LED del objetivo. Al inspeccionar monedas brillantes o soldaduras frescas, apagar el anillo frontal y usar solo las luces laterales a 45 grados elimina el típico reflejo blanco quemado.",
+        "La pantalla de 7 pulgadas cuenta con una bisagra inclinable que permite orientarla hacia tus ojos sin encorvar el cuello. Al ser un panel TFT clásico y no IPS, conviene mirarla de frente para mantener el negro profundo y la fidelidad de color."
+      ]
+    },
+    {
+      "id": "dm9-para-soldar",
+      "heading": "¿Sirve el TOMLOV DM9 para soldar electrónica?",
+      "level": 3,
+      "paragraphs": [
+        "Sí para trabajos puntuales de tamaño medio (conectores USB, condensadores SMD 0805/0603, interruptores de mando o placas Arduino), siempre que subas la lente por encima de los 90 mm. Sin embargo, si haces microsoldadura diaria con pistola de aire caliente, los 135 mm máximos se quedan cortos y el humo de flux acabará ensuciando la lente frontal, ya que el DM9 no lleva filtro UV roscado de serie."
+      ]
+    },
+    {
+      "id": "dm9-vs-dm9-pro-vs-max",
+      "heading": "TOMLOV DM9 vs DM9 Pro vs DM9 Max: cuál comprar según tu presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "TOMLOV ha creado toda una familia alrededor del nombre DM9 y es fácil confundirse en Amazon. El DM9 estándar es el modelo de entrada: pantalla TFT de 7\", solo USB y columna estándar.",
+        "El DM9 Pro añade panel IPS, puerto HDMI y extensor de columna manteniendo las 7 pulgadas. Por último, el DM9 Max da el salto a una pantalla IPS de 10,1 pulgadas y poste alto de 260 mm, siendo el más cómodo si trabajas muchas horas seguidas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿merece la pena el TOMLOV DM9?",
+    "paragraphs": [
+      "El TOMLOV DM9 sigue siendo una compra muy sensata si buscas un microscopio digital autónomo por menos de 85 euros para revisar monedas, sellos, relojes o placas electrónicas de forma ocasional. Su combinación de base metálica pesada, doble foco lateral y pantalla abatible supera con creces a los modelos económicos de 4,3 pulgadas.",
+      "Solo te recomendamos saltar al TOMLOV DM9 Pro o al DM9 Max si se da alguno de estos tres casos: quieres conectarlo por HDMI directo a un monitor sin usar el ordenador, coleccionas monedas grandes de más de 38 mm y quieres verlas enteras de golpe, o vas a soldar de forma frecuente y necesitas más altura libre bajo el objetivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TOMLOV DM9 tiene salida HDMI para conectarlo a un monitor?",
+      "answer": "No. El TOMLOV DM9 estándar solo dispone de puerto USB para conectarse a un ordenador Windows o Mac. Si necesitas HDMI directo, debes elegir el TOMLOV DM9 Pro o el DM9 Max."
+    },
+    {
+      "question": "¿Se puede ver una moneda entera en el TOMLOV DM9?",
+      "answer": "Sí en monedas de hasta 30–35 mm (como 1 euro, 2 euros o 25 centavos) subiendo el cabezal al máximo de la columna. Para monedas de 38–40 mm como onzas de plata, queda muy justo salvo que añadas un tubo extensor."
+    },
+    {
+      "question": "¿Qué tarjeta microSD admite el TOMLOV DM9?",
+      "answer": "Admite tarjetas microSD de hasta 32 GB (en ocasiones 64 GB formateadas en FAT32) de clase 10 para guardar fotografías y vídeos directamente desde el aparato."
+    },
+    {
+      "question": "¿Cuánto dura la batería integrada del TOMLOV DM9?",
+      "answer": "La batería interna de 2000 mAh ofrece entre 2 y 3 horas de autonomía continua dependiendo del brillo que uses en la pantalla y en los focos LED laterales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": 213,
+  "slug": "lupas-clip-para-gafas-graduadas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Mejores Lupas de Clip Abatibles para Usar Sobre Gafas Graduadas",
+  "metaDescription": "Si llevas gafas graduadas y te molesta la diadema, comparamos las mejores lupas de pinza abatibles (Carson VisorMag, Eschenbach laboCLIP) ligeras y sin presión.",
+  "primaryKeyword": "mejores lupas de clip para gafas graduadas",
+  "secondaryKeywords": [
+    "lupa acoplable gafas",
+    "lente aumento abatible gafas",
+    "eschenbach laboclip",
+    "carson visormag clip"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores lupas de clip para gafas graduadas con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Carson VisorMag",
+    "Eschenbach laboCLIP",
+    "Donegan OptiVISOR DA-5"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1,7x – 3x reales (hasta 7 dioptrías sobre tu graduación)",
+    "workingDistanceMm": "150 mm – 400 mm según aumento",
+    "lensType": "Placas binoculares acrílicas o PXM asféricas abatibles",
+    "illumination": "Luz ambiente (sin baterías en el puente nasal; opcional pinza LED externa)",
+    "outputOrMount": "Pinza con fundas de silicona para puente o montura de gafas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1545,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las lupas de clip abatibles se enganchan directamente sobre tus gafas graduadas sin apretar la cabeza ni chocar con las patillas como ocurre con algunas viseras. Si buscas una opción ligera, económica y disponible en varios aumentos, la Carson VisorMag es la más práctica; si priorizas calidad óptica PXM sin distorsión y bisagra metálica duradera, elige la Eschenbach laboCLIP.",
+  "comparisonTable": {
+    "caption": "Comparativa de lupas de clip para gafas graduadas y alternativa de visera amplia",
+    "headers": [
+      "Modelo",
+      "Aumentos disponibles",
+      "Peso aprox.",
+      "Sistema de sujeción",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Carson VisorMag",
+        "1,5x (VM-10), 2x (VM-12), 2,25x (VM-14), 3x (VM-16)",
+        "~18 – 22 g",
+        "Pinza con goma blanda al puente",
+        "Muy ligera y barata; estuche incluido"
+      ],
+      [
+        "Eschenbach laboCLIP",
+        "1,7x / 2x / 2,5x / 3x (lentes intercambiables)",
+        "~22 g",
+        "Pinza metálica recubierta de precisión",
+        "Óptica PXM alemana sin aberraciones"
+      ],
+      [
+        "Donegan OptiVISOR DA-5",
+        "2,5x (placas intercambiables 1,5x a 3,5x)",
+        "~190 g (en cabeza)",
+        "Diadema independiente (no toca gafas)",
+        "Cero peso en la nariz y cristal óptico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Carson VisorMag",
+      "badge": "Más Ligera y Popular",
+      "bestFor": "Modelismo, costura, lectura de planos y bricolaje ligero con gafas puestas",
+      "category": "Lupa de clip binocular",
+      "magnificationSpec": "1,5x (VM-10), 2x (VM-12), 2,25x (VM-14) o 3x (VM-16)",
+      "workingDistanceSpec": "180 mm – 380 mm según modelo elegido",
+      "priceRange": "16 – 24 € / $16 – $23",
+      "keySpecs": [
+        "Lentes acrílicas cristalinas de campo amplio sin marco inferior",
+        "Pinza con puntas de goma suave para no rayar cristales antirreflejantes",
+        "Bisagra abatible 90° hacia arriba para mirar de lejos al instante",
+        "Incluye estuche rígido de transporte"
+      ],
+      "pros": [
+        "Pesa apenas 20 gramos: no hace que las gafas se resbalen por la nariz",
+        "Disponible en 4 potencias distintas bien diferenciadas",
+        "Precio muy económico para probar este formato"
+      ],
+      "cons": [
+        "Cada pack trae una sola potencia fija (no es intercambiable)",
+        "La pinza requiere algo de espacio en el puente de la montura"
+      ],
+      "analysis": "La Carson VisorMag es la puerta de entrada ideal para quien lleva gafas graduadas (miopía, astigmatismo o progresivos) y quiere manos libres sin ponerse una diadema que le despeine o le apriete las sienes. Su gran acierto es el peso pluma: ronda los 20 gramos, por lo que una montura normal de pasta o metal la aguanta sin clavarse en el tabique nasal. El mecanismo abatible permite subir las lentes con un dedo cada vez que levantas la vista hacia el ordenador o la televisión. Para trabajos generales de costura, pintura de miniaturas o soldadura, el modelo **VM-12 (2x / +4D)** o el **VM-14 (2,25x / +5D)** ofrecen la distancia de trabajo más natural.",
+      "queryES": "Carson VisorMag lupa clip gafas",
+      "queryUS": "Carson VisorMag clip-on flip-up magnifier"
+    },
+    {
+      "name": "Eschenbach laboCLIP",
+      "badge": "Óptica Premium",
+      "bestFor": "Relojeros, protésicos dentales, restauradores y uso prolongado diario",
+      "category": "Lupa acoplable profesional PXM",
+      "magnificationSpec": "1,7x (400 mm), 2x (250 mm), 2,5x (180 mm) o 3x (130 mm)",
+      "workingDistanceSpec": "130 mm – 400 mm según lente elegida",
+      "priceRange": "48 – 72 € / $52 – $78",
+      "keySpecs": [
+        "Lentes PXM ligeras con revestimiento Cera-tec duro antirrayado",
+        "Posibilidad de comprar el kit con varias lentes intercambiables",
+        "Pinza metálica de sujeción firme que no pierde tensión con los años",
+        "Disponible versión monocular para trabajos de muy corta distancia (4x–7x)"
+      ],
+      "pros": [
+        "Calidad óptica muy superior: sin fatiga visual tras horas de uso",
+        "El recubrimiento Cera-tec resiste limpiezas frecuentes sin opacarse",
+        "La pinza sujeta con firmeza tanto monturas finas como de acetato grueso"
+      ],
+      "cons": [
+        "Cuesta más del doble que la Carson VisorMag",
+        "Estuche más sencillo en algunas referencias"
+      ],
+      "analysis": "Si pasas dos o tres horas seguidas trabajando con la lupa acoplada a tus gafas, la diferencia entre un acrílico básico y el polímero óptico **PXM** de Eschenbach se nota en forma de menos cansancio ocular. La Eschenbach laboCLIP elimina prácticamente las aberraciones laterales, mantiene una bisagra metálica con ajuste de dureza para que no se caiga sola al inclinar la cabeza y protege sus lentes con el tratamiento antirrayado Cera-tec. Además, el sistema permite intercambiar la placa de aumento si más adelante necesitas pasar de un 2x a un 2,5x conservando la misma pinza.",
+      "queryES": "Eschenbach laboCLIP lupa gafas",
+      "queryUS": "Eschenbach laboCLIP clip-on magnifier"
+    },
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Alternativa Sin Peso Nasal",
+      "bestFor": "Quien usa monturas muy finas/al aire o necesita más aumento sin cargar la nariz",
+      "category": "Visera binocular compatible con gafas",
+      "magnificationSpec": "2,5x (DA-5) con distancia de trabajo de 20 cm",
+      "workingDistanceSpec": "200 mm (8 pulgadas)",
+      "priceRange": "45 – 62 € / $42 – $58",
+      "keySpecs": [
+        "Lentes de vidrio óptico crown tallado y pulido de alta nitidez",
+        "Visera amplia diseñada específicamente para caber sobre gafas graduadas",
+        "Cinta acolchada de cuero genuino con ajuste por dial trasero",
+        "Placas intercambiables de 1,5x hasta 3,5x"
+      ],
+      "pros": [
+        "Cero peso sobre tus gafas: ideal si llevas monturas al aire delicadas",
+        "Óptica de vidrio real resistente a disolventes y arañazos",
+        "Bloquea reflejos superiores de lámparas de techo"
+      ],
+      "cons": [
+        "Aprieta alrededor de la cabeza y da más calor en verano que un clip",
+        "No incluye luz LED de serie"
+      ],
+      "analysis": "Aunque este artículo se centra en lupas de clip, es honesto incluir la **Donegan OptiVISOR DA-5** como alternativa directa por un motivo técnico claro: las lupas de pinza no sirven para todo tipo de gafas. Si tus gafas tienen montura al aire (sin aro), puente ultrafino de titanio o cristales muy pesados, colgarles 20 gramos adicionales hará que se te escurran cada minuto. La OptiVISOR está diseñada con una caja frontal ancha pensada para usarse encima de gafas graduadas sin tocarlas, descargando todo el peso en la frente mediante una banda acolchada.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa visera",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventajas-y-limites-de-las-lupas-clip",
+      "heading": "Cuándo elegir una lupa de clip frente a una diadema completa",
+      "level": 2,
+      "paragraphs": [
+        "Quienes llevan gafas graduadas a diario suelen sufrir dos molestias con las gafas-lupa LED tradicionales de Amazon: o bien tienen que quitarse sus propias gafas (viendo borroso por su astigmatismo), o intentan superponer dos monturas sobre las orejas acabando con dolor detrás del pabellón auricular.",
+        "La lupa de clip abatible resuelve esto aprovechando tu propia corrección óptica. Tu ojo sigue mirando a través de tu lente graduada exacta y el clip añade únicamente el aumento extra necesario para trabajar de cerca, con un gesto instantáneo para abatirla hacia arriba."
+      ],
+      "bullets": [
+        "No despeina ni deja marcas en la frente tras sesiones largas.",
+        "Cabe en el bolsillo de una bata o estuche junto a tus gafas.",
+        "Evita el calor y la sudoración de las viseras cerradas en verano."
+      ]
+    },
+    {
+      "id": "compatibilidad-con-gafas-progresivas-y-monturas",
+      "heading": "Gafas progresivas, monturas al aire y riesgo de rayar el antirreflejante",
+      "level": 2,
+      "paragraphs": [
+        "Hay dos aspectos físicos que conviene revisar en tus gafas antes de comprar una lupa de clip. Primero, el **material del puente**: las pinzas de Carson y Eschenbach llevan fundas de goma o silicona para no morder el acetato ni rayar el tratamiento antirreflejante de tus cristales, pero necesitan un puente central mínimamente rígido donde agarrarse.",
+        "Segundo, si usas **lentes progresivas**, ten en cuenta que la zona de lectura está en el tercio inferior del cristal. Al colocar el clip, asegúrate de que la placa abatible quede alineada con la parte baja o media de tus gafas y no demasiado alta; de lo contrario mirarás por la zona de lejos sumada al aumento y te costará más enfocar."
+      ],
+      "callout": {
+        "label": "Precaución con monturas al aire",
+        "text": "Si tus gafas son 'al aire' (sin marco alrededor del cristal, con las lentes atornilladas directamente al puente metálico), evita las lupas de pinza: la presión de la pinza o el peso al abatirlas puede aflojar los tornillos o fisurar el cristal. En ese caso, opta por una visera Donegan OptiVISOR."
+      }
+    },
+    {
+      "id": "que-aumento-elegir-1-7x-2x-o-3x",
+      "heading": "Qué aumento elegir: 1,7x, 2x, 2,5x o 3x según la distancia a tus manos",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente es pedir directamente el modelo de 3x pensando que cuanto más grande mejor. En una lupa de clip binocular, **3x equivale a unas +8 dioptrías** adicionales sobre tus gafas, lo que reduce la distancia de trabajo a apenas 13–15 centímetros de tu cara.",
+        "Esa distancia es fantástica para revisar un reloj o un sello durante diez minutos, pero resulta incómoda si estás pintando miniaturas con pincel largo o soldando con cautín. Para la mayoría de tareas manuales, el punto dulce está entre **2x y 2,25x** (distancia libre de 22 a 28 cm)."
+      ]
+    },
+    {
+      "id": "como-anadir-iluminacion-sin-cargar-la-nariz",
+      "heading": "Por qué las lupas de clip no llevan LED y cómo iluminar bien",
+      "level": 3,
+      "paragraphs": [
+        "Notarás que ni la Carson VisorMag ni la Eschenbach laboCLIP integran LED ni pilas. Es una decisión de diseño deliberada: añadir una batería AAA o de litio multiplicaría el peso en la punta de tus gafas y haría que resbalaran constantemente. La solución más ergonómica es combinar la lupa de clip con una buena lámpara de escritorio neutra (4000K–5000K) o una luz de cuello ligera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: qué lupa de clip comprar para tus gafas graduadas",
+    "paragraphs": [
+      "Si buscas una lupa ligera, económica y eficaz para probar este sistema en modelismo, costura o lectura de planos sobre tus gafas graduadas, la **Carson VisorMag** en versión **2x (VM-12)** o **2,25x (VM-14)** es la recomendación más equilibrada.",
+      "Si trabajas a diario en relojería, restauración o laboratorio y valoras la claridad óptica sin fatiga visual ni arañazos a largo plazo, da el salto a la **Eschenbach laboCLIP** (2x o 2,5x). Y si tus gafas son muy finas o al aire, protege tu montura usando la visera **Donegan OptiVISOR DA-5**."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pueden rayar mis gafas graduadas las lupas de clip?",
+      "answer": "Las de calidad como Carson VisorMag y Eschenbach laboCLIP cubren las mordazas de la pinza con goma o silicona blanda. Si limpias el polvo del puente antes de engancharla y no la arrastras lateralmente sobre el cristal, no rayan el tratamiento antirreflejante."
+    },
+    {
+      "question": "¿Qué aumento de Carson VisorMag es mejor para pintar miniaturas o soldar?",
+      "answer": "El modelo VM-12 (2x) o el VM-14 (2,25x) son los más recomendables porque dejan entre 22 y 28 cm de espacio libre entre tus ojos y el pincel o el soldador."
+    },
+    {
+      "question": "¿Funcionan bien las lupas de clip si tengo astigmatismo?",
+      "answer": "Sí, precisamente esa es su mayor ventaja frente a las gafas-lupa sin graduación: al llevar tus propias gafas debajo, mantienes tu corrección de astigmatismo intacta y evitas dolores de cabeza."
+    },
+    {
+      "question": "¿Se puede usar la lupa de clip con gafas de lectura (presbicia)?",
+      "answer": "Sí, pero ten en cuenta que la potencia óptica se suma. Si llevas gafas de lectura de +2,50 dioptrías y pones un clip de 2x (+4 dioptrías), trabajarás con +6,50 dioptrías combinadas, lo que acortará la distancia de enfoque a unos 15 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

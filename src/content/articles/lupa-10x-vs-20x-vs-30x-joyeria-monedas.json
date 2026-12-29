@@ -1,0 +1,188 @@
+{
+  "id": 110,
+  "slug": "lupa-10x-vs-20x-vs-30x-joyeria-monedas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Lupa 10x vs 20x vs 30x: Campo de Visión y Distancia Focal",
+  "metaDescription": "Tabla comparativa real de diámetro útil, profundidad de campo y comodidad para entender por qué más aumentos en una lupa de bolsillo no siempre es mejor.",
+  "primaryKeyword": "lupa 10x vs 20x vs 30x diferencias",
+  "secondaryKeywords": [
+    "lupa 10x vs 20x vs 30x diferencias guia",
+    "lupa 10x vs 20x vs 30x diferencias explicacion",
+    "lupa 10x vs 20x vs 30x diferencias consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre lupa 10x vs 20x vs 30x diferencias con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x (estándar gemológico) vs 20x vs 30x",
+    "workingDistanceMm": "25 mm (10x) frente a 12 mm (20x) y 6–8 mm (30x)",
+    "lensType": "Triplete acromático aplanático de vidrio óptico",
+    "illumination": "Luz ambiental lateral o LED de ángulo rasante",
+    "outputOrMount": "Lupa plegable de bolsillo (18–21 mm de diámetro)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En joyería y numismática, 10x es el estándar profesional porque ofrece 18–21 mm de lente, 25 mm de distancia focal cómoda y buena profundidad de campo. Al subir a 20x o 30x, la lente se reduce a 10–12 mm, la distancia cae bajo 1 cm y cualquier leve temblor desenfoca la imagen.",
+  "comparisonTable": {
+    "caption": "Diferencias ópticas reales entre lupas de joyero 10x, 20x y 30x",
+    "headers": [
+      "Aumento",
+      "Diámetro típico de lente",
+      "Distancia focal al objeto",
+      "Campo de visión útil",
+      "Comodidad y uso ideal"
+    ],
+    "rows": [
+      [
+        "10x (Estándar GIA/Numismática)",
+        "18 – 21 mm",
+        "25 mm (2,5 cm)",
+        "15 – 18 mm de ancho",
+        "Muy cómoda; gemas, contrastes de oro, monedas y sellos"
+      ],
+      [
+        "20x (Alta ampliación)",
+        "12 – 15 mm",
+        "12 – 14 mm",
+        "6 – 8 mm de ancho",
+        "Exige pulso firme; microinclusiones y errores de cuño"
+      ],
+      [
+        "30x (Extrema en bolsillo)",
+        "8 – 12 mm",
+        "6 – 9 mm",
+        "3 – 4 mm de ancho",
+        "Muy incómoda sin apoyo; bloquea la luz natural"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Referencia 10x",
+      "bestFor": "Numismática, filatelia, gemología y botánica con lente ancha de 21 mm",
+      "category": "Lupa triplete acromática 10x",
+      "magnificationSpec": "10x reales calibrados",
+      "workingDistanceSpec": "25 mm",
+      "priceRange": "35 – 49 € / $38 – $49",
+      "keySpecs": [
+        "Lente triplete de 21 mm en vidrio óptico con tratamiento antirreflejos",
+        "Carcasa metálica plegable resistente y sin holguras",
+        "Campo plano corregido sin distorsión en los bordes"
+      ],
+      "pros": [
+        "Lente de 21 mm muy luminosa y fácil de centrar frente al ojo",
+        "Nitidez de borde a borde superior a cualquier lupa doblete barata"
+      ],
+      "cons": [
+        "Sin luz LED integrada (requiere luz natural o linterna lateral)"
+      ],
+      "analysis": "La BelOMO 10x Triplet demuestra por qué el 10x domina el coleccionismo: su cristal de 21 mm deja entrar mucha luz y permite revisar el busto de una moneda o los punzones de una joya sin pegar el ojo ni oscurecer la pieza.",
+      "queryES": "BelOMO 10x Triplet lupa",
+      "queryUS": "BelOMO 10x Triplet Loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Estándar Joyero",
+      "bestFor": "Tasación profesional de diamantes y relojería de precisión",
+      "category": "Lupa triplete Hastings 10x",
+      "magnificationSpec": "10x reales",
+      "workingDistanceSpec": "25,4 mm (1 pulgada)",
+      "priceRange": "55 – 75 € / $55 – $79",
+      "keySpecs": [
+        "Diseño óptico Hastings de tres lentes cementadas",
+        "Diámetro útil de 15,8 mm libre de aberración cromática",
+        "Cuerpo metálico giratorio de tamaño ultracompacto"
+      ],
+      "pros": [
+        "Fidelidad de color absoluta para graduar diamantes",
+        "Construcción clásica estadounidense muy duradera"
+      ],
+      "cons": [
+        "Lente algo más estrecha que la BelOMO de 21 mm"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x es la referencia histórica en gemología. Su tamaño compacto cabe en el bolsillo relojero y garantiza que ninguna aberración de color falsee el tono de una piedra o la pátina de una moneda.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-optica-por-que-se-encoge",
+      "heading": "Por qué al subir a 20x o 30x la lupa se vuelve casi inutilizable",
+      "level": 2,
+      "paragraphs": [
+        "En una lupa simple o triplete de bolsillo, el aumento es inversamente proporcional a la distancia focal. Para lograr 10x necesitas una distancia focal de unos 25 mm (2,5 cm); para llegar a 20x esa distancia cae a 12,5 mm, y a 30x tienes que acercar el cristal a apenas 8 mm de la moneda o del anillo.",
+        "Al reducir la distancia focal también se reduce el diámetro físico de la lente para evitar aberraciones extremas. Una lupa de 30x suele tener un cristal diminuto de 9 a 12 mm: cuando la pegas a menos de un centímetro del objeto, tu propia mano y la carcasa metálica tapan la luz ambiental."
+      ],
+      "bullets": [
+        "A 10x: tienes 2,5 cm libres para que entre luz lateral y puedas girar la moneda.",
+        "A 20x: la profundidad de campo baja a décimas de milímetro; solo enfocas una cresta del relieve cada vez.",
+        "A 30x: el pulso humano natural provoca vibraciones constantes en la imagen."
+      ]
+    },
+    {
+      "id": "por-que-10x-es-estandar-gemologia-numismatica",
+      "heading": "Por qué 10x es el estándar oficial en gemología y numismática",
+      "level": 2,
+      "paragraphs": [
+        "El Instituto Gemológico de América (GIA) establece el aumento 10x como referencia legal para clasificar la pureza de un diamante (una piedra se considera \"internamente limpia\" si no muestra inclusiones bajo un triplete 10x corregido). En numismática ocurre lo mismo: las casas de subastas y certificadoras gradúan golpes de borde, pátina y marcas de ceca a 10x.",
+        "Una buena lupa triplete de 10x ofrece más detalle útil que una lupa barata de 30x con lente acrílica o doblete sin corregir, porque la resolución óptica real depende de la nitidez y el contraste de las tres lentes cementadas, no solo del número grabado en la carcasa."
+      ],
+      "callout": {
+        "label": "Cuidado con el marketing de 30x/40x",
+        "text": "Muchas lupas económicas de Amazon anuncian 30x o 40x con lentes diminutas de plástico o vidrio simple. En mediciones reales suelen dar entre 12x y 15x reales con muchísima distorsión en los bordes."
+      }
+    },
+    {
+      "id": "cuando-si-conviene-20x-o-30x",
+      "heading": "¿Cuándo tiene sentido comprar una lupa de 20x?",
+      "level": 2,
+      "paragraphs": [
+        "Una lupa de 20x tiene sentido únicamente como segunda lupa de apoyo, nunca como lupa principal. Resulta útil para verificar microinscripciones láser en el filetín de un diamante, comprobar errores de doble troquel muy sutiles en monedas ya localizadas con la de 10x, o revisar el paso de rosca en pivotes de relojería.",
+        "Si necesitas trabajar de forma habitual por encima de 20x, es mucho más cómodo y nítido dar el salto a un microscopio estereoscópico de mesa o a un microscopio digital con soporte fijo, donde no dependes del pulso."
+      ]
+    },
+    {
+      "id": "tecnica-correcta-para-mirar-con-lupa",
+      "heading": "Cómo usar una lupa de joyero para ver el doble de campo",
+      "level": 3,
+      "paragraphs": [
+        "El error más común de los principiantes es estirar el brazo sujetando la lupa cerca de la moneda y mirar desde lejos, como si fuera una lupa de lectura. Con un triplete 10x debes acercar la lupa casi tocando tus pestañas (o el cristal de tus gafas) y acercar el objeto hacia la lente hasta que entre en foco a unos 2,5 cm. Así aprovecharás todo el diámetro visual y evitarás reflejos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué lupa es mejor para ver fechas y marcas de ceca en monedas: 10x o 20x?",
+      "answer": "La de 10x. Permite ver toda la fecha y la ceca juntas en un solo golpe de vista con buena luz ambiental, mientras que la de 20x obliga a acercarse demasiado y reduce el campo a un solo dígito."
+    },
+    {
+      "question": "¿Puedo usar una lupa 10x sin quitarme las gafas graduadas?",
+      "answer": "Sí. Aunque la técnica clásica es acercar la lupa al ojo, si tienes astigmatismo conviene dejar las gafas puestas y apoyar suavemente la carcasa metálica de la lupa contra el borde del cristal de la gafa."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una lupa doblete y una triplete?",
+      "answer": "Una triplete une tres lentes de distintos vidrios ópticos para eliminar los halos de color (aberración cromática) y la curvatura en los bordes. A 10x, la diferencia de nitidez frente a una lupa simple es abismal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

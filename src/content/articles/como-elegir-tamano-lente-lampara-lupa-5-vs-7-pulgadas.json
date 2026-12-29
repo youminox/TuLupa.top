@@ -1,0 +1,185 @@
+{
+  "id": 290,
+  "slug": "como-elegir-tamano-lente-lampara-lupa-5-vs-7-pulgadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Lente de 5\" vs 7\" en Lámparas Lupa: Visión Binocular Real",
+  "metaDescription": "Cómo influye el diámetro del cristal (125 mm vs 175 mm) en poder mirar cómodamente con los dos ojos al mismo tiempo.",
+  "primaryKeyword": "lampara lupa 5 pulgadas vs 7 pulgadas",
+  "secondaryKeywords": [
+    "lampara lupa 5 pulgadas vs 7 pulgadas guia",
+    "lampara lupa 5 pulgadas vs 7 pulgadas explicacion",
+    "lampara lupa 5 pulgadas vs 7 pulgadas consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre lampara lupa 5 pulgadas vs 7 pulgadas con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "3D (1.75x) / 5D (2.25x) en lentes de 125 mm a 175 mm",
+    "workingDistanceMm": "200 mm – 320 mm bajo cabezal",
+    "lensType": "Cristal biconvexo o acrílico de gran diámetro",
+    "illumination": "Anillo LED perimetral 1200 – 2200 lúmenes",
+    "outputOrMount": "Brazo articulado con mordaza de mesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1078,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lámpara lupa de 7 pulgadas (175 mm) ofrece casi el doble de superficie óptica que una de 5 pulgadas (125 mm), lo que permite mirar cómodamente con ambos ojos a distancia normal de escritorio sin ver los bordes del marco ni perder percepción de profundidad. La lente de 5 pulgadas es preferible solo en mesas pequeñas o cuando buscas un brazo más ligero.",
+  "comparisonTable": {
+    "caption": "Comparativa óptica y ergonómica entre lámparas lupa de 5 pulgadas (125 mm) y 7 pulgadas (175 mm)",
+    "headers": [
+      "Diámetro de lente",
+      "Área óptica útil",
+      "Visión binocular a 45 cm",
+      "Peso y brazo",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "5 pulgadas (~125 mm)",
+        "122 cm²",
+        "Justa: exige centrar más la cabeza",
+        "Ligero, brazo articulado compacto",
+        "Escritorios pequeños, uso puntual o estética"
+      ],
+      [
+        "7 pulgadas (~175 mm)",
+        "240 cm² (+96% área)",
+        "Natural y amplia con ambos ojos",
+        "Pesado, requiere mordaza robusta",
+        "Maquetas, pintura, costura y lectura larga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Referencia 7\" Bifocal",
+      "bestFor": "Quien busca una lente amplia de 7 pulgadas con zona puntual 5x sin pagar el tope de gama",
+      "category": "Lámpara lupa LED de 7 pulgadas",
+      "magnificationSpec": "5 dioptrías (2.25x) + recuadro 20D (5x)",
+      "workingDistanceSpec": "200 mm – 250 mm",
+      "priceRange": "85 – 110 € / $89 – $109",
+      "keySpecs": [
+        "Lente principal de 7 pulgadas (178 mm) con bifocal integrado",
+        "1200 lúmenes con 4 niveles de intensidad regulables",
+        "Mordaza metálica reforzada para soportar el peso del cabezal"
+      ],
+      "pros": [
+        "Gran comodidad binocular gracias al diámetro XL",
+        "Permite alternar rápido a 5x para detalles puntuales"
+      ],
+      "cons": [
+        "El pequeño círculo bifocal 5x resta un poco de continuidad en la esquina inferior"
+      ],
+      "analysis": "La Neatfi XL Bifocal de 7 pulgadas demuestra por qué este tamaño cambia la experiencia en mesa: puedes mover las manos por toda una maqueta o una página sin estar moviendo la lámpara cada diez segundos, manteniendo visión estéreo natural con ambos ojos.",
+      "queryES": "Neatfi XL Bifocal lampara lupa 7 pulgadas",
+      "queryUS": "Neatfi XL Bifocal magnifying lamp 7 inch"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "Máxima Nitidez 7\"",
+      "bestFor": "Talleres exigentes, pintura de miniaturas y baja visión que necesitan luz muy potente",
+      "category": "Lámpara lupa profesional 7 pulgadas",
+      "magnificationSpec": "5 dioptrías (2.25x) lente limpia sin bifocal",
+      "workingDistanceSpec": "200 mm – 280 mm",
+      "priceRange": "135 – 165 € / $139 – $169",
+      "keySpecs": [
+        "Lente de cristal limpio de 7 pulgadas sin recuadro bifocal",
+        "Potencia extrema de 2200 lúmenes CRI alto",
+        "Brazo metálico de alta tensión con muelles ocultos"
+      ],
+      "pros": [
+        "Campo visual totalmente despejado de borde a borde",
+        "Iluminación sobrada incluso para tareas de precisión cromática"
+      ],
+      "cons": [
+        "Cabezal pesado: exige un tablero de mesa firme para la mordaza"
+      ],
+      "analysis": "Si no quieres un círculo bifocal interrumpiendo el cristal, la Neatfi Elite HD XL 2200lm ofrece una lente limpia de 7 pulgadas acompañada de una potencia lumínica difícil de igualar en lámparas de escritorio.",
+      "queryES": "Neatfi Elite HD XL 2200lm lampara lupa",
+      "queryUS": "Neatfi Elite HD XL 2200lm magnifying lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matematicas-del-diametro-5-vs-7",
+      "heading": "Por qué 2 pulgadas extra casi duplican lo que ves",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, pasar de 5 pulgadas (125 mm) a 7 pulgadas (175 mm) parece una mejora moderada de un 40%. Sin embargo, en óptica importa la superficie circular del cristal, que crece con el cuadrado del radio: una lente de 7 pulgadas tiene 240 cm² frente a los 122 cm² de una de 5 pulgadas, es decir, un 96% más de área útil.",
+        "Ese margen extra es decisivo cuando trabajas sentado en postura erguida, con los ojos a unos 35 o 45 centímetros por encima de la lente. A esa distancia, el ángulo visual de tus dos ojos necesita un cristal ancho para que el ojo izquierdo y el derecho reciban la imagen ampliada sin chocar con el marco de plástico del anillo LED."
+      ]
+    },
+    {
+      "id": "vision-binocular-y-profundidad",
+      "heading": "Visión binocular real: el secreto para no marearse",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras a través de una lámpara lupa de 5 pulgadas desde lejos, es habitual que un ojo mire por el centro del cristal y el otro quede cerca del borde curvo o del marco. Eso rompe la fusión binocular, aplana la percepción de profundidad y provoca fatiga ocular al cabo de veinte minutos.",
+        "Con un cristal de 7 pulgadas, ambos ojos miran simultáneamente a través de la zona central más plana de la lente. Mantienes la percepción tridimensional exacta para saber a qué milímetro está la punta del pincel, la aguja o el soldador respecto a la pieza."
+      ],
+      "bullets": [
+        "Lente de 7\": ideal si trabajas con las dos manos moviéndose en un área de 10–15 cm.",
+        "Lente de 5\": obliga a reubicar el cabezal más a menudo sobre la pieza.",
+        "En ambas, la zona periférica extrema siempre presenta algo de curvatura; cuanto mayor sea el diámetro, más grande es el centro nítido."
+      ]
+    },
+    {
+      "id": "peso-brazo-y-espacio-mesa",
+      "heading": "El peaje de las 7 pulgadas: peso del cabezal y sujeción en la mesa",
+      "level": 2,
+      "paragraphs": [
+        "No todo son ventajas en el tamaño grande. Un cristal óptico de 175 mm de diámetro y 5 dioptrías pesa bastante más que uno de 125 mm. Para sostener ese cabezal extendido sobre la mesa sin que caiga poco a poco, la lámpara necesita muelles tensores fuertes y una mordaza metálica bien apretada.",
+        "Si tu escritorio es una mesa plegable muy fina, de cristal templado o de aglomerado hueco tipo nido de abeja, apretar la mordaza de una lámpara de 7 pulgadas puede dañar el tablero o hacerla cabecear. En esos casos, una lámpara de 5 pulgadas con base pesada independiente es más segura."
+      ],
+      "callout": {
+        "label": "Regla para mesas finas",
+        "text": "Si montas una lámpara lupa de 7 pulgadas con mordaza en un tablero delicado, intercala dos taquitos de madera fina o goma gruesa arriba y abajo para repartir la presión de la pinza."
+      }
+    },
+    {
+      "id": "dioptrias-y-tamano-lente",
+      "heading": "¿El tamaño de la lente cambia el aumento (3D vs 5D)?",
+      "level": 3,
+      "paragraphs": [
+        "No. El aumento depende de la curvatura del cristal (3 dioptrías = 1.75x, 5 dioptrías = 2.25x), no de su diámetro. Una lente de 7 pulgadas y 5D amplía exactamente lo mismo que una de 5 pulgadas y 5D, pero te permite ver un trozo mucho más grande de tu proyecto al mismo tiempo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una lámpara lupa de 7 pulgadas amplía más que una de 5 pulgadas?",
+      "answer": "No amplía más: si ambas son de 5 dioptrías (2.25x), el tamaño de cada objeto visto a través del cristal es el mismo. La diferencia es que la de 7 pulgadas te muestra casi el doble de superficie sin mover la lámpara."
+    },
+    {
+      "question": "¿Por qué las lámparas de 7 pulgadas casi siempre son 3D o 5D y no 10D?",
+      "answer": "Porque una lente de 10 dioptrías (3.5x) de 175 mm sería gruesísima, pesaría más de dos kilos y sufriría mucha distorsión esférica en los bordes. Por eso los aumentos altos en lámparas de 7 pulgadas se añaden en un pequeño recuadro bifocal."
+    },
+    {
+      "question": "¿Es mejor lente de cristal o de acrílico en 7 pulgadas?",
+      "answer": "El cristal óptico ofrece mayor transparencia, no amarillea con los años y resiste arañazos y salpicaduras de estaño o disolventes. El acrílico solo compensa si necesitas un cabezal ultraligero para moverlo a diario."
+    },
+    {
+      "question": "¿A qué altura se coloca una lámpara lupa de 7 pulgadas sobre la mesa?",
+      "answer": "En modelos de 5 dioptrías (2.25x), la distancia óptima entre la lente y el objeto suele estar entre 20 y 25 centímetros, dejando espacio cómodo para las manos y herramientas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 297,
+  "slug": "lente-barlow-05x-vs-07x-distancia-trabajo",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Lente Barlow 0.5x vs 0.7x: Comparativa de Ergonomía y Espacio",
+  "metaDescription": "Enfrentamos las dos lentes auxiliares más populares en microsoldadura: distancia libre real (165 vs 120 mm), pérdida de aumento y postura de cuello en el banco.",
+  "primaryKeyword": "lente barlow 0.5x vs 0.7x",
+  "secondaryKeywords": [
+    "comparativa barlow 0.5x 0.7x",
+    "wd165 vs wd120 microsoldadura",
+    "que lente auxiliar comprar microscopio",
+    "barlow 0.5x altura silla"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir lente barlow 0.5x vs 0.7x con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Lente Barlow 0.5x WD165 48mm",
+    "Lente Barlow 0.7x WD120 48mm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Multiplica por 0,5x o 0,7x el aumento base (ej. 7x–45x pasa a 3.5x–22.5x o 4.9x–31.5x)",
+    "workingDistanceMm": "165 mm (0.5x WD165) vs 120 mm (0.7x WD120)",
+    "lensType": "Objetivo auxiliar acromático roscado M48x0.75",
+    "illumination": "Compatible con anillos LED de 48 mm o fijación por tornillos",
+    "outputOrMount": "Rosca estándar 48 mm para cabezales binoculares/trinoculares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1335,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lente Barlow 0.5x (WD165) amplía la distancia de trabajo hasta 165 mm y duplica el campo visual, siendo ideal para placas grandes y boquillas largas de aire caliente, aunque obliga a subir bastante el cabezal y la silla. La Barlow 0.7x (WD120) ofrece 120 mm libres con menos pérdida de aumento (30 % en lugar de 50 %) y mantiene los oculares a una altura mucho más natural para microsoldadura SMD fina en mesa estándar.",
+  "comparisonTable": {
+    "caption": "Lente Barlow 0.5x WD165 frente a Lente Barlow 0.7x WD120 en estereomicroscopios",
+    "headers": [
+      "Especificación",
+      "Sin lente Barlow (1.0x)",
+      "Lente Barlow 0.7x (WD120)",
+      "Lente Barlow 0.5x (WD165)",
+      "Impacto en el taller"
+    ],
+    "rows": [
+      [
+        "Distancia de trabajo",
+        "100 mm",
+        "120 mm (+20 %)",
+        "165 mm (+65 %)",
+        "Espacio para soldador y pistola de calor"
+      ],
+      [
+        "Rango zoom (base 7x–45x)",
+        "7x – 45x",
+        "4,9x – 31,5x",
+        "3,5x – 22,5x",
+        "0.5x recorta la mitad del aumento máximo"
+      ],
+      [
+        "Campo visual a mínimo zoom",
+        "~28 mm",
+        "~40 mm",
+        "~57 mm",
+        "0.5x abarca placas de móvil enteras"
+      ],
+      [
+        "Altura columna necesaria",
+        "Baja (18–20 cm)",
+        "Media (22–24 cm)",
+        "Alta (27–32 cm)",
+        "0.5x exige brazo articulado o poste largo"
+      ],
+      [
+        "Postura de cuello",
+        "Estándar",
+        "Cómoda en silla normal",
+        "Obliga a bajar la silla o subir mesa",
+        "0.7x suele ser más ergonómica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lente Barlow 0.5x WD165 (48 mm)",
+      "badge": "Máximo Espacio",
+      "bestFor": "Trabajar con pistola de aire caliente, placas base de portátil grandes y objetos voluminosos",
+      "category": "Lente auxiliar reductora 0.5x",
+      "magnificationSpec": "Factor 0,5x (duplica el campo visual)",
+      "workingDistanceSpec": "165 mm libres bajo el objetivo",
+      "priceRange": "20 – 32 € / $22 – $35",
+      "keySpecs": [
+        "Rosca estándar M48x0.75 (48 mm) metálica anodizada",
+        "Cristal óptico con recubrimiento antirreflejo azulado",
+        "Aumenta la distancia de trabajo de 100 mm a 165 mm",
+        "Permite roscar en la parte inferior un anillo LED de 48 mm"
+      ],
+      "pros": [
+        "Espacio amplísimo para inclinar pinzas largas y boquillas BGA sin chocar",
+        "Campo visual enorme: ves circuitos integrados completos y zonas vecinas",
+        "Protege la óptica interna del cabezal frente a salpicaduras de flux"
+      ],
+      "cons": [
+        "Reduce a la mitad el aumento máximo (45x cae a 22,5x)",
+        "En postes cortos de serie puede quedarse sin recorrido suficiente para enfocar",
+        "Eleva los oculares unos 65 mm extra, pudiendo forzar el cuello si la mesa es alta"
+      ],
+      "analysis": "La lente Barlow 0.5x WD165 es la favorita de quienes reparan consolas, portátiles y placas de gran tamaño donde necesitas mover la pistola de aire caliente con libertad sin acercar el calor al microscopio. Al ampliar la distancia libre a 16,5 centímetros, prácticamente nunca golpearás la lente con el cautín. Eso sí, ten muy en cuenta la altura de tu columna: en bases estándar de 25 cm puede que tengas que colocar el cabezal casi arriba del todo para lograr foco.",
+      "queryES": "lente barlow 0.5x 48mm wd165 microscopio",
+      "queryUS": "0.5x Barlow lens 48mm WD165 microscope"
+    },
+    {
+      "name": "Lente Barlow 0.7x WD120 (48 mm)",
+      "badge": "Equilibrio Ergonómico",
+      "bestFor": "Microsoldadura diaria en móviles, relojería y SMD 0201/0402 en mesas estándar",
+      "category": "Lente auxiliar reductora 0.7x",
+      "magnificationSpec": "Factor 0,7x (reduce solo un 30 % el aumento)",
+      "workingDistanceSpec": "120 mm libres bajo el objetivo",
+      "priceRange": "22 – 35 € / $24 – $38",
+      "keySpecs": [
+        "Rosca M48x0.75 compatible con AmScope, Swift, Eakins y cabezales simul-focal",
+        "Óptica de vidrio corregida para mínima distorsión de barril",
+        "Aumenta la distancia de trabajo de 100 mm a 120 mm",
+        "Menor peso y longitud que las lentes 0.5x"
+      ],
+      "pros": [
+        "Conserva hasta 31,5x en un cabezal 7x–45x, ideal para pistas diminutas y pads BGA",
+        "Altura de oculares mucho más cómoda sin bajar la silla al suelo",
+        "Enfoca sin problemas incluso en columnas verticales estándar"
+      ],
+      "cons": [
+        "Los 120 mm siguen exigiendo algo de cuidado con boquillas de aire muy verticales",
+        "Campo visual menor que la versión 0.5x"
+      ],
+      "analysis": "La lente Barlow 0.7x WD120 es la elección secreta de muchos técnicos profesionales de telefonía móvil. Aunque sobre el papel solo suma 20 mm frente a los 100 mm de serie (pasando a 120 mm), en la práctica marca la diferencia entre chocar el cautín y trabajar fluido, sin sacrificar tanto aumento ni obligarte a estirar la espalda para alcanzar los oculares. Con un cabezal 7x–45x mantienes 31,5x reales, más que suficiente para soldar puentes de cobre de 0,02 mm.",
+      "queryES": "lente barlow 0.7x 48mm wd120 microscopio",
+      "queryUS": "0.7x Barlow lens 48mm WD120 microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-y-altura-de-columna",
+      "heading": "El factor olvidado: cómo cambia la postura de tu cuello y espalda",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees en un foro que «la Barlow 0.5x es obligatoria para soldar», rara vez te advierten del impacto ergonómico. Subir el punto de enfoque de 100 mm a 165 mm significa elevar todo el cabezal del microscopio —y por tanto los oculares— 6,5 centímetros hacia el techo.",
+        "Si trabajas en un escritorio convencional de 75 cm de altura, esos 6,5 cm extra pueden obligarte a estirar el cuello hacia arriba o a subir la silla hasta que tus rodillas choquen con la mesa. Con la Barlow 0.7x (120 mm), la subida es de apenas 2 centímetros, manteniendo una postura cervical mucho más relajada durante jornadas de seis u ocho horas."
+      ],
+      "bullets": [
+        "Mesa estándar + base plana: la 0.7x WD120 encaja sin cambiar de silla.",
+        "Mesa baja o brazo articulado inclinado: la 0.5x WD165 brilla sin forzar el cuello.",
+        "Comprueba la altura del poste vertical: la 0.5x necesita al menos 28–30 cm de columna útil."
+      ]
+    },
+    {
+      "id": "perdida-de-aumento-y-luz",
+      "heading": "Pérdida de aumento y luminosidad: 31.5x vs 22.5x",
+      "level": 2,
+      "paragraphs": [
+        "En un estereomicroscopio zoom clásico de 7x–45x con oculares WF10x, cada lente Barlow multiplica tanto el mínimo como el máximo. Con la 0.5x pasas a 3.5x–22.5x; con la 0.7x pasas a 4.9x–31.5x.",
+        "Para placas grandes, relojes o minerales voluminosos, bajar a 3.5x con la 0.5x es fantástico porque ves toda la pieza entera. Sin embargo, al hacer microsoldadura de precisión en chips BGA o conectores FPC de teléfonos, 22.5x puede quedarse algo justo y obligarte a cambiar a oculares WF15x o WF20x (que oscurecen la imagen). La 0.7x conserva 31.5x nítidos y luminosos."
+      ],
+      "callout": {
+        "label": "Nota sobre la cámara trinocular",
+        "text": "La lente Barlow afecta por igual a los oculares y al puerto trinocular de la cámara. Si usas un adaptador C-mount 0.5x en la cámara y añades una Barlow 0.5x abajo, el campo en el monitor será amplísimo pero los detalles pequeños se verán reducidos."
+      }
+    },
+    {
+      "id": "compatibilidad-anillo-led-y-rosca",
+      "heading": "Rosca M48x0.75 y montaje del anillo de luz LED",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Barlow 0.5x como la 0.7x estándar utilizan rosca macho M48x0.75 (48 mm) para enroscarse bajo el objetivo del estereomicroscopio. Asegúrate de que la lente que compres tenga también rosca hembra en su cara inferior o un borde liso donde sujetar tu anillo de 144 LED.",
+        "Recuerda que al alejar la lente a 165 mm con la 0.5x, el anillo LED también queda más lejos de la placa, por lo que necesitarás subir un 20–30 % la potencia del regulador de luz para obtener el mismo brillo que a 100 mm."
+      ]
+    },
+    {
+      "id": "puedo-tener-ambas-lentes",
+      "heading": "¿Se pueden intercambiar o combinar según el trabajo?",
+      "level": 3,
+      "paragraphs": [
+        "Sí, enroscar y desenroscar una lente Barlow lleva apenas diez segundos. Muchos técnicos mantienen puesta la 0.7x WD120 para el 85 % del día (diagnóstico y microsoldadura fina) y guardan la 0.5x WD165 en el cajón para cuando entra una placa base de portátil, una tarjeta gráfica o una pieza grande que exige pistola de calor a máxima distancia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: cuál comprar primero, ¿Barlow 0.5x o 0.7x?",
+    "paragraphs": [
+      "Elige la Lente Barlow 0.7x WD120 si trabajas principalmente con placas de smartphones, electrónica pequeña, relojería o joyería sobre una mesa de altura estándar, y no quieres perder aumento máximo ni elevar demasiado los oculares.",
+      "Elige la Lente Barlow 0.5x WD165 si reparas placas grandes (portátiles, consolas, automoción), utilizas pistola de aire caliente de forma continua o cuentas con un brazo articulado largo y silla regulable donde 165 mm de espacio libre te den total libertad de movimiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La rosca de 48 mm sirve para cualquier estereomicroscopio?",
+      "answer": "Sirve para la inmensa mayoría de estereomicroscopios zoom modernos (AmScope serie SM/ZM, Swift, Omano, Eakins, Mechanic, Relife). Conviene medir o revisar el manual por si tu modelo antiguo usa rosca de 42 mm o 50 mm."
+    },
+    {
+      "question": "¿Puedo apilar una lente Barlow 0.5x y una 0.7x a la vez?",
+      "answer": "No es recomendable. Aunque físicamente enrosquen, duplicar vidrios auxiliares provoca viñeteo severo, aberración cromática y una distancia de trabajo tan larga que no podrás enfocar en un soporte de mesa."
+    },
+    {
+      "question": "¿La lente Barlow protege el microscopio del humo de flux?",
+      "answer": "Sí, actúa como barrera física frente al objetivo principal, aunque su recubrimiento antirreflejo también debe limpiarse semanalmente con líquido óptico si sueldas sin extractor de humos."
+    },
+    {
+      "question": "¿Qué pasa si pongo una Barlow 0.5x en una columna corta?",
+      "answer": "Si el poste vertical mide menos de 25 cm, es probable que el cabezal llegue al tope superior antes de alcanzar los 165 mm de distancia necesarios para enfocar sobre la mesa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

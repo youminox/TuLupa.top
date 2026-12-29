@@ -1,0 +1,184 @@
+{
+  "id": 238,
+  "slug": "iluminacion-oscura-campo-oscuro-gemas-lupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Cómo Iluminar Piedras Preciosas para Ver Inclusiones con Lupa",
+  "metaDescription": "Uso de luz lateral sobre fondo oscuro frente a luz directa superior para revelar fracturas internas, plumas y tratamientos en gemas.",
+  "primaryKeyword": "iluminacion adecuada revisar diamantes gemas",
+  "secondaryKeywords": [
+    "iluminacion adecuada revisar diamantes gemas guia",
+    "iluminacion adecuada revisar diamantes gemas explicacion",
+    "iluminacion adecuada revisar diamantes gemas consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre iluminacion adecuada revisar diamantes gemas con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x estándar gemológico (triplete acromático corregido)",
+    "workingDistanceMm": "18 mm – 25 mm desde la lente a la piedra",
+    "lensType": "Triplete acromático y aplanático con cuerpo negro mate antirreflejos",
+    "illumination": "Luz lateral oblicua (campo oscuro) + luz difusa blanca 5500K",
+    "outputOrMount": "Lupa plegable de bolsillo + pinza gemológica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1094,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para detectar inclusiones, plumas, burbujas y tratamientos en diamantes o gemas de color con una lupa 10x, nunca apuntes una linterna LED directamente desde arriba sobre la tabla: eso solo provoca destellos en las facetas. Usa iluminación lateral oblicua (a 45–90 grados respecto al eje visual) colocando un fondo negro mate detrás de la piedra para crear un efecto de campo oscuro portátil.",
+  "comparisonTable": {
+    "caption": "Técnicas de iluminación gemológica con lupa 10x y qué revela cada una",
+    "headers": [
+      "Tipo de iluminación",
+      "Ángulo respecto a la lupa",
+      "Fondo recomendado",
+      "Qué revela mejor"
+    ],
+    "rows": [
+      [
+        "Campo oscuro portátil (lateral)",
+        "45° – 90° lateral desde abajo",
+        "Negro mate (terciopelo o cartulina)",
+        "Plumas, cristales incluidos, agujas de rutilo y burbujas de vidrio"
+      ],
+      [
+        "Luz difusa transmitida",
+        "Desde atrás (papel blanco translúcido)",
+        "Blanco difuso",
+        "Zonación de color, bandas de crecimiento y relleno de fisuras"
+      ],
+      [
+        "Luz reflejada rasante (brillo)",
+        "Ángulo bajo sobre la superficie",
+        "Indiferente",
+        "Líneas de pulido, melladuras en aristas y relleno en fracturas superficiales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Favorita Campo",
+      "bestFor": "Tasadores, compradores de gemas y geólogos que buscan gran campo visual 21 mm",
+      "category": "Lupa triplete 10x de bolsillo",
+      "magnificationSpec": "10x real (triplete acromático)",
+      "workingDistanceSpec": "~20 mm",
+      "priceRange": "38 – 55 € / $39 – $58",
+      "keySpecs": [
+        "Lente de 21 mm con recubrimiento antirreflejos y cuerpo negro mate",
+        "Óptica corregida de borde a borde sin aberración cromática",
+        "Carcasa metálica plegable resistente al polvo"
+      ],
+      "pros": [
+        "El diámetro de 21 mm facilita orientar la piedra y captar luz lateral",
+        "Acabado interior negro que evita reflejos parásitos en el barrilete"
+      ],
+      "cons": [
+        "No incluye luz LED integrada (en gemología se prefiere linterna externa orientable)"
+      ],
+      "analysis": "La BelOMO 10x Triplet es una herramienta de referencia para revisar piedras sueltas y montadas gracias a su lente ancha de 21 mm y su interior negro mate. Al carecer de LEDs frontales fijos pegados al aro, te obliga a iluminar con una pequeña linterna externa desde el lateral mientras sujetas la gema sobre un paño oscuro, logrando una nitidez muy superior a la de cualquier lupa con luz frontal.",
+      "queryES": "BelOMO 10x Triplet lupa joyero",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Estándar GIA",
+      "bestFor": "Graduación profesional de diamantes y precisión óptica sin distorsión",
+      "category": "Lupa triplete Hastings 10x",
+      "magnificationSpec": "10x real (15,8 mm de lente)",
+      "workingDistanceSpec": "25,4 mm (1 pulgada)",
+      "priceRange": "50 – 75 € / $49 – $72",
+      "keySpecs": [
+        "Diseño óptico Hastings de tres elementos cementados",
+        "Campo plano libre de curvatura y halos de color",
+        "Cuerpo compacto de acero inoxidable"
+      ],
+      "pros": [
+        "Definición de laboratorio en el centro y en los bordes",
+        "Distancia focal de 25 mm muy cómoda para manipular pinzas"
+      ],
+      "cons": [
+        "Lente más estrecha (15,8 mm) que la BelOMO, requiere algo más de práctica"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x es el estándar clásico en escuelas de gemología. Sus tres lentes cementadas eliminan la aberración cromática que en lupas baratas tiñe de azul o naranja las aristas de un diamante, permitiéndote distinguir al instante una inclusión natural de un reflejo falso.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x lupa",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-luz-directa-lupa-led",
+      "heading": "Por qué las lupas con LED frontal integrado ocultan las inclusiones",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lupas económicas llevan seis pequeños LEDs blancos rodeando la lente. Para leer un contraste en un anillo de oro o revisar un circuito, esa luz frontal es práctica. Pero cuando apuntas esa misma luz directa sobre la tabla plana de un diamante o un zafiro, las facetas devuelven un destello cegador hacia tu ojo.",
+        "Ese brillo superficial anula el contraste interno: una fractura llena de aire o un pequeño cristal de circón en el interior de la piedra quedan completamente tapados por el fuego y la reflexión de las facetas superiores."
+      ],
+      "bullets": [
+        "Luz frontal: rebota en la tabla y satura la vista.",
+        "Luz lateral sobre fondo oscuro: entra por el filetín o el pabellón e ilumina solo las imperfecciones internas.",
+        "Temperatura de color ideal: blanco neutro entre 5000K y 6000K (sin tintes amarillos ni azules)."
+      ]
+    },
+    {
+      "id": "tecnica-campo-oscuro-portatil",
+      "heading": "Cómo recrear un microscopio de campo oscuro en tu mano paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un microscopio gemológico de 1.500 euros para aplicar campo oscuro. Toma la piedra con unas pinzas gemológicas de punta fina (o sujeta el anillo) y colócala delante de un fondo negro mate: sirve una cartulina negra, una cartera oscura o la propia chaqueta.",
+        "Sostén tu lupa triplete 10x pegada a tu ojo (a unos 2–3 cm) y acerca la piedra al punto focal (~20–25 mm de la lente). Con la otra mano, o apoyando una pequeña linterna LED tipo bolígrafo sobre la mesa, dirige el haz de luz desde un lado a unos 90 grados, entrando por el costado (pabellón) de la gema. Al instante, el cuerpo de la gema parecerá oscuro mientras cualquier grieta, pluma, nube o burbuja brillará en blanco intenso."
+      ],
+      "callout": {
+        "label": "Postura estable sin temblores",
+        "text": "Apoya los pulgares o los cantos de ambas manos entre sí al sujetar la lupa y las pinzas. Ese puente físico elimina el microtemblor del pulso y multiplica tu capacidad para enfocar inclusiones de décimas de milímetro."
+      }
+    },
+    {
+      "id": "luz-difusa-y-luz-rasante",
+      "heading": "Cuándo cambiar a luz difusa trasera o luz rasante en la superficie",
+      "level": 2,
+      "paragraphs": [
+        "El campo oscuro lateral es el rey para inclusiones sólidas y fracturas, pero hay dos defectos que se ven mejor cambiando de técnica. Si sospechas que un rubí o una esmeralda tienen relleno de vidrio o aceite, inclina la piedra para hacer rebotar una luz suave directamente sobre la superficie de una faceta: verás diferencias de brillo o un efecto flash azulado/naranja justo donde la grieta aflora a la superficie.",
+        "Por otro lado, para detectar bandas de color rectas (típicas de piedras naturales) frente a estrías curvas de crecimiento (propias de corindones sintéticos Flame Fusion), coloca una hoja de papel blanco o un difusor delante de la lámpara y observa la gema a contraluz con luz blanca difusa."
+      ]
+    },
+    {
+      "id": "limpieza-previa-gema",
+      "heading": "El paso previo que evita confundir polvo con inclusiones",
+      "level": 3,
+      "paragraphs": [
+        "Antes de graduar una piedra, límpiala siempre con un paño de microfibra sin pelusa o alcohol isopropílico. Una mota de polvo o una huella dactilar en el pabellón de la gema se ilumina con la luz lateral exactamente igual que una inclusión interna, llevando a errores de tasación si no mueves ligeramente el ángulo para comprobar si está por fuera o por dentro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las lupas profesionales de gemología son siempre 10x y no 20x o 30x?",
+      "answer": "El estándar internacional (GIA, CIBJO, HRD) fija el 10x como aumento oficial para clasificar la pureza de un diamante. Con 20x o 30x la profundidad de campo se reduce a fracciones de milímetro y el campo visual es tan estrecho que cuesta recorrer la piedra."
+    },
+    {
+      "question": "¿Sirve la linterna del teléfono móvil para revisar gemas?",
+      "answer": "Sirve en un apuro apoyando el móvil boca arriba sobre la mesa y tapando parte del haz con una tarjeta negra para crear luz lateral, aunque una linterna pequeña tipo lápiz (penlight) es mucho más cómoda de dirigir."
+    },
+    {
+      "question": "¿Por qué el interior de una buena lupa debe ser negro mate y no plateado?",
+      "answer": "Un aro metálico cromado alrededor de la lente refleja la luz lateral hacia tus ojos y reduce el contraste de la gema. El acabado negro mate absorbe los reflejos parásitos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

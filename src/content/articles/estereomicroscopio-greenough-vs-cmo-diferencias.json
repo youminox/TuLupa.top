@@ -1,0 +1,190 @@
+{
+  "id": 252,
+  "slug": "estereomicroscopio-greenough-vs-cmo-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Estereomicroscopio Greenough vs CMO: Qué Óptica Necesitas",
+  "metaDescription": "Entiende los dos diseños internos de lupas binoculares 3D: por qué Greenough domina en talleres y escuelas y cuándo se justifica el sistema CMO.",
+  "primaryKeyword": "estereomicroscopio greenough vs cmo",
+  "secondaryKeywords": [
+    "estereomicroscopio greenough vs cmo guia",
+    "estereomicroscopio greenough vs cmo explicacion",
+    "estereomicroscopio greenough vs cmo consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre estereomicroscopio greenough vs cmo con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "Bresser Junior Biolux SEL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "7x – 45x típico en estereomicroscopios (40x – 1000x en biológicos)",
+    "workingDistanceMm": "95 mm – 165 mm en estéreo 3D",
+    "lensType": "Doble trayectoria convergente (Greenough) u objetivo común paralelo (CMO)",
+    "illumination": "Luz reflejada superior / transmitida inferior",
+    "outputOrMount": "Cabezal binocular o trinocular"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 978,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los estereomicroscopios Greenough utilizan dos tubos ópticos independientes inclinados en ángulo de V que ofrecen gran profundidad de campo, compacidad y precio accesible, dominando en talleres de microsoldadura, escuelas y gemología. Los sistemas CMO (Objetivo Principal Común) emplean una sola lente frontal grande con trayectorias paralelas para acoplar módulos de fluorescencia o fotografía avanzada, duplicando o triplicando el coste.",
+  "comparisonTable": {
+    "caption": "Diferencias ópticas, ergonómicas y de precio entre diseño Greenough y CMO",
+    "headers": [
+      "Característica",
+      "Sistema Greenough",
+      "Sistema CMO (Galileano)"
+    ],
+    "rows": [
+      [
+        "Trayectoria óptica",
+        "Dos caminos inclinados (~10°–12°)",
+        "Dos caminos paralelos tras un objetivo único"
+      ],
+      [
+        "Profundidad de campo",
+        "Muy alta (ideal relieve y soldadura)",
+        "Media-alta con plano focal muy plano"
+      ],
+      [
+        "Modularidad / Accesorios",
+        "Básica (lentes Barlow y anillos LED)",
+        "Total (divisores coaxiales, fluorescencia)"
+      ],
+      [
+        "Fotografía por un canal",
+        "Ligeramente inclinada respecto al eje",
+        "Perfectamente perpendicular al plano"
+      ],
+      [
+        "Rango de precio habitual",
+        "150 – 600 € / $160 – $650",
+        "1.200 – 6.000+ € / $1.300 – $6.500+"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope M150C-I",
+      "badge": "Biológico Escolar",
+      "bestFor": "Estudiantes que buscan microscopio compuesto biológico (no estéreo) para células y bacterias",
+      "category": "Microscopio óptico monocular 40x–1000x",
+      "magnificationSpec": "40x, 100x, 250x, 400x, 1000x",
+      "workingDistanceSpec": "< 1 mm (portaobjetos con luz transmitida)",
+      "priceRange": "95 – 125 € / $99 – $130",
+      "keySpecs": [
+        "Cuerpo metálico completo con objetivos acromáticos 4x, 10x y 40x",
+        "Iluminación LED regulable con condensador de lente única",
+        "Enfoque grueso y fino coaxial"
+      ],
+      "pros": [
+        "Permite observar células, sangre o levaduras imposibles en un estéreo",
+        "Mecánica sólida y duradera para estudiantes"
+      ],
+      "cons": [
+        "No ofrece visión 3D ni sirve para objetos opacos como placas o monedas"
+      ],
+      "analysis": "Antes de elegir entre Greenough o CMO, conviene asegurarse de que realmente necesitas un estereomicroscopio 3D (7x–45x). Si tu objetivo escolar son preparaciones biológicas transparentes a 400x o 1000x, un compuesto clásico como el AmScope M150C-I es la herramienta adecuada.",
+      "queryES": "AmScope M150C-I microscopio biologico",
+      "queryUS": "AmScope M150C-I biological microscope"
+    },
+    {
+      "name": "Bresser Junior Biolux SEL",
+      "badge": "Kit Iniciación",
+      "bestFor": "Iniciación juvenil en microscopía biológica con accesorios y adaptador de móvil",
+      "category": "Microscopio escolar con maletín",
+      "magnificationSpec": "40x – 1600x (con lente Barlow 2x)",
+      "workingDistanceSpec": "Portaobjetos finos (y luz superior básica en 40x)",
+      "priceRange": "85 – 115 € / $90 – $120",
+      "keySpecs": [
+        "Incluye maletín rígido, portaobjetos y soporte para smartphone",
+        "Doble iluminación LED superior e inferior",
+        "Objetivos 4x, 10x y 40x con oculares intercambiables"
+      ],
+      "pros": [
+        "Todo incluido para empezar el primer día en casa",
+        "Ligero y fácil de transportar en su maletín"
+      ],
+      "cons": [
+        "Su luz superior no sustituye a un estereomicroscopio Greenough para soldar o tallar"
+      ],
+      "analysis": "El Bresser Junior Biolux SEL cubre la curiosidad científica infantil y escolar en biología básica. Aunque incluye un pequeño LED superior para mirar objetos pequeños a 40x, su arquitectura es biológica monocular, muy distinta a la visión binocular 3D de un Greenough.",
+      "queryES": "Bresser Junior Biolux SEL microscopio",
+      "queryUS": "Bresser Junior Biolux SEL microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sistema-greenough",
+      "heading": "El sistema Greenough: dos microscopios completos en ángulo de V",
+      "level": 2,
+      "paragraphs": [
+        "Inventado a finales del siglo XIX por Horatio Saltonstall Greenough, este diseño es el más ingenioso y extendido en las lupas binoculares de 7x a 45x. En su interior no hay un gran objetivo único, sino dos conjuntos ópticos gemelos completos —cada uno con su propio objetivo y su propio par de prismas— montados ligeramente inclinados hacia el centro (normalmente entre 10 y 12 grados).",
+        "Al mirar por ambos oculares, tu cerebro fusiona esas dos imágenes tomadas desde ángulos distintos y reconstruye una sensación tridimensional (estereoscópica) inmediata. Gracias a su diseño compacto y a la ausencia de grandes lentes frontales corregidas, un Greenough de calidad como los AmScope SM, Swift o Leica A60 ofrece una nitidez y profundidad de campo soberbias a un precio razonable."
+      ],
+      "bullets": [
+        "Gran profundidad de campo: ves enfocados a la vez la punta del soldador y la placa.",
+        "Cabezal estilizado en la parte inferior: deja espacio visual alrededor de tus manos.",
+        "Mejor relación calidad-precio para electrónica, relojería, entomología y enseñanza."
+      ]
+    },
+    {
+      "id": "como-funciona-sistema-cmo",
+      "heading": "El sistema CMO (Common Main Objective): trayectorias paralelas",
+      "level": 2,
+      "paragraphs": [
+        "Un estereomicroscopio CMO (también llamado diseño Galileano) coloca una única lente objetivo grande y muy corregida en la parte inferior, compartida por ambos ojos. La luz sube por dos canales completamente paralelos (llamados espacio infinito) antes de entrar en los oculares.",
+        "¿Por qué se fabrica un sistema más grande y mucho más caro? Porque ese espacio paralelo entre el objetivo y el cabezal permite intercalar módulos intermedios como si fueran piezas de Lego: iluminadores coaxiales sin sombras, cubos de fluorescencia para investigación biomédica, tubos de dibujo o salidas fotográficas perfectamente perpendiculares al plano de la muestra."
+      ]
+    },
+    {
+      "id": "diferencias-practicas-fotografia-fatiga",
+      "heading": "Fotografía trinocular y planitud de campo: dónde gana el CMO",
+      "level": 2,
+      "paragraphs": [
+        "En un microscopio Greenough trinocular, la cámara toma la imagen a través de uno de los dos canales inclinados (unos 5–6 grados respecto a la vertical). Para reparar placas o enseñar en pantalla eso es irrelevante, pero si haces apilamiento de enfoque (focus stacking) de insectos o mediciones metrológicas de alta precisión, esa ligera inclinación provoca un pequeño desplazamiento lateral al subir o bajar el enfoque.",
+        "En un CMO, como el objetivo único mira recto hacia abajo y los canales son paralelos, el plano focal es extremadamente plano y libre de inclinación geométrica. Además, permite acoplar objetivos planapocromáticos intercambiables de altísima apertura numérica."
+      ],
+      "callout": {
+        "label": "No confundas estereomicroscopio con biológico",
+        "text": "Tanto Greenough como CMO son estereomicroscopios de bajo-medio aumento (7x a 90x) para objetos opacos en 3D. Si quieres ver bacterias o glóbulos rojos a 400x–1000x, necesitas un microscopio biológico compuesto tradicional."
+      }
+    },
+    {
+      "id": "cual-necesitas-en-la-practica",
+      "heading": "Cuál necesitas realmente según tu presupuesto y trabajo",
+      "level": 3,
+      "paragraphs": [
+        "Para el 95% de usuarios de taller, microsoldadura, joyería, gemología, geología y docencia, el diseño Greenough es la elección óptima: cuesta una fracción que un CMO, tiene menos peso sobre brazos articulados y ofrece una sensación 3D natural y descansada. Reserva el salto a un CMO únicamente si trabajas en investigación con fluorescencia, metrología industrial certificada o macrofotografía científica extrema."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué los estereomicroscopios de microsoldadura son casi todos Greenough?",
+      "answer": "Porque ofrecen una visión 3D muy profunda, un cabezal estrecho que no estorba al usar la pistola de aire caliente y una calidad óptica excelente entre 200 y 500 euros, sin el sobreprecio de los módulos científicos CMO."
+    },
+    {
+      "question": "¿Un microscopio CMO tiene mejor sensación 3D que un Greenough?",
+      "answer": "No necesariamente. De hecho, muchos técnicos prefieren la sensación estereoscópica natural y la gran profundidad de campo del sistema Greenough para trabajar con herramientas manuales."
+    },
+    {
+      "question": "¿Puedo usar un estereomicroscopio Greenough para ver células o bacterias?",
+      "answer": "No. Los estereomicroscopios trabajan normalmente entre 7x y 45x (hasta 90x con oculares 20x), insuficientes para microorganismos. Para biología celular necesitas un microscopio compuesto biológico de 40x a 1000x."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

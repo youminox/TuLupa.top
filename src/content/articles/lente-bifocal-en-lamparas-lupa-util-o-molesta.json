@@ -1,0 +1,194 @@
+{
+  "id": 194,
+  "slug": "lente-bifocal-en-lamparas-lupa-util-o-molesta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Lente Bifocal en Lámparas Lupa: ¿Útil o Distractora?",
+  "metaDescription": "Cuándo ayuda un pequeño inserto de mayor aumento (8D/12D) integrado en una lente principal 3D/5D y cuándo conviene una lente uniforme.",
+  "primaryKeyword": "lupa mesa bifocal ventajas desventajas",
+  "secondaryKeywords": [
+    "lupa mesa bifocal ventajas desventajas guia",
+    "lupa mesa bifocal ventajas desventajas explicacion",
+    "lupa mesa bifocal ventajas desventajas consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre lupa mesa bifocal ventajas desventajas con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "3D/5D principal (1,75x–2,25x) + inserto 8D/12D (3x–4x)",
+    "workingDistanceMm": "200 – 330 mm (principal) vs 80 – 125 mm (inserto)",
+    "lensType": "Vidrio o acrílico con lupa secundaria encastrada",
+    "illumination": "Aro LED SMD perimetral (1200 – 2200 lúmenes)",
+    "outputOrMount": "Brazo articulado con pinza de mesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1054,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lámpara lupa bifocal —que integra un pequeño círculo de 8D o 12D (3x–4x) dentro de una lente principal de 3D o 5D (1,75x–2,25x)— es útil para inspecciones puntuales como leer códigos de resistencias, revisar astillas o comprobar puntos de costura. Sin embargo, para lectura continua, pintura de miniaturas o soldadura prolongada resulta distractora porque corta la parte inferior del campo visual y obliga a cambiar la distancia focal cada vez que bajas la vista.",
+  "comparisonTable": {
+    "caption": "Comparativa práctica: lámpara lupa bifocal frente a lámpara de lente uniforme",
+    "headers": [
+      "Criterio de uso",
+      "Lente bifocal (ej. 5D + 20D)",
+      "Lente uniforme (ej. 5D pura)",
+      "Cuál conviene"
+    ],
+    "rows": [
+      [
+        "Pintura de miniaturas y maquetas",
+        "El inserto distrae al mover el pincel",
+        "Campo limpio de borde a borde",
+        "Lente uniforme"
+      ],
+      [
+        "Lectura de libros o costura amplia",
+        "Salto brusco al cambiar de línea",
+        "Transición visual homogénea",
+        "Lente uniforme"
+      ],
+      [
+        "Electrónica y revisión rápida",
+        "Permite leer códigos SMD al instante",
+        "Limitada a ~2,25x constantes",
+        "Bifocal (si no molesta abajo)"
+      ],
+      [
+        "Estética / manicura / podología",
+        "Útil para cutículas o pelos puntuales",
+        "Más cómoda para visión general",
+        "Depende del hábito"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Bifocal XL",
+      "bestFor": "Quien necesita una lámpara de mesa grande con un punto extra de detalle para electrónica o estética",
+      "category": "Lámpara lupa bifocal de mesa",
+      "magnificationSpec": "5D principal (2,25x) + inserto 20D (6x)",
+      "workingDistanceSpec": "200 mm (lente principal) / 50 mm (inserto)",
+      "priceRange": "85 – 115 € / $89 – $119",
+      "keySpecs": [
+        "Lente XL de vidrio de 178 mm (7 pulgadas) con inserto inferior",
+        "Flujo luminoso de 1200 lúmenes con 4 niveles de brillo",
+        "Brazo articulado robusto con pinza metálica"
+      ],
+      "pros": [
+        "Dos aumentos disponibles en un solo cabezal sin cambiar accesorios",
+        "Vidrio óptico amplio que reduce distorsiones en la zona principal"
+      ],
+      "cons": [
+        "El círculo de 20D exige acercar mucho el objeto para enfocar",
+        "Resta algo de área limpia en la parte inferior de la lente"
+      ],
+      "analysis": "La Neatfi XL Bifocal 1200lm es uno de los pocos ejemplos bien ejecutados de lente bifocal gracias a su gran diámetro de 7 pulgadas. Al tener tanta superficie de vidrio alrededor, el pequeño círculo secundario en el borde inferior estorba menos que en lámparas pequeñas de 4 o 5 pulgadas, aunque conviene tener claro que para usar el inserto de 20D tendrás que acercar el objeto a unos pocos centímetros.",
+      "queryES": "Neatfi XL Bifocal lampara lupa",
+      "queryUS": "Neatfi XL Bifocal magnifying lamp"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "Campo Limpio 2200lm",
+      "bestFor": "Pintores de miniaturas, relojeros, costura y lectura prolongada sin saltos ópticos",
+      "category": "Lámpara lupa uniforme profesional",
+      "magnificationSpec": "5D uniforme (2,25x en toda la lente)",
+      "workingDistanceSpec": "200 mm – 250 mm constantes",
+      "priceRange": "125 – 160 € / $129 – $165",
+      "keySpecs": [
+        "Lente uniforme de vidrio de 178 mm sin inserto distractor",
+        "Potencia extrema de 2200 lúmenes regulables sin parpadeo",
+        "Brazo profesional con muelles ocultos y pinza reforzada"
+      ],
+      "pros": [
+        "Visión continua de esquina a esquina sin cortes ni saltos de enfoque",
+        "Casi el doble de luz para apreciar colores reales y relieves"
+      ],
+      "cons": [
+        "Precio superior y sin punto de aumento extra puntual"
+      ],
+      "analysis": "La Neatfi Elite HD XL 2200lm demuestra por qué muchos profesionales prefieren renunciar al inserto bifocal. Al mantener una lente 5D completamente limpia y duplicar la potencia lumínica a 2200 lúmenes, puedes pasar horas pintando, cosiendo o soldando sin que un círculo de distinto aumento rompa tu campo visual.",
+      "queryES": "Neatfi Elite HD XL 2200lm lampara lupa",
+      "queryUS": "Neatfi Elite HD XL 2200lm magnifying lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-inserto-bifocal",
+      "heading": "El problema de la distancia focal distinta en una misma lente",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras a través de una lámpara lupa estándar de 5 dioptrías (2,25x), la distancia ideal entre el objeto y el cristal es de unos 20 centímetros. Tu brazo, tus pinzas o tu pincel se mueven cómodamente en ese espacio.",
+        "El inserto bifocal suele ser de 12D (4x) o 20D (6x). Eso significa que tiene una distancia focal mucho más corta: entre 5 y 8 centímetros. Cuando estás trabajando con la lente principal a 20 cm y bajas la vista hacia el pequeño círculo bifocal, ves una mancha completamente desenfocada hasta que levantas el objeto o bajas toda la lámpara unos 12 centímetros."
+      ],
+      "bullets": [
+        "No funciona como unas gafas bifocales de lectura: en las gafas miras de lejos y de cerca cambiando de objeto; en la lámpara la mesa está fija a la misma altura.",
+        "Si bajas la lámpara para enfocar con el inserto, el aro de luz queda a 6 cm de tus manos y molesta al usar herramientas."
+      ]
+    },
+    {
+      "id": "cuando-si-ayuda-lente-bifocal",
+      "heading": "Tres escenarios donde la lente bifocal sí aporta valor real",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de esa incomodidad en trabajos continuos, el inserto secundario tiene sentido cuando haces inspecciones rápidas levantando la pieza con la mano:"
+      ],
+      "bullets": [
+        "Leer referencias microscópicas en chips SMD, resistencias o relojes antes de colocarlos.",
+        "Comprobar el filo de una aguja, una astilla o un engaste de joyería acercando la mano un segundo al círculo.",
+        "Lámparas de diámetro grande (150–178 mm), donde el inserto queda muy abajo y deja mucha superficie útil encima."
+      ]
+    },
+    {
+      "id": "cuando-molesta-y-cansa-vista",
+      "heading": "Por qué suele molestar en costura, lectura y miniaturas",
+      "level": 2,
+      "paragraphs": [
+        "En lámparas lupa pequeñas de 100 a 125 mm de diámetro, el inserto bifocal ocupa casi un 15 % del tercio inferior del cristal. Al coser, pintar maquetas o leer un libro, tu vista pasa constantemente de la lente principal al borde del inserto, generando un salto de tamaño brusco y un anillo de distorsión alrededor del círculo.",
+        "Ese cambio continuo obliga al ojo a reenfocar decenas de veces por minuto, lo que acaba provocando dolor de cabeza o fatiga visual tras sesiones de más de media hora."
+      ],
+      "callout": {
+        "label": "Alternativa más inteligente",
+        "text": "Si trabajas cómodo a 2,25x (5D) el 90 % del tiempo y solo necesitas más aumento de vez en cuando, es mucho mejor comprar una lámpara de lente uniforme y tener al lado una lupa de mano 10x para las comprobaciones puntuales."
+      }
+    },
+    {
+      "id": "dioptrias-reales-5d-vs-3d",
+      "heading": "Elegir bien las dioptrías principales importa más que el bifocal",
+      "level": 3,
+      "paragraphs": [
+        "Muchos usuarios buscan un inserto bifocal porque compraron una lámpara de 3D (1,75x) que se les quedó corta. En la práctica, pasar directamente a una buena lente uniforme de 5D (2,25x) con al menos 1200–2200 lúmenes de luz neutra resuelve el 95 % de tareas sin necesidad de círculos adicionales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El inserto bifocal de una lámpara lupa sirve para soldar SMD?",
+      "answer": "No para soldar directamente a través de él, porque su aumento (12D/20D) exige acercar la placa a unos pocos centímetros del cristal y no deja espacio para el soldador. Solo sirve para revisar el código del componente acercándolo con la mano."
+    },
+    {
+      "question": "¿Se puede quitar o tapar el inserto bifocal si molesta?",
+      "answer": "No se puede quitar porque viene moldeado o cementado en la propia lente. Si sabes que vas a leer o pintar mucho tiempo seguido, es preferible comprar desde el principio una lámpara de lente uniforme."
+    },
+    {
+      "question": "¿Qué tamaño mínimo de lente conviene si compro una lámpara bifocal?",
+      "answer": "Al menos 150 mm (6 pulgadas) o 178 mm (7 pulgadas), como las gamas XL, para que el pequeño círculo quede en el borde inferior sin invadir tu zona principal de visión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

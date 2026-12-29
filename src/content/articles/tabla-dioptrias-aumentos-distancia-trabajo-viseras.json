@@ -1,0 +1,208 @@
+{
+  "id": 53,
+  "slug": "tabla-dioptrias-aumentos-distancia-trabajo-viseras",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Tabla de Dioptrías, Aumentos y Distancia Focal en Lupas de Cabeza",
+  "metaDescription": "Referencia exacta desde 1.5x (3D) hasta 3.5x (10D) para elegir la lente de visera que te permite trabajar erguido sin encorvar el cuello.",
+  "primaryKeyword": "tabla dioptrias aumentos distancia de trabajo lupa cabeza",
+  "secondaryKeywords": [
+    "tabla dioptrias aumentos distancia de trabajo lupa cabeza guia",
+    "tabla dioptrias aumentos distancia de trabajo lupa cabeza explicacion",
+    "tabla dioptrias aumentos distancia de trabajo lupa cabeza consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre tabla dioptrias aumentos distancia de trabajo lupa cabeza con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.5x (3D) hasta 3.5x (10D) binocular",
+    "workingDistanceMm": "100 mm (3.5x) – 500 mm (1.5x)",
+    "lensType": "Placas prismáticas de vidrio óptico o acrílico",
+    "illumination": "Luz ambiente o foco LED frontal orientable",
+    "outputOrMount": "Visera / diadema manos libres"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1178,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En lupas de visera y diadema, cada incremento en dioptrías aumenta la ampliación pero recorta de forma drástica la distancia de trabajo: una placa de 1.5x (3D) enfoca a 50 cm, 2.0x (5D) a 25 cm, 2.5x (6D–7D) a 20 cm y 3.5x (10D) a solo 10 cm. Para trabajar erguido sin dolor cervical en modelismo, costura o soldadura, el rango óptimo suele ser 2.0x a 2.5x.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencias entre dioptrías (D), aumento real (x) y distancia de trabajo en viseras",
+    "headers": [
+      "Placa / Nivel típico",
+      "Dioptrías aproximadas",
+      "Aumento nominal",
+      "Distancia focal de trabajo",
+      "Uso principal recomendado"
+    ],
+    "rows": [
+      [
+        "Placa #2 (LP-2)",
+        "2D – 3D",
+        "1.5x",
+        "~50 cm (20\")",
+        "Pintura en lienzo, lectura amplia y postura muy erguida"
+      ],
+      [
+        "Placa #3 (LP-3)",
+        "3D – 4D",
+        "1.75x",
+        "~35 cm (14\")",
+        "Costura, bordado y modelismo general"
+      ],
+      [
+        "Placa #4 (LP-4)",
+        "4D – 5D",
+        "2.0x",
+        "~25 cm (10\")",
+        "Pintura de miniaturas, talla y soldadura estándar"
+      ],
+      [
+        "Placa #5 (LP-5)",
+        "6D – 7D",
+        "2.5x",
+        "~20 cm (8\")",
+        "Electrónica SMD media, relojería y joyería"
+      ],
+      [
+        "Placa #7 (LP-7)",
+        "7D – 8D",
+        "2.75x",
+        "~15 cm (6\")",
+        "Detalles muy finos y grabado en metal"
+      ],
+      [
+        "Placa #10 (LP-10)",
+        "10D",
+        "3.5x",
+        "~10 cm (4\")",
+        "Inspección puntual extrema (incómodo horas seguidas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Referencia óptica en vidrio",
+      "bestFor": "Trabajo diario de electrónica, joyería y miniaturas a 20 cm con ergonomía profesional",
+      "category": "Visera binocular profesional",
+      "magnificationSpec": "2.5x (placa LP-5 en vidrio óptico)",
+      "workingDistanceSpec": "200 mm (20 cm)",
+      "priceRange": "55 – 75 € / $45 – $60",
+      "keySpecs": [
+        "Lente prismática de vidrio Crown tallado sin distorsión esférica",
+        "Visera abatible con ajuste de tensión lateral",
+        "Placas intercambiables de 1.5x a 3.5x disponibles por separado"
+      ],
+      "pros": [
+        "Cristal óptico resistente a arañazos que no amarillea",
+        "No marea gracias a la convergencia prismática calibrada para ambos ojos"
+      ],
+      "cons": [
+        "No incluye iluminación LED de serie (se vende el accesorio VisorLight aparte)"
+      ],
+      "analysis": "El Donegan OptiVISOR DA-5 (2.5x a 20 cm) es el estándar en talleres de relojería, restauración y modelismo porque ofrece el equilibrio exacto entre detalle y postura: ves con total nitidez componentes pequeños sin tener que pegar la nariz al banco de trabajo ni forzar la convergencia ocular.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Kit multi-lente económico",
+      "bestFor": "Probar distintas distancias focales de 1.0x a 3.5x con luz LED integrada",
+      "category": "Gafas lupa de diadema LED",
+      "magnificationSpec": "1.0x, 1.5x, 2.0x, 2.5x, 3.5x intercambiables",
+      "workingDistanceSpec": "100 mm – 500 mm según placa",
+      "priceRange": "18 – 26 € / $18 – $25",
+      "keySpecs": [
+        "Incluye 5 placas acrílicas con ranura de cambio rápido",
+        "Foco superior con 2 LEDs recargables por USB",
+        "Permite usar patillas tipo gafa o cinta elástica"
+      ],
+      "pros": [
+        "Ideal para descubrir qué aumento y distancia focal se adaptan a tu mesa",
+        "Muy ligera y con buena iluminación frontal"
+      ],
+      "cons": [
+        "Lentes acrílicas más propensas a microarañazos que el vidrio de Donegan"
+      ],
+      "analysis": "Si todavía no sabes si prefieres trabajar a 25 cm (2.0x) o a 20 cm (2.5x), la YOCTOSUN LED Recargable incluye cinco lentes intercambiables que te permiten experimentar en casa con diferentes dioptrías antes de invertir en una visera de vidrio dedicada.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN rechargeable headband magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-dioptrias-a-aumentos-y-distancia",
+      "heading": "Cómo se calculan las dioptrías, los aumentos y la distancia focal",
+      "level": 2,
+      "paragraphs": [
+        "Una dioptría (D) es la inversa de la distancia focal medida en metros: f (en cm) = 100 / D. Así, una lente de 4 dioptrías enfoca a 25 cm (100 / 4) y una de 10 dioptrías enfoca a solo 10 cm (100 / 10). Para convertir dioptrías a aumento aparente en óptica oftálmica se usa la relación estándar M = (D / 4) + 1 (o D / 4 cuando el ojo está relajado mirando al infinito).",
+        "Por eso los fabricantes de viseras profesionales como Donegan indican siempre tanto el aumento (por ejemplo 2.5x) como la distancia exacta de trabajo en pulgadas o centímetros (20 cm). En las lupas de diadema económicas de tipo \"gafa\", en cambio, muchas veces ves cifras de \"5x\" o \"6x\" combinando dos lentes acrílicas en serie; en la práctica, apilar dos lentes de plástico reduce muchísimo la nitidez y acorta la distancia focal a menos de 8 centímetros."
+      ]
+    },
+    {
+      "id": "por-que-mas-aumento-destroza-tu-espalda",
+      "heading": "La trampa del 3.5x: por qué más aumento empeora tu postura",
+      "level": 2,
+      "paragraphs": [
+        "Quien compra por primera vez una lupa de cabeza suele elegir la placa más potente de la caja (3.5x o 10 dioptrías) creyendo que trabajará más cómodo. A los diez minutos empieza el dolor en las cervicales y en la base del cuello.",
+        "El motivo es puramente geométrico: a 3.5x (10D), el plano de enfoque está a unos 10 centímetros de tus ojos. Si trabajas sobre una mesa estándar, te ves obligado a encorvar toda la espalda hacia delante para acercar la cabeza a la pieza, o bien a sostener las manos suspendidas en el aire a la altura de la barbilla, agotando los hombros."
+      ],
+      "bullets": [
+        "Para trabajar sentado con la espalda apoyada o ligeramente inclinada sobre la mesa, necesitas al menos 20 a 30 cm de distancia focal (placas de 2.0x a 2.5x).",
+        "Si necesitas ver más grande sin encorvarte, eleva la pieza sobre un soporte o tornillo de banco en lugar de bajar la cabeza hacia la mesa."
+      ]
+    },
+    {
+      "id": "importancia-del-prisma-binocular",
+      "heading": "Por qué las viseras de calidad son prismáticas (y las baratas marean)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras un objeto a solo 20 cm de distancia, tus dos ojos tienen que girar hacia dentro (convergencia) al mismo tiempo que enfocan de cerca. Si una lente de visera es simplemente una lámina plana de aumento sin corrección prismática, tus músculos oculares sufren tensión tras 20 minutos de uso.",
+        "Las placas profesionales de vidrio óptico integran un ligero tallado prismático con base hacia dentro que desvía los rayos de luz para que tus ojos miren casi en paralelo, como si el objeto estuviera más lejos. Esa es la razón por la que un relojero puede llevar puesta una visera 2.5x durante cuatro horas sin dolor de cabeza."
+      ],
+      "callout": {
+        "label": "Compatibilidad con gafas graduadas",
+        "text": "Las viseras tipo OptiVISOR dejan espacio suficiente delante de tus gafas de ver de cerca o progresivas. Recuerda que si llevas gafas de lectura (+2.0D) debajo de una visera de 2.5x (6D), las dioptrías se suman ligeramente y la distancia focal se acortará unos centímetros respecto a la tabla."
+      }
+    },
+    {
+      "id": "como-elegir-tu-placa-ideal-en-30-segundos",
+      "heading": "Cómo medir tu distancia ideal antes de comprar",
+      "level": 3,
+      "paragraphs": [
+        "Siéntate en tu silla de trabajo habitual en la postura más cómoda posible y sujeta la herramienta o pincel como lo haces normalmente. Pide a alguien que mida con una regla cuántos centímetros hay entre tus ojos y tus manos: si son 25 cm, tu placa ideal es 2.0x (5D); si son 20 cm, elige 2.5x (DA-5); si trabajas en piezas grandes a 35 cm, quédate en 1.75x."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner dos lentes juntas en una lupa de diadema para conseguir 5x?",
+      "answer": "Algunas viseras económicas permiten insertar dos placas acrílicas en ranuras paralelas para sumar dioptrías, pero la pérdida de luz, los reflejos entre plásticos y la reducción de la distancia de trabajo por debajo de 8 cm hacen que sea poco práctico salvo para revisiones de pocos segundos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una visera abierta por los lados y unas gafas lupa cerradas?",
+      "answer": "La visera abierta se apoya en la frente con una banda acolchada, ventila mejor, no empaña tus gafas graduadas y te permite mirar por debajo simplemente levantando o bajando la vista. Las gafas lupa con patillas pesan menos al principio pero suelen cargar el puente de la nariz."
+    },
+    {
+      "question": "¿Por qué las placas de vidrio óptico cuestan el triple que las de acrílico?",
+      "answer": "El vidrio óptico Crown tiene mayor transmisión de luz, no se raya al limpiarlo con un paño, ofrece menor aberración cromática en los bordes y mantiene su transparencia intacta durante décadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

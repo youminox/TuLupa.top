@@ -1,0 +1,264 @@
+{
+  "id": 227,
+  "slug": "lupas-luz-uv-billetes-filatelia-gemas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Mejores Lupas con Luz UV para Billetes, Sellos y Fluorescencia",
+  "metaDescription": "Qué lupas combinan iluminación LED blanca y ultravioleta útil para verificar billetes, fibrillas de seguridad, sellos y fluorescencia en gemas.",
+  "primaryKeyword": "mejores lupas con luz uv",
+  "secondaryKeywords": [
+    "lupa ultravioleta billetes falsos",
+    "lupa uv 365 nm filatelia",
+    "lupa fluorescencia diamantes",
+    "lupa led uv amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores lupas con luz uv con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "JEYUME 40x Metal LED+UV",
+    "Carson MicroFlip MP-250",
+    "JARLINK 30x 60x LED",
+    "BelOMO 10x Triplet"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 40x (lupas de bolsillo) / 100x – 250x (microscopio campo)",
+    "workingDistanceMm": "10 mm – 25 mm según aumento",
+    "lensType": "Triplete acromático de vidrio o doblete acrílico",
+    "illumination": "LED blanco frío + diodo ultravioleta (365 nm – 395 nm)",
+    "outputOrMount": "Plegable de bolsillo con cuerpo metálico o plástico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1558,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lupa con luz UV útil debe combinar iluminación LED blanca para detalles físicos (microimpresión, dentado de sellos o inclusiones) con un diodo ultravioleta cercano a los 365–395 nm para revelar fibrillas de seguridad en billetes, fósforos postales y fluorescencia en diamantes o rubíes. Modelos como el JEYUME 40x metálico o el Carson MicroFlip MP-250 ofrecen ambas luces integradas, mientras que en gemología profesional conviene combinar una linterna UV 365 nm pura con un triplete óptico como el BelOMO 10x.",
+  "comparisonTable": {
+    "caption": "Comparativa de lupas con luz UV y referencias ópticas para verificación",
+    "headers": [
+      "Modelo",
+      "Aumento real",
+      "Luz UV integrada",
+      "Óptica",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "JEYUME 40x Metal LED+UV",
+        "~10x–15x útiles (40x nominal)",
+        "Sí (LED UV frontal)",
+        "Vidrio óptico 25 mm",
+        "Billetes, sellos y uso diario en caja"
+      ],
+      [
+        "Carson MicroFlip MP-250",
+        "100x – 250x real",
+        "Sí (linterna UV en base)",
+        "Asférica interna",
+        "Microimpresión extrema y fibras papel"
+      ],
+      [
+        "JARLINK 30x 60x LED",
+        "~12x y 25x útiles",
+        "Sí (1 diodo UV)",
+        "Doble lente acrílica",
+        "Bolsillo económico y monedas"
+      ],
+      [
+        "BelOMO 10x Triplet",
+        "10x reales certificados",
+        "No (requiere linterna UV aparte)",
+        "Triplete acromático 21 mm",
+        "Gemología, diamantes y peritaje serio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "JEYUME 40x Metal LED+UV",
+      "badge": "Más Vendida UV",
+      "bestFor": "Comprobar billetes, pasaportes y sellos con un cuerpo metálico económico",
+      "category": "Lupa plegable LED + UV",
+      "magnificationSpec": "40x comercial (~10x–15x ópticos reales)",
+      "workingDistanceSpec": "18 mm – 25 mm",
+      "priceRange": "12 – 18 € / $13 – $19",
+      "keySpecs": [
+        "Cuerpo metálico plegable en estuche rígido incluido",
+        "Doble LED blanco + 1 LED ultravioleta con interruptor lateral",
+        "Lente de vidrio de 25 mm de diámetro",
+        "Funciona con 3 pilas de botón LR1130 (incluidas)"
+      ],
+      "pros": [
+        "Lente amplia de 25 mm muy cómoda para leer microtexto en billetes",
+        "Construcción metálica resistente para llevar en el bolsillo o caja registradora"
+      ],
+      "cons": [
+        "El aumento real ronda 10x–15x, muy por debajo del 40x impreso",
+        "La luz UV emite en torno a 395 nm (violeta visible), suficiente para billetes pero limitada en algunos sellos"
+      ],
+      "analysis": "La JEYUME 40x Metal LED+UV es la típica lupa de joyero todoterreno que cumple sin complicaciones en comercios, mercadillos y mesas de filatelia básica. Aunque el grabado dice 40x, su lente de 25 mm ofrece en realidad unos 12x efectivos, lo cual es incluso una ventaja: tienes un campo visual amplio y luminoso para revisar la banda holográfica y las fibras fluorescentes de euros o dólares de un vistazo.",
+      "queryES": "JEYUME 40x lupa luz UV metal",
+      "queryUS": "JEYUME 40x illuminated jeweler loupe UV"
+    },
+    {
+      "name": "Carson MicroFlip MP-250",
+      "badge": "Microimpresión Extrema",
+      "bestFor": "Ver fibras de papel moneda, tramas de impresión y micrograbados ocultos",
+      "category": "Microscopio de bolsillo LED + UV",
+      "magnificationSpec": "100x – 250x ópticos reales",
+      "workingDistanceSpec": "Contacto directo con soporte abatible",
+      "priceRange": "22 – 30 € / $20 – $26",
+      "keySpecs": [
+        "Rango real de 100x a 250x con rueda de enfoque independiente",
+        "Linterna UV independiente integrada en la base",
+        "Clip adaptador para fotografiar con smartphone",
+        "Funciona con una sola pila AA estándar"
+      ],
+      "pros": [
+        "Aumento real muy superior al de cualquier lupa de mano",
+        "Permite fotografiar pruebas de autenticidad con el móvil"
+      ],
+      "cons": [
+        "Campo visual muy estrecho: no sirve para ver un sello entero",
+        "La luz UV está pensada para iluminar a distancia de linterna, no a 250x"
+      ],
+      "analysis": "El Carson MicroFlip MP-250 juega en otra liga respecto a las lupas plegables. Cuando necesitas confirmar si un billete o un documento antiguo está impreso en offset real o por inyección de tinta de un falsificador, sus 100x a 250x reales delatan al instante los puntos de tinta. Además, su diodo UV en la base actúa como mini linterna para detectar marcas de seguridad invisibles antes de acercar la óptica.",
+      "queryES": "Carson MicroFlip MP-250 UV",
+      "queryUS": "Carson MicroFlip MP-250 pocket microscope UV"
+    },
+    {
+      "name": "JARLINK 30x 60x LED",
+      "badge": "Opción Económica Dual",
+      "bestFor": "Presupuestos muy ajustados y doble nivel de aumento en un bolsillo",
+      "category": "Lupa doble lente LED + UV",
+      "magnificationSpec": "30x y 60x comerciales (~10x y 20x reales)",
+      "workingDistanceSpec": "12 mm – 22 mm",
+      "priceRange": "10 – 15 € / $10 – $14",
+      "keySpecs": [
+        "Dos lentes independientes: principal de 22 mm y secundaria de 12 mm",
+        "Conmutador entre luz LED blanca y luz UV de verificación",
+        "Diseño deslizable en aluminio y ABS ligero",
+        "Pilas de botón incluidas en el paquete"
+      ],
+      "pros": [
+        "Muy ligera y plana para llevar en la cartera",
+        "Doble lente útil para cambiar entre vista general y detalle"
+      ],
+      "cons": [
+        "Lentes acrílicas más propensas a rayarse si no se guardan cerradas",
+        "Distancia de trabajo muy corta en la lente pequeña"
+      ],
+      "analysis": "La JARLINK 30x 60x LED destaca por su formato deslizable sin bisagras frágiles y por ofrecer dos lentes en un cuerpo diminuto. Aunque sus lentes acrílicas no alcanzan la nitidez de borde a borde de un triplete de vidrio, resuelven con solvencia comprobaciones rápidas de billetes, marcas de agua y pequeños sellos cuando buscas gastar lo mínimo.",
+      "queryES": "JARLINK 30x 60x lupa LED UV",
+      "queryUS": "JARLINK 30x 60x illuminated jeweler loupe UV"
+    },
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Óptica Gemológica Pura",
+      "bestFor": "Joyeros, tasadores y filatelistas que exigen fidelidad de color sin aberraciones",
+      "category": "Lupa triplete acromática",
+      "magnificationSpec": "10x reales certificados (sin distorsión)",
+      "workingDistanceSpec": "25 mm",
+      "priceRange": "38 – 48 € / $39 – $48",
+      "keySpecs": [
+        "Triplete de 3 lentes de vidrio óptico cementadas (acromático y aplanático)",
+        "Diámetro útil de 21 mm con recubrimiento antirreflejo",
+        "Chasis robusto de aluminio anodizado fabricado en Bielorrusia",
+        "Sin LED ni UV integrado (se combina con linterna UV 365 nm)"
+      ],
+      "pros": [
+        "Cero halos de color al inspeccionar diamantes y gemas bajo luz UV externa",
+        "Nitidez plana hasta el extremo del cristal"
+      ],
+      "cons": [
+        "No lleva luz propia integrada",
+        "Precio tres veces superior al de las lupas chinas con LED"
+      ],
+      "analysis": "Si vas a evaluar fluorescencia en diamantes, rubíes sintéticos o sellos con tinta fosforescente, ninguna lupa con un mini LED violeta de 395 nm integrado sustituye a un buen triplete óptico combinado con una linterna UV de 365 nm real. El BelOMO 10x Triplet garantiza que el color azulado de una fluorescencia no se mezcle con aberraciones cromáticas de una lente barata.",
+      "queryES": "BelOMO 10x Triplet lupa",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-365nm-vs-395nm",
+      "heading": "365 nm frente a 395 nm: por qué importa la longitud de onda UV",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las lupas baratas con luz ultravioleta montan un diodo de 395 a 405 nanómetros. Este LED emite un resplandor morado muy visible que ilumina el papel de morado y sirve perfectamente para ver las fibrillas fluorescentes de los euros o la banda de seguridad de los dólares.",
+        "Sin embargo, en filatelia avanzada (sellos con bandas de fósforo o reparaciones con papel blanqueado) y en gemología (fluorescencia débil en diamantes o separación de ámbar y copal), los 395 nm generan demasiada luz morada parásita. Para esos casos hace falta radiación UV de onda larga filtrada a 365 nm."
+      ],
+      "bullets": [
+        "395 nm (estándar en lupas LED+UV): ideal para billetes, tarjetas de crédito y marcas evidentes.",
+        "365 nm (linternas UV con filtro ZWB2): imprescindible para filatelia técnica, minerales y gemas."
+      ]
+    },
+    {
+      "id": "que-buscar-en-billetes-y-sellos",
+      "heading": "Qué revela cada luz en billetes, sellos y documentos",
+      "level": 2,
+      "paragraphs": [
+        "Alternar entre la luz blanca y la UV bajo una misma lupa acelera cualquier peritaje. Con el LED blanco inclinado buscas relieve calcográfico en el retrato, microimpresión nítida en las líneas de seguridad y continuidad en las perforaciones de un sello.",
+        "Al cambiar al diodo UV en un entorno con poca luz ambiente, el papel moneda auténtico permanece opaco y oscuro mientras brillan únicamente las fibrillas de colores y ciertos recuadros impresos con tinta reactiva. Si todo el billete brilla en azul intenso, indica papel comercial con blanqueadores ópticos."
+      ]
+    },
+    {
+      "id": "fluorescencia-en-gemologia",
+      "heading": "Uso de la luz ultravioleta en diamantes y piedras preciosas",
+      "level": 2,
+      "paragraphs": [
+        "En joyería, cerca de un tercio de los diamantes naturales muestran fluorescencia azul bajo luz UV de onda larga, mientras que el rubí suele brillar en rojo intenso por su contenido en cromo. No es una prueba definitiva de autenticidad por sí sola, pero sí un filtro rápido valioso para detectar lotes mezclados o rellenos de vidrio.",
+        "Para observar gemas engastadas, coloca la piedra sobre un fondo negro mate y evita mirar directamente al emisor UV."
+      ],
+      "callout": {
+        "label": "Seguridad ocular",
+        "text": "Nunca mires directamente hacia el diodo UV encendido a través de la lupa, especialmente en modelos de 365 nm potentes; proyecta la luz de lado sobre la muestra."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-comprar",
+      "heading": "El mito del 40x y 60x en lupas de bolsillo UV",
+      "level": 3,
+      "paragraphs": [
+        "La mayoría de lupas genéricas en Amazon anuncian 30x, 40x o 60x en carcasas de 25 mm de diámetro. Por física óptica básica, una lente de 25 mm tiene una distancia focal que equivale a entre 10x y 12x reales. No te guíes por el número grabado en el metal: elige lentes de vidrio con al menos 20 mm de diámetro para billetes y sellos, o pasa a un microscopio de bolsillo como el Carson MicroFlip si de verdad necesitas más de 50x."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué lupa con luz UV comprar según tu actividad",
+    "paragraphs": [
+      "Si necesitas verificar billetes en tienda, revisar sellos en ferias o llevar una herramienta todo-en-uno económica en el bolsillo, la JEYUME 40x Metal LED+UV ofrece el mejor equilibrio por su lente amplia de vidrio y su precio reducido. Si además quieres analizar tramas de tinta y fibras de papel a gran detalle, el Carson MicroFlip MP-250 es mucho más capaz.",
+      "Por el contrario, si trabajas con diamantes, minerales fluorescentes o filatelia de alto valor, no dependas de un diodo integrado: invierte en el triplete BelOMO 10x y acompáñalo de una linterna UV dedicada de 365 nm con filtro oscuro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una lupa con luz UV estándar para detectar billetes falsos de euro y dólar?",
+      "answer": "Sí. Incluso los diodos UV de 395 nm integrados en lupas económicas revelan las fibrillas fluorescentes, la tinta reactiva del reverso en los euros y el hilo de seguridad de los dólares, además de permitir leer la microimpresión con la luz blanca."
+    },
+    {
+      "question": "¿Por qué mi lupa dice 40x pero amplía igual que una de 10x?",
+      "answer": "Es una práctica comercial habitual en fabricantes genéricos de lupas de bolsillo. Una lente de 21–25 mm de diámetro suele rendir entre 10x y 14x reales, que en realidad es el aumento ideal para no perder campo visual ni luz."
+    },
+    {
+      "question": "¿Puedo usar estas lupas para detectar escorpiones o manchas orgánicas?",
+      "answer": "La lupa está pensada para distancias cortas de pocos centímetros; para rastrear en exteriores o habitaciones a distancia necesitas una linterna UV potente de haz ancho en 365 nm o 395 nm."
+    },
+    {
+      "question": "¿Qué pilas usan las lupas LED+UV de bolsillo?",
+      "answer": "Las plegables metálicas como JEYUME o JARLINK suelen usar 3 pilas de botón LR1130 o LR44, mientras que microscopios de campo como el Carson MicroFlip funcionan con una pila AA estándar más fácil de encontrar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

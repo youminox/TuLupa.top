@@ -1,0 +1,184 @@
+{
+  "id": 178,
+  "slug": "lumenes-reales-necesarios-banco-trabajo-lupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Cuántos Lúmenes Necesita una Lámpara Lupa (800 vs 2200 lm)",
+  "metaDescription": "Diferencia entre flujo luminoso en lúmenes e iluminancia real en lux sobre tu mesa, y por qué la regulación continua (dimmer) es esencial.",
+  "primaryKeyword": "cuantos lumenes necesita una lampara lupa",
+  "secondaryKeywords": [
+    "cuantos lumenes necesita una lampara lupa guia",
+    "cuantos lumenes necesita una lampara lupa explicacion",
+    "cuantos lumenes necesita una lampara lupa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre cuantos lumenes necesita una lampara lupa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.75x – 3x (3D a 8D en lámparas lupa)",
+    "workingDistanceMm": "125 mm – 330 mm sobre el plano de trabajo",
+    "lensType": "Lente biconvexa de vidrio o acrílico Ø 125–175 mm",
+    "illumination": "800 – 2200 lm (1000 – 2500 lux efectivos a 25 cm)",
+    "outputOrMount": "Brazo articulado con pinza de mesa y dimmer"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 968,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lectura o manualidades suaves basta una lámpara lupa de 800 a 1.200 lúmenes, mientras que para microsoldadura, relojería, pintura de miniaturas o baja visión conviene contar con 1.600 a 2.200 lúmenes reales. Más importante que la cifra máxima es la iluminancia en lux a 25 cm y disponer de regulador (dimmer) para evitar deslumbramientos sobre papel blanco o metal.",
+  "comparisonTable": {
+    "caption": "Relación entre flujo luminoso (lúmenes), iluminancia sobre mesa (lux) y uso recomendado",
+    "headers": [
+      "Flujo luminoso",
+      "Lux aprox. a 25 cm",
+      "Uso recomendado",
+      "Necesidad de dimmer"
+    ],
+    "rows": [
+      [
+        "600 – 900 lm",
+        "700 – 1.100 lux",
+        "Lectura ocasional, costura clara, manicura básica",
+        "Opcional (2–3 niveles bastan)"
+      ],
+      [
+        "1.000 – 1.400 lm",
+        "1.200 – 1.800 lux",
+        "Modelismo general, electrónica media, uso mixto",
+        "Recomendado"
+      ],
+      [
+        "1.800 – 2.200 lm",
+        "2.000 – 3.000 lux",
+        "Microsoldadura, relojería, baja visión, piezas oscuras",
+        "Imprescindible (regulación continua)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Equilibrio 1200 lm",
+      "bestFor": "Lectura prolongada, costura, manicura y manualidades en casa sin exceso de brillo",
+      "category": "Lámpara lupa de mesa LED",
+      "magnificationSpec": "5 dioptrías (2.25x) + inserto 20D",
+      "workingDistanceSpec": "200 mm – 250 mm",
+      "priceRange": "85 – 115 € / $89 – $119",
+      "keySpecs": [
+        "1.200 lúmenes reales con 4 niveles de intensidad",
+        "Lente de vidrio de 17,7 cm con zona bifocal",
+        "Brazo articulado metálico de largo alcance"
+      ],
+      "pros": [
+        "Iluminación uniforme sin quemar páginas blancas",
+        "Gran diámetro de lente para ver con ambos ojos"
+      ],
+      "cons": [
+        "En placas electrónicas negras muy oscuras los 2.200 lm del modelo Elite dan más margen"
+      ],
+      "analysis": "La Neatfi XL Bifocal de 1.200 lúmenes demuestra que esa potencia es el punto dulce para la mayoría de escritorios domésticos: ilumina con claridad costuras, libros y maquetas sin obligarte a bajar el brillo al mínimo.",
+      "queryES": "Neatfi XL Bifocal lampara lupa 1200 lumenes",
+      "queryUS": "Neatfi XL Bifocal magnifying lamp 1200 lumens"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "Máxima Potencia",
+      "bestFor": "Talleres de electrónica, relojería, pintura de precisión y personas con baja visión",
+      "category": "Lámpara lupa profesional 2200 lm",
+      "magnificationSpec": "5 dioptrías (2.25x) HD",
+      "workingDistanceSpec": "200 mm – 250 mm",
+      "priceRange": "120 – 155 € / $129 – $165",
+      "keySpecs": [
+        "2.200 lúmenes reales con atenuador de intensidad",
+        "Lente de vidrio HD de 17,7 cm",
+        "30 W de potencia LED con disipación térmica en aro"
+      ],
+      "pros": [
+        "Permite distinguir microfisuras y pistas oscuras incluso en habitaciones sin luz cenital",
+        "Sobrada reserva de potencia para baja visión"
+      ],
+      "cons": [
+        "Al 100 % de potencia resulta excesiva sobre papel satinado blanco"
+      ],
+      "analysis": "Con 2.200 lúmenes reales, la Neatfi Elite HD XL entrega el nivel de iluminancia que exige un banco técnico profesional. Gracias a su regulador, puedes trabajar al 100 % sobre circuitos negros y bajarla al 50 % cuando lees documentos.",
+      "queryES": "Neatfi Elite HD XL 2200 lumenes lampara lupa",
+      "queryUS": "Neatfi Elite HD XL 2200 lumens magnifying lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lumenes-vs-lux-en-mesa",
+      "heading": "Lúmenes vs Lux: por qué el número de la caja no cuenta toda la historia",
+      "level": 2,
+      "paragraphs": [
+        "Los lúmenes (lm) miden la cantidad total de luz que emite la tira LED en todas direcciones, mientras que los lux (lx) miden cuánta de esa luz llega realmente a cada metro cuadrado de tu mesa. Una lámpara mal diseñada de 1.500 lúmenes con difusor muy abierto y brazo alto puede iluminar menos tu pieza que una de 1.000 lúmenes bien concentrada a 20 centímetros.",
+        "Al trabajar con una lupa de 5 dioptrías (2.25x), la lente queda a unos 20–25 centímetros de la mesa. A esa distancia, una buena lámpara de 1.200 lúmenes concentra alrededor de 1.400 a 1.700 lux justo debajo del aro, mientras que una de 2.200 lúmenes supera fácilmente los 2.500 lux."
+      ],
+      "bullets": [
+        "Lectura y oficina estándar: 500 – 800 lux.",
+        "Costura fina, modelismo y electrónica general: 1.200 – 1.800 lux.",
+        "Relojería, microsoldadura y baja visión avanzada: 2.000 – 3.000 lux."
+      ]
+    },
+    {
+      "id": "cuando-basta-800-y-cuando-2200",
+      "heading": "Cuándo elegir 800–1200 lm y cuándo saltar a 2200 lm",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a usar la lámpara lupa principalmente para leer libros, hacer crucigramas, limar uñas o coser telas claras en una habitación ya iluminada, 800 a 1.200 lúmenes son más que suficientes. Poner 2.200 lúmenes sobre un folio blanco a 20 cm de distancia provoca un rebote molesto que cierra la pupila y cansa la vista.",
+        "En cambio, si trabajas con placas PCB oscuras, componentes SMD negros, miniaturas imprimadas en gris o negro, o si tienes degeneración macular o cataratas que reducen la sensibilidad al contraste, los 2.200 lúmenes marcan una diferencia tangible porque duplican la luz útil sin añadir sombras."
+      ]
+    },
+    {
+      "id": "importancia-del-dimmer",
+      "heading": "Por qué el regulador de brillo (dimmer) es obligatorio en lámparas potentes",
+      "level": 2,
+      "paragraphs": [
+        "Comprar una lámpara de 2.000 lúmenes sin regulador de intensidad es un error frecuente. Las necesidades de luz cambian según la hora del día y el material que tengas debajo: una moneda de plata nueva o un papel satinado reflejan el 80 % de la luz, mientras que un circuito de carbono absorbe casi todo.",
+        "Un buen dimmer táctil o giratorio (de al menos 4 pasos o regulación continua) te permite tener el techo de potencia de 2.200 lm cuando lo necesitas y bajarlo al 40–60 % para tareas relajadas."
+      ],
+      "callout": {
+        "label": "Ojo con los lúmenes inflados en marcas genéricas",
+        "text": "Desconfía de lámparas USB de 10 W que anuncian \"2500 lúmenes\" en Amazon: la eficiencia real de los LED SMD estándar ronda los 80–100 lm/W. Para entregar 2.200 lúmenes reales, la lámpara suele consumir entre 22 W y 30 W con transformador dedicado de 12V o 24V."
+      }
+    },
+    {
+      "id": "difusor-y-temperatura",
+      "heading": "Difusor opalino y temperatura de color para aprovechar esos lúmenes",
+      "level": 3,
+      "paragraphs": [
+        "De nada sirve tener muchos lúmenes si los diodos LED están a la vista sin difusor opalino, ya que cada punto luminoso se reflejará por separado en el metal o el barniz. Busca siempre aros con cubierta translúcida continua y, a ser posible, selector de temperatura (3000K cálido para lectura nocturna, 4500K–5500K neutro para precisión)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos vatios reales necesita una lámpara lupa de 2.200 lúmenes?",
+      "answer": "Alrededor de 22 a 30 vatios de consumo LED real. Si una lámpara se alimenta por un puerto USB estándar de 5V/1A (5 vatios), es físicamente imposible que entregue 2.000 lúmenes reales."
+    },
+    {
+      "question": "¿Pueden molestar 2.200 lúmenes si tengo sensibilidad a la luz?",
+      "answer": "Sí al 100 % de potencia sobre superficies claras. Por eso conviene elegir modelos con dimmer regulable para trabajar al 50 % cuando leas y reservar el máximo para piezas oscuras."
+    },
+    {
+      "question": "¿Qué es mejor para baja visión: más dioptrías o más lúmenes?",
+      "answer": "En baja visión suelen ser tan importantes los lúmenes como el aumento: mejorar el contraste con 1.500–2.200 lm de luz blanca neutra permite leer letras pequeñas con menos aumento y un campo visual más cómodo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

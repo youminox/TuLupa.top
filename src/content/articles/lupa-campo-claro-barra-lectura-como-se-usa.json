@@ -1,0 +1,188 @@
+{
+  "id": 148,
+  "slug": "lupa-campo-claro-barra-lectura-como-se-usa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Lupa de Campo Claro (Barra de Lectura): Cómo Recoge la Luz",
+  "metaDescription": "Cómo el bloque acrílico curvo captura la luz ambiental y la dirige directamente sobre la línea de texto sin necesitar pilas.",
+  "primaryKeyword": "como funciona una lupa de campo claro",
+  "secondaryKeywords": [
+    "como funciona una lupa de campo claro guia",
+    "como funciona una lupa de campo claro explicacion",
+    "como funciona una lupa de campo claro consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como funciona una lupa de campo claro con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "MagniPros 3X Página Completa SMD LED",
+    "Eschenbach Mobilux LED 3.5x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1,8x – 2,2x (semiesfera / barra de apoyo directo)",
+    "workingDistanceMm": "0 mm (apoyada directamente sobre el papel)",
+    "lensType": "Bloque acrílico plano-convexo de alto índice de refracción",
+    "illumination": "Pasiva por captación lateral de luz ambiental",
+    "outputOrMount": "Apoyo directo deslizante sobre libros, planos o prensa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 979,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lupa de campo claro (en formato semiesfera o barra de lectura) funciona apoyándose directamente sobre el papel: su bloque sólido de acrílico óptico capta la luz ambiental por sus flancos curvos y la guía por reflexión interna hacia la base, iluminando la línea de texto con más brillo que el entorno mientras amplía entre 1,8x y 2,2x sin pilas ni temblores.",
+  "comparisonTable": {
+    "caption": "Lupa de campo claro frente a lupa de mano tradicional y lupa LED de apoyo",
+    "headers": [
+      "Tipo de lupa",
+      "Aumento típico",
+      "Distancia al papel",
+      "Iluminación",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Campo claro (semiesfera / barra)",
+        "1,8x – 2,2x",
+        "0 mm (apoyada)",
+        "Pasiva por refracción lateral",
+        "Sin pilas, cero temblor y mayor contraste"
+      ],
+      [
+        "Lupa de mano con LED",
+        "2x – 3,5x",
+        "100 – 180 mm",
+        "LED activo con pilas/USB",
+        "Abarca áreas grandes de un vistazo"
+      ],
+      [
+        "Lupa de apoyo con LED (ej. Mobilux)",
+        "3x – 6x",
+        "Fija sobre patas (30–60 mm)",
+        "LED activo regulado",
+        "Mayor aumento estable para baja visión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MagniPros 3X Página Completa SMD LED",
+      "badge": "Alternativa Amplia LED",
+      "bestFor": "Leer páginas enteras cuando la luz de la habitación es tenue",
+      "category": "Lupa de página completa con LED",
+      "magnificationSpec": "3x comercial (~2x reales en lectura amplia)",
+      "workingDistanceSpec": "80 mm – 130 mm",
+      "priceRange": "18 – 26 € / $18 – $26",
+      "keySpecs": [
+        "Lámina Fresnel/acrílica amplia para cubrir media página o página completa",
+        "Tira de LED SMD de bajo consumo con brillo uniforme",
+        "Ligera y plegable para llevar con libros"
+      ],
+      "pros": [
+        "Funciona en habitaciones oscuras donde una barra pasiva pierde fuerza",
+        "Evita tener que deslizar un bloque pesado por cada renglón"
+      ],
+      "cons": [
+        "Requiere mantenerla suspendida con la mano a la altura adecuada"
+      ],
+      "analysis": "Si lees de noche con poca luz ambiental, una lupa de campo claro pasiva no tiene de dónde recoger claridad. En ese escenario, una lupa de página completa con LED SMD como la MagniPros aporta su propia fuente luminosa cubriendo varias líneas simultáneamente.",
+      "queryES": "MagniPros 3X lupa pagina completa LED",
+      "queryUS": "MagniPros 3X full page LED magnifier"
+    },
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Precisión Baja Visión",
+      "bestFor": "Personas con baja visión que necesitan más aumento que una barra de 2x",
+      "category": "Lupa óptica asférica con LED",
+      "magnificationSpec": "3,5x (10 dioptrías)",
+      "workingDistanceSpec": "60 mm – 90 mm",
+      "priceRange": "65 – 95 € / $70 – $99",
+      "keySpecs": [
+        "Lente asférica PXM con recubrimiento antirrayas Cera-tec",
+        "Iluminación LED regulada con filtros de temperatura intercambiables",
+        "Mango ergonómico apto para uso con apoyo o mano"
+      ],
+      "pros": [
+        "Nitidez clínica sin distorsión en los bordes",
+        "Luz constante independiente de las ventanas o lámparas"
+      ],
+      "cons": [
+        "Precio muy superior al de una barra acrílica de campo claro"
+      ],
+      "analysis": "Cuando los 2x de una barra de lectura se quedan cortos por pérdida moderada de agudeza visual, dar el salto a una Eschenbach Mobilux LED de 3,5x ofrece el aumento extra y la luz constante necesarios para leer letra pequeña con seguridad.",
+      "queryES": "Eschenbach Mobilux LED 3.5x lupa",
+      "queryUS": "Eschenbach Mobilux LED 3.5x magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-recogida-de-luz",
+      "heading": "El truco óptico: por qué el texto brilla más bajo el bloque",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, una lupa de campo claro parece un pisapapeles de metacrilato cortado por la mitad. Sin embargo, al apoyarla sobre un folio impreso en una mesa iluminada, el rectángulo de texto que queda debajo se ve notablemente más blanco y contrastado que el resto de la hoja.",
+        "Esto ocurre por la combinación de dos fenómenos físicos: el índice de refracción del acrílico (alrededor de 1,49) y la reflexión interna total en sus caras curvas. La luz de la habitación que entra por los laterales del bloque queda atrapada dentro del material y rebota hacia abajo, concentrándose directamente sobre el papel sin que tu cabeza ni el propio marco proyecten sombra."
+      ],
+      "bullets": [
+        "Sin pilas ni interruptores: aprovecha la luz solar o la lámpara del techo.",
+        "Aumento directo de 1,8x a 2,2x: ideal para lectura fluida sin mareos.",
+        "Contacto total: al descansar sobre la hoja, elimina el problema del temblor en las manos."
+      ]
+    },
+    {
+      "id": "barra-lectura-vs-semiesfera",
+      "heading": "Barra de lectura cilíndrica vs semiesfera (lupa de cúpula)",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de las lupas de campo claro existen dos geometrías principales: la barra alargada (que amplía solo en sentido vertical, manteniendo el ancho normal de la línea) y la semiesfera o cúpula redonda (que amplía en todas direcciones).",
+        "La barra de lectura es fantástica para tablas numéricas, extractos bancarios, partituras o libros de columnas estrechas, porque te permite ver todo el renglón de golpe y bajar línea a línea con un solo dedo. La semiesfera de 65 a 90 mm, en cambio, ofrece un aumento algo más natural en todas direcciones y sirve muy bien para mapas, sellos, fotografías y lectura general."
+      ],
+      "callout": {
+        "label": "Detalle importante sobre las barras",
+        "text": "Una barra semicilíndrica solo estira las letras verticalmente (haciéndolas más altas, no más anchas). Si necesitas que las letras también se separen horizontalmente, elige una semiesfera o una barra con curvatura biaxial."
+      }
+    },
+    {
+      "id": "como-deslizar-sin-rayar",
+      "heading": "Cómo usarla correctamente para no rayar la base óptica",
+      "level": 2,
+      "paragraphs": [
+        "Al apoyar su base plana directamente sobre el papel, cualquier grano de polvo o grapa metálica en la hoja puede dejar una raya en la cara inferior. Aunque las marcas en la base se notan menos que en la cúpula superior, conviene mantener la superficie limpia.",
+        "Muchos modelos profesionales incorporan un pequeño rebaje o patines periféricos de apenas medio milímetro para que la parte óptica central no roce de lleno contra papeles rugosos. Deslízala con suavidad sin apretar hacia abajo y guárdala en su funda de microfibra."
+      ]
+    },
+    {
+      "id": "cuando-no-funciona-campo-claro",
+      "heading": "Cuándo NO conviene una lupa de campo claro",
+      "level": 3,
+      "paragraphs": [
+        "Su gran dependencia de la luz ambiental es también su límite: si intentas leer en un rincón poco iluminado o de noche con una lámpara muy tenue detrás de ti, el efecto de campo claro desaparece y verás la letra más oscura. Tampoco sirve para leer etiquetas curvas de frascos o componentes electrónicos con relieve, ya que necesita una superficie plana sobre la que apoyar su base."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se llama lupa de campo claro?",
+      "answer": "Porque la geometría del bloque acrílico recoge la luz ambiente del entorno y la dirige hacia la base, haciendo que el campo visual bajo la lente aparezca más luminoso y contrastado que el papel circundante."
+    },
+    {
+      "question": "¿Qué aumento real tiene una barra de lectura o semiesfera?",
+      "answer": "Habitualmente entre 1,8x y 2,2x. Es un aumento moderado pensado para leer líneas completas con comodidad, no para detalles minúsculos que requieran 5x o 10x."
+    },
+    {
+      "question": "¿Sirve para personas con temblor en las manos?",
+      "answer": "Sí, es uno de sus mejores usos. Al apoyarse por completo sobre el libro o periódico, el usuario solo tiene que empujarla suavemente con un dedo sin sostener peso en el aire."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

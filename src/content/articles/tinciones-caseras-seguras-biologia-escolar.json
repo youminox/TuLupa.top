@@ -1,0 +1,194 @@
+{
+  "id": 124,
+  "slug": "tinciones-caseras-seguras-biologia-escolar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Tinciones Seguras para Microscopía Escolar (Lugol y Metileno)",
+  "metaDescription": "Cómo mejorar el contraste de células transparentes usando azul de metileno diluido, yodo/lugol o colorantes alimentarios sin riesgos en casa.",
+  "primaryKeyword": "tinciones caseras para microscopio escolar",
+  "secondaryKeywords": [
+    "tinciones caseras para microscopio escolar guia",
+    "tinciones caseras para microscopio escolar explicacion",
+    "tinciones caseras para microscopio escolar consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre tinciones caseras para microscopio escolar con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "Bresser Junior Biolux SEL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "40x, 100x y 400x reales en microscopio biológico",
+    "workingDistanceMm": "0,5 mm – 18 mm según objetivo acromático",
+    "lensType": "Microscopio óptico compuesto con luz transmitida",
+    "illumination": "LED inferior con diafragma de disco o iris",
+    "outputOrMount": "Portaobjetos 76 × 26 mm y cubreobjetos 0,17 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las células vegetales, levaduras y epitelios son casi transparentes bajo luz transmitida, por lo que necesitan tinción para revelar sus estructuras. En biología escolar puedes usar azul de metileno diluido para resaltar núcleos celulares, solución de Lugol o povidona yodada muy diluida para detectar almidón, y colorantes alimentarios líquidos para prácticas seguras con niños.",
+  "comparisonTable": {
+    "caption": "Guía rápida de tinciones seguras para microscopía escolar y doméstica",
+    "headers": [
+      "Colorante",
+      "Qué tiñe principalmente",
+      "Muestras ideales",
+      "Precaución básica"
+    ],
+    "rows": [
+      [
+        "Azul de metileno (0,1–1 %)",
+        "Núcleos y ácidos nucleicos",
+        "Epitelio de cebolla, mucosa bucal, levaduras",
+        "Mancha ropa y piel; usar guantes"
+      ],
+      [
+        "Lugol / yodo diluido",
+        "Gránulos de almidón (azul-negro)",
+        "Patata, plátano, arroz, epidermis vegetal",
+        "No ingerir; diluir 1:5 en agua"
+      ],
+      [
+        "Colorante alimentario",
+        "Paredes celulares y contraste general",
+        "Pétalos, tallos finos, agua estancada",
+        "Totalmente atóxico, contraste suave"
+      ],
+      [
+        "Tinta azul lavable",
+        "Estructuras vegetales básicas",
+        "Piel fina de cebolla o puerro",
+        "Menos selectiva que el metileno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope M150C-I",
+      "badge": "Óptica Escolar Sólida",
+      "bestFor": "Estudiantes que quieren ver células teñidas con nitidez real de 40x a 1000x",
+      "category": "Microscopio óptico monocular compuesto",
+      "magnificationSpec": "40x – 1000x reales (objetivos 4x, 10x, 40x, 100x)",
+      "workingDistanceSpec": "Estándar biológico bajo cubreobjetos",
+      "priceRange": "95 – 125 € / $95 – $120",
+      "keySpecs": [
+        "Cuerpo completamente metálico con enfoque grueso y fino coaxial",
+        "Objetivos acromáticos de vidrio óptico con tope de resorte",
+        "Iluminación LED inferior regulable con condensador de lente única"
+      ],
+      "pros": [
+        "Enfoque fino indispensable para 400x con muestras teñidas",
+        "Resuelve núcleos y cloroplastos con mucha mayor claridad que kits de plástico"
+      ],
+      "cons": [
+        "No incluye platina mecánica con movimiento X-Y de serie"
+      ],
+      "analysis": "El AmScope M150C-I es uno de los mejores microscopios escolares para prácticas de tinción: su enfoque fino coaxial y sus lentes de vidrio acromáticas permiten distinguir con nitidez el núcleo azulado de una célula de cebolla a 100x y 400x sin aberraciones molestas.",
+      "queryES": "AmScope M150C-I microscopio escolar",
+      "queryUS": "AmScope M150C-I compound microscope"
+    },
+    {
+      "name": "Bresser Junior Biolux SEL",
+      "badge": "Kit Completo Escolar",
+      "bestFor": "Iniciación infantil con accesorios, portaobjetos y estuche incluidos",
+      "category": "Microscopio escolar con maletín",
+      "magnificationSpec": "40x – 1600x (óptico útil hasta 400x–640x)",
+      "workingDistanceSpec": "Estándar biológico",
+      "priceRange": "75 – 105 € / $80 – $110",
+      "keySpecs": [
+        "Maletín rígido con portaobjetos, pinzas, pipetas y muestras",
+        "Iluminación dual (transmitida e incidente) con rueda de filtros",
+        "Adaptador para smartphone incluido para fotografiar tinciones"
+      ],
+      "pros": [
+        "Listo para empezar prácticas desde el primer día con pipetas incluidas",
+        "Filtros de color bajo la platina que ayudan en muestras sin teñir"
+      ],
+      "cons": [
+        "Su aumento útil real llega hasta ~400x; la lente Barlow de caja pierde contraste"
+      ],
+      "analysis": "El Bresser Junior Biolux SEL facilita el primer contacto en casa al traer pipetas, portaobjetos y adaptador de móvil para capturar en foto las células teñidas con azul de metileno o lugol.",
+      "queryES": "Bresser Junior Biolux SEL microscopio",
+      "queryUS": "Bresser Junior Biolux SEL microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-teñir-celulas-transparentes",
+      "heading": "Por qué las células se ven invisibles sin tinción bajo luz transmitida",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas una fina membrana de cebolla o una gota de agua con levaduras en un portaobjetos, la luz LED del microscopio atraviesa las células casi sin alterarse porque están compuestas en más de un 70 % por agua. Sin diferencia de absorción, el ojo apenas distingue los contornos.",
+        "Una tinción química se une de forma selectiva a componentes concretos de la célula —como el ADN del núcleo o los gránulos de almidón— haciendo que absorban ciertas longitudes de onda y aparezcan con alto contraste a 100x y 400x."
+      ],
+      "bullets": [
+        "Antes de teñir: cierra un poco el diafragma bajo la platina para ganar contraste natural.",
+        "Usa siempre cubreobjetos de vidrio fino (0,17 mm) para proteger el objetivo 40x.",
+        "Una sola gota pequeña es suficiente; el exceso de tinte oscurece todo el fondo."
+      ]
+    },
+    {
+      "id": "azul-de-metileno-y-lugol-paso-a-paso",
+      "heading": "Azul de metileno y Lugol: cómo usarlos de forma segura en casa",
+      "level": 2,
+      "paragraphs": [
+        "El azul de metileno diluido (al 0,1 % o 1 %, habitual en kits escolares y tiendas de acuariofilia) tiene afinidad por los ácidos nucleicos. Si colocas una membrana fina de cebolla sobre el portaobjetos, añades una gota de metileno, esperas 60 segundos y retiras el sobrante absorbiendo con papel por un borde mientras añades agua limpia por el otro, verás los núcleos teñidos de azul intenso y las paredes celulares bien definidas.",
+        "La solución de Lugol (yodo-yoduro potásico) es el estándar para detectar polisacáridos. Incluso puedes improvisar una versión segura diluyendo 1 parte de povidona yodada de botiquín en 5 partes de agua. Al aplicarla sobre un raspado finísimo de patata cruda, los amiloplastos cargados de almidón se vuelven al instante de color azul oscuro casi negro."
+      ],
+      "callout": {
+        "label": "Seguridad con niños pequeños",
+        "text": "Evita tinciones tóxicas o inflamables de laboratorio como safranina en alcohol o cristal violeta sin supervisión adulta. Para primaria, los colorantes alimentarios líquidos y la tinta azul lavable ofrecen contraste seguro sin riesgos."
+      }
+    },
+    {
+      "id": "alternativas-domesticas-colorantes-alimentarios",
+      "heading": "Opciones 100 % domésticas: colorantes alimentarios y té concentrado",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes reactivos químicos a mano, los colorantes líquidos de repostería (azul o rojo) funcionan sorprendentemente bien para teñir la epidermis de cebolla, pétalos blancos o fibras de algodón. No son tan específicos con el núcleo como el azul de metileno, pero delimitan la pared celular y las burbujas con claridad.",
+        "Otra alternativa sencilla es una infusión muy cargada de té negro o remolacha hervida, ideal para experimentos escolares donde los alumnos prueban distintos pigmentos vegetales naturales y comparan el resultado."
+      ]
+    },
+    {
+      "id": "tecnica-riego-bajo-cubreobjetos",
+      "heading": "La técnica del lavado por capilaridad sin levantar el cubreobjetos",
+      "level": 3,
+      "paragraphs": [
+        "Para que el fondo no quede teñido de un color oscuro uniforme, no quites el cubreobjetos para lavar la muestra. Coloca una gota de agua destilada en el borde izquierdo del cristalillo y apoya la esquina de un papel absorbente en el borde derecho: la capilaridad arrastrará el exceso de colorante dejando únicamente el tinte fijado a las células."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Dónde se consigue azul de metileno o Lugol seguro para uso escolar?",
+      "answer": "Se venden en frascos cuentagotas listos y diluidos dentro de kits de preparación de microscopía escolar en Amazon o tiendas educativas, y también en farmacias o acuariofilia (metileno)."
+    },
+    {
+      "question": "¿Puedo usar yodo de botiquín en lugar de Lugol?",
+      "answer": "Sí, la povidona yodada diluida en agua (aproximadamente 1 gota de yodo por 4 o 5 de agua) tiñe perfectamente el almidón de la patata o el pan bajo el microscopio."
+    },
+    {
+      "question": "¿Con qué aumento se ven mejor las células teñidas de cebolla?",
+      "answer": "A 40x ves la estructura general del tejido como una pared de ladrillos, a 100x distingues con claridad las células individuales y sus núcleos teñidos, y a 400x aprecias detalles internos."
+    },
+    {
+      "question": "¿Es obligatorio usar cubreobjetos al teñir?",
+      "answer": "Sí, especialmente a 100x y 400x. El cubreobjetos aplana la muestra en un plano uniforme y evita que el objetivo frontal toque el colorante líquido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": 75,
+  "slug": "amscope-led-144b-zk-anillo-led",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "AmScope LED-144B-ZK (4 Zonas): Análisis del Anillo 144 LED",
+  "metaDescription": "Review del iluminador anular AmScope LED-144B-ZK con control independiente de 4 cuadrantes para iluminación oblicua direccional en estereomicroscopios.",
+  "primaryKeyword": "amscope led 144b zk",
+  "secondaryKeywords": [
+    "anillo 144 led amscope opiniones",
+    "luz anular 4 zonas microscopio",
+    "amscope led 144b analisis",
+    "iluminador estereomicroscopio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir amscope led 144b zk con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado",
+    "Anillo LED 56 LEDs Universal"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Compatible con objetivos de 1x a 45x (con o sin Barlow 0.5x)",
+    "workingDistanceMm": "45 mm – 160 mm de rango óptimo de iluminación",
+    "lensType": "144 diodos LED blancos de 6000K en 4 cuadrantes independientes",
+    "illumination": "Iluminación anular incidente + oblicua por sectores (0–100% dimmer)",
+    "outputOrMount": "Rosca/abrazadera interna de hasta 64 mm (anillo adaptador 48 mm incluido)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1576,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AmScope LED-144B-ZK destaca frente a los anillos LED básicos de un solo canal porque divide sus 144 diodos en cuatro cuadrantes con interruptores independientes. Esto permite apagar sectores para generar luz oblicua lateral, eliminar brillos especulares en placas de circuito impreso o realzar relieves en monedas y minerales sin mover la muestra. Si trabajas con superficies reflectantes o microsoldadura, la versión -ZK compensa con creces el sobreprecio frente a un anillo de 56 LEDs convencional.",
+  "comparisonTable": {
+    "caption": "AmScope LED-144B-ZK frente a alternativas de iluminación anular en Amazon",
+    "headers": [
+      "Modelo",
+      "Número de LEDs",
+      "Control de zonas",
+      "Diámetro montaje",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "AmScope LED-144B-ZK",
+        "144 LEDs (6000K)",
+        "4 cuadrantes independientes + dimmer",
+        "Hasta 64 mm (adaptador 48 mm)",
+        "Microsoldadura, monedas y relieves"
+      ],
+      [
+        "AmScope LED-64S Polarizado",
+        "64 LEDs",
+        "1 zona + filtro polarizador giratorio",
+        "Hasta 61 mm",
+        "Supresión extrema de reflejos en metal"
+      ],
+      [
+        "Anillo LED 56 LEDs Universal",
+        "56 LEDs",
+        "1 zona fija + regulador de brillo",
+        "Hasta 64 mm",
+        "Iluminación básica económica en USB/AC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "4 Zonas Independientes",
+      "bestFor": "Técnicos de microsoldadura, numismáticos y entomólogos que necesitan luz direccional",
+      "category": "Iluminador anular LED profesional",
+      "magnificationSpec": "Apto para distancias de trabajo de 45 mm a 160 mm",
+      "workingDistanceSpec": "Sin pérdida apreciable con lente Barlow 0.5x",
+      "priceRange": "45 – 65 € / $49 – $69",
+      "keySpecs": [
+        "144 LEDs distribuidos en 4 arcos de 36 diodos cada uno",
+        "Caja de control externa con 4 botones de zona y potenciómetro maestro",
+        "Diámetro interior de 64 mm con tres tornillos de nailon antirrayaduras",
+        "Incluye anillo adaptador reductor de 48 mm para roscas estándar"
+      ],
+      "pros": [
+        "Permite crear sombras suaves apagando uno o dos cuadrantes opuestos",
+        "Potencia sobrada incluso trabajando a 160 mm con Barlow 0.5x",
+        "Caja de control separada que evita vibraciones al ajustar el brillo"
+      ],
+      "cons": [
+        "Fuente de alimentación de 12V ocupa más espacio que un cable USB",
+        "No incluye filtro polarizador ni difusor esmerilado de serie"
+      ],
+      "analysis": "El AmScope LED-144B-ZK (en acabado negro, frente al 144A blanco) resuelve uno de los problemas más habituales al usar un estereomicroscopio trinocular: la iluminación plana. Cuando enciendes un anillo completo sobre estaño fundido, resina flux o el campo espejo de una moneda proof, la luz rebota verticalmente hacia el objetivo y lava el contraste. Con la caja de control del 144B-ZK puedes dejar activos únicamente los cuadrantes izquierdo y superior, proyectando una luz rasante que revela microfisuras en pistas BGA, soldaduras frías o rayones finos en el metal. Sus 144 diodos ofrecen intensidad de sobra cuando acoplas una lente Barlow 0.5x y alejas el cabezal hasta 165 mm, algo donde los anillos de 56 LEDs se quedan cortos. Los tornillos de sujeción tienen punta plástica para no marcar el aluminio del microscopio.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK 144 LED ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Antirreflejos Óptico",
+      "bestFor": "Inspección de placas muy brillantes, joyería y minerales metálicos",
+      "category": "Anillo LED con polarizador cruzado",
+      "magnificationSpec": "Optimizado para 50 mm – 120 mm de distancia de trabajo",
+      "workingDistanceSpec": "Requiere algo más de ganancia al perder luz en el filtro",
+      "priceRange": "55 – 75 € / $59 – $79",
+      "keySpecs": [
+        "64 LEDs integrados tras un polarizador circular fijo",
+        "Analizador central giratorio para anular reflejos especulares",
+        "Cuerpo metálico robusto con sujeción de hasta 61 mm",
+        "Regulador continuo de intensidad en el adaptador"
+      ],
+      "pros": [
+        "Elimina por completo los brillos blancos sobre PCB barnizadas y gemas",
+        "Construcción metálica más duradera que la carcasa ABS estándar"
+      ],
+      "cons": [
+        "La polarización reduce el flujo luminoso útil cerca de un 50%",
+        "No permite encender cuadrantes por separado como el 144B-ZK"
+      ],
+      "analysis": "Si tu prioridad absoluta es fotografiar o revisar superficies tipo espejo sin puntos quemados, el AmScope LED-64S juega otra liga gracias a su sistema de polarización cruzada. Al girar el anillo analizador central, los reflejos directos de la máscara antisoldante o del metal pulido desaparecen casi por arte de magia, dejando ver el color real del sustrato. A cambio, tiene 64 LEDs y pierde parte de su luminosidad al atravesar dos láminas polarizadoras, por lo que rinde mejor en distancias de trabajo medias de 60 a 110 mm. Si necesitas máxima potencia para soldar con lente Barlow 0.5x y prefieres moldear sombras direccionales, el 144B-ZK sigue siendo más versátil.",
+      "queryES": "AmScope LED-64S anillo polarizado microscopio",
+      "queryUS": "AmScope LED-64S polarized ring light"
+    },
+    {
+      "name": "Anillo LED 56 LEDs Universal",
+      "badge": "Opción Económica",
+      "bestFor": "Estereomicroscopios de iniciación y uso ocasional con presupuesto ajustado",
+      "category": "Anillo LED básico de 1 zona",
+      "magnificationSpec": "Adecuado para 45 mm – 110 mm de distancia de trabajo",
+      "workingDistanceSpec": "Justo por encima de 130 mm",
+      "priceRange": "15 – 25 € / $16 – $26",
+      "keySpecs": [
+        "56 LEDs blancos en un único circuito continuo",
+        "Alimentación frecuente por USB 5V o adaptador ligero",
+        "Abrazadera compatible con cabezales de 30 mm a 64 mm",
+        "Rueda reguladora de intensidad integrada en la carcasa"
+      ],
+      "pros": [
+        "Precio muy bajo y compatibilidad directa con cargadores USB de taller",
+        "Suficiente para objetos opacos mate como insectos, madera o textiles"
+      ],
+      "cons": [
+        "Sin control por cuadrantes; genera luz plana frontal",
+        "El potenciómetro en el propio anillo obliga a tocar el cabezal para regular"
+      ],
+      "analysis": "El clásico anillo universal de 56 LEDs (vendido bajo marcas como Hayear, Koolertron o genéricos en Amazon) cumple cuando solo buscas iluminar un estereomicroscopio que venía con una bombilla halógena vieja o sin luz incidente. Su ventaja es el precio reducido y la comodidad de enchufarlo a cualquier puerto USB de 5V del banco de trabajo. Sin embargo, al encender todos los diodos a la vez en un solo canal, no puedes controlar la dirección de las sombras ni reducir brillos laterales en soldaduras. Además, girar la rueda montada sobre el propio anillo suele hacer vibrar el cabezal a 40x o 45x. Es un buen repuesto básico, pero se queda corto frente al control externo del AmScope LED-144B-ZK.",
+      "queryES": "anillo 56 led microscopio estereoscopico",
+      "queryUS": "56 LED ring light stereo microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-control-4-zonas",
+      "heading": "Para qué sirve realmente el control de 4 cuadrantes del LED-144B-ZK",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un anillo LED barato y el AmScope LED-144B-ZK no está solo en pasar de 56 a 144 diodos, sino en la posibilidad de romper la simetría de la luz. Una iluminación perfectamente circular elimina todas las sombras, lo cual parece deseable al principio, pero en microscopía estereoscópica destruye la percepción de profundidad en relieves sutiles.",
+        "Al pulsar uno o dos botones de la caja de control del 144B-ZK, transformas un anillo cenital en una fuente oblicua lateral. En electrónica, eso hace que los pines levantados de un integrado QFP proyecten una pequeña sombra sobre el pad de cobre, delatando al instante si están soldados o flotando en el aire."
+      ],
+      "bullets": [
+        "4 zonas encendidas: máxima luz uniforme para disección, montaje mecánico o lectura rápida.",
+        "2 zonas adyacentes encendidas: relieve lateral marcado ideal para monedas, fósiles e insectos.",
+        "1 zona opuesta al reflejo: reduce el deslumbramiento en pantallas LCD, gemas y estaño brillante."
+      ]
+    },
+    {
+      "id": "compatibilidad-montaje-y-barlow",
+      "heading": "Compatibilidad física, rosca de 48 mm y uso con lentes Barlow",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo del AmScope LED-144B-ZK ofrece un diámetro interior de 64 mm y se fija mediante tres tornillos radiales de plástico blanco. Esto permite montarlo por presión externa en prácticamente cualquier estereomicroscopio trinocular popular del mercado, incluidos los cabezales AmScope SM/ZM, Swift, Omano, Eakins o Relife.",
+        "Si tu microscopio tiene una rosca frontal de 48 mm (típica en lentes auxiliares Barlow 0.5x o 0.7x), el paquete incluye un anillo adaptador metálico de 48 mm que se acopla a la parte superior del iluminador. Así la luz queda por debajo de la lente Barlow y no pierde intensidad ni genera reflejos internos en el cristal."
+      ],
+      "callout": {
+        "label": "Nota sobre el filtro de protección",
+        "text": "Si sueldas con pistola de aire caliente o cautín, el flujo de resina (flux) acaba depositándose sobre los LEDs. Aunque el LED-144B-ZK tiene una cubierta acrílica protectora, conviene limpiarla periódicamente con alcohol isopropílico suave sin empapar la electrónica."
+      }
+    },
+    {
+      "id": "temperatura-color-y-fatiga",
+      "heading": "Temperatura de color, parpadeo PWM y confort en sesiones largas",
+      "level": 3,
+      "paragraphs": [
+        "Los 144 diodos del modelo -ZK emiten una luz blanca fría cercana a los 6000K–6500K, adecuada para distinguir códigos de color en resistencias y oxidación verde en pistas dañadas. Al trabajar con cámara trinocular HDMI, el regulador de corriente continua mantiene una iluminación estable sin bandas de parpadeo visibles a 60 fps en la mayoría de ajustes de potencia."
+      ]
+    },
+    {
+      "id": "diferencias-144a-vs-144b-zk",
+      "heading": "AmScope LED-144A vs LED-144B-ZK: qué significan las siglas",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon es frecuente ver tres códigos muy parecidos de AmScope: 144A, 144B y 144B-ZK. La letra A indica carcasa blanca, mientras que la B corresponde al acabado negro mate, preferible en fotografía porque genera menos reflejos parásitos sobre objetos pulidos.",
+        "El sufijo -ZK es el dato crítico: indica que incluye la caja de control de cuatro zonas independientes. Un LED-144A o LED-144B sin el sufijo -ZK suele ser la versión de una sola zona con regulador continuo simple. Revisa siempre la foto de la caja de control con los cuatro pulsadores antes de confirmar el pedido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿cuándo elegir el AmScope LED-144B-ZK?",
+    "paragraphs": [
+      "El AmScope LED-144B-ZK es la actualización de iluminación con mejor relación utilidad-precio para cualquier estereomicroscopio binocular o trinocular de taller. Por alrededor de 50–60 euros obtienes potencia suficiente para trabajar a 160 mm de altura con lente Barlow 0.5x y, sobre todo, el control de cuatro cuadrantes que te permite esculpir la luz según la textura de cada pieza.",
+      "Solo optaríamos por otro modelo en dos escenarios concretos: si trabajas exclusivamente con gemas o metales espejo donde necesitas polarización cruzada real (en cuyo caso conviene el AmScope LED-64S), o si solo quieres gastar lo mínimo posible en un microscopio escolar de sobremesa (donde basta un anillo genérico de 56 LEDs)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre el AmScope LED-144B y el LED-144B-ZK?",
+      "answer": "Ambos tienen carcasa negra y 144 LEDs, pero la versión -ZK añade la caja de control con cuatro botones independientes para encender o apagar cada cuadrante de 36 LEDs por separado, además del dimmer general."
+    },
+    {
+      "question": "¿Sirve el AmScope LED-144B-ZK para microscopios Eakins, Relife o Swift?",
+      "answer": "Sí. Su apertura de hasta 64 mm con tres tornillos de sujeción y el adaptador de rosca de 48 mm lo hacen compatible con la gran mayoría de estereomicroscopios trinoculares del mercado."
+    },
+    {
+      "question": "¿Se calienta mucho al usarlo al 100% durante horas?",
+      "answer": "No. Al usar tecnología LED de baja potencia térmica, apenas se entibia tras varias horas encendido, evitando dañar muestras biológicas sensibles al calor o resecar pastas de soldar."
+    },
+    {
+      "question": "¿Funciona con corriente europea de 220V–240V?",
+      "answer": "La caja de control recibe 12V DC desde un adaptador de corriente multivoltaje (100–240V 50/60Hz). Si compras en Amazon España incluye enchufe europeo; si importas de EE. UU. solo necesitarás un adaptador de clavija física."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "como-funciona-polarizacion-cruzada-microscopia",
+    "como-calcula-lente-barlow-aumento-distancia-trabajo"
+  ]
+}

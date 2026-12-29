@@ -1,0 +1,304 @@
+{
+  "id": 265,
+  "slug": "mejores-lupas-eschenbach",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Mejores Lupas Eschenbach: Guía de Gamas Ópticas y Digitales",
+  "metaDescription": "Recorremos el catálogo de Eschenbach Optik (Mobilux LED, Scribolux, Makrolux, maxDETAIL, Smartlux y Visolux Digital) para elegir según nivel de visión.",
+  "primaryKeyword": "mejores lupas eschenbach",
+  "secondaryKeywords": [
+    "catalogo eschenbach optik",
+    "eschenbach mobilux smartlux visolux",
+    "lupas alemanas baja vision",
+    "donde comprar eschenbach amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir mejores lupas eschenbach con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Eschenbach Mobilux LED 3.5x",
+    "Eschenbach Smartlux Digital 5",
+    "Eschenbach Visolux Digital HD 7",
+    "Eschenbach Scribolux",
+    "Eschenbach maxDETAIL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x – 22x según gama óptica o digital",
+    "workingDistanceMm": "15 mm – 400 mm (óptica de mano, apoyo y gafas)",
+    "lensType": "PXM acrílica asférica con recubrimiento cera-tec / cámara HD",
+    "illumination": "LED SMD con 3 temperaturas de color (Mobilux) o retroiluminación LCD",
+    "outputOrMount": "Mano, base inclinada de apoyo, gafas o pantalla portátil"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1585,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elegir entre las mejores lupas Eschenbach depende del grado de agudeza visual y de si necesitas manos libres o alto contraste electrónico. Para lectura diaria con buena luz, la serie óptica Mobilux LED (3.5x o 4x) ofrece lentes asféricas sin distorsión; si hay temblor en las manos, conviene la Scribolux de apoyo; para baja visión moderada o severa, las digitales Smartlux y Visolux Digital multiplican el contraste.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales gamas de Eschenbach Optik disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo",
+      "Aumento",
+      "Distancia de trabajo",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Eschenbach Mobilux LED 3.5x",
+        "Óptica de mano con LED",
+        "3,5x (10 dpt)",
+        "~100 mm",
+        "Lectura de libros, etiquetas y prospectos"
+      ],
+      [
+        "Eschenbach Scribolux",
+        "Óptica de apoyo en mesa",
+        "2,8x (7 dpt)",
+        "Fija (apoyo)",
+        "Lectura continua, crucigramas y escritura"
+      ],
+      [
+        "Eschenbach maxDETAIL",
+        "Gafas binoculares",
+        "2x",
+        "~400 mm",
+        "Costura, modelismo y reparación manos libres"
+      ],
+      [
+        "Eschenbach Smartlux Digital 5",
+        "Lupa electrónica 5\"",
+        "1,7x – 12x",
+        "0 – 50 mm",
+        "Baja visión móvil, precios y correo"
+      ],
+      [
+        "Eschenbach Visolux Digital HD 7",
+        "Lupa electrónica 7\" HD",
+        "2x – 22x",
+        "0 – 60 mm",
+        "Lectura prolongada en casa con contraste alto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Referencia Óptica",
+      "bestFor": "Lectura diaria con máxima nitidez de borde a borde y peso ligero",
+      "category": "Lupa óptica de mano con luz LED",
+      "magnificationSpec": "3,5x (10 dioptrías)",
+      "workingDistanceSpec": "~100 mm (lente asférica PXM de 75 x 50 mm)",
+      "priceRange": "85 – 115 € / $90 – $125",
+      "keySpecs": [
+        "Lente asférica PXM con tratamiento antirrayado cera-tec",
+        "LED SMD con filtros de luz cálida, neutra y fría",
+        "Convertidor de tensión para brillo constante",
+        "Funda de microfibra; funciona con 2 pilas AA"
+      ],
+      "pros": [
+        "Campo visual plano sin distorsión hasta las esquinas",
+        "Temperatura de color ajustable con filtros",
+        "Acabado alemán robusto para uso diario"
+      ],
+      "cons": [
+        "Precio superior al de lupas genéricas",
+        "3,5x puede quedarse corto en baja visión avanzada"
+      ],
+      "analysis": "La Eschenbach Mobilux LED 3.5x (15113) es el estándar en ópticas de baja visión. Su lente asférica PXM mantiene el texto recto en toda la superficie de 75 x 50 mm sin deformar los bordes. Incluye dos filtros acoplables sobre el LED para alternar entre luz fría (tinta sobre papel mate) y luz cálida (revistas brillantes), con interruptor grande pensado para dedos con poca fuerza.",
+      "queryES": "Eschenbach Mobilux LED 3.5x 15113",
+      "queryUS": "Eschenbach Mobilux LED 3.5x magnifier"
+    },
+    {
+      "name": "Eschenbach Smartlux Digital 5",
+      "badge": "Portátil Baja Visión",
+      "bestFor": "Personas con baja visión que necesitan alto contraste fuera de casa",
+      "category": "Lupa electrónica portátil 5\"",
+      "magnificationSpec": "1,7x – 12x (en modo apoyo o mano)",
+      "workingDistanceSpec": "Contacto directo con soporte desplegable",
+      "priceRange": "480 – 590 € / $520 – $640",
+      "keySpecs": [
+        "Pantalla LCD TFT antirreflejos de 5 pulgadas",
+        "5 modos de color de alto contraste",
+        "Cámara centrada bajo la pantalla",
+        "Batería recargable (~2,5 horas de autonomía)"
+      ],
+      "pros": [
+        "Botones físicos grandes y codificados por colores",
+        "Texto invertido reduce el deslumbramiento",
+        "Función de congelar imagen para etiquetas"
+      ],
+      "cons": [
+        "Inversión económica elevada frente a lupas ópticas",
+        "A 10x–12x caben pocas letras en 5 pulgadas"
+      ],
+      "analysis": "Cuando una lupa óptica de 4x no basta porque el ojo necesita invertir colores o subir contraste, la Eschenbach Smartlux Digital 5 marca la diferencia. Pesa 220 gramos, cabe en un bolso y su pata trasera la inclina a 45 grados para deslizarla sobre el periódico. La cámara centrada bajo la pantalla evita perder el renglón, y el botón de congelación sirve para capturar etiquetas en el supermercado.",
+      "queryES": "Eschenbach Smartlux Digital 5 lupa electronica",
+      "queryUS": "Eschenbach Smartlux Digital 5 electronic magnifier"
+    },
+    {
+      "name": "Eschenbach Visolux Digital HD 7",
+      "badge": "Gama Alta 7\"",
+      "bestFor": "Lectura prolongada de libros y documentos en casa con comodidad HD",
+      "category": "Lupa electrónica de mesa/portátil 7\"",
+      "magnificationSpec": "2x – 22x continuos",
+      "workingDistanceSpec": "Apoyo directo con lectura dinámica en línea",
+      "priceRange": "850 – 1050 € / $890 – $1100",
+      "keySpecs": [
+        "Pantalla TFT panorámica antirreflejos de 7 pulgadas HD",
+        "Cámara FHD con Dynamic Line Scrolling",
+        "14 combinaciones de color y líneas de lectura",
+        "Salida HDMI para televisor y puerto USB-C"
+      ],
+      "pros": [
+        "Lectura de columnas sin mover tanto el aparato",
+        "Hasta 22x definidos gracias al sensor HD",
+        "Conexión HDMI directa a TV del salón"
+      ],
+      "cons": [
+        "Precio profesional para baja visión severa",
+        "Menos compacta para bolsillo que la Smartlux 5\""
+      ],
+      "analysis": "La Eschenbach Visolux Digital HD 7 evita mover el aparato en cada línea gracias a su sensor gran angular y desplazamiento dinámico (Dynamic Line Scrolling): la carcasa queda quieta sobre la página mientras avanzas por la columna con los botones laterales. Su pantalla de 7 pulgadas duplica el área útil frente a 5 pulgadas y su salida HDMI permite conectarla directamente al televisor.",
+      "queryES": "Eschenbach Visolux Digital HD 7",
+      "queryUS": "Eschenbach Visolux Digital HD 7 magnifier"
+    },
+    {
+      "name": "Eschenbach Scribolux",
+      "badge": "Manos Libres Mesa",
+      "bestFor": "Leer sobre mesa sin pulso firme o escribir/firmar bajo la lente",
+      "category": "Lupa de apoyo iluminada",
+      "magnificationSpec": "2,8x (7 dioptrías)",
+      "workingDistanceSpec": "Distancia fija integrada en la base",
+      "priceRange": "95 – 130 € / $105 – $140",
+      "keySpecs": [
+        "Lente asférica 100 x 75 mm sobre base abierta",
+        "LED SMD dirigido al papel sin reflejos",
+        "Abertura lateral para escribir debajo",
+        "Apagado automático tras 30 minutos"
+      ],
+      "pros": [
+        "Distancia focal fija sin sujetarla en el aire",
+        "Permite firmar documentos o hacer sudokus",
+        "Base abierta deja pasar luz ambiental"
+      ],
+      "cons": [
+        "Solo funciona sobre superficies planas",
+        "Aumento 2,8x para presbicia o baja visión leve"
+      ],
+      "analysis": "Sostener una lupa de mano en el aire agota el brazo o hace bailar las letras si hay temblor. La Eschenbach Scribolux se apoya directamente sobre la hoja con una lente rectangular de 100 x 75 mm inclinada en ángulo natural y abertura lateral para meter un bolígrafo. Resulta muy cómoda para hacer pasatiempos, leer facturas o revisar partituras en escritorio.",
+      "queryES": "Eschenbach Scribolux lupa iluminada",
+      "queryUS": "Eschenbach Scribolux illuminated stand magnifier"
+    },
+    {
+      "name": "Eschenbach maxDETAIL",
+      "badge": "Gafas Manos Libres",
+      "bestFor": "Manualidades, costura, relojería ligera y lectura de partituras a 40 cm",
+      "category": "Gafas lupa binoculares",
+      "magnificationSpec": "2x binocular (ajuste independiente por ojo)",
+      "workingDistanceSpec": "~400 mm (40 cm)",
+      "priceRange": "90 – 120 € / $95 – $130",
+      "keySpecs": [
+        "Sistema galileano binocular de 2x con compensación dióptrica de -3,0 a +3,0 dpt por ojo",
+        "Peso ultraligero de solo 49 gramos",
+        "Patillas moldeables en frío sin necesidad de calor",
+        "Incluye estuche rígido de transporte"
+      ],
+      "pros": [
+        "Distancia de trabajo cómoda de 40 cm para trabajar con herramientas o agujas",
+        "No requiere llevar gafas graduadas debajo si tu graduación está entre -3 y +3 dioptrías",
+        "Imagen nítida con buena profundidad de campo"
+      ],
+      "cons": [
+        "Campo visual más estrecho que unas gafas de lectura convencionales",
+        "No sirve para caminar por la habitación mientras las llevas puestas"
+      ],
+      "analysis": "Las Eschenbach maxDETAIL son gafas lupa galileanas para trabajar a 40 cm con ambas manos libres. Cada ocular ajusta independientemente entre -3 y +3 dioptrías para enfocar cada ojo por separado sin llevar gafas debajo. Con 49 gramos de peso resultan cómodas para sesiones largas de costura, miniaturas, electrónica o lectura de música.",
+      "queryES": "Eschenbach maxDETAIL gafas lupa",
+      "queryUS": "Eschenbach maxDETAIL magnifying glasses"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-eschenbach-cuesta-mas",
+      "heading": "Qué diferencia a Eschenbach Optik de las lupas económicas",
+      "level": 2,
+      "paragraphs": [
+        "Eschenbach Optik fabrica ayudas visuales en Núremberg desde hace más de un siglo. La diferencia frente a una lupa de 12 euros está en el cálculo asférico de la lente y el LED.",
+        "Las lupas baratas curvan las líneas en los bordes y crean halos de color. Eschenbach moldea material óptico PXM con recubrimiento antirrayado cera-tec, logrando imagen plana de esquina a esquina y resistencia comparable al vidrio con la mitad de peso."
+      ],
+      "bullets": [
+        "Lentes asféricas PXM: imagen plana y legible en toda la superficie, no solo en el centro.",
+        "Recubrimiento cera-tec: protege la lente frente al roce diario en bolsos o mesas.",
+        "LED SMD calibrado: mantiene la intensidad luminosa estable hasta que la pila se agota casi por completo."
+      ]
+    },
+    {
+      "id": "como-elegir-aumento-eschenbach",
+      "heading": "Cómo elegir el aumento adecuado dentro del catálogo Eschenbach",
+      "level": 2,
+      "paragraphs": [
+        "Pedir el máximo aumento posible es un error común: cada aumento extra reduce el diámetro de la lente y acerca la distancia focal.",
+        "La Mobilux 3,5x ofrece 75 x 50 mm de campo visual, mientras que una de 7x se reduce a 35 mm y obliga a acercar mucho el ojo. Para lectura fluida, quédate entre 2,8x y 4x salvo indicación de tu optometrista."
+      ],
+      "callout": {
+        "label": "Regla rápida de dioptrías",
+        "text": "Si puedes leer el titular del periódico sin ayuda pero te cuesta el cuerpo de letra pequeño, busca entre 2,8x y 3,5x (Scribolux o Mobilux 3.5x). Si ni siquiera con buena luz distingues los titulares, valora directamente una lupa electrónica como la Smartlux Digital."
+      }
+    },
+    {
+      "id": "serie-optica-vs-digital",
+      "heading": "Gama óptica (Mobilux, Scribolux, Makrolux) frente a gama digital (Smartlux, Visolux)",
+      "level": 2,
+      "paragraphs": [
+        "La gama óptica (Mobilux LED, Scribolux, Makrolux) ofrece imagen natural sin baterías complejas cuando el problema principal es el tamaño de letra.",
+        "En patologías como degeneración macular (DMAE), glaucoma o retinopatía diabética, suele perderse sensibilidad al contraste. Ahí las digitales Smartlux Digital 5 y Visolux Digital HD 7 superan a cualquier lente al invertir el texto a amarillo o blanco sobre fondo negro."
+      ]
+    },
+    {
+      "id": "donde-comprar-eschenbach-garantia",
+      "heading": "Consejos antes de comprar Eschenbach en Amazon",
+      "level": 3,
+      "paragraphs": [
+        "Al buscar en Amazon España o Estados Unidos, verifica siempre la referencia numérica exacta del modelo (por ejemplo, 15113 para Mobilux 3.5x, 16501 para Smartlux Digital 5 o 162451 para maxDETAIL), ya que Eschenbach vende la misma familia en distintos aumentos con carcasas casi idénticas. Comprueba también que el vendedor sea autorizado o gestionado por Amazon para conservar la garantía oficial europea de dos años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué lupa Eschenbach elegir según tu caso concreto",
+    "paragraphs": [
+      "Para lectura diaria versátil, la Eschenbach Mobilux LED 3.5x es la opción más equilibrada; si prefieres apoyar sobre la mesa sin cansar el brazo, elige la Scribolux.",
+      "Para manos libres a 40 cm destacan las gafas maxDETAIL. Y en baja visión moderada o severa que requiera alto contraste y 8x–20x, la Smartlux Digital 5 (portátil) o Visolux Digital HD 7 (hogar) aportan mayor autonomía."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Eschenbach Mobilux LED y Scribolux?",
+      "answer": "La Mobilux LED es una lupa de mano que sostienes en el aire a unos 10 cm del papel (disponible en varios aumentos desde 3x hasta 12,5x). La Scribolux es una lupa de apoyo de 2,8x que descansa directamente sobre la mesa, dejando las manos libres e incluso permitiendo escribir debajo."
+    },
+    {
+      "question": "¿Las gafas Eschenbach maxDETAIL sirven si uso gafas graduadas?",
+      "answer": "Están pensadas para usarse sin tus gafas puestas si tu graduación está entre -3,0 y +3,0 dioptrías de esfera, ya que cada ojo se ajusta de forma independiente. Si tienes astigmatismo alto o más dioptrías, conviene probarlas con precaución o consultar a tu óptico."
+    },
+    {
+      "question": "¿Qué modelo de Eschenbach es mejor para degeneración macular?",
+      "answer": "En fases iniciales suele funcionar bien una Mobilux LED de 4x o 5x con filtro de luz cálida. En fases moderadas o avanzadas, las lupas electrónicas Smartlux Digital 5 o Visolux Digital HD 7 son muy superiores porque ofrecen aumentos de hasta 12x–22x y modo de alto contraste amarillo o blanco sobre fondo negro."
+    },
+    {
+      "question": "¿Se pueden comprar repuestos o filtros para las lupas Eschenbach?",
+      "answer": "Sí. Eschenbach suministra filtros de temperatura de color de repuesto para la serie Mobilux, baterías de recambio para las unidades digitales y estuches rígidos a través de ópticas especializadas y distribuidores oficiales en Amazon."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

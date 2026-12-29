@@ -1,0 +1,230 @@
+{
+  "id": 233,
+  "slug": "lupas-bolsillo-con-luz-etiquetas-restaurantes",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Mejores Lupas de Bolsillo con Luz LED para Etiquetas y Cartas",
+  "metaDescription": "Lupas ultradelgadas tipo tarjeta y deslizables con luz automática para llevar en el bolsillo o bolso y leer prospectos, precios y menús sin esfuerzo.",
+  "primaryKeyword": "mejores lupas de bolsillo con luz para leer",
+  "secondaryKeywords": [
+    "lupa pequeña bolso leer etiquetas",
+    "lupa tarjeta credito led",
+    "carson pocketmag",
+    "eschenbach easy pocket"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores lupas de bolsillo con luz para leer con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Eschenbach easyPOCKET",
+    "Carson PocketMag PM-33",
+    "MagniPros Lupa Tarjeta LED"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2,5x – 3x (óptimo para lectura rápida en bolsillo)",
+    "workingDistanceMm": "60 mm – 140 mm",
+    "lensType": "Asférica difractiva / Fresnel rígida ultradelgada",
+    "illumination": "LED plano SMD activado al deslizar o por botón táctil",
+    "outputOrMount": "Formato tarjeta de crédito o estuche deslizable plano"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1339,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores lupas de bolsillo con luz LED para leer cartas de restaurantes con poca luz, precios del supermercado y prospectos médicos combinan un grosor inferior a 1 cm, encendido automático al deslizar la lente y un aumento cómodo de 2,5x a 3x. La Eschenbach easyPOCKET lidera en nitidez óptica alemana, la Carson PocketMag PM-33 ofrece un formato retráctil muy resistente para el bolso y las tarjetas LED de MagniPros son la opción más fina para llevar en la cartera.",
+  "comparisonTable": {
+    "caption": "Comparativa de lupas de bolsillo con luz LED para lectura diaria",
+    "headers": [
+      "Modelo",
+      "Aumento real",
+      "Grosor aproximado",
+      "Encendido de luz",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Eschenbach easyPOCKET",
+        "3,0x (8 Dioptrías)",
+        "6 mm (tamaño tarjeta)",
+        "Automático al extraer la lente",
+        "Máxima calidad óptica y restaurantes"
+      ],
+      [
+        "Carson PocketMag PM-33",
+        "3,0x ópticos",
+        "12 mm (carcasa rígida)",
+        "Automático al deslizar",
+        "Bolso diario, viajes y supermercado"
+      ],
+      [
+        "MagniPros Lupa Tarjeta LED",
+        "3,0x (Fresnel acrílica)",
+        "4 mm (formato cartera)",
+        "Botón pulsador lateral",
+        "Llevar siempre dentro de la billetera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach easyPOCKET",
+      "badge": "Óptica Premium",
+      "bestFor": "Leer cartas con luz tenue y prospectos minúsculos con nitidez de borde a borde",
+      "category": "Lupa tarjeta deslizable difractiva",
+      "magnificationSpec": "3,0x ópticos (8 Dioptrías) en lente difractiva-asférica",
+      "workingDistanceSpec": "70 mm – 110 mm",
+      "priceRange": "42 – 58 € / $45 – $60",
+      "keySpecs": [
+        "Grosor ultrafino de solo 6 mm y 31 gramos de peso",
+        "Lente difractiva-asférica SMD que elimina aberraciones pese a ser plana",
+        "Luz LED blanca brillante que se enciende sola al sacar la lente del estuche",
+        "Carcasa de policarbonato reforzado disponible en varios acabados"
+      ],
+      "pros": [
+        "Nitidez espectacular sin las líneas concéntricas molestas de una Fresnel barata",
+        "Cabe en el bolsillo de la camisa o en cualquier tarjetero"
+      ],
+      "cons": [
+        "Precio notablemente más alto que una lupa tarjeta genérica",
+        "Usa pilas de botón CR2025 algo menos comunes que las AA"
+      ],
+      "analysis": "La Eschenbach easyPOCKET es una pequeña obra de ingeniería óptica alemana. Mientras las lupas planas baratas usan plástico Fresnel con surcos visibles que cansan la vista, Eschenbach emplea una lente difractiva-asférica totalmente lisa de apenas milímetros de espesor. Al deslizarla fuera de su funda rígida, el LED SMD ilumina la carta del restaurante con luz uniforme sin deslumbrar a los acompañantes.",
+      "queryES": "Eschenbach easyPOCKET lupa tarjeta luz",
+      "queryUS": "Eschenbach easyPOCKET illuminated card magnifier"
+    },
+    {
+      "name": "Carson PocketMag PM-33",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Llevar en el bolso o chaqueta para etiquetas, ingredientes y precios",
+      "category": "Lupa deslizable retráctil LED",
+      "magnificationSpec": "3,0x ópticos reales (lente asférica acrílica)",
+      "workingDistanceSpec": "80 mm – 120 mm",
+      "priceRange": "15 – 22 € / $14 – $19",
+      "keySpecs": [
+        "Diseño retráctil protegido: la lente queda guardada dentro de la carcasa",
+        "Encendido automático del LED al abrir la lente hasta el tope",
+        "Lente asférica rectangular de 45 x 48 mm con revestimiento protector",
+        "Funciona con 2 pilas CR2032 incluidas"
+      ],
+      "pros": [
+        "Carcasa muy robusta frente a llaves o monedas dentro del bolso",
+        "El encendido automático evita gastar pilas por olvido al cerrarla"
+      ],
+      "cons": [
+        "Algo más gruesa (unos 12 mm) que una tarjeta de crédito plana",
+        "Área de lectura más pequeña que una lupa de mano tradicional"
+      ],
+      "analysis": "La Carson PocketMag PM-33 es probablemente la lupa de bolsillo más práctica para el día a día si no quieres gastar lo que cuesta una Eschenbach. Su carcasa rígida protege por completo la lente asférica frente a arañazos de llaves en el bolsillo o en el fondo del bolso. Basta deslizarla con el pulgar para que se encienda la luz al instante frente a la etiqueta de un envase o una fecha de caducidad.",
+      "queryES": "Carson PocketMag PM-33 lupa bolsillo",
+      "queryUS": "Carson PocketMag PM-33 slide out pocket magnifier"
+    },
+    {
+      "name": "MagniPros Lupa Tarjeta LED",
+      "badge": "Más Fina Cartera",
+      "bestFor": "Guardar dentro de la cartera como respaldo de emergencia siempre disponible",
+      "category": "Lupa tarjeta de crédito LED",
+      "magnificationSpec": "3,0x (lente Fresnel rígida transparente)",
+      "workingDistanceSpec": "80 mm – 130 mm",
+      "priceRange": "10 – 16 € / $10 – $15 (a menudo en packs)",
+      "keySpecs": [
+        "Tamaño exacto de tarjeta de crédito y menos de 4 mm de grosor",
+        "Lente Fresnel amplia para abarcar varias líneas de un menú",
+        "Funda de cuero sintético incluida para proteger la superficie",
+        "Luz LED lateral activada por interruptor"
+      ],
+      "pros": [
+        "Casi no abulta nada dentro de una billetera estándar",
+        "Precio muy económico, ideal para tener una en el coche y otra en el bolso"
+      ],
+      "cons": [
+        "La lente Fresnel muestra finos anillos concéntricos bajo luz fuerte",
+        "Menor nitidez en las esquinas que la easyPOCKET"
+      ],
+      "analysis": "Las lupas formato tarjeta de MagniPros con luz LED están pensadas para resolver emergencias reales cuando sales sin gafas de lectura: leer la letra minúscula de un ticket, los alérgenos de un bote o la carta de un restaurante con iluminación ambiental cálida. No tienen la perfección óptica de una lente asférica gruesa, pero su delgadez extrema garantiza que siempre la lleves encima.",
+      "queryES": "MagniPros lupa tarjeta credito luz LED",
+      "queryUS": "MagniPros credit card size magnifying glass LED"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesita-luz-propia",
+      "heading": "Por qué una lupa de bolsillo sin luz falla en restaurantes y pasillos",
+      "level": 2,
+      "paragraphs": [
+        "El problema al leer un menú por la noche o la tabla nutricional de un bote en el estante inferior del supermercado rara vez es solo el tamaño de la letra: es la falta de contraste por poca iluminación.",
+        "Cuando acercas una lupa sin luz propia al papel, tu propia mano y la lupa proyectan sombra sobre el texto. Por eso un diodo LED integrado junto a la lente multiplica la legibilidad al instante, incluso más que subir de 2x a 4x."
+      ],
+      "bullets": [
+        "En restaurantes con luz tenue: el LED blanco devuelve el contraste negro sobre blanco al papel.",
+        "En prospectos médicos brillantes: inclina ligeramente la lupa para evitar el reflejo directo del LED sobre el papel satinado."
+      ]
+    },
+    {
+      "id": "asferica-vs-fresnel-en-bolsillo",
+      "heading": "Lente asférica o difractiva frente a Fresnel económica",
+      "level": 2,
+      "paragraphs": [
+        "Para hacer una lupa tan plana como una tarjeta, los fabricantes usan dos tecnologías muy distintas. Las económicas emplean láminas Fresnel grabadas con surcos concéntricos que desvían la luz; cumplen su función en emergencias, pero generan un ligero halo si las usas más de cinco minutos.",
+        "Las lupas de gama media-alta como la Carson PocketMag (asférica) o la Eschenbach easyPOCKET (difractiva-asférica) ofrecen una superficie lisa sin anillos visibles, manteniendo las letras rectas hasta los bordes del campo visual."
+      ]
+    },
+    {
+      "id": "encendido-automatico-y-pilas",
+      "heading": "La importancia del encendido automático para no quedarte sin pila",
+      "level": 2,
+      "paragraphs": [
+        "Las lupas de bolsillo usan pilas de botón finas (CR2025 o CR2032) con poca capacidad comparadas con una pila AA. Si el interruptor es un botón lateral normal, es muy fácil que se pulse accidentalmente dentro del bolso o bolsillo y agote la batería justo cuando la necesitas.",
+        "Los mecanismos retráctiles con interruptor oculto al abrir (como easyPOCKET y PocketMag) garantizan que el LED solo se encienda cuando sacas la lente por completo."
+      ],
+      "callout": {
+        "label": "Alternativa de respaldo",
+        "text": "Si alguna vez te quedas sin pila en la lupa de bolsillo, recuerda que puedes apoyar el borde en el lateral y usar la linterna suave del móvil desde un ángulo de 45 grados para iluminar sin reflejos."
+      }
+    },
+    {
+      "id": "aumento-ideal-etiquetas",
+      "heading": "Por qué 2,5x o 3x es el aumento perfecto para llevar encima",
+      "level": 3,
+      "paragraphs": [
+        "Evita comprar lupas de bolsillo de 10x o 15x para leer etiquetas o menús. A 10x solo caben tres o cuatro letras en toda la lente y tienes que pegarte al papel a menos de 3 centímetros. Un aumento real de 2,5x a 3x te deja leer palabras enteras de un vistazo a una distancia natural de 8 a 12 centímetros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué lupa de bolsillo con luz LED comprar según dónde la guardes",
+    "paragraphs": [
+      "Si quieres la mejor calidad óptica posible en un grosor de tarjeta y la vas a usar todos los días, la Eschenbach easyPOCKET es una compra definitiva que dura años. Si prefieres gastar menos de 25 euros y llevarla suelta en el bolso o el bolsillo junto a las llaves, la carcasa protectora de la Carson PocketMag PM-33 es la opción más inteligente.",
+      "Por último, si solo quieres un respaldo de emergencia que no ocupe espacio dentro de la billetera, la tarjeta LED de MagniPros cumple su cometido por muy poco dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre usar una lupa de bolsillo y la cámara con zoom del móvil?",
+      "answer": "La lupa de bolsillo se saca y se usa en dos segundos con una sola mano, no requiere desbloquear el teléfono, no enfoca lento en restaurantes oscuros ni llama la atención apuntando con la cámara del móvil en una mesa."
+    },
+    {
+      "question": "¿Cuánto duran las pilas de botón en una lupa tipo tarjeta LED?",
+      "answer": "Como solo se encienden durante 30 a 60 segundos para leer una etiqueta o un menú, un juego de pilas CR2025/CR2032 suele durar entre 6 meses y más de un año."
+    },
+    {
+      "question": "¿Sirve una lupa de 3x para leer la letra minúscula de los medicamentos?",
+      "answer": "Sí. Para el 95 % de personas con presbicia o vista cansada, 3x reales con buena iluminación LED directa hacen perfectamente legible cualquier prospecto farmacéutico."
+    },
+    {
+      "question": "¿Se rayan fácil las lupas de tarjeta de plástico?",
+      "answer": "Sí si se guardan sueltas con monedas o llaves. Por eso es fundamental elegir modelos retráctiles con carcasa rígida (PocketMag, easyPOCKET) o usar siempre la funda incluida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": 242,
+  "slug": "por-que-se-cae-cabezal-lampara-lupa-reparacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Por Qué Se Cae el Brazo de tu Lámpara Lupa y Cómo Fijarlo",
+  "metaDescription": "Ajuste paso a paso de perillas de fricción, tuercas de pivote y arandelas antideslizantes para recuperar la rigidez original.",
+  "primaryKeyword": "arreglar brazo lampara lupa se baja solo",
+  "secondaryKeywords": [
+    "arreglar brazo lampara lupa se baja solo guia",
+    "arreglar brazo lampara lupa se baja solo explicacion",
+    "arreglar brazo lampara lupa se baja solo consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre arreglar brazo lampara lupa se baja solo con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Lentes de vidrio 3D (1.75x) a 5D (2.25x) con peso elevado",
+    "workingDistanceMm": "180 mm – 320 mm sobre mesa de trabajo",
+    "lensType": "Lupa de vidrio óptico Ø 125–175 mm montada en brazo pantógrafo",
+    "illumination": "Anillo LED SMD integrado en el cabezal",
+    "outputOrMount": "Brazo articulado de doble muelle con pinza en C o base pesada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1087,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El brazo o cabezal de una lámpara lupa se cae por dos causas mecánicas: desgaste de las arandelas de fricción en la rótula (donde el peso vence al tornillo) o pérdida de tensión en la mordaza y los muelles del brazo. Para fijarlo sin romper el plástico, aprieta la tuerca de pivote, añade una arandela de goma y refuerza la mordaza.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según la parte de la lámpara lupa que cede",
+    "headers": [
+      "Síntoma observado",
+      "Causa mecánica probable",
+      "Solución recomendada",
+      "Herramienta necesaria"
+    ],
+    "rows": [
+      [
+        "Solo cabezea la lupa hacia abajo",
+        "Perilla o arandela de fricción gastada en el cuello",
+        "Desmontar perilla, limpiar grasa y añadir arandela de goma o estriada",
+        "Destornillador y arandela M6/M8"
+      ],
+      [
+        "Baja todo el brazo articulado al soltarlo",
+        "Muelles vencidos o pernos del codo flojos",
+        "Reapretar tuercas autoblocantes del codo y revisar anclaje de muelles",
+        "Llave fija o Allen 4–5 mm"
+      ],
+      [
+        "El brazo entero gira o se inclina en la mesa",
+        "Casquillo plástico de la pinza en C holgado",
+        "Insertar lámina de goma o cinta aislante en el eje de la pinza",
+        "Cinta vulcanizada o goma EVA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Brazo Estable",
+      "bestFor": "Manualidades, estética y costura que necesitan brazo largo sin cabeceos",
+      "category": "Lámpara lupa LED de mesa",
+      "magnificationSpec": "5 dioptrías (2.25x) + zona bifocal 20D",
+      "workingDistanceSpec": "~200 mm",
+      "priceRange": "75 – 95 € / $79 – $99",
+      "keySpecs": [
+        "Lente de vidrio de 17,7 cm (7 pulgadas) con zona bifocal",
+        "Brazo metálico con muelles internos ocultos y perilla de bloqueo",
+        "Pinza metálica reforzada para tableros de hasta 6 cm"
+      ],
+      "pros": [
+        "Los muelles internos mantienen bien la tensión incluso con lente grande",
+        "Perilla de apriete robusta en la unión del cabezal"
+      ],
+      "cons": [
+        "Como cualquier lupa de vidrio grande, conviene no moverla forzando la perilla cerrada"
+      ],
+      "analysis": "La Neatfi XL Bifocal 1200lm soluciona uno de los fallos más comunes de las lámparas lupa baratas: sustituye los muelles débiles exteriores por un brazo pantógrafo equilibrado para el peso real de su lente de vidrio de 17,7 cm, evitando que el cabezal ceda tras unos meses de uso.",
+      "queryES": "Neatfi XL Bifocal lampara lupa LED",
+      "queryUS": "Neatfi XL Bifocal LED magnifying lamp"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "Máxima Rigidez",
+      "bestFor": "Talleres de electrónica, relojería y baja visión con uso intensivo diario",
+      "category": "Lámpara lupa profesional 2200 lúmenes",
+      "magnificationSpec": "5 dioptrías (2.25x) HD",
+      "workingDistanceSpec": "~200 mm",
+      "priceRange": "95 – 125 € / $99 – $129",
+      "keySpecs": [
+        "2200 lúmenes regulables en 4 niveles sin parpadeo",
+        "Articulaciones metálicas de alta fricción para uso continuo",
+        "Pinza en C de aluminio fundido de gran sujeción"
+      ],
+      "pros": [
+        "La mordaza metálica no flexa ni se inclina en el borde del escritorio",
+        "Mantiene la posición exacta incluso extendida al máximo"
+      ],
+      "cons": [
+        "Requiere un tablero firme de al menos 15 mm de grosor para la pinza"
+      ],
+      "analysis": "En la Neatfi Elite HD XL 2200lm, tanto la pinza en C como el pivote del cabezal están dimensionados para soportar ajustes diarios constantes sin perder fricción ni ceder por gravedad.",
+      "queryES": "Neatfi Elite HD XL 2200lm lampara lupa",
+      "queryUS": "Neatfi Elite HD XL 2200lm magnifying lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cede-cabeza-lupa",
+      "heading": "Por qué una lámpara lupa nueva empieza a caerse al cabo de unos meses",
+      "level": 2,
+      "paragraphs": [
+        "Una lente de vidrio óptico de 125 a 175 mm de diámetro y 5 dioptrías pesa entre 400 y 700 gramos. Cuando extiendes el brazo pantógrafo horizontalmente hacia el centro de la mesa, ese peso actúa como una palanca constante sobre dos puntos críticos: el tornillo mariposa del cuello y los muelles del codo central.",
+        "El error más habitual al usar la lámpara es inclinar el cabezal con la mano sin aflojar antes la perilla lateral. Al forzar el giro con la tuerca apretada, la arandela interna se pule, el plástico del cuello se desgasta y la superficie pierde fricción. A partir de ese momento, por mucho que aprietes la perilla con los dedos, el cabezal acaba mirando hacia la mesa."
+      ],
+      "bullets": [
+        "Desgaste de arandela: la pieza plástica lisa ya no frena el peso de la lente.",
+        "Grasa de fábrica: en modelos económicos, el lubricante del codo acaba manchando la junta de fricción.",
+        "Pinza de mesa cedida: el orificio donde entra el perno del brazo coge holgura."
+      ]
+    },
+    {
+      "id": "reparacion-cabezal-arandela-friccion",
+      "heading": "Cómo reparar el cabezal que cabecea paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Desenchufa la lámpara y desenrosca por completo la perilla o tuerca de bloqueo situada en el cuello del cabezal. Extrae el tornillo pasante y separa suavemente las dos mitades de la articulación (ten cuidado de no tirar del cable eléctrico interno que alimenta los LEDs).",
+        "Limpia ambas caras internas de la articulación con un papel y un poco de alcohol para eliminar restos de grasa o polvo plástico. A continuación, inserta entre las dos piezas una arandela de goma fina (puede ser un recorte de cámara de bicicleta o una junta de fontanería de 1–2 mm) o una arandela metálica dentada (estrella) junto al tornillo. Vuelve a montar el perno y aprieta la perilla."
+      ],
+      "callout": {
+        "label": "Regla de oro para no partir la perilla",
+        "text": "Si el cabezal sigue cediendo y aprietas la perilla de plástico con unos alicates, acabarás pasando la rosca o partiendo la carcasa. La solución real siempre es aumentar la fricción interna con una arandela de goma, nunca forzar el tornillo."
+      }
+    },
+    {
+      "id": "reparacion-brazo-pantografo-y-muelles",
+      "heading": "Qué hacer cuando el que baja es todo el brazo articulado",
+      "level": 2,
+      "paragraphs": [
+        "Si el cabezal se mantiene firme pero todo el brazo cae lentamente hacia el escritorio, el problema está en las bisagras del pantógrafo o en los muelles tensores. Retira las tapas plásticas laterales de las articulaciones (suelen ir a presión) para dejar al descubierto los tornillos y tuercas.",
+        "Con una llave fija o llave Allen, aprieta un cuarto de vuelta las tuercas autoblocantes de cada codo hasta notar una resistencia firme pero suave al mover el brazo. Si tu lámpara tiene muelles exteriores visibles y uno ha perdido fuerza, puedes enganchar su extremo en el siguiente orificio tensor si el soporte lo trae, o cambiar el muelle por uno nuevo de ferretería de la misma longitud."
+      ]
+    },
+    {
+      "id": "fijar-holgura-en-pinza-mesa",
+      "heading": "Eliminar el balanceo en la pinza en C de la mesa",
+      "level": 3,
+      "paragraphs": [
+        "Muchas veces el brazo parece caerse porque el vástago cilíndrico inferior baila dentro del agujero de la pinza en C. Envuelve ese vástago metálico con dos o tres vueltas finas de cinta aislante o cinta de PTFE antes de insertarlo en la pinza: eliminarás al instante la holgura lateral y el cabeceo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar pegamento o Loctite en la articulación para que no se mueva?",
+      "answer": "No uses pegamento en las caras de fricción porque perderás la capacidad de ajustar el ángulo. Si el problema es que la tuerca del codo se afloja sola al mover el brazo, puedes aplicar una gota de fijador de roscas medio (azul) únicamente en la rosca del tornillo."
+    },
+    {
+      "question": "¿Por qué las lámparas lupa de plástico barato duran menos rígidas?",
+      "answer": "Porque montan articulaciones de plástico ABS hueco sin casquillos metálicos internos. Al apretar el tornillo, el plástico se deforma con el tiempo y deja de hacer presión."
+    },
+    {
+      "question": "¿Cómo evitar que vuelva a fallar tras repararla?",
+      "answer": "Afloja siempre media vuelta la perilla del cuello antes de cambiar la inclinación del cabezal, y vuelve a apretarla suavemente cuando la lupa esté en su sitio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

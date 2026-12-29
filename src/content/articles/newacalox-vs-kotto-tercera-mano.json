@@ -1,0 +1,199 @@
+{
+  "id": 289,
+  "slug": "newacalox-vs-kotto-tercera-mano",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Newacalox vs KOTTO: Comparativa de Terceras Manos con Lupa",
+  "metaDescription": "Comparamos paso a paso la estación magnética Newacalox frente a la KOTTO de 4 brazos en peso de base, rigidez de los brazos, pinzas y calidad de lupa LED.",
+  "primaryKeyword": "newacalox vs kotto tercera mano",
+  "secondaryKeywords": [
+    "comparativa estaciones soldadura brazos",
+    "newacalox o kotto cual comprar",
+    "mejor tercera mano lupa",
+    "soporte pcb brazos flexibles"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) orientada a comparar y elegir newacalox vs kotto tercera mano con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Newacalox Estación 4 Brazos + Lupa LED",
+    "KOTTO Tercera Mano 4 Brazos LED"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "3x real (lupa integrada) + soporte PCB",
+    "workingDistanceMm": "180 mm – 280 mm bajo cuello flexible",
+    "lensType": "Lente de cristal óptico con anillo LED USB",
+    "illumination": "LED USB regulable (3 temperaturas en Newacalox)",
+    "outputOrMount": "Base metálica pesada o mordaza con 4 brazos articulados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1361,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Newacalox y la KOTTO son las dos estaciones de tercera mano de cuatro brazos con lupa LED más populares para soldadura electrónica. La Newacalox destaca por su gran base magnética de acero, brazos recolocables mediante imanes de neodimio y sujeciones específicas para placas PCB; la KOTTO ofrece brazos roscados algo más rígidos para cables pesados, excelente estabilidad de mesa con base de goma antideslizante y un acabado ligeramente superior en las pinzas de acero.",
+  "comparisonTable": {
+    "caption": "Newacalox Estación 4 Brazos + Lupa LED frente a KOTTO Tercera Mano 4 Brazos LED",
+    "headers": [
+      "Modelo",
+      "Sistema de anclaje",
+      "Brazos flexibles",
+      "Lupa LED incluida",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "Newacalox Estación 4 Brazos + Lupa LED",
+        "Base de acero con brazos magnéticos móviles",
+        "4 brazos + brazo de lupa + pilares PCB",
+        "Lupa 3x cristal con 3 tonos de color USB",
+        "Máxima versatilidad al mover brazos por toda la base"
+      ],
+      [
+        "KOTTO Tercera Mano 4 Brazos LED",
+        "Base de acero pesada con goma inferior",
+        "4 brazos roscados fijos en esquinas + lupa",
+        "Lupa LED USB integrada en brazo independiente",
+        "Brazos muy firmes sin riesgo de deslizamiento magnético"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Newacalox Estación 4 Brazos + Lupa LED",
+      "badge": "Más Modular",
+      "bestFor": "Placas PCB de distinto tamaño, reparación de mandos y proyectos con cambios continuos",
+      "category": "Estación tercera mano magnética con lupa",
+      "magnificationSpec": "3x cristal óptico (~12 dioptrías)",
+      "workingDistanceSpec": "180 mm – 260 mm",
+      "priceRange": "34 – 48 € / $35 – $49",
+      "keySpecs": [
+        "Plancha base de acero pintado con patas de goma antideslizantes",
+        "4 brazos cuello de cisne magnéticos + 4 postes magnéticos para PCB",
+        "Lupa de cristal 3x con anillo LED USB de 3 temperaturas y 10 brillos",
+        "Fundas de silicona en las pinzas cocodrilo para no marcar cables"
+      ],
+      "pros": [
+        "Puedes colocar los brazos y los soportes de PCB en cualquier punto de la plancha",
+        "Lupa con tres temperaturas de color y ajuste de intensidad",
+        "Incluye pilares magnéticos muy prácticos para sujetar placas sin pinzar componentes"
+      ],
+      "cons": [
+        "Los imanes pueden deslizarse lateralmente si tiras fuerte de un cable grueso",
+        "El brazo largo de la lupa puede ceder un poco si lo extiendes al máximo en horizontal"
+      ],
+      "analysis": "La estación magnética Newacalox es la navaja suiza de la mesa de soldadura económica. Su mayor acierto no son solo los cuatro brazos con pinzas cocodrilo protegidas con silicona, sino los cuatro pequeños pilares magnéticos ranurados que sujetan una placa base o un Arduino plano en horizontal sin aplastar resistencias SMD. Poder deslizar o reubicar cada brazo libremente sobre la chapa de acero agiliza muchísimo el montaje cuando pasas de un conector pequeño a una placa entera. La lupa 3x de cristal con anillo LED alimentado por USB ofrece luz limpia y regulable, suficiente para inspeccionar soldaduras de estaño sin cansar la vista.",
+      "queryES": "Newacalox estacion soldadura brazos lupa LED",
+      "queryUS": "Newacalox helping hands soldering station magnifying lamp"
+    },
+    {
+      "name": "KOTTO Tercera Mano 4 Brazos LED",
+      "badge": "Brazos Más Firmes",
+      "bestFor": "Soldadura de cables gruesos, conectores XT60 de drones y sujeción con fuerza",
+      "category": "Estación tercera mano roscada con lupa",
+      "magnificationSpec": "3x cristal óptico con anillo LED",
+      "workingDistanceSpec": "180 mm – 270 mm",
+      "priceRange": "42 – 56 € / $39 – $52",
+      "keySpecs": [
+        "Base pesada de acero macizo con recubrimiento inferior de goma",
+        "4 brazos flexibles atornillados en posición fija de la base",
+        "Pinzas de acero inoxidable giratorias 360° con funda protectora",
+        "Lupa LED USB orientable en brazo independiente"
+      ],
+      "pros": [
+        "Al ir atornillados, los brazos nunca se sueltan ni patinan bajo tensión",
+        "Base pesada muy estable que no vuelca al doblar cables rígidos",
+        "Acabado muy sólido en pinzas y tornillería"
+      ],
+      "cons": [
+        "No puedes acercar las bases de los brazos al centro de la placa",
+        "No incluye pilares magnéticos específicos para sujetar PCBs planas"
+      ],
+      "analysis": "La KOTTO Tercera Mano apuesta por la firmeza mecánica tradicional frente a la modularidad magnética. Sus cuatro brazos cuello de cisne van firmemente atornillados a la base metálica pesada, lo que significa que puedes doblar cables de calibre grueso (como cables de batería LiPo o conectores de potencia) aplicando tensión real sin que la base del brazo se mueva ni un milímetro. Las pinzas giratorias de 360 grados muerden con fuerza y traen capuchones de goma para aislar y evitar cortocircuitos o arañazos en placas barnizadas. La lupa LED USB integrada cumple bien en tareas de inspección puntual y aporta buena iluminación directa sobre el punto de estaño.",
+      "queryES": "KOTTO tercera mano soldadura 4 brazos lupa",
+      "queryUS": "KOTTO helping hands soldering station magnifying glass"
+    }
+  ],
+  "sections": [
+    {
+      "id": "brazos-magneticos-vs-roscados",
+      "heading": "Brazos magnéticos (Newacalox) vs roscados (KOTTO): la gran diferencia",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre estas dos estaciones se decide en el sistema de fijación a la base. En la Newacalox, cada brazo termina en un imán de neodimio que se pega en cualquier punto de la plancha de acero. Si estás soldando un conector diminuto, puedes juntar dos brazos a tres centímetros de distancia; si pasas a una placa grande, los separas a los extremos.",
+        "En la KOTTO, los brazos están atornillados en puntos fijos de la base. Pierdes esa libertad de reubicación, pero ganas resistencia mecánica pura: si tiras lateralmente de un cable rígido para enfrentarlo a un terminal, el brazo atornillado no patina sobre la superficie."
+      ]
+    },
+    {
+      "id": "peso-base-y-estabilidad",
+      "heading": "Peso de la base, vibraciones y espacio en la mesa",
+      "level": 2,
+      "paragraphs": [
+        "Ambas estaciones superan con creces a las viejas terceras manos de hierro fundido de 10 euros que volcaban en cuanto ponías un cable algo largo. La base de goma inferior de la KOTTO agarra muy bien sobre tapetes de silicona para soldadura, evitando que toda la estación se deslice al empujar con la punta del cautín.",
+        "La chapa de acero de la Newacalox es algo más amplia, ofreciendo una bandeja plana útil donde incluso puedes apoyar tornillos o componentes sin que rueden fuera, además de contar con topes de goma en las cuatro esquinas."
+      ],
+      "bullets": [
+        "Newacalox: incluye 4 pilares magnéticos ideales para placas PCB rectangulares.",
+        "KOTTO: incluye 4 brazos muy rígidos con pinzas giratorias de alta presión.",
+        "Ambas cuentan con fundas protectoras en las mordazas para no morder pistas de cobre."
+      ]
+    },
+    {
+      "id": "calidad-lupa-led-integrada",
+      "heading": "La lupa LED integrada: qué esperar realmente para soldar",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Newacalox como KOTTO montan lupas de cristal óptico alrededor de 3x (unos 70–85 mm de diámetro útil) rodeadas de LED alimentados por cable USB de 5V. La Newacalox suele incorporar un mando en el cable con tres modos de color (cálido, neutro y frío) y diez niveles de brillo, lo que ayuda a reducir reflejos sobre soldaduras brillantes.",
+        "En ambos casos, conviene ser realista: una lupa montada en brazo cuello de cisne sirve muy bien para revisar juntas de estaño, leer códigos de resistencias o soldar cables y componentes THT, pero si la colocas en ángulo muy abierto puede ceder unos milímetros por su propio peso o vibrar si tocas el brazo."
+      ],
+      "callout": {
+        "label": "Consejo de taller",
+        "text": "Enchufa el cable USB de la lupa a un cargador de pared independiente de 5V/2A y no al puerto USB de tu portátil, así evitarás tirones accidentales en tu ordenador mientras mueves la estación."
+      }
+    },
+    {
+      "id": "resistencia-calor-y-pinzas",
+      "heading": "Resistencia al calor del cautín y cuidado de las pinzas",
+      "level": 2,
+      "paragraphs": [
+        "Las fundas de silicona de las pinzas cocodrilo protegen el aislamiento de los cables, pero si acercas demasiado la punta del soldador a 350 °C durante varios segundos acabarás derritiendo la goma. En la KOTTO puedes retirar las fundas si vas a sujetar terminales metálicos que absorben mucho calor, y la pinza de acero inoxidable aguantará sin problemas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión práctica: Newacalox o KOTTO para tu mesa",
+    "paragraphs": [
+      "Compra la Newacalox si trabajas principalmente con placas electrónicas (Arduino, Raspberry Pi, mandos de consola, teclados mecánicos) donde los pilares magnéticos para PCB y la posibilidad de mover los brazos por toda la base marcan una diferencia enorme.",
+      "Elige la KOTTO Tercera Mano si sueldas muchos cables gruesos, conectores de baterías RC, audio o piezas pesadas que requieren doblar y tensar los brazos sin que los imanes patinen sobre la base."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los imanes de la Newacalox aguantan si muevo un cable pesado?",
+      "answer": "Aguantan bien cargas ligeras y placas PCB en horizontal. Si aplicas mucha fuerza lateral con cables gruesos y rígidos, el imán puede deslizarse un poco sobre el acero; en ese escenario los brazos roscados de la KOTTO son más firmes."
+    },
+    {
+      "question": "¿Se puede usar la lupa LED con una batería portátil (power bank)?",
+      "answer": "Sí. Ambas lupas funcionan mediante conector USB-A estándar de 5V, así que puedes alimentarlas desde un power bank, un cargador de móvil o una regleta con puertos USB."
+    },
+    {
+      "question": "¿El humo de la soldadura daña la lente de cristal de estas estaciones?",
+      "answer": "El cristal no se derrite ni se opaca de forma permanente con el humo ocasional, pero la resina del flux deja una película pegajosa. Límpiala de vez en cuando con alcohol isopropílico suave y una microfibra."
+    },
+    {
+      "question": "¿Basta la lupa 3x incluida para microsoldadura SMD muy pequeña?",
+      "answer": "Para componentes 0805, 0603 o conectores estándar es suficiente. Para reparar pistas microscópicas o chips BGA de teléfonos móviles necesitarás un microscopio digital con pantalla o un estereomicroscopio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

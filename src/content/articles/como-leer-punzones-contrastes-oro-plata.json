@@ -1,0 +1,196 @@
+{
+  "id": 94,
+  "slug": "como-leer-punzones-contrastes-oro-plata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Cómo Leer Punzones y Contrastes en Oro y Plata con Lupa",
+  "metaDescription": "Guía práctica para localizar marcas 750, 585, 925, marcas de fabricante y contrastes oficiales en cierres y anillos usando 10x–20x.",
+  "primaryKeyword": "como leer punzones oro y plata con lupa",
+  "secondaryKeywords": [
+    "como leer punzones oro y plata con lupa guia",
+    "como leer punzones oro y plata con lupa explicacion",
+    "como leer punzones oro y plata con lupa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como leer punzones oro y plata con lupa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x estándar joyero (14x–20x para micrograbados)",
+    "workingDistanceMm": "20 mm – 25 mm (lupa triplete a 2–3 cm del ojo)",
+    "lensType": "Triplete acromático apalanético de vidrio óptico",
+    "illumination": "Luz natural indirecta o LED lateral a 45°",
+    "outputOrMount": "Lupa plegable de bolsillo con carcasa antirreflejos negra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1116,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para leer punzones y contrastes en oro y plata sin deformaciones ni reflejos necesitas una lupa triplete de 10x (el estándar mundial de joyería y gemología) colocada a unos 2–3 cm del ojo mientras acercas la joya iluminada de forma lateral. En piezas europeas y modernas verás la pureza en milésimas dentro de un óvalo o rectángulo (750 para oro de 18 quilates, 585 para 14k, 925 para plata de ley) acompañada de la marca del fabricante y la sigla del laboratorio oficial.",
+  "comparisonTable": {
+    "caption": "Tabla rápida de punzones de ley más frecuentes en joyería de oro, plata y platino",
+    "headers": [
+      "Punzón / Cifra",
+      "Metal y pureza",
+      "Equivalencia",
+      "Significado si va con letras (GP, GF, EP)"
+    ],
+    "rows": [
+      [
+        "750 / 18K / 18ct",
+        "Oro de 1ª ley (75 %)",
+        "18 quilates",
+        "Si pone 18K GP o 18K GE es chapado (no macizo)"
+      ],
+      [
+        "585 / 14K / 14ct",
+        "Oro de 14 quilates (58,5 %)",
+        "14 quilates",
+        "Si pone 14K GF es gold-filled (lámina gruesa)"
+      ],
+      [
+        "375 / 9K",
+        "Oro bajo de 9 quilates (37,5 %)",
+        "9 quilates",
+        "Frecuente en joyería británica y económica"
+      ],
+      [
+        "925 / Sterling",
+        "Plata de 1ª ley (92,5 %)",
+        "Plata esterlina",
+        "EPNS o Silver Plated indica metal plateado"
+      ],
+      [
+        "950 / Pt950",
+        "Platino de ley (95 %)",
+        "Platino",
+        "No confundir con oro blanco (que marca 750)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Estándar Joyero 10x",
+      "bestFor": "Leer punzones minúsculos en cierres de cadena y evaluar inclusiones con campo plano",
+      "category": "Lupa triplete acromática 10x",
+      "magnificationSpec": "10x reales (lente de 21 mm)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "38 – 52 € / $39 – $49",
+      "keySpecs": [
+        "Triple lente cementada acromática y aplanática (sin curvatura en bordes)",
+        "Lente ancha de 21 mm para encuadrar todo el contraste cómodamente",
+        "Carcasa metálica negra antirreflejos muy robusta"
+      ],
+      "pros": [
+        "Nitidez uniforme de esquina a esquina para leer cifras de 0,4 mm",
+        "Campo visual amplio de 21 mm frente a lupas baratas de 18 mm"
+      ],
+      "cons": [
+        "No lleva luz LED integrada (requiere luz ambiental o linterna lateral)"
+      ],
+      "analysis": "La BelOMO 10x Triplet es la lupa de referencia para leer contrastes desgastados en anillos antiguos: su lente triplete de 21 mm elimina las aberraciones cromáticas en el metal brillante y te deja ver el contorno exacto del punzón sin distorsionar los números.",
+      "queryES": "BelOMO 10x triplet lupa joyero",
+      "queryUS": "BelOMO 10x triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Precisión Americana",
+      "bestFor": "Tasadores y coleccionistas que buscan óptica sellada de larga vida útil",
+      "category": "Lupa Hastings Triplet 10x",
+      "magnificationSpec": "10x reales (lente de 15,8 mm)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "55 – 75 € / $48 – $65",
+      "keySpecs": [
+        "Diseño óptico Hastings Triplet de tres elementos cementados",
+        "Montura metálica abatible compacta y ligera",
+        "Excelente corrección de color en metales reflectantes"
+      ],
+      "pros": [
+        "Tamaño ultracompacto para llevar siempre en el bolsillo o llavero",
+        "Definición sobresaliente en micrograbados láser modernos"
+      ],
+      "cons": [
+        "Diámetro de lente algo menor (15,8 mm) que la BelOMO"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x es un estándar histórico en tasación y filatelia; su tamaño diminuto cabe en cualquier monedero y ofrece una claridad cristalina para verificar marcas de ley en mercadillos o subastas.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x lupa",
+      "queryUS": "Bausch and Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-buscar-punzones",
+      "heading": "Dónde se esconden los punzones según el tipo de joya",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enfocar la lupa, conviene saber dónde golpean los fabricantes y laboratorios oficiales. En anillos y alianzas, el contraste va grabado en la cara interior del aro (a menudo en la zona opuesta a la piedra o ligeramente descentrado si el anillo fue achicado o agrandado).",
+        "En cadenas y pulseras, busca en la placa plana junto al cierre de reasa o mosquetón, o incluso en la propia anilla soldada del cierre. En pendientes, revisa la parte trasera de la tuerca de presión y el tramo plano del palillo; en relojes antiguos de oro, levanta la tapa trasera para leer los contrastes suizos o británicos en el interior de la caja."
+      ],
+      "bullets": [
+        "Anillos: interior del brazo (cuidado con el desgaste por roce en piezas antiguas).",
+        "Collares y pulseras: lengüeta del cierre y anilla terminal.",
+        "Pendientes: base trasera y cierre de presión."
+      ]
+    },
+    {
+      "id": "tecnica-sujecion-lupa-10x",
+      "heading": "Cómo usar una lupa 10x correctamente sin marearte ni perder luz",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno de quien estrena una lupa de joyero es sostenerla lejos del ojo, como si fuera una lupa de lectura de 2x. Una lente triplete de 10x tiene una distancia focal de unos 25 mm: debes acercar la lupa a apenas dos centímetros de tu ojo (apoyando el pulgar en el pómulo para estabilizarla) y luego acercar la joya hacia la lente hasta que el punzón entre en foco.",
+        "Al mantener los codos pegados al cuerpo o las muñecas juntas, eliminas el temblor del pulso. Además, nunca apuntes una linterna LED directamente de frente al punzón: el metal pulido devolverá un destello blanco cegador. Ilumina desde un lado a 45 grados para que la sombra rellene el hueco del grabado y los números resalten en negro."
+      ],
+      "callout": {
+        "label": "Por qué 10x y no 30x o 40x",
+        "text": "Una lupa de 30x tiene una lente diminuta, una distancia focal de milímetros y casi nula profundidad de campo: en un anillo curvo solo enfoca una letra a la vez. Con 10x triplete ves todo el contraste completo y nítido."
+      }
+    },
+    {
+      "id": "contrastes-oficiales-vs-chapado",
+      "heading": "Contraste oficial de garantía vs marcas de chapado (GP, GF, EP)",
+      "level": 2,
+      "paragraphs": [
+        "En España y gran parte de Europa, una joya legalmente contrastada lleva dos punzones distintos: el de origen (marca del fabricante o importador, normalmente en un óvalo o rombo) y el de garantía oficial del laboratorio autorizado (donde figura la ley: 750, 585 o 925).",
+        "Al revisar piezas importadas de EE. UU. o antiguas, presta mucha atención a las letras pequeñas que siguen al número. Si tras \"18K\" o \"14K\" lees siglas como GP (Gold Plated), GEP (Gold Electroplated), HGE (Heavy Gold Electroplate) o RGP (Rolled Gold Plate), la pieza tiene solo un baño superficial sobre latón o cobre. El código GF (Gold Filled) indica una lámina mecánica más gruesa, pero tampoco es oro macizo."
+      ]
+    },
+    {
+      "id": "punzones-antiguos-y-desgaste",
+      "heading": "Qué hacer cuando el punzón está medio borrado o es falso",
+      "level": 3,
+      "paragraphs": [
+        "Si un anillo antiguo fue ajustado de talla, el soldador pudo borrar parte del contraste; en esos casos limpia suavemente el interior con un cepillo blando y agua jabonosa antes de mirar con la lupa 10x. Recuerda también que un punzón \"750\" o \"925\" por sí solo no garantiza autenticidad: existen falsificaciones con cuños de 18k. La lupa confirma la presencia y calidad del grabado (los originales tienen bordes limpios, no fundidos), pero la comprobación definitiva siempre se apoya en piedra de toque con ácido o espectrometría."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué aumento de lupa es mejor para leer punzones de oro y plata?",
+      "answer": "10x con óptica triplete acromática es el estándar profesional ideal: ofrece la ampliación justa para leer cifras de menos de medio milímetro manteniendo campo visual y profundidad suficientes para piezas curvas."
+    },
+    {
+      "question": "¿Qué significa el punzón 750 en un anillo?",
+      "answer": "Significa que la aleación contiene 750 partes por mil de oro puro (75 %), lo que equivale a oro de primera ley o 18 quilates."
+    },
+    {
+      "question": "¿Por qué no consigo enfocar el punzón con mi lupa 10x?",
+      "answer": "Probablemente estás alejando la lupa del ojo. Acerca la lupa a unos 2 cm de tu ojo y ve acercando el anillo hacia la lente hasta que el metal quede nítido a unos 2,5 cm de distancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

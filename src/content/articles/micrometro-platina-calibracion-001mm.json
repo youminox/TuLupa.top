@@ -1,0 +1,230 @@
+{
+  "id": 219,
+  "slug": "micrometro-platina-calibracion-001mm",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Micrómetro de Platina 0.01 mm: Análisis para Calibrar Mediciones",
+  "metaDescription": "Por qué un portaobjetos micrómetro de cristal con divisiones de 0.01 mm es imprescindible para medir micras con precisión en microscopios USB y biológicos.",
+  "primaryKeyword": "micrometro de platina calibracion microscopio",
+  "secondaryKeywords": [
+    "regla calibracion 0.01 mm microscopio",
+    "portaobjetos calibracion camara usb",
+    "calibrar dino lite amscope",
+    "micrometro optico"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir micrometro de platina calibracion microscopio con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Micrómetro Platina 0.01 mm Vidrio Óptico",
+    "AmScope MR400 Calibración",
+    "OMAX A36CALM1 0.01 mm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Compatible de 4x a 1000x (escala 1 mm en 100 partes)",
+    "workingDistanceMm": "Portaobjetos estándar 75 x 25 x 1.1 mm",
+    "lensType": "Cristal óptico K9 grabado por fotolitografía de precisión",
+    "illumination": "Luz transmitida (biológico) y reflejada (digital / estéreo)",
+    "outputOrMount": "Estuche acolchado para platina de microscopio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1510,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un micrómetro de platina de 0,01 mm (10 micras por división) es un portaobjetos de vidrio óptico con una regla grabada de 1 mm dividida en 100 partes iguales. Es la única forma fiable de calibrar el software de medición de un microscopio USB (como DinoCapture o AmScope) o un retículo ocular en microscopios biológicos para medir pistas de cobre, fibras, esporas o células con error mínimo.",
+  "comparisonTable": {
+    "caption": "Comparativa de portaobjetos micrómetro de calibración 0,01 mm disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Escala principal",
+      "Patrones extra",
+      "Tipo de grabado",
+      "Uso más adecuado"
+    ],
+    "rows": [
+      [
+        "Micrómetro Platina 0.01 mm Vidrio Óptico",
+        "1 mm / 100 div (0,01 mm)",
+        "Círculos y retícula cruzada (según kit)",
+        "Línea fina en vidrio K9",
+        "Calibración general USB y biológicos"
+      ],
+      [
+        "AmScope MR400 Calibración",
+        "1 mm / 100 div (0,01 mm)",
+        "Puntos de 0,15 mm y 0,07 mm",
+        "Grabado de alto contraste sobre cristal",
+        "Cámaras USB, software AmScope y laboratorio"
+      ],
+      [
+        "OMAX A36CALM1 0.01 mm",
+        "1 mm / 100 div (0,01 mm)",
+        "Escala simple centrada con cubreobjetos",
+        "Cristal óptico 75 x 25 mm",
+        "Calibración directa de oculares 10x–40x"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Micrómetro Platina 0.01 mm Vidrio Óptico",
+      "badge": "Más Económico y Práctico",
+      "bestFor": "Calibrar microscopios USB, estereomicroscopios y biológicos domésticos",
+      "category": "Portaobjetos micrómetro de calibración",
+      "magnificationSpec": "División mínima de 0,01 mm (10 µm) en 1 mm total",
+      "workingDistanceSpec": "Estándar 75 x 25 mm (grosor ~1,1 mm)",
+      "priceRange": "12 – 18 € / $12 – $18",
+      "keySpecs": [
+        "Escala lineal de 1 mm dividida en 100 intervalos de 0,01 mm",
+        "Muchos packs añaden cruz de ejes X/Y y círculos de referencia (150 µm y 70 µm)",
+        "Vidrio óptico transparente apto para luz transmitida e incidente",
+        "Caja protectora con espuma para evitar arañazos en la escala"
+      ],
+      "pros": [
+        "Precio muy accesible para una herramienta de precisión óptica",
+        "Incluye con frecuencia patrones circulares útiles para calibrar microscopios USB de bajo aumento",
+        "Compatible con pinzas de cualquier platina estándar"
+      ],
+      "cons": [
+        "Las marcas son tan finas que cuesta localizarlas si empiezas directamente a 400x",
+        "El contraste bajo luz LED frontal requiere inclinar ligeramente el foco"
+      ],
+      "analysis": "Este micrómetro genérico de vidrio óptico K9 es el accesorio que transforma cualquier microscopio USB o biológico en un instrumento de medición real. Sin una referencia física conocida, programas gratuitos como ImageJ, S-EYE o el propio software del fabricante no saben cuántos píxeles equivalen a una micra en cada altura de enfoque. Al incluir una escala de 1 mm partida en 100 rayas de 10 micras, sirve tanto para objetivos biológicos de 4x, 10x y 40x como para microscopios digitales de electrónica. Conviene buscar versiones que traigan también los dos círculos de 0,15 mm y 0,07 mm: son mucho más fáciles de enfocar a primera vista cuando trabajas con luz reflejada.",
+      "queryES": "micrometro platina 0.01 mm calibracion microscopio",
+      "queryUS": "0.01mm microscope stage micrometer calibration slide"
+    },
+    {
+      "name": "AmScope MR400 Calibración",
+      "badge": "Estándar de Laboratorio",
+      "bestFor": "Cámaras USB de microscopio, software AmScope y docencia",
+      "category": "Portaobjetos de calibración profesional",
+      "magnificationSpec": "División de 0,01 mm (0,01 x 100 = 1 mm) + puntos",
+      "workingDistanceSpec": "75 x 25 x 1 mm en estuche rígido",
+      "priceRange": "22 – 32 € / $18 – $26",
+      "keySpecs": [
+        "Cuatro patrones integrados: regla 0,01 mm, cruz 0,1 mm y dos puntos calibrados",
+        "Líneas negras nítidas de borde limpio bajo objetivos acromáticos",
+        "Calibrado de fábrica con tolerancia estable para docencia y control de calidad",
+        "Estuche rígido acolchado con cierre seguro"
+      ],
+      "pros": [
+        "Excelente contraste de los trazos tanto en campo claro como en USB con luz superior",
+        "Los puntos de calibración permiten verificar cámaras digitales sin buscar rayas finas",
+        "Acabado de bordes biselados seguros al manipular"
+      ],
+      "cons": [
+        "Cuesta casi el doble que las láminas sin marca",
+        "No incluye certificado NIST individual (reservado a gamas industriales de >150 €)"
+      ],
+      "analysis": "El AmScope MR400 es el portaobjetos de calibración más recomendado cuando trabajas con cámaras oculares USB o software de metrología ligero como AmScope, ToupView o DinoCapture. Su ventaja frente a las láminas más baratas está en la nitidez del grabado bajo aumentos altos: a 400x (objetivo 40x), las rayas de baja calidad se ven grises y con bordes dentados, lo que introduce errores de 2 o 3 píxeles al trazar la línea de calibración. En el MR400 los bordes permanecen negros y definidos, y los puntos circulares adicionales facilitan calibrar rápido en aumentos bajos.",
+      "queryES": "AmScope MR400 calibracion microscopio",
+      "queryUS": "AmScope MR400 calibration slide 0.01mm"
+    },
+    {
+      "name": "OMAX A36CALM1 0.01 mm",
+      "badge": "Alternativa Fiable",
+      "bestFor": "Calibrar retículos oculares en microscopios compuestos",
+      "category": "Micrómetro de platina de vidrio",
+      "magnificationSpec": "0,01 mm por división (100 divisiones = 1 mm)",
+      "workingDistanceSpec": "75 x 25 mm con cubreobjetos protector",
+      "priceRange": "16 – 24 € / $15 – $22",
+      "keySpecs": [
+        "Escala única lineal de 1 mm / 100 partes centrada en el portaobjetos",
+        "Cubreobjetos sellado que protege la escala de polvo y aceite de inmersión",
+        "Vidrio óptico de alta transparencia",
+        "Caja protectora de plástico con espuma"
+      ],
+      "pros": [
+        "Al tener el cubreobjetos sellado encima, resiste limpieza frecuente",
+        "Muy fácil de centrar gracias a su círculo indicador alrededor de la escala",
+        "Excelente consistencia entre divisiones"
+      ],
+      "cons": [
+        "Solo trae la escala lineal (sin regla secundaria en milímetros más gruesa para 10x–20x)",
+        "El cubreobjetos puede reflejar algo más si usas luz frontal LED sin difusor"
+      ],
+      "analysis": "El OMAX A36CALM1 apuesta por el diseño clásico de laboratorio biológico: una escala limpia de 0,01 mm protegida bajo un cubreobjetos de vidrio sellado. Ese detalle es clave si vas a usarlo también con objetivos de inmersión en aceite 100x o si lo manipulan estudiantes, ya que la regla grabada nunca entra en contacto directo con disolventes o paños de limpieza. Alrededor de la diminuta escala de 1 mm lleva un anillo guía grabado que te ahorra minutos buscando el centro con el objetivo de 4x.",
+      "queryES": "OMAX A36CALM1 micrometro calibracion",
+      "queryUS": "OMAX A36CALM1 0.01mm stage micrometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-y-como-funciona",
+      "heading": "Qué es exactamente un micrómetro de platina de 0,01 mm",
+      "level": 2,
+      "paragraphs": [
+        "Un micrómetro de platina tiene el aspecto de un portaobjetos de cristal normal (75 x 25 mm), pero en su centro lleva grabada con precisión fotolitográfica una regla diminuta de 1 milímetro de longitud dividida en 100 partes iguales. Cada división equivale a 0,01 mm, es decir, 10 micras (10 µm).",
+        "No mide objetos directamente por sí solo: sirve como patrón de referencia. Al colocarlo bajo el microscopio, le indicas al software (o comparas con el retículo grabado dentro de tu ocular) cuántos píxeles o divisiones del ocular corresponden a esos 0,01 mm o 1 mm reales."
+      ],
+      "bullets": [
+        "100 divisiones = 1,00 mm (1000 µm).",
+        "10 divisiones = 0,10 mm (100 µm).",
+        "1 división mínima = 0,01 mm (10 µm)."
+      ]
+    },
+    {
+      "id": "como-calibrar-microscopio-usb",
+      "heading": "Cómo calibrar un microscopio digital USB paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si usas un microscopio digital conectado al PC (con DinoCapture, AmScope, ToupView o ImageJ), la calibración solo es válida para una altura de columna y un enfoque concretos. Si mañana subes o bajas el microscopio, tendrás que volver a calibrar o usar una tabla de aumentos fija.",
+        "Para calibrar correctamente: enfoca la escala de 0,01 mm hasta ver las rayas lo más nítidas posible, abre la herramienta de calibración del programa, traza una línea recta desde la raya 0 hasta la raya 100 (o hasta la raya 50 si el campo es estrecho) e introduce el valor real en milímetros o micras. A partir de ese instante, cualquier segmento, ángulo o área que dibujes sobre una placa PCB o una muestra biológica te dará la medida real."
+      ],
+      "callout": {
+        "label": "Error típico al usar luz frontal",
+        "text": "En microscopios digitales con luz LED superior, el cristal transparente del micrómetro deja pasar la luz y la escala apenas se distingue sobre una mesa oscura. Coloca un folio blanco mate debajo del portaobjetos para crear contraste y ver las líneas negras al instante."
+      }
+    },
+    {
+      "id": "como-encontrar-escala-sin-perderse",
+      "heading": "Truco para encontrar la escala de 1 mm en menos de 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Un milímetro entero es más pequeño que la cabeza de un alfiler, así que si intentas buscarlo directamente con un objetivo de 40x o con el microscopio USB pegado a la mesa, pasarás minutos moviendo el cristal a ciegas.",
+        "Empieza siempre con el objetivo de menor aumento (4x en un biológico) o subiendo el microscopio digital al máximo. Localiza primero el círculo guía grabado en el centro del portaobjetos, céntralo en la pantalla o en el ocular, y solo entonces ve cambiando de objetivo o bajando el enfoque."
+      ]
+    },
+    {
+      "id": "diferencia-con-micrometro-ocular",
+      "heading": "Micrómetro de platina frente a micrómetro ocular: no los confundas",
+      "level": 3,
+      "paragraphs": [
+        "El micrómetro de platina se coloca donde van las muestras y tiene medidas reales absolutas (0,01 mm). El micrómetro ocular es un disco redondo de cristal que se inserta dentro del ocular del microscopio óptico; sus divisiones son arbitrarias y cambian de valor real cada vez que giras el revólver de objetivos (4x, 10x, 40x). Por eso siempre necesitas el micrómetro de platina para saber cuánto vale cada raya del ocular en cada objetivo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: cuál comprar según tu microscopio",
+    "paragraphs": [
+      "Si vas a calibrar un microscopio digital USB, un estereomicroscopio o un microscopio biológico doméstico de forma ocasional, el portaobjetos genérico de vidrio óptico con escala de 0,01 mm y círculos de referencia te costará menos de 18 euros y cumplirá perfectamente.",
+      "Si trabajas con cámaras oculares USB de alta resolución, docencia o necesitas bordes muy definidos a 400x–1000x, merece la pena pagar un poco más por el AmScope MR400 o el OMAX A36CALM1 sellado con cubreobjetos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que recalibrar un microscopio digital?",
+      "answer": "En un microscopio biológico de objetivos fijos (4x, 10x, 40x), una calibración por cada objetivo dura indefinidamente mientras no cambies la cámara ni el adaptador. En un microscopio USB de enfoque continuo, debes recalibrar cada vez que cambies la distancia de trabajo o el zoom."
+    },
+    {
+      "question": "¿Sirve un micrómetro de 0,01 mm para microscopios de soldadura con poca ampliación (10x–40x)?",
+      "answer": "Sí. A 20x o 40x verás el milímetro completo con mucha claridad (y los círculos de 0,15 mm si el modelo los incluye). Basta con medir de extremo a extremo de la escala de 1 mm para obtener una calibración precisa."
+    },
+    {
+      "question": "¿Cómo se limpia un micrómetro de platina sin borrar las rayas?",
+      "answer": "Sopla primero el polvo con una pera de aire y limpia suavemente con papel para lentes o microfibra humedecida en alcohol isopropílico, sin frotar en seco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

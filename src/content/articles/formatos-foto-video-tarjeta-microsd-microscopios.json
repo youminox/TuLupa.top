@@ -1,0 +1,187 @@
+{
+  "id": 264,
+  "slug": "formatos-foto-video-tarjeta-microsd-microscopios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Qué Tarjeta microSD Usar en tu Microscopio Digital y Formato",
+  "metaDescription": "Capacidad máxima soportada (32 GB FAT32 vs 64/128 GB), velocidad clase U3 para grabación 4K y cómo evitar archivos de vídeo corruptos.",
+  "primaryKeyword": "tarjeta microsd microscopio digital formato",
+  "secondaryKeywords": [
+    "tarjeta microsd microscopio digital formato guia",
+    "tarjeta microsd microscopio digital formato explicacion",
+    "tarjeta microsd microscopio digital formato consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre tarjeta microsd microscopio digital formato con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Microscopios LCD / HDMI de 7\" a 10,1\"",
+    "workingDistanceMm": "15 mm – 220 mm según modelo",
+    "lensType": "Sensores CMOS 2 MP (1080p) a 8 MP (4K)",
+    "illumination": "Anillo LED + focos laterales",
+    "outputOrMount": "Ranura microSD (SDHC FAT32 / SDXC exFAT)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1055,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de microscopios digitales aceptan oficialmente tarjetas microSD de hasta 32 GB en formato FAT32 (clase 10 / U1). Si insertas una tarjeta de 64 GB o 128 GB nueva en exFAT, el equipo suele dar error; para usarlas en grabación 1080p o 4K necesitas tarjeta U3 formateada previamente en FAT32.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de tarjetas microSD y formatos según el tipo de microscopio digital",
+    "headers": [
+      "Tipo de tarjeta",
+      "Sistema de archivos nativo",
+      "Compatibilidad directa",
+      "Velocidad mínima recomendada",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "microSDHC 16 – 32 GB",
+        "FAT32",
+        "Universal (99 % de modelos)",
+        "Clase 10 / U1 (10 MB/s)",
+        "Fotos JPG y vídeo 1080p 30 fps sin errores"
+      ],
+      [
+        "microSDXC 64 – 128 GB",
+        "exFAT (de fábrica)",
+        "Solo en modelos 4K modernos o tras formatear a FAT32",
+        "U3 / V30 (30 MB/s)",
+        "Grabación continua 4K o 1080p 60 fps"
+      ],
+      [
+        "microSDXC >= 256 GB",
+        "exFAT",
+        "Muy baja (no recomendada)",
+        "U3 / V30",
+        "Suele dar fallos de lectura en procesadores Novatek/Allwinner"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Estándar 1080p",
+      "bestFor": "Capturas fotográficas de monedas y vídeo 1080p directo a microSD",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x en pantalla",
+      "workingDistanceSpec": "20 – 160 mm",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Incluye habitualmente tarjeta microSD de 32 GB de serie en la caja",
+        "Graba vídeo en formato AVI/MP4 1080p y fotos JPG",
+        "Ranura lateral de fácil acceso sin desmontar la columna"
+      ],
+      "pros": [
+        "Listo para grabar nada más sacarlo de la caja gracias al soporte FAT32 nativo",
+        "Archivos ligeros fáciles de abrir en Windows y macOS"
+      ],
+      "cons": [
+        "Los chips de grabación 1080p rechazan tarjetas de 128 GB en exFAT sin reformateo"
+      ],
+      "analysis": "El TOMLOV DM9 Max es el ejemplo típico de microscopio optimizado para microSDHC de 32 GB en FAT32. Incluso suele incluir una unidad de 32 GB en el paquete para evitar que el usuario compre una tarjeta de 128 GB incompatible por defecto.",
+      "queryES": "TOMLOV DM9 Max microscopio digital",
+      "queryUS": "TOMLOV DM9 Max digital microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "Grabación UHD / 60 fps",
+      "bestFor": "Vídeos fluidos de microsoldadura a 60 fps o resolución UHD que exigen tarjetas U3 rápidas",
+      "category": "Microscopio digital HDMI Pro",
+      "magnificationSpec": "Hasta 270x en monitor 27\"",
+      "workingDistanceSpec": "50 – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Grabación de vídeo UHD / 1080p a 60 fps con mayor tasa de bits",
+        "Admite tarjetas de hasta 64 GB (recomendado U3 / V30)",
+        "Control por mando infrarrojo para iniciar grabación sin vibraciones"
+      ],
+      "pros": [
+        "Fluidez de 60 fps sin cortes si usas una microSD U3 de marca fiable",
+        "Menor compresión en fotografías de alta resolución"
+      ],
+      "cons": [
+        "Tarjetas lentas Clase 4 o genéricas provocan congelamientos durante la grabación"
+      ],
+      "analysis": "Al grabar vídeo UHD o 1080p a 60 cuadros por segundo en un equipo como el Andonstar AD407 Pro, el flujo de datos se duplica frente a un microscopio básico. Aquí una tarjeta U3 / V30 de marca reconocida (SanDisk, Samsung, Kingston) evita cuadros perdidos y archivos dañados.",
+      "queryES": "Andonstar AD407 Pro microscopio",
+      "queryUS": "Andonstar AD407 Pro microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-microscopios-piden-32gb-fat32",
+      "heading": "Por qué tantos microscopios fallan con tarjetas de 64 GB o 128 GB nuevas",
+      "level": 2,
+      "paragraphs": [
+        "Si insertas una tarjeta microSD nueva de 64 GB o 128 GB en un microscopio digital y ves el mensaje \"Memory Error\" o \"Please insert SD card\", el problema casi nunca es un defecto de fábrica. Por estándar de la SD Association, las tarjetas de hasta 32 GB (microSDHC) vienen formateadas en FAT32, mientras que las de 64 GB en adelante (microSDXC) vienen en exFAT.",
+        "La mayoría de placas base de microscopios digitales usan procesadores embebidos económicos que no pagan licencia de exFAT o cuyo firmware solo lee tablas FAT32. Al formatear esa tarjeta de 64 GB a FAT32 mediante una utilidad gratuita (como Rufus o GUIFormat en Windows) o desde el propio menú \"Format\" del microscopio, suele funcionar sin problemas."
+      ]
+    },
+    {
+      "id": "clase-u1-vs-u3-para-video-1080p-4k",
+      "heading": "Velocidad de escritura: Clase 10 / U1 frente a U3 / V30",
+      "level": 2,
+      "paragraphs": [
+        "La capacidad en gigabytes indica cuántas fotos caben, pero la clase de velocidad determina si el vídeo se graba fluido o se corta a los diez segundos. Para fotografía fija y vídeo básico 1080p a 30 fps (en formato MOV o AVI comprimido), cualquier tarjeta microSDHC de 32 GB Clase 10 / U1 (mínimo 10 MB/s sostenidos) es suficiente.",
+        "En cambio, si tu microscopio graba en 2K, 4K (UHD) o 1080p a 60 fps reales, elige siempre una tarjeta marcada con los símbolos U3 o V30 (30 MB/s de escritura continua). Usar tarjetas lentas o falsificadas provoca que el búfer interno del microscopio se llene y detenga la grabación."
+      ],
+      "bullets": [
+        "32 GB en 1080p almacenan aproximadamente entre 3 y 5 horas de vídeo continuo o más de 10.000 fotos JPG.",
+        "Evita tarjetas sin marca o de capacidad sospechosamente barata: suelen tener sectores falsos que corrompen tus capturas."
+      ]
+    },
+    {
+      "id": "como-evitar-archivos-de-video-corruptos",
+      "heading": "Cómo evitar vídeos corruptos que no abren en el ordenador",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo muy común en microscopios con batería es grabar un vídeo largo y apagar el aparato directamente con el botón de encendido (o quedarse sin batería) antes de pulsar \"Stop/OK\" para cerrar el archivo. En los formatos AVI y MOV sin cierre de cabecera, ese archivo queda ilegible en Windows o Mac.",
+        "Adopta dos hábitos sencillos: detén siempre la grabación manualmente esperando dos segundos antes de apagar el microscopio, y mantén el cable USB conectado a la corriente cuando grabes sesiones largas de reparación. Si además formateas la tarjeta desde el propio menú del microscopio la primera vez, creará la estructura de carpetas DCIM exacta que espera el firmware."
+      ],
+      "callout": {
+        "label": "Extracción segura",
+        "text": "Nunca saques ni metas la tarjeta microSD con el microscopio encendido o grabando. Apágalo por completo antes de presionar el lector de resorte."
+      }
+    },
+    {
+      "id": "formatos-jpg-avi-mov-mp4",
+      "heading": "Formatos de archivo habituales: JPG, AVI, MOV y MP4",
+      "level": 3,
+      "paragraphs": [
+        "Casi todos los microscopios digitales guardan las fotos en JPG estándar (con pesos entre 500 KB y 3 MB) y los vídeos en AVI (códec MJPG, archivos muy pesados pero compatibles con cualquier PC antiguo) o MP4/MOV (códec H.264, mucho más ligero para subir a YouTube o enviar por correo). Si tu archivo AVI no abre en Mac, reprodúcelo con VLC Media Player."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la tarjeta microSD más segura para cualquier microscopio digital?",
+      "answer": "Una microSDHC de 32 GB, Clase 10 / U1 o U3, de marca reconocida (SanDisk, Samsung o Kingston). Es compatible de forma nativa en FAT32 con prácticamente el 100 % de los modelos del mercado."
+    },
+    {
+      "question": "¿Por qué mi microscopio dice \"Tarjeta llena\" si la acabo de vaciar en el Mac o PC?",
+      "answer": "Al borrar archivos desde un ordenador, muchas veces quedan en la carpeta oculta de Papelera dentro de la tarjeta. Usa la opción \"Formatear\" dentro del menú de ajustes del propio microscopio para dejarla limpia por completo."
+    },
+    {
+      "question": "¿Puedo ver las fotos conectando el microscopio por USB sin sacar la tarjeta?",
+      "answer": "Sí. La mayoría ofrece modo \"Mass Storage\" (almacenamiento masivo) al conectarlo al PC por cable USB, frente al modo \"PC Camera\" para ver la imagen en directo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

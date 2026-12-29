@@ -1,0 +1,187 @@
+{
+  "id": 80,
+  "slug": "ergonomia-cervical-trabajos-precision-lupa-cabeza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Ergonomía Cervical al Usar Lupas Manos Libres: Evita Dolores",
+  "metaDescription": "Cómo calcular la altura de tu banco y el ángulo de declinación para trabajar 4 horas en joyería, relojería o modelismo sin sobrecargar el cuello.",
+  "primaryKeyword": "ergonomia cervical lupa cabeza manos libres",
+  "secondaryKeywords": [
+    "ergonomia cervical lupa cabeza manos libres guia",
+    "ergonomia cervical lupa cabeza manos libres explicacion",
+    "ergonomia cervical lupa cabeza manos libres consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre ergonomia cervical lupa cabeza manos libres con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.5x – 3.5x recomendados para postura ergonómica prolongada",
+    "workingDistanceMm": "200 mm – 500 mm según dioptrías de la visera",
+    "lensType": "Placas prismáticas de cristal óptico o lentes acrílicas inclinables",
+    "illumination": "Luz coaxial ligera o lámpara de brazo articulado externa",
+    "outputOrMount": "Diadema equilibrada de peso reducido con ajuste occipital"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El dolor cervical al trabajar con lupas de cabeza aparece cuando el aumento elegido te obliga a acercar demasiado la cara a la mesa o cuando la lente no permite inclinar la mirada hacia abajo, forzando una flexión del cuello superior a 20 grados. La solución combina elegir una visera de 2x a 2.5x (distancia de trabajo de 20 a 25 cm), elevar la pieza a la altura del esternón mediante un banco alto o apoyabrazos y usar viseras con ángulo abatible.",
+  "comparisonTable": {
+    "caption": "Relación entre aumento de visera, distancia focal y postura cervical resultante",
+    "headers": [
+      "Aumento (Dioptrías)",
+      "Distancia focal",
+      "Carga cervical típica",
+      "Altura de banco ideal",
+      "Duración recomendada sin fatiga"
+    ],
+    "rows": [
+      [
+        "1.75x – 2.0x (3–4 D)",
+        "25 – 35 cm",
+        "Baja (postura casi neutra)",
+        "Mesa estándar + silla regulable",
+        "Sesiones largas de 3 – 4 horas"
+      ],
+      [
+        "2.5x (6 D)",
+        "20 cm",
+        "Media si no elevas la pieza",
+        "Banco elevado (+10–15 cm sobre codo)",
+        "2 – 3 horas con apoyo de antebrazos"
+      ],
+      [
+        "3.5x (10 D)",
+        "10 cm",
+        "Alta (tiende a encorvar espalda)",
+        "Soporte de pieza muy alto obligatorio",
+        "Uso puntual (20 – 40 minutos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Referencia Óptica 2.5x",
+      "bestFor": "Joyería, relojería, grabado y modelismo durante jornadas de varias horas",
+      "category": "Visera binocular de cristal óptico",
+      "magnificationSpec": "2.5x (placa nº 5 de cristal esmerilado)",
+      "workingDistanceSpec": "200 mm (8 pulgadas)",
+      "priceRange": "55 – 75 € / $49 – $65",
+      "keySpecs": [
+        "Lentes prismáticas de vidrio óptico que convergen sin forzar los ojos",
+        "Visera abatible con bisagras laterales de fricción regulable",
+        "Banda acolchada de cuero genuino y ajuste rápido trasero"
+      ],
+      "pros": [
+        "Óptica prismática evita fatiga visual y dolor de cabeza",
+        "Sin peso extra de baterías frontales ni LEDs pesados en la frente"
+      ],
+      "cons": [
+        "Requiere buena iluminación externa de banco (flexo o lámpara de mesa)"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 es el estándar clásico de joyeros y relojeros por una razón ergonómica: sus placas de cristal prismático permiten mirar ligeramente hacia abajo con confort y mantienen una distancia de trabajo limpia de 20 cm, suficiente para apoyar los codos sobre el banco sin encorvar los hombros.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Con Luz Integrada",
+      "bestFor": "Costura, electrónica ligera y manualidades en entornos con poca luz ambiente",
+      "category": "Gafa-lupa de diadema con LED",
+      "magnificationSpec": "1.0x a 3.5x (5 lentes acrílicas intercambiables)",
+      "workingDistanceSpec": "120 mm – 350 mm según lente",
+      "priceRange": "22 – 32 € / $21 – $29",
+      "keySpecs": [
+        "Ranura doble para combinar lentes y ajustar ángulo vertical",
+        "Luz LED frontal orientable recargable por USB",
+        "Puente nasal blando con opción de banda elástica"
+      ],
+      "pros": [
+        "Permite inclinar la lente hacia abajo para reducir flexión de cuello",
+        "Incluye varios aumentos para adaptar la distancia focal a tu mesa"
+      ],
+      "cons": [
+        "Las lentes acrílicas requieren más cuidado frente a rayones que el cristal"
+      ],
+      "analysis": "El modelo recargable de YOCTOSUN permite cambiar fácilmente entre 1.5x, 2.0x y 2.5x según la altura de tu silla y orientar la ranura de la lente para mirar hacia la mesa sin bajar tanto la barbilla, aliviando la tensión en las vértebras cervicales.",
+      "queryES": "YOCTOSUN lupa cabeza led recargable",
+      "queryUS": "YOCTOSUN rechargeable headband magnifying glass"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biomecanica-flexion-cuello",
+      "heading": "Por qué 30 grados de inclinación multiplican la carga sobre tus cervicales",
+      "level": 2,
+      "paragraphs": [
+        "En posición neutra mirando al frente, la cabeza humana ejerce unos 4,5 a 5 kg de carga sobre la columna cervical. Al inclinar el cuello apenas 15 grados para mirar un objeto sobre la mesa, esa carga efectiva sube a unos 12 kg; a 30 grados alcanza los 18 kg, y a 45 grados supera los 22 kg.",
+        "Cuando eliges una lupa de cabeza con demasiado aumento (como 3.5x o 4x) sobre una mesa estándar de 74 cm de altura, la distancia focal cae a 10–12 cm. Instintivamente encorvas los hombros y adelantas el mentón para entrar en foco, provocando contracturas en el trapecio y cefaleas tensionales tras menos de una hora."
+      ]
+    },
+    {
+      "id": "altura-banco-y-angulo-declinacion",
+      "heading": "Cómo calcular la altura de tu banco y el ángulo de declinación ocular",
+      "level": 2,
+      "paragraphs": [
+        "La regla ergonómica usada en relojería profesional es llevar la pieza hacia tus ojos, no tus ojos hacia la pieza. Para lograrlo sin levantar los hombros:"
+      ],
+      "bullets": [
+        "Eleva la superficie de trabajo o usa un cojín/alza de relojero de 12 a 18 cm sobre la mesa estándar.",
+        "Mantén los antebrazos apoyados en el borde del banco con los codos formando un ángulo cercano a 90°–100°.",
+        "Ajusta la inclinación de la visera para que la mirada baje unos 20°–25° usando los músculos oculares, manteniendo la flexión cervical por debajo de 15°."
+      ],
+      "callout": {
+        "label": "Test rápido de postura",
+        "text": "Si puedes apoyar ambos codos en la mesa mientras sostienes la pieza enfocada con una visera de 2.0x o 2.5x sin separar la espalda del respaldo de la silla, tu ergonomía es correcta."
+      }
+    },
+    {
+      "id": "peso-diadema-y-equilibrio",
+      "heading": "El impacto oculto del peso frontal y las baterías en la frente",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lupas de diadema económicas colocan pilas AAA o baterías de litio justo encima de las cejas. Aunque 180 o 220 gramos parezcan poco al probarlas cinco minutos, ese peso adelantado actúa como palanca constante sobre la musculatura suboccipital.",
+        "Si vas a trabajar sesiones de tres o cuatro horas diarias, resulta mucho más descansado usar una visera ligera sin baterías frontales (como una OptiVISOR con cristal óptico o una diadema con batería trasera) e iluminar la mesa con una lámpara articulada de brazo largo."
+      ]
+    },
+    {
+      "id": "pausas-y-estiramientos",
+      "heading": "Regla 20-20-20 adaptada a trabajos de precisión",
+      "level": 3,
+      "paragraphs": [
+        "Además del cuello, enfocar de cerca a 20 cm durante horas fatiga el músculo ciliar del ojo. Levanta la visera cada 20 o 30 minutos, mira por una ventana a más de 6 metros durante 20 segundos y realiza dos rotaciones suaves de hombros hacia atrás antes de retomar el trabajo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué aumento de lupa de cabeza cansa menos el cuello?",
+      "answer": "Entre 2.0x y 2.5x (distancia de trabajo de 20 a 25 cm). Permiten ver detalles muy finos de soldadura, pintura o engaste sin tener que pegarte a la mesa."
+    },
+    {
+      "question": "¿Es mejor una visera con luz integrada o un flexo de mesa aparte?",
+      "answer": "Para sesiones largas en taller fijo, un flexo LED potente aparte es superior porque quita peso de tu cabeza, evita sombras planas y no recalienta la frente."
+    },
+    {
+      "question": "¿Puedo usar lupas de cabeza sobre mis gafas graduadas de cerca?",
+      "answer": "Sí, tanto las viseras tipo OptiVISOR como las gafas-lupa de diadema con puente abierto dejan espacio para tus gafas graduadas, aunque debes verificar la distancia focal resultante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

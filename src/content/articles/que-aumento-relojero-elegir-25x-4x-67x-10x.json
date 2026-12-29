@@ -1,0 +1,209 @@
+{
+  "id": 222,
+  "slug": "que-aumento-relojero-elegir-25x-4x-67x-10x",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Qué Aumentos de Lupa Usan los Relojeros (Equivalencia Nº 1 a 4)",
+  "metaDescription": "Tabla de conversión entre números tradicionales suizos (Bergeon nº 1, 2, 2.5, 3, 4), aumentos reales y pulgadas de distancia focal.",
+  "primaryKeyword": "que aumento de lupa usan los relojeros",
+  "secondaryKeywords": [
+    "que aumento de lupa usan los relojeros guia",
+    "que aumento de lupa usan los relojeros explicacion",
+    "que aumento de lupa usan los relojeros consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre que aumento de lupa usan los relojeros con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2.5x (Nº 4) a 10x (Nº 1) según sistema suizo",
+    "workingDistanceMm": "25 mm (10x) a 100 mm (2.5x)",
+    "lensType": "Ocular de relojero simple / doblete o triplete acromático",
+    "illumination": "Flexo de banco de relojero (luz neutra 4000K–5000K)",
+    "outputOrMount": "Ocular cónico en cuenca ocular o clip para gafas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 1009,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los relojeros no trabajan con 10x de forma continua: la lupa estándar diaria en mesa es de 4x (Bergeon Nº 2.5) o 3.3x (Nº 3), que dejan 63–75 mm libres para pinzas y destornilladores. El aumento de 10x (Nº 1) se reserva para inspecciones puntuales porque obliga a acercarse a solo 25 mm.",
+  "comparisonTable": {
+    "caption": "Equivalencia oficial suiza (Bergeon) entre número de lupa, distancia focal y aumento real",
+    "headers": [
+      "Número suizo",
+      "Distancia focal (pulgadas)",
+      "Distancia focal (mm)",
+      "Aumento real",
+      "Uso habitual en relojería"
+    ],
+    "rows": [
+      [
+        "Nº 1",
+        "1\" (25 mm)",
+        "~25 mm",
+        "10x",
+        "Inspección de pivotes, dientes de rueda de escape, rubíes"
+      ],
+      [
+        "Nº 1.5",
+        "1.5\" (38 mm)",
+        "~38 mm",
+        "6.7x",
+        "Ajuste fino de espiral y áncora en calibres pequeños"
+      ],
+      [
+        "Nº 2",
+        "2\" (50 mm)",
+        "~50 mm",
+        "5x",
+        "Montaje de puentes, tornillos miniatura y engrase"
+      ],
+      [
+        "Nº 2.5",
+        "2.5\" (63 mm)",
+        "~63 mm",
+        "4x",
+        "El estándar todoterreno para trabajar con pinzas"
+      ],
+      [
+        "Nº 3",
+        "3\" (75 mm)",
+        "~75 mm",
+        "3.3x",
+        "Desmontaje general, cambio de pilas, agujas y esfera"
+      ],
+      [
+        "Nº 4",
+        "4\" (100 mm)",
+        "~100 mm",
+        "2.5x",
+        "Cajas, armis, lectura de referencias y postura relajada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Inspección Nº 1 (10x)",
+      "bestFor": "Revisar pivotes, fisuras en rubíes, grabados de tapa y sellos",
+      "category": "Lupa triplete acromática plegable 10x",
+      "magnificationSpec": "10x reales (equivalente a distancia focal de 25 mm)",
+      "workingDistanceSpec": "20 mm – 25 mm",
+      "priceRange": "38 – 50 € / $39 – $49",
+      "keySpecs": [
+        "Lente triplete de vidrio óptico de 21 mm con corrección cromática",
+        "Cuerpo metálico negro antirreflejos muy resistente",
+        "Ojal integrado para colgar al cuello junto al banco"
+      ],
+      "pros": [
+        "Imagen plana de borde a borde sin halos de color",
+        "Ideal para inspección de control de calidad tras el montaje"
+      ],
+      "cons": [
+        "Al ser plegable de mano (no ocular de cuenca), ocupa una mano al inspeccionar"
+      ],
+      "analysis": "Para la fase de inspección final —equivalente al aumento Nº 1 de 10x— una lupa triplete acromática como la BelOMO 10x supera en nitidez y corrección de bordes a la mayoría de oculares simples de plástico, permitiendo detectar motas de polvo o rayas en puentes con total claridad.",
+      "queryES": "BelOMO 10x Triplet lupa",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Referencia Óptica USA",
+      "bestFor": "Control de precisión en calibres, gemología y verificación de piezas",
+      "category": "Lupa Hastings Triplet 10x",
+      "magnificationSpec": "10x reales (distancia focal 1 pulgada)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "48 – 65 € / $45 – $60",
+      "keySpecs": [
+        "Tres lentes cementadas tipo Hastings sin aberración esférica",
+        "Carcasa metálica compacta giratoria",
+        "Campo nítido y luminoso pese al diámetro compacto"
+      ],
+      "pros": [
+        "Claridad óptica de referencia mundial en 10x",
+        "Cero distorsión al revisar dientes de engranajes o punzones"
+      ],
+      "cons": [
+        "Distancia de trabajo muy corta (25 mm), no apta para soldar o atornillar"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x es un clásico en talleres de relojería y joyería para el momento concreto de comprobar un defecto o leer un número de serie microscópico, donde su óptica libre de aberraciones marca la diferencia frente a lupas económicas.",
+      "queryES": "Bausch & Lomb Hastings Triplet 10x",
+      "queryUS": "Bausch & Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-suizo-pulgadas",
+      "heading": "Cómo funciona la numeración suiza de relojero (Nº 1, 2, 2.5, 3 y 4)",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has visto una lupa de relojero Bergeon o Horotec marcada con \"Nº 2.5\" o \"Nº 3\", ese número no indica el aumento directo, sino la distancia focal expresada en pulgadas antiguas (aproximadamente 25,4 mm por pulgada).",
+        "Para calcular el aumento real aproximado en el sistema óptico estándar (que toma 250 mm o 10 pulgadas como distancia mínima de enfoque cómodo del ojo humano), basta con dividir 10 entre el número de la lupa. Así, una lupa Nº 1 tiene 1 pulgada de focal y da 10x; una Nº 2.5 tiene 2,5 pulgadas y da 4x; y una Nº 4 tiene 4 pulgadas y da 2.5x."
+      ],
+      "bullets": [
+        "Número más bajo (Nº 1 o 1.5) = mayor aumento, menor distancia libre.",
+        "Número más alto (Nº 3 o 4) = menor aumento, más espacio para trabajar con herramientas.",
+        "Fórmula rápida: Aumento = 10 / Número suizo."
+      ]
+    },
+    {
+      "id": "por-que-no-se-trabaja-a-10x",
+      "heading": "Por qué un relojero no desmonta un reloj con una lupa de 10x",
+      "level": 2,
+      "paragraphs": [
+        "Quien empieza en relojería suele comprar directamente una lupa de 10x pensando que verá los tornillos gigantes. En cuanto intenta meter el destornillador debajo, descubre el problema: a 10x (Nº 1) la distancia focal es de apenas 2,5 cm desde tu ojo al movimiento.",
+        "A dos centímetros y medio de tu cara apenas entra luz, no hay sitio para manejar pinzas Dumont sin chocar con el cono de la lupa y cualquier temblor milimétrico saca la pieza de foco. Por eso los profesionales trabajan el 80% del tiempo con una lupa de 3.3x (Nº 3) o 4x (Nº 2.5), y solo sacan la de 6.7x o 10x para inspeccionar un pivote doblado o un rubí roto."
+      ],
+      "callout": {
+        "label": "Combinación ideal de banco",
+        "text": "Si estás montando tu primer kit de relojería, empieza con dos oculares: un Nº 3 (3.3x) para montar/desmontar cómodo y un Nº 1.5 (6.7x) o un triplete 10x para inspección detallada."
+      }
+    },
+    {
+      "id": "lupa-cuenca-vs-clip-gafas",
+      "heading": "Lupa de cuenca ocular, cinta elástica o clip para gafas",
+      "level": 2,
+      "paragraphs": [
+        "Los oculares cónicos tradicionales se sujetan encajándolos en el músculo orbicular del ojo, lo que requiere unos días de práctica y puede cansar si no estás acostumbrado. Una alternativa muy cómoda es añadir un alambre elástico de sujeción alrededor de la cabeza, que evita apretar el ojo.",
+        "Si usas gafas graduadas de forma habitual (especialmente por astigmatismo), los clips metálicos de Bergeon o las lupas basculantes acoplables a la montura de las gafas te permiten trabajar con tu graduación exacta y levantar la lente con un dedo al instante."
+      ]
+    },
+    {
+      "id": "asferica-vs-simple",
+      "heading": "Lente simple frente a doblete acromático en relojería",
+      "level": 3,
+      "paragraphs": [
+        "Las lupas de relojero de plástico o cristal simple de 10 euros funcionan bien en aumentos bajos (2.5x o 3.3x), pero a partir de 5x–10x muestran aberración cromática en los bordes. Si vas a pasar horas mirando calibres, un ocular con doblete acromático o una lupa triplete para inspección reduce notablemente la fatiga visual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué número de lupa Bergeon equivale a 4x?",
+      "answer": "El número 2.5 (2,5 pulgadas de distancia focal, unos 63 mm) equivale exactamente a 4 aumentos (4x) y es el favorito de muchos relojeros para trabajo general de precisión."
+    },
+    {
+      "question": "¿Sirve una lupa de 2.5x (Nº 4) para cambiar pilas, correas y agujas?",
+      "answer": "Sí, especialmente para relojes de pulsera modernos de 38 a 44 mm. Deja unos 10 cm libres entre el ojo y el reloj, ofreciendo una postura muy cómoda y campo amplio."
+    },
+    {
+      "question": "¿Por qué las lupas de relojero llevan un agujerito en el lateral del cono?",
+      "answer": "Ese orificio de ventilación evita que el calor y la humedad del ojo empañen la lente por dentro cuando llevas varios minutos encajando el ocular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

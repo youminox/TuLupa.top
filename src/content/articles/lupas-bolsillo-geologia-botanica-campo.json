@@ -1,0 +1,265 @@
+{
+  "id": 243,
+  "slug": "lupas-bolsillo-geologia-botanica-campo",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Mejores Lupas de Bolsillo para Geología, Rocas y Botánica",
+  "metaDescription": "Las lupas más resistentes al polvo y golpes para identificar granos minerales, fósiles e insectos en campo: BelOMO 10x, Bausch & Lomb, Carson TriView y Eschenbach.",
+  "primaryKeyword": "mejores lupas de bolsillo para geologia",
+  "secondaryKeywords": [
+    "lupa geologo 10x 20x",
+    "lupa minerales campo",
+    "lupa botanica bolsillo",
+    "belomo geologia"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores lupas de bolsillo para geologia con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x",
+    "Carson TriView TV-15",
+    "Eschenbach 117710 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x estándar de campo (y 5x–15x combinables en TriView)",
+    "workingDistanceMm": "20 mm – 30 mm en 10x",
+    "lensType": "Triplete acromático-aplanático de vidrio o lente asférica PXM",
+    "illumination": "Luz natural de campo (sin pilas que fallen bajo lluvia o frío)",
+    "outputOrMount": "Carcasa metálica o polímero sellado con ojal para cordón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para salidas de campo en geología, mineralogía y botánica, la regla de oro es elegir una lupa de 10x con óptica triplete acromática, carcasa plegable metálica resistente a golpes y ojal para colgarla al cuello. La BelOMO 10x Triplet ofrece la mejor relación entre amplitud de lente (21 mm) y precio, mientras que la Bausch & Lomb Hastings Triplet 10x es la referencia histórica en precisión óptica; si buscas varios aumentos ligeros en la mochila a bajo coste, la Carson TriView TV-15 cumple con solvencia.",
+  "comparisonTable": {
+    "caption": "Comparativa de lupas de bolsillo para geología, minerales y botánica en Amazon",
+    "headers": [
+      "Modelo",
+      "Aumento",
+      "Tipo de lente",
+      "Diámetro lente",
+      "Resistencia y cuerpo"
+    ],
+    "rows": [
+      [
+        "BelOMO 10x Triplet",
+        "10x real",
+        "Triplete acromático 3 lentes",
+        "21 mm (muy amplio)",
+        "Metal negro mate + ojal cordón"
+      ],
+      [
+        "Bausch & Lomb Hastings 10x",
+        "10x real",
+        "Triplete Hastings vidrio",
+        "15,8 mm",
+        "Acero inoxidable compacto"
+      ],
+      [
+        "Eschenbach 117710 10x",
+        "10x real",
+        "Acromática biconvexa vidrio",
+        "17 mm",
+        "Metal sellado al polvo (Alemania)"
+      ],
+      [
+        "Carson TriView TV-15",
+        "5x / 10x / 15x",
+        "Triple lente acrílica plegable",
+        "22 mm",
+        "Plástico rígido ultraligero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Favorita Geólogos",
+      "bestFor": "Identificar feldespatos, micas, fósiles, líquenes y estomas en campo",
+      "category": "Lupa triplete 10x de campo",
+      "magnificationSpec": "10x real (triplete acromático y aplanático)",
+      "workingDistanceSpec": "~20 mm",
+      "priceRange": "38 – 55 € / $39 – $58",
+      "keySpecs": [
+        "Lente de 21 mm de diámetro (campo visual mucho más luminoso que las de 15 mm)",
+        "Tres elementos de vidrio óptico cementados con recubrimiento antirreflejos",
+        "Carcasa metálica plegable en negro mate con ojal metálico para cordón",
+        "Sin pilas ni electrónica vulnerable a la humedad o el barro"
+      ],
+      "pros": [
+        "Gran diámetro de 21 mm que capta mucha luz al atardecer o bajo bosque cerrado",
+        "Nitidez plana hasta los bordes sin halos de color",
+        "Aguanta años colgada al cuello rozando rocas y martillo geológico"
+      ],
+      "cons": [
+        "Ligeramente más ancha y pesada en el bolsillo que una Hastings clásica",
+        "No incluye cordón de serie en todos los vendedores (conviene añadir paracord)"
+      ],
+      "analysis": "Si preguntas en cualquier facultad de geología o botánica cuál es la lupa de campo más recomendada hoy en día, la BelOMO 10x Triplet aparece siempre en primer lugar. Su ventaja frente a lupas más pequeñas es el generoso diámetro de 21 mm: en el campo no siempre tienes luz solar directa sobre la roca o la corteza del árbol, y esa apertura extra deja pasar mucha más luz para distinguir exfoliaciones minerales o estructuras florales diminutas. Su cuerpo metálico plegable protege el vidrio de la arena de la mochila y el ojal integrado permite llevarla siempre colgada al cuello lista para usar en un segundo.",
+      "queryES": "BelOMO 10x Triplet lupa geologia",
+      "queryUS": "BelOMO 10x Triplet geologist loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Clásico Inoxidable",
+      "bestFor": "Profesionales que priorizan tamaño compacto y máxima corrección óptica",
+      "category": "Lupa triplete Hastings 10x",
+      "magnificationSpec": "10x real",
+      "workingDistanceSpec": "25,4 mm",
+      "priceRange": "50 – 75 € / $49 – $72",
+      "keySpecs": [
+        "Óptica Hastings de tres lentes de vidrio sin aberración cromática",
+        "Cuerpo de acero inoxidable muy resistente a la corrosión y caídas",
+        "Distancia focal cómoda de 25,4 mm (1 pulgada)",
+        "Incluye ojal para cordón de seguridad"
+      ],
+      "pros": [
+        "Acero inoxidable prácticamente indestructible en campo húmedo o costero",
+        "Imagen cristalina con cero curvatura de campo"
+      ],
+      "cons": [
+        "Lente de 15,8 mm exige acercarla un poco más al ojo para abarcar campo",
+        "Precio más alto que la BelOMO"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x es un icono entre geólogos veteranos y entomólogos. Su carcasa de acero inoxidable resiste golpes contra cuarzo, agua salada y polvo sin oxidarse. Aunque su lente de 15,8 mm es más estrecha que la de la BelOMO, su distancia de trabajo de 25,4 mm resulta muy cómoda cuando sujetas una muestra espinosa o una roca irregular con la otra mano.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x lupa",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    },
+    {
+      "name": "Eschenbach 117710 10x",
+      "badge": "Sellada al Polvo",
+      "bestFor": "Botánica de campo y mineralogía con exigencia de fabricación alemana",
+      "category": "Lupa de precisión acromática 10x",
+      "magnificationSpec": "10x real (40 dioptrías)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "55 – 80 € / $59 – $85",
+      "keySpecs": [
+        "Sistema acromático biconvexo de vidrio silicato con revestimiento antirrayas",
+        "Carcasa de plástico reforzado con fibra de vidrio y cubierta metálica",
+        "Diseño sellado frente a polvo fino y salpicaduras",
+        "Ojal integrado para cinta de cuello"
+      ],
+      "pros": [
+        "Acabado alemán impecable con bisagra firme que no coge holgura",
+        "Excelente contraste cromático para distinguir tonos en musgos y líquenes"
+      ],
+      "cons": [
+        "Precio elevado frente a opciones de entrada",
+        "Lente de 17 mm algo menor que la BelOMO"
+      ],
+      "analysis": "La Eschenbach 117710 10x destaca por su mecánica silenciosa y su sellado contra el polvo fino, un detalle muy valorado cuando trabajas en canteras, taludes secos o suelos arenosos donde las bisagras baratas acaban chirriando y atascándose.",
+      "queryES": "Eschenbach 117710 lupa 10x",
+      "queryUS": "Eschenbach 117710 10x precision loupe"
+    },
+    {
+      "name": "Carson TriView TV-15",
+      "badge": "Múltiples Aumentos",
+      "bestFor": "Estudiantes, senderistas y presupuestos económicos que buscan versatilidad",
+      "category": "Lupa plegable triple lente",
+      "magnificationSpec": "5x, 10x y 15x combinando sus 3 lentes",
+      "workingDistanceSpec": "18 – 45 mm según combinación",
+      "priceRange": "12 – 18 € / $11 – $16",
+      "keySpecs": [
+        "Tres lentes independientes de 5x que se superponen para lograr 10x y 15x",
+        "Cuerpo ultraligero de polímero con tapa protectora integrada",
+        "No pesa casi nada en el bolsillo de la camisa"
+      ],
+      "pros": [
+        "Precio imbatible para equipar a todo un grupo o llevar de repuesto",
+        "Permite empezar en 5x para localizar la zona y sumar lentes hasta 15x"
+      ],
+      "cons": [
+        "Lentes acrílicas sin corrección triplete: ligera distorsión en los bordes a 15x",
+        "Más propensa a rayarse si se guarda suelta con llaves o piedras"
+      ],
+      "analysis": "Si estás empezando una carrera de ciencias ambientales o quieres una lupa económica para llevar en la mochila de montaña sin miedo a perderla, la Carson TriView TV-15 es muy práctica. Al combinar sus tres lentes plegables pasas de 5x (ideal para hojas e insectos completos) a 10x y 15x en un instante.",
+      "queryES": "Carson TriView TV-15 lupa bolsillo",
+      "queryUS": "Carson TriView TV-15 loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-10x-estandar-geologia-botanica",
+      "heading": "Por qué 10x es el aumento ideal en campo (y no 20x o 30x)",
+      "level": 2,
+      "paragraphs": [
+        "Es tentador pensar que una lupa de 20x o 30x te dejará ver cristales más pequeños. En el campo ocurre justo lo contrario: a 20x la profundidad de campo se reduce a menos de medio milímetro y la distancia focal cae a unos pocos milímetros de la lente. Si estás examinando una roca rugosa o el envés de una hoja movida por el viento, a 20x todo aparece borroso salvo un punto minúsculo.",
+        "Con una lupa de 10x consigues una distancia de trabajo cómoda de 20 a 25 mm, suficiente para que entre luz natural entre la lente y la muestra, y una profundidad de campo que mantiene enfocados varios planos de un grano mineral o los estambres de una flor pequeña."
+      ],
+      "bullets": [
+        "10x: estándar universal de geólogos de campo y botánicos.",
+        "5x–8x: útil en entomología o fósiles grandes donde prima ver el conjunto.",
+        "15x–20x: solo como segunda lupa auxiliar para microcristales o briofitos."
+      ]
+    },
+    {
+      "id": "triplete-acromatico-vs-lente-simple",
+      "heading": "Triplete acromático vs lupa simple o doblete barato",
+      "level": 2,
+      "paragraphs": [
+        "Una lupa económica de una sola lente sufre dos defectos ópticos severos: aberración esférica (el centro está enfocado pero los bordes se ven estirados y borrosos) y aberración cromática (aparecen halos azules y amarillos alrededor de cristales blancos de cuarzo o calcita).",
+        "Un triplete (como los de BelOMO o Bausch & Lomb) une tres lentes de vidrios distintos con diferentes índices de refracción. Esto corrige ambos defectos, entregando un campo plano y colores fieles que son decisivos para distinguir minerales parecidos o identificar esporangios en helechos."
+      ],
+      "callout": {
+        "label": "Por qué evitar LEDs integrados en campo duro",
+        "text": "En salidas de montaña bajo lluvia, polvo o frío intenso, las pilas de botón de las lupas LED baratas se sulfatan o se agotan justo cuando las necesitas. Los profesionales prefieren lupas ópticas puras sin electrónica y, si hace falta luz, usan la linterna frontal o del móvil."
+      }
+    },
+    {
+      "id": "como-usar-lupa-campo-correctamente",
+      "heading": "La técnica correcta para enfocar sin cansar la vista",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente sostiene la lupa alejada del ojo como si fuera una lupa de lectura. Con una lupa 10x de bolsillo eso reduce el campo visual a un agujerito diminuto. La técnica correcta consiste en llevar la lupa pegada casi a las pestañas (apoyando el pulgar de esa mano en el pómulo) y acercar la roca o la planta hacia la lente hasta que entre en foco.",
+        "Además, intenta mantener ambos ojos abiertos mientras miras por la lupa: al principio cuesta un poco, pero evita entrecerrar los músculos de la cara y reduce muchísimo la fatiga tras horas de muestreo."
+      ]
+    },
+    {
+      "id": "cordon-cuello-y-mantenimiento",
+      "heading": "El accesorio obligatorio: un cordón de cuello de alta visibilidad",
+      "level": 3,
+      "paragraphs": [
+        "La mayoría de lupas de campo no se rompen, se pierden entre la hojarasca o el pedregal al dejarlas un segundo en el suelo mientras anotas en la libreta. Pasa siempre un cordón fino de paracord naranja o amarillo por el ojal metálico de la lupa para llevarla colgada al cuello o asegurada al bolsillo del chaleco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir para tu próxima salida al campo",
+    "paragraphs": [
+      "Si buscas la mejor compra global para geología, botánica o entomología, la BelOMO 10x Triplet es difícil de superar: su lente de 21 mm y su cuerpo negro mate te darán años de servicio impecable por unos 45 euros. Si prefieres el tamaño más compacto posible en acero inoxidable indestructibles, ve a por la Bausch & Lomb Hastings Triplet 10x.",
+      "Para estudiantes que empiezan o como lupa ligera de respaldo en la mochila, la Carson TriView TV-15 cumple por menos de 18 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una lupa 10x para identificar minerales en rocas de grano fino?",
+      "answer": "Sí, 10x es el aumento estándar para distinguir textura fanerítica frente a afanítica, exfoliación en feldespatos, brillo metálico en pirita o maclas pequeñas directamente en el afloramiento."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una lupa de joyero 10x y una de geólogo 10x?",
+      "answer": "Ópticamente son iguales si ambas son tripletes acromáticos. Para geología se valoran especialmente carcasas robustas con ojal para cordón y lentes anchas de 18–21 mm que capten bien la luz en exteriores."
+    },
+    {
+      "question": "¿Cómo limpio el polvo o barro de la lupa en plena montaña?",
+      "answer": "Nunca frotes barro o arena en seco con la camiseta porque el cuarzo del polvo raya el vidrio. Sopla primero con fuerza o aclara con un chorrito de agua de la cantimplora antes de secar suavemente con microfibra."
+    },
+    {
+      "question": "¿Merece la pena pagar 50 € por un triplete frente a una lupa de 10 €?",
+      "answer": "Sí, si vas a pasar horas mirando muestras. La nitidez de borde a borde y la ausencia de halos de color reducen el cansancio ocular y evitan errores de identificación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

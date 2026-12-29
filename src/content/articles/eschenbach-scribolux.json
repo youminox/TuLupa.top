@@ -1,0 +1,231 @@
+{
+  "id": 105,
+  "slug": "eschenbach-scribolux",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Eschenbach Scribolux (2.8x): Análisis de la Lupa para Escribir",
+  "metaDescription": "Probamos la lupa con soporte abierto Eschenbach Scribolux de lente gigante (100x75 mm) diseñada para firmar documentos, hacer crucigramas y leer con luz SMD.",
+  "primaryKeyword": "eschenbach scribolux",
+  "secondaryKeywords": [
+    "lupa abierta para escribir",
+    "eschenbach scribolux 2.8x",
+    "lupa soporte escritorio mayores",
+    "scribolux opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir eschenbach scribolux con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Eschenbach Scribolux",
+    "Eschenbach Makrolux",
+    "Eschenbach Mobilux LED 3.5x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2.8x (7,0 dioptrías)",
+    "workingDistanceMm": "75 mm libres bajo el lateral abierto",
+    "lensType": "Lente asférica PXM con recubrimiento cera-tec antiarañazos",
+    "illumination": "LED SMD de alto contraste con apagado automático a los 30 min",
+    "outputOrMount": "Soporte de escritorio con laterales abiertos para escribir"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1474,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eschenbach Scribolux de 2.8x es una de las pocas lupas de escritorio diseñadas específicamente para meter un bolígrafo debajo de la lente sin chocar con la carcasa. Su amplia óptica PXM de 100 x 75 mm y el LED SMD uniforme permiten firmar documentos, rellenar crucigramas o limar uñas con ambas manos apoyadas, superando a las lupas de mano convencionales.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Eschenbach Scribolux frente a otras lupas Eschenbach para lectura y escritura",
+    "headers": [
+      "Modelo",
+      "Aumento",
+      "Tamaño de lente",
+      "Espacio para escribir",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Eschenbach Scribolux",
+        "2.8x (7 D)",
+        "100 x 75 mm",
+        "Sí (laterales abiertos, 75 mm)",
+        "Escribir, crucigramas, facturas y lectura en mesa"
+      ],
+      [
+        "Eschenbach Makrolux",
+        "2.2x / 3.6x",
+        "90 x 54 mm (bloque)",
+        "No (apoyo directo sobre papel)",
+        "Lectura rápida de líneas de texto y periódicos"
+      ],
+      [
+        "Eschenbach Mobilux LED 3.5x",
+        "3.5x (10 D)",
+        "75 x 50 mm",
+        "No (lupa de mano)",
+        "Etiquetas, prospectos y lectura móvil fuera de casa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach Scribolux",
+      "badge": "Especial Escritura",
+      "bestFor": "Firmar documentos, hacer sudokus, crucigramas o coser sobre mesa",
+      "category": "Lupa de soporte abierto con luz LED",
+      "magnificationSpec": "2.8x (7,0 dioptrías)",
+      "workingDistanceSpec": "75 mm de altura fija sobre el papel",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Lente rectangular PXM de 100 x 75 mm con recubrimiento cera-tec",
+        "Estructura transparente abierta por los laterales para bolígrafo",
+        "Iluminación LED SMD de bajo consumo y luz homogénea",
+        "Apagado automático tras 30 minutos para ahorrar pilas (3x AA)"
+      ],
+      "pros": [
+        "Permite apoyar la mano y escribir mirando a través de la lente",
+        "Campo visual muy amplio sin distorsión en los bordes",
+        "Recubrimiento cera-tec muy resistente a arañazos diarios"
+      ],
+      "cons": [
+        "Precio elevado frente a lupas genéricas de plástico",
+        "Volumen pensado para escritorio, no para llevar en el bolsillo"
+      ],
+      "analysis": "La Eschenbach Scribolux resuelve un problema cotidiano que casi ninguna lupa de mano soluciona bien: cómo ver ampliado un formulario o un crucigrama mientras escribes con naturalidad. Al apoyar sus dos patas transparentes sobre la mesa, la lente queda exactamente a su distancia focal (75 mm), liberando las manos y evitando el temblor del pulso. La óptica asférica PXM con tratamiento cera-tec ofrece una nitidez de esquina a esquina impropia de lupas acrílicas baratas, sin aberraciones cromáticas molestas en los bordes. Su LED SMD ilumina de forma pareja toda la superficie del papel sin crear puntos calientes ni sombras molestas, y el temporizador de 30 minutos evita que unas pilas olvidadas se agoten si la persona mayor se queda dormida leyendo.",
+      "queryES": "Eschenbach Scribolux 2.8x lupa",
+      "queryUS": "Eschenbach Scribolux 2.8x illuminated stand magnifier"
+    },
+    {
+      "name": "Eschenbach Makrolux",
+      "badge": "Lectura en Bloque",
+      "bestFor": "Leer libros, periódicos y partituras deslizando sobre la página",
+      "category": "Lupa bloque plano-convexa con LED",
+      "magnificationSpec": "2.2x / 3.6x (según versión)",
+      "workingDistanceSpec": "0 mm (contacto directo con el texto)",
+      "priceRange": "115 – 145 € / $125 – $155",
+      "keySpecs": [
+        "Óptica brillante en bloque que concentra la luz ambiental",
+        "Línea de guía roja o base inclinada según modelo",
+        "LED SMD integrado con batería recargable o pilas"
+      ],
+      "pros": [
+        "Contraste altísimo en letra impresa de periódicos",
+        "Deslizamiento suave sin necesidad de mantener distancia focal"
+      ],
+      "cons": [
+        "No deja espacio debajo para meter un bolígrafo",
+        "Más pesada si se levanta continuamente del papel"
+      ],
+      "analysis": "Si tu prioridad es exclusivamente leer texto denso y no necesitas escribir debajo de la lente, la Eschenbach Makrolux ofrece una experiencia distinta. Al apoyar directamente el bloque óptico sobre la página, elimina la pérdida de luz y aumenta el contraste percibido en papeles grises o satinados. Sin embargo, al no tener hueco lateral como la Scribolux, resulta imposible firmar un cheque o rellenar casillas mientras miras a través de ella. Es la alternativa lógica para lectura pura de sobremesa.",
+      "queryES": "Eschenbach Makrolux lupa lectura",
+      "queryUS": "Eschenbach Makrolux LED magnifier"
+    },
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Portátil de Mano",
+      "bestFor": "Lectura rápida de etiquetas, cartas y uso fuera de casa",
+      "category": "Lupa de mano ergonómica LED",
+      "magnificationSpec": "3.5x (10,0 dioptrías)",
+      "workingDistanceSpec": "100 mm aprox. (sujeta a mano)",
+      "priceRange": "75 – 95 € / $80 – $105",
+      "keySpecs": [
+        "Lente asférica de 75 x 50 mm con luz LED intercambiable",
+        "Incluye tres filtros de temperatura de color (fría, neutra, cálida)",
+        "Funda protectora rígida para transportar en bolso"
+      ],
+      "pros": [
+        "Muy ligera y cómoda para llevar al supermercado o al médico",
+        "Permite elegir tono cálido o neutro según sensibilidad ocular"
+      ],
+      "cons": [
+        "Ocupa una mano mientras lees",
+        "Cansa el brazo tras sesiones largas de lectura"
+      ],
+      "analysis": "La Eschenbach Mobilux LED 3.5x es el complemento portátil natural de la Scribolux. Con 3.5x de aumento y un tamaño de lente de 75 x 50 mm, ofrece algo más de ampliación para letra muy pequeña en prospectos de farmacia o envases, y añade filtros intercambiables para suavizar el deslumbramiento. No sustituye a una lupa de apoyo fijo si necesitas las dos manos libres sobre el escritorio, pero cuesta menos y cabe en cualquier bolso.",
+      "queryES": "Eschenbach Mobilux LED 3.5x",
+      "queryUS": "Eschenbach Mobilux LED 3.5x magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-abierto-para-escribir",
+      "heading": "Por qué el diseño de soporte abierto marca la diferencia al escribir",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de lupas con soporte del mercado cierran completamente el perímetro alrededor de la lente para proyectar la luz hacia abajo. Eso funciona bien para leer un libro, pero bloquea cualquier herramienta que quieras acercar al papel. La Eschenbach Scribolux sustituye la falda cerrada por dos patas laterales muy estilizadas de acrílico transparente que dejan libres el frente y los costados.",
+        "Gracias a esa geometría abierta y a los 75 mm de altura bajo la lente, puedes introducir un bolígrafo, un lápiz, unas pinzas o incluso un pincel fino sin golpear el marco. Además, al estar la lente siempre a la distancia focal exacta del plano de trabajo, la imagen nunca se desenfoca aunque muevas la mano."
+      ],
+      "bullets": [
+        "Altura libre bajo la lente: 75 mm cómodos para escritura natural.",
+        "Dimensiones de lente: 100 x 75 mm, suficiente para abarcar varias líneas y columnas.",
+        "Base transparente: deja pasar la luz ambiental sin proyectar sombras duras."
+      ]
+    },
+    {
+      "id": "calidad-optica-pxm-ceratec",
+      "heading": "Lente asférica PXM con recubrimiento cera-tec: nitidez sin peso excesivo",
+      "level": 2,
+      "paragraphs": [
+        "Una lente de 100 x 75 mm fabricada en vidrio mineral pesaría demasiado para moverla con soltura sobre un escritorio y sería frágil ante caídas. Eschenbach fabrica sus lentes en polímero óptico PXM de alta transparencia, mucho más ligero que el cristal y con geometría asférica para corregir la curvatura en los bordes.",
+        "El punto débil habitual del plástico óptico son los microarañazos al limpiarlo o rozar con el capuchón de un bolígrafo. Para evitarlo, la Scribolux incorpora el recubrimiento duro cera-tec en ambas caras, que eleva la resistencia a la abrasión casi al nivel del vidrio manteniendo una transmisión luminosa muy alta."
+      ],
+      "callout": {
+        "label": "Consejo de mantenimiento",
+        "text": "Limpia la lente PXM únicamente con gamuza de microfibra seca o ligeramente humedecida en agua tibia. Evita alcoholes fuertes o limpiacristales con amoníaco que puedan dañar el tratamiento antirrayas con los años."
+      }
+    },
+    {
+      "id": "iluminacion-smd-y-autonomia",
+      "heading": "Iluminación LED SMD, botón grande y apagado automático",
+      "level": 3,
+      "paragraphs": [
+        "El sistema de iluminación emplea un LED SMD situado bajo el borde de la carcasa que baña el papel con una luz blanca neutra de alto contraste. No produce parpadeos y consume muy poca energía frente a las bombillas incandescentes antiguas.",
+        "Pensando en personas mayores o usuarios con baja visión, el interruptor de encendido es amplio, tiene relieve táctil claro y requiere poca fuerza. Si alguien olvida apagarla al levantarse de la mesa, el circuito corta la corriente automáticamente a los 30 minutos para no agotar las tres pilas AA incluidas."
+      ]
+    },
+    {
+      "id": "para-quien-es-y-cuando-queda-corta",
+      "heading": "Para quién es ideal la Scribolux (y cuándo se queda corta)",
+      "level": 2,
+      "paragraphs": [
+        "Los 2.8x de aumento (7 dioptrías) representan el equilibrio clásico en baja visión ligera y presbicia avanzada: amplían lo suficiente para rellenar formularios bancarios, leer recibos, hacer sudokus o recortar sellos, conservando un campo visual generoso para no perder el contexto de la página.",
+        "Sin embargo, si el usuario padece degeneración macular avanzada o necesita más de 5x o 6x de aumento para distinguir caracteres sueltos, 2.8x se quedará corto. En esos casos conviene pasar a una lupa electrónica digital con pantalla LCD y modo de alto contraste blanco sobre negro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿vale la pena pagar el precio de Eschenbach?",
+    "paragraphs": [
+      "La Eschenbach Scribolux ronda los 130–150 euros en Amazon, un precio muy superior al de las lupas de escritorio genéricas de 20 euros. La diferencia se justifica en tres aspectos tangibles: una lente asférica de 100 x 75 mm sin deformación lateral, un recubrimiento cera-tec que no se opaca al año de uso y un chasis abierto pensado de verdad para escribir con comodidad.",
+      "Si buscas una lupa duradera para un familiar mayor que disfruta con los crucigramas, la lectura diaria o necesita firmar papeles sin forzar la postura, es una inversión muy sólida. Si solo necesitas leer etiquetas de forma puntual fuera de casa, la Mobilux LED 3.5x te resultará más práctica y económica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar la Eschenbach Scribolux con gafas graduadas puestas?",
+      "answer": "Sí. Al ser una lupa de soporte fijo a 75 mm del papel, puedes mirar a través de ella con tus gafas de lectura o progresivas habituales a una distancia cómoda, sin pegar el ojo a la lente."
+    },
+    {
+      "question": "¿Qué pilas utiliza la Eschenbach Scribolux?",
+      "answer": "Funciona con 3 pilas estándar tipo AA (LR6) alojadas en el lateral del cuerpo. También admite pilas recargables NiMH AA de 1,2 V sin problemas."
+    },
+    {
+      "question": "¿Sirve para pintar miniaturas o soldar componentes?",
+      "answer": "Para trabajos muy ocasionales sí deja pasar un pincel fino por sus laterales abiertos, pero sus 75 mm de altura limitan el movimiento de herramientas largas. Para modelismo o soldadura prolongada es mucho más cómoda una lupa de diadema o una lámpara lupa articulada."
+    },
+    {
+      "question": "¿Es suficiente 2.8x para alguien con baja visión severa?",
+      "answer": "Depende de la agudeza visual residual. Para presbicia fuerte o baja visión leve/moderada funciona muy bien porque mantiene un campo amplio; para baja visión severa suele requerirse 5x o más mediante lupa electrónica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

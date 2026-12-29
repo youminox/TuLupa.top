@@ -1,0 +1,194 @@
+{
+  "id": 116,
+  "slug": "como-funciona-lupa-fresnel-pagina-completa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Cómo Funciona una Lupa Fresnel de Página Completa: Pros y Límites",
+  "metaDescription": "Entiende los anillos concéntricos tallados en PVC óptico: máxima ligereza y cobertura de página frente a menor nitidez en luz lateral.",
+  "primaryKeyword": "como funciona una lente fresnel lupa",
+  "secondaryKeywords": [
+    "como funciona una lente fresnel lupa guia",
+    "como funciona una lente fresnel lupa explicacion",
+    "como funciona una lente fresnel lupa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como funciona una lente fresnel lupa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "MagniPros 3X Página Completa SMD LED",
+    "Eschenbach Mobilux LED 3.5x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.8x – 3x nominal típico",
+    "workingDistanceMm": "60 mm – 130 mm sobre la página",
+    "lensType": "Lámina Fresnel escalonada en PVC o acrílico fino",
+    "illumination": "Luz ambiente o marco con LED SMD",
+    "outputOrMount": "Lámina flexible o marco rígido A4/A5"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1126,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lupa Fresnel sustituye el grueso bloque curvo de una lente tradicional por cientos de anillos concéntricos tallados sobre una lámina plana de PVC o acrílico de menos de un milímetro. Así consigue ampliar una página entera con un peso mínimo, aunque esos surcos dispersan parte de la luz lateral y ofrecen menor nitidez que una lente asférica maciza.",
+  "comparisonTable": {
+    "caption": "Lupa Fresnel de página completa frente a lente asférica convencional de mano",
+    "headers": [
+      "Parámetro óptico",
+      "Lupa Fresnel (lámina PVC)",
+      "Lupa asférica maciza (PXM/vidrio)",
+      "Impacto práctico al leer"
+    ],
+    "rows": [
+      [
+        "Grosor y peso",
+        "0,5 – 1,2 mm (~60–150 g en A4)",
+        "6 – 14 mm (150–350 g en tamaño grande)",
+        "La Fresnel no fatiga la muñeca por peso"
+      ],
+      [
+        "Área cubierta",
+        "Página entera (18 × 24 cm típico)",
+        "Parcial (50 – 100 mm de diámetro)",
+        "Evita mover la lupa en cada línea"
+      ],
+      [
+        "Nitidez y contraste",
+        "Media (suave pérdida por anillos)",
+        "Muy alta hasta los bordes",
+        "La asférica cansa menos en lectura larga"
+      ],
+      [
+        "Sensibilidad a reflejos",
+        "Alta ante luz lateral directa",
+        "Baja con buen ángulo o LED",
+        "La Fresnel exige evitar focos oblicuos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MagniPros 3X Página Completa SMD LED",
+      "badge": "Fresnel con Luz",
+      "bestFor": "Leer mapas, facturas o páginas enteras de libro con iluminación uniforme integrada",
+      "category": "Lupa Fresnel rígida con LED",
+      "magnificationSpec": "3x nominal (~2x efectivos en página)",
+      "workingDistanceSpec": "70 mm – 120 mm",
+      "priceRange": "18 – 26 € / $17 – $24",
+      "keySpecs": [
+        "Lente Fresnel de grado óptico de formato página completa",
+        "5 LED SMD antideslumbrantes en el marco rígido",
+        "Mango plegable ligero para lectura vertical u horizontal"
+      ],
+      "pros": [
+        "Cubre toda la página sin tener que deslizar la mano constantemente",
+        "La luz LED del marco compensa parte de la pérdida de contraste del PVC"
+      ],
+      "cons": [
+        "Necesita mantenerse suspendida a ~10 cm del papel para enfocar"
+      ],
+      "analysis": "La MagniPros 3X muestra el máximo partido que se le puede sacar a una lámina Fresnel doméstica: al montar el PVC dentro de un marco rígido con LED SMD regulables, elimina las arrugas de las láminas sueltas y mejora el contraste sobre el papel impreso.",
+      "queryES": "MagniPros lupa pagina completa LED",
+      "queryUS": "MagniPros 3X full page magnifier LED"
+    },
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Alternativa Asférica",
+      "bestFor": "Lectura diaria exigente donde importa la nitidez pura más que abarcar toda la hoja",
+      "category": "Lupa de mano asférica profesional",
+      "magnificationSpec": "3.5x reales (10 dioptrías)",
+      "workingDistanceSpec": "~80 mm",
+      "priceRange": "95 – 125 € / $99 – $129",
+      "keySpecs": [
+        "Lente asférica PXM con revestimiento cera-tec antirrayaduras",
+        "Iluminación LED SMD de alto contraste con filtros de tono",
+        "Ergonomía pensada para uso prolongado en baja visión"
+      ],
+      "pros": [
+        "Imagen nítida y plana sin anillos concéntricos ni halos",
+        "Muy superior para libros completos o uso médico/baja visión"
+      ],
+      "cons": [
+        "Campo visual reducido frente a una hoja A4 y precio cuatro veces mayor"
+      ],
+      "analysis": "Cuando una persona pasa de consultas puntuales a leer novelas enteras o padece degeneración macular, la Eschenbach Mobilux LED 3.5x deja claro por qué una lente asférica maciza sigue siendo insustituible frente al diseño Fresnel.",
+      "queryES": "Eschenbach Mobilux LED 3.5x",
+      "queryUS": "Eschenbach Mobilux LED 3.5x magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-fisico-anillos-fresnel",
+      "heading": "El principio físico: cómo se aplana una lente de vidrio en 1 milímetro",
+      "level": 2,
+      "paragraphs": [
+        "En una lupa convencional, la capacidad de ampliar depende de la curvatura de sus caras: cuanto más grande es el diámetro de la lente, más grueso y pesado tiene que ser el centro del cristal. Si fabricaras una lente de vidrio macizo del tamaño de una hoja A4 con 2x o 3x de aumento, pesaría varios kilos y sería imposible sostenerla en la mano.",
+        "El físico francés Augustin-Jean Fresnel resolvió este problema en el siglo XIX observando que la refracción de la luz ocurre únicamente en la superficie curva, mientras que el volumen interior de vidrio solo añade peso y absorbe brillo. Si cortas esa curva en cientos de anillos concéntricos muy finos y los colapsas todos sobre un mismo plano, mantienes casi el mismo ángulo de desvío de los rayos en una lámina plana de menos de un milímetro de espesor."
+      ],
+      "bullets": [
+        "Cada anillo actúa como un pequeño prisma inclinado hacia el centro óptico.",
+        "Cuanto más cerca del borde está el anillo, mayor es la inclinación de su diente.",
+        "El material habitual en lupas de lectura es PVC flexible o acrílico rígido prensado."
+      ]
+    },
+    {
+      "id": "distancia-focal-y-aumento-real",
+      "heading": "Por qué una Fresnel de página completa no amplía si la pegas al papel",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al estrenar una lupa Fresnel es apoyarla directamente sobre la hoja de papel pensando que funciona como una regla de lectura. Al ser una lente convergente delgada, si la pegas al texto el aumento es prácticamente nulo (1x).",
+        "Para obtener su aumento nominal —habitualmente entre 1.8x y 2.5x reales aunque muchas marcas impriman 3x— debes elevar la lámina entre 7 y 12 centímetros por encima de la página. Si notas que las letras se ven borrosas o invertidas, significa que estás superando la distancia focal o mirando desde demasiado lejos."
+      ],
+      "callout": {
+        "label": "Truco para evitar el cansancio en la muñeca",
+        "text": "Si lees documentos largos con una Fresnel flexible, apoya el libro en un atril inclinado o coloca dos tacos laterales en la mesa para sostener la lámina a 10 cm sin mantener los dedos en tensión."
+      }
+    },
+    {
+      "id": "ventajas-y-limites-opticos",
+      "heading": "Ventajas reales frente a sus limitaciones con luz lateral",
+      "level": 2,
+      "paragraphs": [
+        "La principal ventaja de la lente Fresnel es imbatible: permite ver una página completa de libro, un mapa de carreteras o una tabla de precios entera de un vistazo sin ir desplazando el brazo palabra por palabra. Además, en formato tarjeta de crédito cabe en cualquier cartera para leer ingredientes en el supermercado.",
+        "Sus límites ópticos vienen heredados de los escalones entre anillos. Cada transición entre surcos dispersa una pequeña fracción de la luz incidente (efecto de difracción y reflexión parásita). Cuando tienes una ventana o una lámpara colocada de lado, esos surcos brillan formando círculos blanquecinos que reducen el contraste negro sobre blanco. Por eso las versiones con marco LED integrado ofrecen una lectura bastante más limpia que las láminas transparentes sueltas."
+      ]
+    },
+    {
+      "id": "pvc-flexible-vs-acrilico-rigido",
+      "heading": "Lámina flexible de PVC vs lupa Fresnel rígida con marco",
+      "level": 3,
+      "paragraphs": [
+        "Las láminas finas de PVC sin marco son muy baratas y caben dentro de un libro como marcapáginas, pero se doblan al sujetarlas por una esquina y esa curvatura accidental deforma las líneas de texto. Las lupas Fresnel rígidas con marco plástico mantienen la superficie completamente plana, protegen los surcos del roce con los dedos y suelen incorporar iluminación LED perimetral."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una lupa Fresnel sirve para soldar o revisar monedas?",
+      "answer": "No es recomendable. Su aumento real es bajo (alrededor de 2x), requiere mantener unos 10 cm de separación y los anillos concéntricos restan nitidez para detalles metálicos finos o soldaduras SMD."
+    },
+    {
+      "question": "¿Cómo se limpia una lente Fresnel sin dañar los surcos?",
+      "answer": "Usa aire o un pincel suave para quitar el polvo primero y limpia siguiendo movimientos circulares suaves con microfibra húmeda y jabón neutro. Nunca uses disolventes ni alcohol sobre PVC."
+    },
+    {
+      "question": "¿Cuál es mejor para baja visión: Fresnel o lupa asférica con luz?",
+      "answer": "Para consultas rápidas de facturas o mapas amplios, una Fresnel con LED es práctica; pero para leer libros a diario con baja visión, una lupa asférica como la Eschenbach Mobilux cansa mucho menos la vista."
+    },
+    {
+      "question": "¿Por qué aparecen líneas circulares al mirar a través de una lupa Fresnel?",
+      "answer": "Son los bordes físicos de los anillos concéntricos tallados en el plástico. Se notan más cuando una luz fuerte incide de lado o cuando el plástico está rayado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

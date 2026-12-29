@@ -1,0 +1,189 @@
+{
+  "id": 98,
+  "slug": "lente-vidrio-vs-acrilico-lamparas-lupa-escritorio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Lente de Cristal vs Acrílico en Lámparas Lupa de Mesa",
+  "metaDescription": "Peso en el brazo articulado, resistencia a rayones y solventes de soldadura, y claridad óptica periférica al trabajar con ambos ojos.",
+  "primaryKeyword": "lampara lupa cristal vs plastico acrilico",
+  "secondaryKeywords": [
+    "lampara lupa cristal vs plastico acrilico guia",
+    "lampara lupa cristal vs plastico acrilico explicacion",
+    "lampara lupa cristal vs plastico acrilico consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre lampara lupa cristal vs plastico acrilico con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "3 – 8 dioptrías (1.75x – 3x habituales)",
+    "workingDistanceMm": "150 mm – 350 mm según dioptrías",
+    "lensType": "Cristal óptico mineral vs PMMA acrílico",
+    "illumination": "Anillo LED SMD alrededor de la lente (1200–2200 lm)",
+    "outputOrMount": "Brazo articulado con resortes + mordaza de mesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 982,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En lámparas lupa de escritorio, la lente de cristal óptico supera claramente al acrílico en resistencia a rayones, tolerancia al calor y vapores de soldadura, y nitidez periférica al mirar con ambos ojos. El acrílico solo compensa si necesitas un brazo muy ligero y barato para lectura ocasional, pero se raya al limpiarlo en seco y se opaca con alcohol isopropílico o acetona.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre lente de cristal mineral y acrílico (PMMA) en lámparas de mesa",
+    "headers": [
+      "Propiedad",
+      "Cristal óptico",
+      "Acrílico (PMMA)",
+      "Impacto en el uso diario"
+    ],
+    "rows": [
+      [
+        "Peso en lente de 17 cm",
+        "Alto (500 – 850 g)",
+        "Bajo (180 – 280 g)",
+        "El cristal exige brazo con muelles fuertes"
+      ],
+      [
+        "Resistencia a rayones",
+        "Muy alta (dureza Mohs ~6)",
+        "Baja (se raya con polvo)",
+        "El acrílico pierde contraste tras meses"
+      ],
+      [
+        "Solventes y flux",
+        "Inerte ante alcohol y acetona",
+        "Se agrieta o blanquea",
+        "Vital si sueldas electrónica o haces uñas"
+      ],
+      [
+        "Número de Abbe / claridad",
+        "~58 (baja dispersión)",
+        "~55–58 (más reflejo interno)",
+        "Bordes más limpios en cristal grueso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Cristal Bifocal",
+      "bestFor": "Lectura de esquemas, costura y detalle puntual con zona 5D/20D",
+      "category": "Lámpara lupa de escritorio LED",
+      "magnificationSpec": "5 dioptrías (2.25x) + inserto 20 dioptrías",
+      "workingDistanceSpec": "200 – 250 mm aprox.",
+      "priceRange": "85 – 115 € / $79 – $109",
+      "keySpecs": [
+        "Lente grande de cristal óptico real de 7 pulgadas (~17,7 cm)",
+        "1200 lúmenes regulables en 4 niveles de intensidad",
+        "Brazo articulado robusto preparado para soportar el peso del vidrio"
+      ],
+      "pros": [
+        "Visión amplia con ambos ojos sin fatiga ni deformación lateral",
+        "Resiste limpieza frecuente y entorno de taller sin rayarse"
+      ],
+      "cons": [
+        "La mordaza debe apretarse en una mesa firme por el peso del cabezal"
+      ],
+      "analysis": "La Neatfi XL Bifocal demuestra cómo un buen brazo con muelles compensados permite disfrutar de una enorme lente de cristal de 7 pulgadas sin que el cabezal se caiga por su propio peso.",
+      "queryES": "Neatfi XL lámpara lupa LED cristal",
+      "queryUS": "Neatfi XL bifocal magnifying lamp"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "Máxima Luz",
+      "bestFor": "Estética profesional, electrónica, relojería y baja visión exigente",
+      "category": "Lámpara lupa LED de alta potencia",
+      "magnificationSpec": "5 dioptrías (2.25x) en cristal de 7\"",
+      "workingDistanceSpec": "200 – 250 mm",
+      "priceRange": "115 – 145 € / $109 – $139",
+      "keySpecs": [
+        "Cristal óptico de alta definición de 17,7 cm de diámetro",
+        "2200 lúmenes reales con atenuación escalonada sin parpadeo",
+        "Cubierta abatible antipolvo para proteger la lente cuando no la usas"
+      ],
+      "pros": [
+        "Iluminación potente y fría ideal para distinguir pistas finas o tonos",
+        "Cabezal estable incluso tras cientos de ajustes diarios"
+      ],
+      "cons": [
+        "Precio superior a modelos genéricos de plástico"
+      ],
+      "analysis": "Para quienes pasan horas bajo la lámpara lupa, combinar cristal óptico de 7 pulgadas con 2200 lúmenes reales evita forzar la vista y mantiene la lente intacta año tras año.",
+      "queryES": "Neatfi Elite HD XL 2200lm lámpara lupa",
+      "queryUS": "Neatfi Elite HD XL 2200 lumens magnifying lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-y-mecanica-brazo-articulado",
+      "heading": "El precio del cristal: peso en el brazo articulado y la mordaza",
+      "level": 2,
+      "paragraphs": [
+        "Una lente biconvexa de cristal mineral de 12 a 17 cm de diámetro y 5 dioptrías pesa fácilmente entre 500 y 850 gramos, más del triple que su equivalente en plástico acrílico (PMMA). Ese peso extra en la punta de una palanca de 80 cm pone a prueba toda la mecánica de la lámpara.",
+        "En lámparas baratas con muelles débiles o articulaciones de plástico, montar una lente de cristal hace que el cabezal cabecee lentamente hacia la mesa tras unos días de uso. Por eso, si compras cristal, debes fijarte en que el brazo tenga tensores metálicos firmes, tuercas de bloqueo en el cabezal y una mordaza ancha para el tablero."
+      ],
+      "bullets": [
+        "Acrílico: cabezal muy ligero, ideal para brazos flexibles tipo cuello de cisne o bases sin mordaza.",
+        "Cristal: requiere brazo pantógrafo con resortes de acero y mesa de al menos 1,5 cm de grosor."
+      ]
+    },
+    {
+      "id": "resistencia-soldadura-y-solventes",
+      "heading": "Resistencia a rayones, calor del cautín y disolventes",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a usar la lámpara lupa para soldar electrónica, limpiar placas o trabajar en estética con removedores, el acrílico tiene los días contados. Los vapores de colofonia (flux) se condensan sobre la lente creando una película pegajosa; al intentar limpiarla con alcohol isopropílico o acetona, el acrílico sufre microfisuras internas (crazing) y se vuelve blanquecino para siempre.",
+        "El cristal óptico, en cambio, es químicamente inerte frente a alcoholes, acetonas y desengrasantes. Además, si una chispa de estaño o la punta del soldador roza accidentalmente el vidrio, no deja una marca derretida permanente como ocurre en el plástico."
+      ],
+      "callout": {
+        "label": "Cómo saber qué lente tienes en casa",
+        "text": "Da un toque suave con la uña en el borde de la lente: el cristal suena seco, frío y rígido; el acrílico suena hueco, más cálido al tacto y suele flexar ligeramente si presionas en el centro."
+      }
+    },
+    {
+      "id": "claridad-optica-periferica",
+      "heading": "Claridad periférica cuando miras con ambos ojos",
+      "level": 3,
+      "paragraphs": [
+        "A diferencia de una lupa de joyero donde acercas un solo ojo, en una lámpara lupa de mesa miras con los dos ojos a la vez desde 30–40 cm de distancia. Esto significa que tu ojo izquierdo y tu ojo derecho atraviesan zonas distintas y algo alejadas del centro geométrico de la lente.",
+        "El cristal tallado y pulido mantiene una curvatura mucho más uniforme hasta el marco metálico, reduciendo las aberraciones que provocan cansancio ocular. El acrílico moldeado por inyección, especialmente en modelos económicos de gran diámetro, suele presentar ligeras ondas cerca del anillo LED."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-material",
+      "heading": "Cuándo compensa elegir acrílico frente a cristal",
+      "level": 2,
+      "paragraphs": [
+        "No siempre necesitas cristal: si buscas una lámpara portátil ligera para leer novelas en el sofá, hacer crucigramas o llevarla de viaje en una base de pinza pequeña sobre una mesilla auxiliar, el acrílico pesa mucho menos y no se rompe si la lámpara cae al suelo. Para cualquier puesto fijo de trabajo, bricolaje, pintura de miniaturas o soldadura, el cristal amortiza su sobrecoste desde el primer año."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una lente de cristal aumenta más que una de acrílico con las mismas dioptrías?",
+      "answer": "No. El aumento depende de la potencia dióptrica (por ejemplo, 5 dioptrías equivalen a 2.25x en ambos materiales), pero el cristal ofrece mejor nitidez en los bordes y no pierde transparencia con los años."
+    },
+    {
+      "question": "¿Cómo se limpia una lámpara lupa de acrílico sin rayarla?",
+      "answer": "Sopla primero el polvo suelto, humedece una bayeta de microfibra limpia con agua y una gota de jabón neutro y seca sin apretar. Nunca uses alcohol, acetona ni papel de cocina."
+    },
+    {
+      "question": "¿Qué dioptrías son mejores en una lámpara lupa de cristal para escritorio?",
+      "answer": "Las de 5 dioptrías (2.25x) son el estándar más equilibrado: ofrecen una lente grande de 12–17 cm con unos 20–25 cm libres debajo para meter las manos y herramientas cómodamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

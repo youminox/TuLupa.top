@@ -1,0 +1,233 @@
+{
+  "id": 99,
+  "slug": "carson-lumiloupe-ll-10",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Carson LumiLoupe LL-10 (10x): Análisis de la Lupa Base Fija",
+  "metaDescription": "Probamos la Carson LumiLoupe LL-10 de enfoque fijo y base acrílica transparente que capta luz ambiental: ideal para sellos, billetes, negativos y monedas.",
+  "primaryKeyword": "carson lumiloupe ll 10",
+  "secondaryKeywords": [
+    "carson lumiloupe 10x opiniones",
+    "lupa enfoque fijo base acrilica",
+    "carson ll 10 analisis",
+    "carson standloupe"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir carson lumiloupe ll 10 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Carson LumiLoupe LL-10",
+    "Carson StandLoupe SL-30",
+    "Peak Scale Lupe 10x 1983"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x fijos",
+    "workingDistanceMm": "Enfoque fijo en el plano de la base (0 mm)",
+    "lensType": "Doble lente asférica acrílica preenfocada",
+    "illumination": "Pasiva (base acrílica transparente colectora de luz)",
+    "outputOrMount": "Lupa de apoyo fijo sobre superficie plana"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1601,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Carson LumiLoupe LL-10 es una lupa de apoyo fijo de 10x muy económica que elimina el temblor de la mano gracias a su falda acrílica transparente: basta apoyarla sobre un sello, billete o moneda para obtener enfoque inmediato usando la luz ambiental. Para uso en mesas con poca luz o si necesitas retícula de medición en milímetros, merece la pena compararla con la Carson StandLoupe SL-30 o la Peak Scale Lupe 10x 1983.",
+  "comparisonTable": {
+    "caption": "Carson LumiLoupe LL-10 frente a otras lupas de apoyo fijo de 10x en Amazon",
+    "headers": [
+      "Modelo",
+      "Aumento",
+      "Material óptico",
+      "Iluminación",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Carson LumiLoupe LL-10",
+        "10x",
+        "Doble lente acrílica",
+        "Luz ambiental (falda clara)",
+        "Muy ligera, enfoque fijo sin pilas"
+      ],
+      [
+        "Carson StandLoupe SL-30",
+        "11.5x (o serie StandLoupe)",
+        "Lente acrílica",
+        "Luz ambiental / diseño ergonómico",
+        "Anillo de enfoque / formato distinto según variante"
+      ],
+      [
+        "Peak Scale Lupe 10x 1983",
+        "10x",
+        "Cristal óptico acromático",
+        "Luz ambiental (falda clara)",
+        "Enfoque helicoidal y retícula de 0,1 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Carson LumiLoupe LL-10",
+      "badge": "Compra Práctica",
+      "bestFor": "Filatelia, revisión de billetes, negativos fotográficos, trama de impresión y monedas planas",
+      "category": "Lupa de apoyo fijo 10x",
+      "magnificationSpec": "10x fijos",
+      "workingDistanceSpec": "Plano exacto de la base (apoyo directo)",
+      "priceRange": "12 – 18 € / $10 – $16",
+      "keySpecs": [
+        "Sistema de doble lente preenfocada para reducir distorsión central",
+        "Base cilíndrica de acrílico transparente que deja pasar la luz ambiente",
+        "Cuerpo ultraligero de unos 45 gramos fácil de deslizar sobre álbumes",
+        "Sin pilas ni electrónica: mantenimiento cero"
+      ],
+      "pros": [
+        "Cero vibración: al apoyarse en la mesa mantiene el foco clavado sin cansar el brazo",
+        "Precio muy accesible para tener varias en el escritorio o llevar en la mochila",
+        "La base transparente ilumina sorprendentemente bien bajo un flexo de mesa"
+      ],
+      "cons": [
+        "No sirve para objetos con relieve profundo o gemas montadas en anillos",
+        "Las lentes acrílicas se rayan si las limpias en seco con polvo encima"
+      ],
+      "analysis": "Trabajar con una lupa de mano de 10x durante más de cinco minutos suele cansar la muñeca porque la profundidad de campo a ese aumento es milimétrica y cualquier pulso borra la imagen. La Carson LumiLoupe LL-10 resuelve ese problema de raíz: su faldón de acrílico transparente sitúa la doble lente a la distancia focal exacta del papel o de la mesa. Solo tienes que apoyarla encima de un sello, un billete o un fotograma sobre una mesa de luz y acercar el ojo. Su doble lente acrílica ofrece un centro bastante nítido para inspeccionar microimpresiones, dentados o marcas de ceca por menos de 18 euros. Eso sí, al tener enfoque fijo en la base, no te servirá para enfocar elementos elevados (como la parte superior de una piedra alta o componentes altos en una placa) ni rinde bien en habitaciones mal iluminadas sin un flexo cerca.",
+      "queryES": "Carson LumiLoupe LL-10 lupa 10x",
+      "queryUS": "Carson LumiLoupe LL-10 10x stand magnifier"
+    },
+    {
+      "name": "Carson StandLoupe SL-30",
+      "badge": "Alternativa Carson",
+      "bestFor": "Quien busca una lupa de apoyo de la misma marca con agarre distinto",
+      "category": "Lupa de apoyo fijo",
+      "magnificationSpec": "11.5x (según versión StandLoupe)",
+      "workingDistanceSpec": "Apoyo directo sobre superficie",
+      "priceRange": "15 – 24 € / $14 – $22",
+      "keySpecs": [
+        "Lente de acrílico de alto aumento en carcasa negra con faldón claro",
+        "Base estable con perímetro redondeado para deslizar sobre papel",
+        "Enfoque precalibrado para lectura de detalles planos",
+        "Construcción compacta pensada para artes gráficas y coleccionismo"
+      ],
+      "pros": [
+        "Bloquea mejor la luz parásita superior gracias al cuerpo superior opaco",
+        "Cómoda de sujetar entre índice y pulgar durante sesiones largas"
+      ],
+      "cons": [
+        "Menor disponibilidad en algunas tiendas europeas frente a la LL-10",
+        "Misma limitación de lente acrílica ante arañazos si no se guarda en funda"
+      ],
+      "analysis": "Dentro de la propia línea de lupas de apoyo de Carson, la StandLoupe SL-30 ofrece una alternativa ligeramente más alta en aumento y con un cuerpo superior más cerrado que bloquea los reflejos directos que entran desde arriba hacia el ojo. Mientras la LumiLoupe LL-10 apuesta por la máxima ligereza y un diseño cónico muy abierto, la StandLoupe resulta más cómoda para quienes prefieren rodear la parte superior con los dedos al desplazarla sobre pruebas de imprenta o láminas de sellos. En calidad óptica general son primas hermanas: ambas usan acrílico ligero y dependen de una buena iluminación lateral o superior sobre el objeto.",
+      "queryES": "Carson StandLoupe lupa",
+      "queryUS": "Carson StandLoupe magnifier"
+    },
+    {
+      "name": "Peak Scale Lupe 10x 1983",
+      "badge": "Referencia Óptica",
+      "bestFor": "Artes gráficas, metrología, control de calidad y coleccionistas exigentes",
+      "category": "Lupa de apoyo profesional con retícula",
+      "magnificationSpec": "10x acromáticos",
+      "workingDistanceSpec": "Ajustable mediante anillo helicoidal",
+      "priceRange": "85 – 115 € / $80 – $110",
+      "keySpecs": [
+        "Óptica de cristal multicapa con corrección acromática real",
+        "Anillo de enfoque helicoidal suave para adaptar la lupa a tu vista",
+        "Escala métrica grabada en la base (divisiones de 0,1 mm)",
+        "Fabricación japonesa de alta precisión con estuche rígido"
+      ],
+      "pros": [
+        "Nitidez de borde a borde sin halos de color ni distorsión en los extremos",
+        "Permite medir el grosor de grietas, trazos o tramas en décimas de milímetro",
+        "El enfoque helicoidal compensa miopía o hipermetropía sin usar gafas"
+      ],
+      "cons": [
+        "Cuesta entre cinco y seis veces más que la Carson LumiLoupe LL-10",
+        "Mucho más delicada ante caídas por su cristal óptico"
+      ],
+      "analysis": "Si la Carson LumiLoupe LL-10 es la herramienta práctica de batalla para casa o álbumes, la Peak Scale Lupe 10x 1983 juega en la liga profesional de las imprentas y laboratorios de metrología. Fabricada en Japón con lentes de cristal acromático, ofrece una planitud de campo y una limpieza en los bordes que el acrílico económico no puede igualar. Además, incorpora una retícula graduada en la base con pasos de 0,1 mm y un anillo helicoidal para clavar el enfoque aunque te quites las gafas graduadas. Solo tiene sentido pagar su precio si trabajas en control de calidad, restauración, fotografía analógica seria o numismática avanzada donde medir milímetros exactos importa.",
+      "queryES": "Peak Scale Lupe 10x 1983",
+      "queryUS": "Peak 1983 10x Scale Lupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funcionamiento-base-acrilica",
+      "heading": "Cómo ilumina la base acrílica transparente sin usar pilas",
+      "level": 2,
+      "paragraphs": [
+        "El gran truco de diseño de la Carson LumiLoupe LL-10 está en su faldón cónico de plástico transparente. A diferencia de una lupa cerrada que proyecta sombra sobre el papel al acercarla, el acrílico deja entrar la luz de la habitación o del flexo desde los 360 grados directamente sobre el punto de observación.",
+        "Esto aporta dos ventajas inmediatas: nunca te quedas sin batería en mitad de una clasificación de sellos y el peso total se reduce a unos 45 gramos. Si colocas además una hoja o negativo sobre una mesa de luz LED, el contraste que se logra a través de la LL-10 es muy limpio."
+      ],
+      "bullets": [
+        "Aumento real de 10x: equivale a unas 40 dioptrías efectivas al apoyar.",
+        "Diámetro compacto fácil de encajar sobre monedas de 1 € o sellos individuales.",
+        "Sin puntos calientes ni reflejos LED puntuales sobre papel satinado o fundas de plástico."
+      ]
+    },
+    {
+      "id": "doble-lente-acrilica-calidad",
+      "heading": "Calidad de su doble lente acrílica: qué esperar a 10x",
+      "level": 2,
+      "paragraphs": [
+        "Por su precio económico, Carson no utiliza un triplete de cristal cementado como el de una lupa de joyero profesional, sino un sistema de doble lente acrílica preenfocada. En el centro del campo visual, la nitidez es más que suficiente para distinguir filigranas, sobrecargas en sellos, marcas de imprenta o desgaste en el relieve bajo de una moneda.",
+        "En el anillo exterior más pegado al borde sí aparece una ligera curvatura y algo de aberración cromática en líneas de alto contraste, algo normal en ópticas acrílicas de este segmento. Para inspección general de escritorio no molesta en absoluto porque la vista se centra siempre en el tercio medio."
+      ],
+      "callout": {
+        "label": "Cuidado con la limpieza",
+        "text": "El acrílico es mucho más blando que el cristal óptico. Sopla el polvo antes de pasar una gamuza de microfibra limpia o acabarás creando microarañazos que restan contraste con el tiempo."
+      }
+    },
+    {
+      "id": "cuando-no-sirve-enfoque-fijo",
+      "heading": "Limitaciones del enfoque fijo en la base",
+      "level": 3,
+      "paragraphs": [
+        "La misma característica que hace infalible a la LL-10 sobre papel también marca su límite: el plano focal está bloqueado exactamente a la altura de la base inferior. Si apoyas la lupa sobre una moneda gruesa en cápsula o sobre una pieza mecánica con desniveles de varios milímetros, la zona más alta quedará fuera de foco.",
+        "Del mismo modo, quienes tengan presbicia o graduación fuerte pueden notar el foco ligeramente desplazado si se quitan las gafas, ya que la lupa no cuenta con rosca helicoidal de ajuste."
+      ]
+    },
+    {
+      "id": "ll-10-frente-a-lupas-joyero",
+      "heading": "Carson LL-10 frente a una lupa plegable de joyero 10x",
+      "level": 2,
+      "paragraphs": [
+        "Una lupa plegable clásica tipo triplete (como una BelOMO 10x) ofrece mejor cristal y te permite enfocar objetos tridimensionales en el aire, pero exige sujetar la lupa pegada al ojo con una mano y la moneda con la otra. La Carson LumiLoupe LL-10 está pensada justo para lo contrario: trabajar sentado ante una mesa, deslizando la lupa de un sello a otro sin esfuerzo muscular."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿merece la pena la Carson LumiLoupe LL-10?",
+    "paragraphs": [
+      "La Carson LumiLoupe LL-10 es una compra excelente por lo que cuesta si revisas con frecuencia objetos planos sobre una mesa: sellos, billetes, tarjetas coleccionables, negativos, pruebas de imprenta o monedas fuera de cápsula. Ahorra fatiga en la mano y ofrece un 10x real y estable sin gastar pilas.",
+      "Solo te conviene buscar otra opción si necesitas medir trazos en décimas de milímetro o buscas nitidez de cristal profesional de borde a borde (ahí la Peak Scale Lupe 10x 1983 es muy superior), o si vas a inspeccionar piezas con mucho relieve o joyería en mano, donde una lupa triplete plegable te dará total libertad de enfoque."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Carson LumiLoupe LL-10 lleva pilas o luz LED?",
+      "answer": "No. La LL-10 es completamente pasiva: su base acrílica transparente capta la luz ambiental de la habitación o de una lámpara de escritorio para iluminar la muestra sin necesidad de pilas."
+    },
+    {
+      "question": "¿Sirve la Carson LL-10 para ver monedas dentro de cápsulas o cartones?",
+      "answer": "En cartones finos de filatelia/numismática funciona bien, pero en cápsulas acrílicas gruesas la moneda queda unos milímetros por debajo o por encima del plano de apoyo y puede verse ligeramente desenfocada al ser una lupa de foco fijo."
+    },
+    {
+      "question": "¿Puedo usar la Carson LumiLoupe LL-10 si llevo gafas graduadas?",
+      "answer": "Sí, de hecho es recomendable mantener tus gafas puestas para ver de lejos/cerca con tu corrección habitual, ya que la lupa tiene enfoque fijo y no permite corregir dioptrías."
+    },
+    {
+      "question": "¿Cuál es la diferencia frente a la Carson LumiLoupe LL-77 (7x)?",
+      "answer": "La LL-10 ofrece 10x de aumento con un campo visual más reducido y cercano, mientras que la LL-77 (7x) cubre una superficie algo mayor de una sola vez con menor exigencia de iluminación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

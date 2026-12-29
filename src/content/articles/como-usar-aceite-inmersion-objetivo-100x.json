@@ -1,0 +1,190 @@
+{
+  "id": 76,
+  "slug": "como-usar-aceite-inmersion-objetivo-100x",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Cómo Usar Aceite de Inmersión en el Objetivo 100x sin Dañarlo",
+  "metaDescription": "Protocolo correcto para enfocar a 1000x con aceite tipo A, evitar contaminar el objetivo 40x y limpiar la lente frontal al terminar.",
+  "primaryKeyword": "como usar aceite de inmersion 100x microscopio",
+  "secondaryKeywords": [
+    "como usar aceite de inmersion 100x microscopio guia",
+    "como usar aceite de inmersion 100x microscopio explicacion",
+    "como usar aceite de inmersion 100x microscopio consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como usar aceite de inmersion 100x microscopio con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "Bresser Junior Biolux SEL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1000x total (objetivo 100x S Oil + ocular 10x)",
+    "workingDistanceMm": "0,13 mm – 0,18 mm entre lente y cubreobjetos",
+    "lensType": "Objetivo acromático 100x NA 1.25 con muelle retráctil",
+    "illumination": "Condensador Abbe NA 1.25 con diafragma iris abierto",
+    "outputOrMount": "Aceite de inmersión Tipo A o B (índice de refracción n = 1.515)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1086,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar el objetivo 100x de un microscopio óptico sin dañarlo ni ensuciar el resto del revólver, enfoca primero la muestra a 10x y 40x en seco, gira el revólver a posición intermedia, deposita una única gota pequeña de aceite de inmersión (n = 1.515) sobre el cubreobjetos y encaja el objetivo 100x usando únicamente el tornillo micrométrico. Al finalizar, nunca gires el objetivo 40x sobre la gota de aceite y limpia la lente frontal de inmediato con papel óptico.",
+  "comparisonTable": {
+    "caption": "Diferencias entre objetivos secos y objetivo de inmersión 100x en microscopía óptica",
+    "headers": [
+      "Objetivo",
+      "Medio entre lente y vidrio",
+      "Apertura numérica (NA)",
+      "Distancia de trabajo",
+      "Limpieza tras el uso"
+    ],
+    "rows": [
+      [
+        "4x / 10x (Seco)",
+        "Aire (n = 1.00)",
+        "0.10 / 0.25",
+        "18 mm / 7 mm",
+        "Solo soplador o paño seco si hay polvo"
+      ],
+      [
+        "40x (Seco)",
+        "Aire (n = 1.00)",
+        "0.65",
+        "0,50 – 0,65 mm",
+        "Nunca debe tocar aceite de inmersión"
+      ],
+      [
+        "100x (Inmersión Oil)",
+        "Aceite tipo A/B (n = 1.515)",
+        "1.25",
+        "0,13 – 0,18 mm",
+        "Obligatoria con papel óptico tras cada sesión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope M150C-I",
+      "badge": "Estudiantes 1000x",
+      "bestFor": "Prácticas de microbiología básica, tinciones de Gram y observación de levaduras",
+      "category": "Microscopio óptico monocular compuesto",
+      "magnificationSpec": "40x – 1000x reales (objetivos 4x, 10x, 40x, 100x Oil)",
+      "workingDistanceSpec": "0,15 mm en objetivo 100x con tope retráctil",
+      "priceRange": "115 – 145 € / $119 – $149",
+      "keySpecs": [
+        "Cuerpo metálico con enfoque macrométrico y micrométrico coaxial",
+        "Incluye objetivo 100x con muelle protector y frasco de aceite",
+        "Iluminación LED inferior con regulador de intensidad"
+      ],
+      "pros": [
+        "Mecanismo micrométrico preciso indispensable para enfocar a 1000x",
+        "Óptica acromática nítida y repuestos estándar DIN 160 mm"
+      ],
+      "cons": [
+        "Condensador de lente simple 0.65 NA en esta gama; mejor con Abbe 1.25"
+      ],
+      "analysis": "El AmScope M150C-I es uno de los pocos microscopios económicos que incluye un verdadero objetivo 100x con muelle retráctil y tornillo micrométrico fino, dos requisitos imprescindibles para practicar la técnica de inmersión en casa o en bachillerato sin romper cubreobjetos.",
+      "queryES": "AmScope M150C-I microscopio",
+      "queryUS": "AmScope M150C-I microscope"
+    },
+    {
+      "name": "Bresser Junior Biolux SEL",
+      "badge": "Kit Completo",
+      "bestFor": "Iniciación escolar guiada con accesorios incluidos",
+      "category": "Microscopio educativo con maletín",
+      "magnificationSpec": "40x – 1600x (óptico útil hasta 400x con ocular 10x)",
+      "workingDistanceSpec": "Uso recomendado en seco (4x, 10x, 40x)",
+      "priceRange": "110 – 140 € / $120 – $150",
+      "keySpecs": [
+        "Tres objetivos en seco (4x, 10x, 40x) y lente Barlow 2x",
+        "Iluminación dual LED transmitida e incidente",
+        "Maletín rígido con portaobjetos y adaptador de móvil"
+      ],
+      "pros": [
+        "Evita el mantenimiento complejo del aceite de inmersión en niños",
+        "Kit muy completo listo para empezar desde el primer día"
+      ],
+      "cons": [
+        "No incorpora objetivo 100x ni condensador Abbe para bacteriología"
+      ],
+      "analysis": "Aunque el Bresser Biolux SEL anuncia aumentos altos mediante oculares intercambiables y Barlow, en realidad trabaja en seco hasta 40x. Es una buena referencia para entender que si necesitas ver bacterias con nitidez a 1000x reales, debes elegir un equipo con objetivo 100x de inmersión y condensador Abbe.",
+      "queryES": "Bresser Biolux SEL microscopio",
+      "queryUS": "Bresser Biolux SEL microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesita-aceite-100x",
+      "heading": "La física detrás del aceite: por qué el aire arruina la imagen a 1000x",
+      "level": 2,
+      "paragraphs": [
+        "A 1000 aumentos, la abertura frontal del objetivo 100x mide menos de un milímetro de diámetro. Si entre el cubreobjetos de vidrio (índice de refracción n = 1.52) y la lente frontal (n = 1.52) hay una fina capa de aire (n = 1.00), la mayoría de los rayos de luz que salen muy inclinados desde la muestra sufren refracción o reflexión total interna y se pierden fuera del objetivo.",
+        "Al sustituir ese aire por una gota de aceite de inmersión sintético con índice n = 1.515, la luz viaja a través de un medio ópticamente continuo desde el portaobjetos hasta la lente. Esto permite alcanzar una apertura numérica (NA) de 1.25, duplicando el poder de resolución respecto al objetivo 40x seco y haciendo visibles bacterias, cocos y bacilos teñidos."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-100x",
+      "heading": "Protocolo paso a paso para enfocar el objetivo 100x sin riesgos",
+      "level": 2,
+      "paragraphs": [
+        "El error más común de quienes prueban el objetivo 100x por primera vez es colocar el aceite antes de tiempo o intentar buscar la muestra directamente a 1000x. Sigue siempre esta secuencia ordenada:"
+      ],
+      "bullets": [
+        "1. Enfoca en seco a 10x y centra exactamente la zona de interés en el medio del campo visual.",
+        "2. Pasa al objetivo 40x, ajusta el enfoque fino con el micrométrico y abre el diafragma del condensador.",
+        "3. Gira el revólver a una posición intermedia (entre el 40x y el 100x) sin bajar la platina.",
+        "4. Deposita una sola gota pequeña de aceite Tipo A justo sobre el punto luminoso en el cubreobjetos.",
+        "5. Encaja el objetivo 100x suavemente hasta que la punta toque la gota y forme un menisco continuo.",
+        "6. Corrige el foco moviendo únicamente el tornillo micrométrico un cuarto de vuelta adelante o atrás."
+      ],
+      "callout": {
+        "label": "Regla de oro anti-contaminación",
+        "text": "Una vez puesta la gota de aceite, NUNCA gires el revólver hacia el objetivo 40x. La distancia de trabajo del 40x es tan corta que tocará la gota, y el aceite se filtrará por los bordes de su lente seca arruinando el contraste para siempre."
+      }
+    },
+    {
+      "id": "limpieza-y-mantenimiento",
+      "heading": "Limpieza correcta al terminar y qué solventes evitar",
+      "level": 2,
+      "paragraphs": [
+        "El aceite de inmersión moderno es sintético y no se resinifica tan rápido como el antiguo aceite de cedro, pero si lo dejas días sobre el objetivo acabará atrayendo polvo y filtrándose hacia el interior del barrilete por capilaridad.",
+        "Al terminar la observación, baja la platina o gira el objetivo 100x hacia fuera y retira el portaobjetos. Toma una hoja de papel específico para lentes (tipo Kodak o Zeiss), dóblala y seca suavemente la lente frontal del 100x sin frotar en círculos secos con fuerza. Si queda película grasa, humedece ligeramente otro papel limpio con una solución limpiadora óptica comercial o una mezcla suave recomendada por el fabricante, evitando sumergir la lente en acetona o alcohol puro en exceso, ya que pueden disolver el cemento óptico de lentes antiguas."
+      ]
+    },
+    {
+      "id": "elegir-aceite-tipo-a-vs-tipo-b",
+      "heading": "Aceite Tipo A vs Tipo B: cuál comprar para tu microscopio",
+      "level": 3,
+      "paragraphs": [
+        "En Amazon verás frascos etiquetados como Tipo A (baja viscosidad, ~150 cSt) y Tipo B (alta viscosidad, ~1250 cSt). Para uso rutinario en portaobjetos horizontales, el Tipo A es el más cómodo porque genera menos burbujas de aire al bajar el objetivo y se limpia con mucha mayor facilidad. El Tipo B se reserva para microscopios invertidos o cuando necesitas examinar varios campos desplazando mucho la platina sin que se rompa el puente líquido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceite de cocina, vaselina o aceite de bebé en lugar de aceite de inmersión?",
+      "answer": "No. Su índice de refracción es incorrecto (alrededor de 1.46–1.47), producen aberraciones cromáticas severas, pueden enranciarse y sus ácidos o aditivos dañan los recubrimientos antirreflejos de la lente."
+    },
+    {
+      "question": "¿Por qué se ve todo borroso o lechoso al pasar al objetivo 100x?",
+      "answer": "Las dos causas más habituales son: olvidar echar la gota de aceite, haber dejado una burbuja de aire atrapada dentro de la gota, o haber colocado el cubreobjetos boca abajo (el grosor del vidrio de 1 mm impide enfocar a 0,15 mm)."
+    },
+    {
+      "question": "¿Es obligatorio usar cubreobjetos con el objetivo 100x?",
+      "answer": "Sí, salvo en objetivos metalúrgicos especiales sin cubreobjetos. Los objetivos biológicos 100x están calculados ópticamente para un cubreobjetos estándar de 0,17 mm de espesor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

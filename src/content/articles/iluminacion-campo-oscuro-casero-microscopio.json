@@ -1,0 +1,189 @@
+{
+  "id": 236,
+  "slug": "iluminacion-campo-oscuro-casero-microscopio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Cómo Lograr Iluminación de Campo Oscuro Casera en tu Microscopio",
+  "metaDescription": "Crea un disco opaco de parada (patch stop) bajo el condensador para ver microorganismos vivos brillando sobre fondo negro intenso.",
+  "primaryKeyword": "como hacer campo oscuro microscopio casero",
+  "secondaryKeywords": [
+    "como hacer campo oscuro microscopio casero guia",
+    "como hacer campo oscuro microscopio casero explicacion",
+    "como hacer campo oscuro microscopio casero consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como hacer campo oscuro microscopio casero con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "Bresser Junior Biolux SEL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "40x – 400x óptico efectivo (objetivos 4x, 10x, 40x)",
+    "workingDistanceMm": "0.5 mm – 18 mm según objetivo montado",
+    "lensType": "Objetivos acromáticos con apertura numérica hasta 0.65",
+    "illumination": "Luz transmitida oblicua con disco opaco central (patch stop)",
+    "outputOrMount": "Portafiltros bajo condensador o abertura de platina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1113,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir iluminación de campo oscuro casera en un microscopio biológico estándar solo necesitas colocar un disco opaco circular (patch stop) en el centro del portafiltros bajo el condensador o sobre el foco inferior. Este disco bloquea los rayos centrales directos y deja pasar únicamente un cono de luz oblicua periférica, haciendo que protozoos, algas y cristales brillen sobre un fondo negro sin gastar dinero.",
+  "comparisonTable": {
+    "caption": "Parámetros prácticos del disco opaco (patch stop) según el objetivo utilizado",
+    "headers": [
+      "Objetivo",
+      "Aumento total (con ocular 10x)",
+      "Diámetro orientativo del disco opaco",
+      "Dificultad de ajuste",
+      "Muestras ideales"
+    ],
+    "rows": [
+      [
+        "4x (NA 0.10)",
+        "40x",
+        "10 – 12 mm",
+        "Muy fácil",
+        "Pulgas de agua, larvas, arena y tejidos grandes"
+      ],
+      [
+        "10x (NA 0.25)",
+        "100x",
+        "14 – 16 mm",
+        "Fácil",
+        "Rotíferos, ciliados, diatomeas y algas filamentosas"
+      ],
+      [
+        "40x (NA 0.65)",
+        "400x",
+        "18 – 22 mm (requiere condensador Abbe)",
+        "Media-Alta",
+        "Bacterias móviles grandes, levaduras y esporas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope M150C-I",
+      "badge": "Fácil de Modificar",
+      "bestFor": "Estudiantes y aficionados que quieren experimentar con campo oscuro casero a bajo coste",
+      "category": "Microscopio óptico monocular",
+      "magnificationSpec": "40x – 1000x con objetivos 4x, 10x, 40x y 100x",
+      "workingDistanceSpec": "Estándar biológico DIN",
+      "priceRange": "115 – 145 € / $120 – $155",
+      "keySpecs": [
+        "Cabezal monocular inclinado 45° con giro de 360°",
+        "Diafragma de disco bajo platina compatible con discos opacos adheridos",
+        "Iluminación LED regulable alimentada por adaptador o pilas",
+        "Estructura metálica robusta con enfoque macro y micrométrico coaxial"
+      ],
+      "pros": [
+        "Su lente condensadora de 0.65 NA responde bien a discos opacos en 40x y 100x",
+        "Precio contenido con óptica acromática nítida"
+      ],
+      "cons": [
+        "Carece de condensador Abbe con portafiltros basculante para 400x"
+      ],
+      "analysis": "El AmScope M150C-I es uno de los microscopios más agradecidos para iniciarse en el campo oscuro artesanal. Al colocar una moneda pequeña o un círculo de cartulina negra de unos 13 mm justo sobre la lente emisora inferior o bajo el diafragma, los objetivos 4x y 10x ofrecen de inmediato un fondo negro limpio donde los protozoos vivos destacan con una claridad imposible en campo claro.",
+      "queryES": "AmScope M150C-I microscopio biologico",
+      "queryUS": "AmScope M150C-I biological microscope"
+    },
+    {
+      "name": "Bresser Junior Biolux SEL",
+      "badge": "Escolar Completo",
+      "bestFor": "Iniciación juvenil en biología y experimentos de iluminación oblicua",
+      "category": "Microscopio escolar con maletín",
+      "magnificationSpec": "40x – 1600x (con lente Barlow 2x)",
+      "workingDistanceSpec": "Estándar para portaobjetos",
+      "priceRange": "95 – 130 € / $105 – $140",
+      "keySpecs": [
+        "Rueda de filtros de colores bajo la platina",
+        "Iluminación LED dual (transmitida e incidente)",
+        "Incluye soporte para smartphone y kit de muestras"
+      ],
+      "pros": [
+        "La rueda de filtros facilita pegar un disco opaco en uno de los huecos libres",
+        "Maletín rígido con accesorios listos para usar"
+      ],
+      "cons": [
+        "La lente Barlow 2x reduce bastante la luz en campo oscuro"
+      ],
+      "analysis": "En el Bresser Junior Biolux SEL puedes aprovechar la propia rueda de filtros situada bajo la platina para fabricar un filtro de campo oscuro reversible: basta con recortar un círculo de acetato transparente del tamaño del hueco y pegar en el centro un círculo negro de 12 mm.",
+      "queryES": "Bresser Junior Biolux SEL microscopio",
+      "queryUS": "Bresser Junior Biolux SEL microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-optico-campo-oscuro",
+      "heading": "Por qué el disco opaco vuelve negro el fondo sin teñir la muestra",
+      "level": 2,
+      "paragraphs": [
+        "En el campo claro tradicional, la luz atraviesa el portaobjetos en línea recta y entra directamente en el objetivo. Los microorganismos transparentes como paramecios, rotíferos o amebas apenas absorben luz, por lo que se ven pálidos y casi invisibles salvo que los mates con colorantes químicos.",
+        "Al colocar un disco opaco circular (conocido en óptica como patch stop) exactamente en el eje central del haz luminoso bajo el condensador, bloqueas los rayos centrales. Solo un anillo exterior de luz oblicua logra atravesar el portaobjetos en un ángulo tan abierto que pasa de largo por fuera de la lente frontal del objetivo. El campo queda completamente negro, salvo en los puntos donde una célula, un cristal o una bacteria desvía esa luz oblicua hacia el interior del objetivo por difracción y refracción."
+      ],
+      "bullets": [
+        "No requiere tinciones ni reactivos químicos: ves organismos vivos moviéndose en su medio natural.",
+        "Aumenta de forma drástica el contraste en bordes, cilios, flagelos y estructuras internas.",
+        "El coste de fabricación es prácticamente cero con materiales que tienes en casa."
+      ]
+    },
+    {
+      "id": "materiales-y-fabricacion-paso-a-paso",
+      "heading": "Materiales necesarios y cómo fabricar tu patch stop en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Necesitarás únicamente un trozo de plástico transparente rígido (como la tapa de un blíster o una lámina de acetato de papelería), cartulina negra mate o cinta aislante negra, un compás o monedas de varios tamaños y unas tijeras.",
+        "Primero mide el diámetro del portafiltros situado bajo el condensador de tu microscopio (suele ser de 32 mm). Recorta un disco de plástico transparente de esa medida para que encaje en el soporte. Después, recorta círculos de cartulina negra mate de distintos diámetros —por ejemplo 10 mm, 14 mm y 18 mm— y pégalos exactamente en el centro geométrico de tres discos transparentes distintos."
+      ],
+      "callout": {
+        "label": "Alternativa exprés sin portafiltros",
+        "text": "Si tu microscopio básico no tiene portafiltros bajo la platina, puedes colocar una moneda de 1 céntimo (16,25 mm) o un círculo de cartulina negra directamente sobre el vidrio del foco LED inferior, centrado respecto al agujero de la platina."
+      }
+    },
+    {
+      "id": "ajuste-altura-condensador-y-diafragma",
+      "heading": "Cómo calibrar el condensador y el diafragma para lograr negro puro",
+      "level": 2,
+      "paragraphs": [
+        "Coloca un portaobjetos con agua de charca o un poco de saliva diluida, enfoca primero en campo claro con el objetivo 10x y abre al máximo el diafragma iris del condensador. Este paso es obligatorio: si cierras el diafragma iris, cortarás precisamente el anillo de luz periférica que necesitas para iluminar la muestra.",
+        "A continuación, inserta tu disco opaco en el portafiltros, sube el condensador casi hasta tocar la parte inferior de la platina y sube la potencia del LED al 80–100 %. Mira por el ocular: si el fondo sigue grisáceo o ves un anillo brillante en los bordes, ajusta milimétricamente la altura del condensador arriba y abajo hasta que el fondo se vuelva negro aterciopelado y los organismos brillen como estrellas."
+      ]
+    },
+    {
+      "id": "limitaciones-objetivos-40x-100x",
+      "heading": "Por qué funciona fácil en 4x y 10x pero cuesta en 40x y 100x",
+      "level": 3,
+      "paragraphs": [
+        "Cada objetivo tiene una Apertura Numérica (NA) que define cuánto ángulo de luz es capaz de recoger. Un objetivo 10x tiene una NA baja (0.25), así que un disco opaco mediano desvía fácilmente la luz fuera de su cono de entrada. En cambio, un objetivo 40x (NA 0.65) recoge luz en un ángulo mucho más abierto: necesitarás un disco opaco mayor y un condensador Abbe de NA 1.25 bien centrado para evitar que entre luz directa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dañar mi microscopio al poner un disco opaco casero?",
+      "answer": "No, siempre que el microscopio tenga iluminación LED fría. En modelos antiguos con bombilla halógena caliente, evita usar cinta aislante o plástico fino pegado directamente sobre la bombilla porque podría derretirse; usa el portafiltros inferior."
+    },
+    {
+      "question": "¿Qué hago si el fondo se ve negro en el centro pero gris en las esquinas?",
+      "answer": "Eso indica que el disco opaco es ligeramente pequeño para ese objetivo o que el condensador está demasiado bajo. Prueba un círculo negro 2 o 3 milímetros más ancho y sube el condensador casi al tope."
+    },
+    {
+      "question": "¿Qué pasa si quiero observar bacterias a 1000x en campo oscuro?",
+      "answer": "Con objetivo 100x de inmersión (NA 1.25) un parche casero no basta porque el objetivo recoge toda la luz que deja pasar un condensador estándar. Para 1000x en campo oscuro hace falta un condensador cardioide específico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

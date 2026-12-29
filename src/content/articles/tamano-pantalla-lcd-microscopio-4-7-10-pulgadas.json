@@ -1,0 +1,195 @@
+{
+  "id": 216,
+  "slug": "tamano-pantalla-lcd-microscopio-4-7-10-pulgadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Pantalla de 4.3\", 7\" o 10.1\" en Microscopios: Cuál Conviene",
+  "metaDescription": "Comparativa práctica de legibilidad, resolución real por pulgada y espacio en el escritorio entre pantallas de 4.3, 7 y 10.1 pulgadas.",
+  "primaryKeyword": "que tamano de pantalla elegir microscopio digital",
+  "secondaryKeywords": [
+    "que tamano de pantalla elegir microscopio digital guia",
+    "que tamano de pantalla elegir microscopio digital explicacion",
+    "que tamano de pantalla elegir microscopio digital consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre que tamano de pantalla elegir microscopio digital con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Proyección directa proporcional al ancho del panel (95 mm a 222 mm)",
+    "workingDistanceMm": "15 mm – 220 mm según columna y óptica",
+    "lensType": "Objetivo macro sobre sensor CMOS 2 MP – 4 MP",
+    "illumination": "Anillo LED frontal + focos laterales en base",
+    "outputOrMount": "Panel integrado TFT/IPS (4.3\", 7\", 10.1\") + HDMI opcional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1087,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño de pantalla en un microscopio digital determina tanto el aumento aparente real como la postura de trabajo: una pantalla de 4,3 pulgadas sirve solo para revisiones rápidas y portátiles, la de 7 pulgadas es el estándar equilibrado para mesas pequeñas y numismática, y la de 10,1 pulgadas IPS resulta ideal para microsoldadura o sesiones largas sin conectar un monitor HDMI externo.",
+  "comparisonTable": {
+    "caption": "Diferencias reales de tamaño útil, aumento por proyección y ergonomía según el panel",
+    "headers": [
+      "Tamaño de pantalla",
+      "Ancho útil aprox.",
+      "Resolución habitual",
+      "Aumento aparente (misma óptica)",
+      "Uso más recomendable"
+    ],
+    "rows": [
+      [
+        "4,3 pulgadas (16:9)",
+        "~95 mm",
+        "480x272 o 800x480",
+        "1x (referencia base)",
+        "Salidas de campo, bolsillo, revisión rápida"
+      ],
+      [
+        "7 pulgadas (16:9)",
+        "~155 mm",
+        "1024x600 (TFT o IPS)",
+        "+63% más grande que 4,3\"",
+        "Numismática, electrónica ocasional, mesa compacta"
+      ],
+      [
+        "10,1 pulgadas (16:9)",
+        "~222 mm",
+        "1280x800 / 1080p IPS",
+        "+133% más grande que 4,3\" (+43% vs 7\")",
+        "Sesiones largas sin monitor HDMI externo"
+      ],
+      [
+        "Monitor externo 24\" HDMI",
+        "~530 mm",
+        "1920x1080 / 4K",
+        "+240% más grande que 7\"",
+        "Microsoldadura diaria de alta precisión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Referencia 10,1\" IPS",
+      "bestFor": "Trabajar autónomamente sin monitor externo con gran comodidad visual",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x en pantalla (~180x óptico efectivo)",
+      "workingDistanceSpec": "20 mm – 160 mm (columna 260 mm)",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Pantalla IPS de 10,1 pulgadas con amplio ángulo de visión",
+        "Columna de 260 mm para ver monedas grandes completas",
+        "Salida HDMI y USB simultánea"
+      ],
+      "pros": [
+        "Permite mantener una postura erguida sin acercar la cara al panel",
+        "Colores estables aunque mires la pantalla desde un lateral"
+      ],
+      "cons": [
+        "Requiere más fondo libre en el escritorio que un modelo de 7\""
+      ],
+      "analysis": "El TOMLOV DM9 Max demuestra en la práctica por qué pasar de 7 a 10,1 pulgadas IPS cambia la experiencia de uso: al tener 222 mm de anchura útil, puedes leer referencias de chips SMD o inspeccionar errores de acuñación desde 50 cm de distancia sin forzar el cuello ni activar zoom digital.",
+      "queryES": "TOMLOV DM9 Max microscopio 10 pulgadas",
+      "queryUS": "TOMLOV DM9 Max 10.1 inch microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "7\" + HDMI 60 fps",
+      "bestFor": "Quien prefiere un cuerpo compacto de 7\" en mesa y monitor 24\" por HDMI",
+      "category": "Microscopio digital 7\" HDMI Pro",
+      "magnificationSpec": "Hasta 270x en monitor externo",
+      "workingDistanceSpec": "50 mm – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Pantalla integrada de 7 pulgadas orientable",
+        "Salida HDMI de alta fluidez sin retardo apreciable",
+        "Base metálica pesada con distancia de trabajo para aire caliente"
+      ],
+      "pros": [
+        "No bloquea el acceso visual a las herramientas si usas monitor externo",
+        "Excelente nitidez óptica al escalar a 24 o 27 pulgadas"
+      ],
+      "cons": [
+        "Si no conectas monitor HDMI, su pantalla de 7\" se siente justa para jornadas de 4 horas"
+      ],
+      "analysis": "El Andonstar AD407 Pro ilustra la otra cara de la moneda: en talleres de electrónica con monitor secundario en la pared, una pantalla integrada de 7 pulgadas es incluso preferible a una de 10,1\", porque deja más campo despejado sobre las manos mientras miras la imagen gigante en el monitor HDMI.",
+      "queryES": "Andonstar AD407 Pro microscopio HDMI",
+      "queryUS": "Andonstar AD407 Pro HDMI microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-afecta-tamano-al-aumento",
+      "heading": "Por qué una pantalla más grande te da más aumento sin perder nitidez",
+      "level": 2,
+      "paragraphs": [
+        "En un microscopio digital, el aumento final que perciben tus ojos es el resultado de dividir el ancho de la pantalla entre el ancho real de la zona que enfoca el objetivo. Si dos microscopios montan exactamente la misma lente y enfocan un chip de 5 mm de ancho, el de 4,3 pulgadas lo proyecta sobre 95 mm (19x), el de 7 pulgadas sobre 155 mm (31x) y el de 10,1 pulgadas sobre 222 mm (44x).",
+        "Esa ganancia es aumento por proyección pura, no recorte de píxeles. Siempre que la resolución nativa del panel acompañe, ves los detalles más grandes desde una distancia cómoda de silla sin tener que pegar la lente a un centímetro de la placa."
+      ],
+      "bullets": [
+        "De 4,3\" a 7\": ganas un 63% de tamaño visual en pantalla.",
+        "De 7\" a 10,1\": ganas un 43% adicional de ancho útil y mucha más comodidad postural.",
+        "De 10,1\" a monitor 24\" HDMI: multiplicas por más de 2,3 veces el tamaño de la imagen."
+      ]
+    },
+    {
+      "id": "cuando-elegir-43-pulgadas",
+      "heading": "Pantalla de 4,3 pulgadas: cuándo tiene sentido y sus límites",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos de 4,3 pulgadas (como muchos básicos con batería integrada de 35 a 45 euros) suelen montar paneles de baja resolución (480x272 o 800x480) con ángulos de visión estrechos. Si los miras ligeramente desde arriba o desde un lado, los colores se invierten o pierden contraste.",
+        "Solo compensan si buscas algo muy ligero para llevar en la mochila, revisar insectos o tricomas en el campo, o para niños que se inician. Para soldar o pasar más de 20 minutos revisando monedas, la pantalla se queda pequeña y obliga a encorvar la espalda."
+      ]
+    },
+    {
+      "id": "7-vs-10-pulgadas-escritorio",
+      "heading": "7 pulgadas frente a 10,1 pulgadas en el escritorio diario",
+      "level": 2,
+      "paragraphs": [
+        "El formato de 7 pulgadas es el punto de equilibrio si tienes poco fondo en la mesa o guardas el microscopio en un estante cuando terminas. Ocupa poco, pesa menos y deja ver bien qué hacen tus manos bajo el objetivo.",
+        "El salto a 10,1 pulgadas se nota muchísimo si trabajas de forma autónoma (sin PC ni monitor externo) durante más de media hora seguida. Eso sí, asegúrate de que el panel sea IPS y no TN clásico: en una pantalla grande situada justo encima de la columna, cualquier cambio de postura hace que mires el panel algo inclinado, y solo un IPS mantiene el negro y los reflejos metálicos sin lavarse."
+      ],
+      "callout": {
+        "label": "Ojo con la resolución real",
+        "text": "Un panel de 10,1 pulgadas con resolución baja (por ejemplo 1024x600 estirado) se ve más granulado de cerca que uno de 7 pulgadas IPS. Busca al menos 1280x800 o 1920x1080 en formatos de 10 pulgadas."
+      }
+    },
+    {
+      "id": "papel-del-puerto-hdmi",
+      "heading": "El factor decisivo: ¿vas a usar un monitor HDMI externo?",
+      "level": 3,
+      "paragraphs": [
+        "Si ya tienes un monitor de 22 a 27 pulgadas con entrada HDMI libre en tu banco de trabajo, gastar de más en una pantalla integrada de 10,1 pulgadas pierde sentido. Un cuerpo compacto de 7 pulgadas con buena salida HDMI 1080p a 60 fps te dará una imagen mucho mayor en el monitor externo y despejará el espacio sobre la placa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una pantalla de 10,1 pulgadas da más detalle que una de 7 pulgadas?",
+      "answer": "Hace que los detalles sean un 43% más grandes a la vista, lo que facilita muchísimo trabajar con pinzas y cautín sin forzar la vista. El detalle mínimo resoluble sigue dependiendo de la lente y del sensor, pero se distingue con mucho menor esfuerzo."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre panel TFT y panel IPS en un microscopio?",
+      "answer": "El panel TFT (TN) pierde brillo y cambia los colores en cuanto no lo miras completamente de frente. El panel IPS ofrece ángulos de visión de unos 178 grados, permitiendo inclinar el cabezal o moverte por la mesa sin que la imagen se oscurezca."
+    },
+    {
+      "question": "¿Puedo conectar un microscopio de 4,3 pulgadas a un televisor?",
+      "answer": "La mayoría de los modelos económicos de 4,3 pulgadas carecen de salida HDMI y solo incluyen puerto microUSB o USB-C para verse en un ordenador Windows o Mac mediante software de cámara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

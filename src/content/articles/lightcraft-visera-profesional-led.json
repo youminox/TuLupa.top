@@ -1,0 +1,235 @@
+{
+  "id": 165,
+  "slug": "lightcraft-visera-profesional-led",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Lightcraft Visera Lupa Profesional LED: Análisis para Modelismo",
+  "metaDescription": "Review de la visera de cabeza Lightcraft con 4 lentes ópticas combinables y luz LED enfocable, muy popular entre pintores de miniaturas y maquetistas.",
+  "primaryKeyword": "lightcraft visera lupa led",
+  "secondaryKeywords": [
+    "lightcraft lupa cabeza opiniones",
+    "visera modelismo lightcraft",
+    "lightcraft 4 lentes",
+    "lupa diadema maquetas"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir lightcraft visera lupa led con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Lightcraft Visera Pro",
+    "Carson MagniVisor Deluxe CP-60",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.2x – 3.5x (hasta ~4.7x combinando placas)",
+    "workingDistanceMm": "140 mm – 420 mm según placa",
+    "lensType": "4 placas acrílicas intercambiables (doble ranura)",
+    "illumination": "Módulo LED frontal extraíble orientable",
+    "outputOrMount": "Diadema ajustable con acolchado frontal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1636,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La visera Lightcraft Profesional LED destaca en modelismo y pintura de miniaturas por su sistema de cuatro placas acrílicas de amplio campo visual y una banda frontal acolchada que se ajusta rápido sobre gafas graduadas. Frente a rivales como la Carson MagniVisor Deluxe CP-60 o la YOCTOSUN recargable, ofrece mejor equilibrio de peso en la nuca, aunque funciona con pilas AAA en lugar de batería USB.",
+  "comparisonTable": {
+    "caption": "Lightcraft Visera Pro frente a sus alternativas directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Aumentos incluidos",
+      "Alimentación LED",
+      "Material óptico",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Lightcraft Visera Pro",
+        "1.2x, 1.8x, 2.5x, 3.5x",
+        "2 pilas AAA (módulo extraíble)",
+        "Acrílico óptico ligero",
+        "Doble ranura para combinar placas y foco orientable"
+      ],
+      [
+        "Carson MagniVisor Deluxe CP-60",
+        "1.5x, 2.0x, 2.5x, 3.0x",
+        "3 pilas AAA",
+        "Acrílico con estuche rígido",
+        "Incluye caja protectora dura para las 4 lentes"
+      ],
+      [
+        "YOCTOSUN LED Recargable",
+        "1.0x, 1.5x, 2.0x, 2.5x, 3.5x",
+        "Batería Li-ion USB-C/microUSB",
+        "Acrílico 5 placas",
+        "Sin pilas desechables y 5 lentes de serie"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lightcraft Visera Pro",
+      "badge": "Favorita en Modelismo",
+      "bestFor": "Pintura de miniaturas, maquetas navales, relojería ligera y bordado",
+      "category": "Visera lupa de cabeza",
+      "magnificationSpec": "1.2x, 1.8x, 2.5x y 3.5x (combinables en doble ranura)",
+      "workingDistanceSpec": "140 mm (3.5x) – 420 mm (1.2x)",
+      "priceRange": "28 – 38 € / $30 – $42",
+      "keySpecs": [
+        "Cuatro placas rectangulares de visión binocular sin tabique central",
+        "Sistema de doble riel que permite superponer dos lentes a la vez",
+        "Foco LED extraíble que puede usarse como linterna auxiliar",
+        "Banda de ajuste rápido por trinquete o velcro según lote"
+      ],
+      "pros": [
+        "Campo visual ancho que evita la sensación de túnel al pintar",
+        "Espacio holgado entre la placa y los ojos para llevar gafas graduadas",
+        "Peso contenido (~160 g sin pilas) bien repartido en la frente"
+      ],
+      "cons": [
+        "Depende de pilas AAA en lugar de batería recargable USB",
+        "Las lentes acrílicas requieren funda para no rayarse en el cajón"
+      ],
+      "analysis": "La visera Lightcraft Pro lleva años siendo un estándar en mesas de pintura de Warhammer, modelismo ferroviario y restauración de relojes. Su ventaja práctica frente a las gafas lupa con puente nasal reside en el formato visera: al apoyarse en una diadema perimetral con espuma transpirable, no deja marcas en el tabique de la nariz ni choca con tus gafas de vista. Las cuatro placas ópticas cubren desde 1.2x (ideal para cortar piezas o montar calcas con casi 40 cm de distancia de trabajo) hasta 3.5x para perfilar ojos de miniaturas a unos 15 cm. Además, la doble ranura permite combinar dos placas cuando necesitas un empujón puntual de aumento, aunque con una ligera pérdida de nitidez en las esquinas. El bloque LED superior es basculante y desmontable, proyectando un haz neutro suficiente para eliminar sombras de las manos sobre la figura.",
+      "queryES": "Lightcraft visera lupa profesional LED",
+      "queryUS": "Lightcraft professional LED headband magnifier"
+    },
+    {
+      "name": "Carson MagniVisor Deluxe CP-60",
+      "badge": "Mejor Estuche",
+      "bestFor": "Quien transporta la visera entre taller y casa o prefiere 3.0x de techo",
+      "category": "Visera lupa de cabeza",
+      "magnificationSpec": "1.5x, 2.0x, 2.5x y 3.0x",
+      "workingDistanceSpec": "170 mm – 360 mm",
+      "priceRange": "32 – 45 € / $34 – $46",
+      "keySpecs": [
+        "Cuatro lentes acrílicas intercambiables con sujeción por clip superior",
+        "Estuche rígido de almacenamiento para las placas no montadas",
+        "Lámpara LED orientable con 3 ledes de luz blanca",
+        "Correa acolchada ajustable con cierre de velcro"
+      ],
+      "pros": [
+        "El estuche rígido protege de verdad las lentes frente a polvo y arañazos",
+        "Clips de cambio de lente muy firmes que no cogen holgura",
+        "Buena claridad óptica en la zona central con mínima distorsión"
+      ],
+      "cons": [
+        "Su aumento máximo individual se queda en 3.0x frente a 3.5x de Lightcraft",
+        "Utiliza 3 pilas AAA, ligeramente más pesada en la parte frontal"
+      ],
+      "analysis": "La Carson MagniVisor Deluxe CP-60 compite cara a cara con la Lightcraft en calidad de moldeado y comodidad de diadema. Donde marca la diferencia es en el cuidado de los accesorios: incluye un estuche rígido específico para guardar las lentes que no estás usando, evitando el clásico problema de las placas rayadas sobre el tapete de corte. Su escalonado de aumentos (1.5x, 2.0x, 2.5x y 3.0x) resulta muy natural para electrónica, costura y montaje de maquetas, aunque quienes pintan escalas muy pequeñas de 28 mm suelen echar en falta el paso de 3.5x que sí trae la Lightcraft. Si valoras el orden y la durabilidad de las lentes al guardarlas, es la alternativa más sólida.",
+      "queryES": "Carson MagniVisor Deluxe CP-60 lupa cabeza",
+      "queryUS": "Carson MagniVisor Deluxe CP-60 head worn magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Más Económica y USB",
+      "bestFor": "Presupuestos ajustados que quieren batería recargable y 5 lentes",
+      "category": "Visera lupa recargable",
+      "magnificationSpec": "1.0x, 1.5x, 2.0x, 2.5x y 3.5x",
+      "workingDistanceSpec": "140 mm – 500 mm",
+      "priceRange": "18 – 26 € / $20 – $28",
+      "keySpecs": [
+        "Cinco lentes intercambiables en caja de plástico incluida",
+        "Batería interna recargable por cable USB (2 niveles de brillo)",
+        "Puente nasal engomado con opción de banda elástica trasera",
+        "Visera abatible hacia arriba sin quitar el conjunto"
+      ],
+      "pros": [
+        "Precio muy competitivo e incluye cinco placas en lugar de cuatro",
+        "Carga por USB sin gastar en pilas AAA",
+        "Permite alternar entre patillas tipo gafa y cinta elástica"
+      ],
+      "cons": [
+        "El apoyo en el puente nasal puede molestar en sesiones largas si llevas gafas",
+        "Plástico de la montura algo menos rígido que el de Lightcraft"
+      ],
+      "analysis": "La YOCTOSUN recargable es el rival más popular en Amazon por precio y por prescindir de pilas desechables. A diferencia de la diadema pura de Lightcraft, su estructura se parece a unas gafas robustas con banda elástica intercambiable, lo que la hace más compacta para guardar en un maletín de herramientas. Su punto fuerte es la batería integrada con dos intensidades de luz y el juego completo de cinco placas desde 1.0x hasta 3.5x. En contra, si ya usas gafas graduadas gruesas, apoyar dos monturas sobre la nariz resulta menos cómodo tras una hora seguida que la visera frontal pura de Lightcraft.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN rechargeable headband magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aumentos-y-distancia-trabajo-lightcraft",
+      "heading": "Qué significan sus 4 aumentos (1.2x a 3.5x) en una mesa de modelismo",
+      "level": 2,
+      "paragraphs": [
+        "En lupas de cabeza existe una regla óptica invariable: a mayor aumento, menor distancia focal tienes hasta la miniatura o placa. Comprar una visera pensando en usar siempre el máximo aumento es un error habitual porque obliga a trabajar encorvado.",
+        "Con la Lightcraft Visera Pro, la placa de 1.8x te deja unos 280 mm de separación cómoda para montar piezas con pegamento o limpiar líneas de molde. La de 2.5x reduce la distancia a unos 200 mm y es la más equilibrada para capas base y luces en miniaturas. Reserva la de 3.5x (alrededor de 140–150 mm) exclusivamente para pupilas, hebillas o soldadura SMD fina."
+      ],
+      "bullets": [
+        "1.2x (~420 mm): lectura de planos, montaje general y corte con cúter.",
+        "1.8x (~280 mm): imprimación, limpieza de rebabas y pintura de zonas amplias.",
+        "2.5x (~200 mm): perfilado, degradados y soldadura de componentes medianos.",
+        "3.5x (~140 mm): microdetalles faciales, calcas diminutas y pines SMD."
+      ]
+    },
+    {
+      "id": "doble-ranura-y-optica-acrilica",
+      "heading": "Cómo funciona la doble ranura y qué esperar de las lentes acrílicas",
+      "level": 2,
+      "paragraphs": [
+        "La visera incorpora dos guías paralelas bajo el visor para insertar una placa delante de la otra. Combinar por ejemplo 2.5x + 1.8x eleva la potencia por encima de 4x sin comprar lentes aparte. Eso sí, al sumar dos superficies acrílicas aparecen ligeros reflejos internos y la profundidad de campo se vuelve muy estrecha: basta mover la figura un centímetro para desenfocar.",
+        "Las cuatro lentes están fabricadas en acrílico óptico en lugar de cristal mineral. Esto reduce drásticamente el peso sobre las cervicales, aunque exige limpiarlas únicamente con paño de microfibra seco o agua tibia; el alcohol o el disolvente de maquetas las vuelve opacas al instante."
+      ],
+      "callout": {
+        "label": "Cuidado con el pegamento y aerosoles",
+        "text": "Si aplicas barniz en spray o limpias el aerógrafo con acetona, levanta siempre la visera o quítatela. Los vapores de cianoacrilato y disolventes atacan la superficie acrílica y dejan velos permanentes."
+      }
+    },
+    {
+      "id": "iluminacion-led-y-ergonomia-gafas",
+      "heading": "Iluminación LED orientable y compatibilidad con gafas graduadas",
+      "level": 2,
+      "paragraphs": [
+        "El módulo de luz frontal de la Lightcraft se alimenta con 2 pilas AAA y pivota tanto en vertical como en horizontal para centrar el haz justo donde convergen tus manos. No sustituye a una lámpara de escritorio de brazo articulado de 1.000 lúmenes, pero elimina la sombra que proyecta tu propia visera sobre la pieza.",
+        "Quienes usan gafas graduadas agradecen especialmente el diseño abierto de esta diadema. La placa óptica queda unos 4 centímetros por delante de tus cristales, de modo que puedes mirar por la lente de aumento o bajar la vista por debajo para coger un bote de pintura sin quitarte nada."
+      ]
+    },
+    {
+      "id": "lightcraft-vs-optivisor-cristal",
+      "heading": "¿Conviene pagar más por una Donegan OptiVisor de cristal?",
+      "level": 3,
+      "paragraphs": [
+        "Si buscas óptica de vidrio mineral prácticamente irrayable para trabajar ocho horas diarias en joyería o engaste profesional, la Donegan OptiVisor DA-5 sigue un peldaño por encima en nitidez de borde a borde. Sin embargo, cuesta más del doble, no incluye luz LED de serie y pesa bastante más. Para sesiones de hobby de 1 a 3 horas en modelismo o electrónica, la Lightcraft ofrece mejor relación entre ligereza, versatilidad de aumentos y precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿para quién es la Lightcraft Visera Pro?",
+    "paragraphs": [
+      "La Lightcraft Visera Profesional LED es una apuesta segura si pintas miniaturas, montas maquetas de plástico o madera, o realizas reparaciones electrónicas y necesitas tener ambas manos libres sin apoyar peso en la nariz. Su diadema compatible con gafas graduadas y la facilidad para cambiar entre 1.8x y 2.5x en segundos la hacen mucho más práctica que las lupas de pie rígidas.",
+      "Solo te recomendamos mirar otra opción en dos escenarios: si odias depender de pilas AAA y prefieres carga por USB (en cuyo caso encaja mejor la YOCTOSUN recargable), o si quieres un estuche rígido de serie para guardar las lentes sueltas en la mochila (donde destaca la Carson MagniVisor Deluxe CP-60)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar la visera Lightcraft encima de gafas graduadas?",
+      "answer": "Sí. Al sujetarse mediante una banda perimetral en la frente y no mediante patillas sobre la nariz, deja espacio suficiente delante de tus gafas graduadas para trabajar sin roces ni presiones."
+    },
+    {
+      "question": "¿Qué pilas utiliza el foco LED de la Lightcraft?",
+      "answer": "Funciona con 2 pilas estándar AAA (no siempre incluidas según el vendedor de Amazon). Con pilas recargables NiMH de 800 mAh ofrece varias semanas de sesiones de hobby."
+    },
+    {
+      "question": "¿Qué aumento conviene usar más para pintar miniaturas de 28 mm?",
+      "answer": "La mayoría de pintores utiliza la placa de 1.8x o la de 2.5x para el 90 % del trabajo porque mantienen unos 20–28 cm de distancia para mover el pincel cómodamente, dejando la de 3.5x solo para ojos y detalles mínimos."
+    },
+    {
+      "question": "¿Sirve para soldar placas electrónicas con cautín?",
+      "answer": "Sí. Con las lentes de 1.8x o 2.5x mantienes entre 20 y 28 cm de separación respecto al soldador, una distancia segura para que ni el calor ni las salpicaduras de flux alcancen la placa acrílica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 154,
+  "slug": "por-que-sale-pantalla-negra-microscopio-usb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-usb-wifi-portatiles",
+  "title": "Microscopio USB con Pantalla Negra: 7 Soluciones Rápidas",
+  "metaDescription": "Diagnóstico inmediato cuando tu PC o móvil detecta el microscopio USB pero muestra pantalla negra: privacidad, ancho de banda USB y luz LED.",
+  "primaryKeyword": "microscopio usb pantalla negra solucion",
+  "secondaryKeywords": [
+    "microscopio usb pantalla negra solucion guia",
+    "microscopio usb pantalla negra solucion explicacion",
+    "microscopio usb pantalla negra solucion consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre microscopio usb pantalla negra solucion con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Plugable USB2-MICRO-250X",
+    "Dino-Lite AM2111"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 250x óptico-digital típico en USB UVC",
+    "workingDistanceMm": "0 mm – 150 mm (con tapa protectora retirada)",
+    "lensType": "Sensor CMOS USB Video Class (UVC) sin drivers propietarios",
+    "illumination": "Anillo de 4 a 8 LED integrado en el barrilete",
+    "outputOrMount": "USB-A / USB-C OTG en Windows, macOS, Linux y Android"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un microscopio USB aparece conectado pero muestra pantalla negra, en el 90% de los casos no está averiado: se debe a permisos de cámara bloqueados en Windows/macOS, otro programa usando la webcam en segundo plano, falta de alimentación OTG en el móvil, un hub USB saturado o algo tan simple como haber dejado puesta la tapa transparente de la lente o el LED apagado.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma exacto de la pantalla negra",
+    "headers": [
+      "Síntoma observado",
+      "Causa más probable",
+      "Sistema afectado",
+      "Solución inmediata",
+      "Tiempo estimado"
+    ],
+    "rows": [
+      [
+        "LED encendido pero cuadro negro",
+        "Permisos de privacidad de cámara o app ocupada",
+        "Windows 10/11, macOS",
+        "Activar acceso a cámara y cerrar Zoom/OBS/Teams",
+        "1 minuto"
+      ],
+      [
+        "Imagen negra en móvil Android",
+        "Falta activar OTG en ajustes o app sin permiso",
+        "Android (USB-C)",
+        "Activar 'Conexión OTG' y usar app USB Camera UVC",
+        "2 minutos"
+      ],
+      [
+        "Se congela o queda negro tras 2 s",
+        "Hub USB compartido sin ancho de banda / energía",
+        "PC, Mac, portátiles",
+        "Conectar directo al puerto USB del equipo sin hub",
+        "30 segundos"
+      ],
+      [
+        "Todo negro salvo mancha borrosa",
+        "Tapa protectora puesta o rueda LED al mínimo",
+        "Cualquiera",
+        "Quitar capuchón frontal y girar rueda de brillo",
+        "10 segundos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plugable USB2-MICRO-250X",
+      "badge": "Estabilidad UVC",
+      "bestFor": "Evitar problemas de drivers gracias al estándar UVC nativo en Windows, Mac y Linux",
+      "category": "Microscopio USB Plug & Play",
+      "magnificationSpec": "Hasta 250x en pantalla",
+      "workingDistanceSpec": "0 mm – 120 mm",
+      "priceRange": "38 – 48 € / $39 – $45",
+      "keySpecs": [
+        "Controlador UVC estándar reconocido sin instalar CDs ni software dudoso",
+        "Botón capacitivo superior y rueda reguladora de 4 LED",
+        "Base flexible con ventosa y regla de calibración incluida"
+      ],
+      "pros": [
+        "Funciona directo con Windows Camera, Photo Booth y Cheese",
+        "Cero conflictos de firma digital de drivers en Windows 11"
+      ],
+      "cons": [
+        "Soporte sencillo para trabajos de mucha precisión"
+      ],
+      "analysis": "Muchos microscopios genéricos baratos dependen de aplicaciones chinas anticuadas que dejan de funcionar tras una actualización de Windows o Android. El Plugable USB2-MICRO-250X usa protocolo UVC estándar puro, abriéndose al instante en las aplicaciones nativas del sistema.",
+      "queryES": "Plugable USB2-MICRO-250X microscopio",
+      "queryUS": "Plugable USB2-MICRO-250X digital microscope"
+    },
+    {
+      "name": "Dino-Lite AM2111",
+      "badge": "Fiabilidad Profesional",
+      "bestFor": "Entornos de taller, laboratorio o empresa donde el microscopio debe abrir siempre a la primera",
+      "category": "Microscopio USB profesional",
+      "magnificationSpec": "10x – 70x, 200x continuos",
+      "workingDistanceSpec": "10 mm – 150 mm",
+      "priceRange": "115 – 145 € / $119 – $149",
+      "keySpecs": [
+        "Óptica japonesa/taiwanesa de alta nitidez y cable USB reforzado",
+        "Software DinoCapture actualizado constantemente para Windows y macOS",
+        "Construcción robusta antiestática"
+      ],
+      "pros": [
+        "Soporte de software real que no queda obsoleto",
+        "Cableado blindado sin cortes ni pérdidas de señal USB"
+      ],
+      "cons": [
+        "Precio muy superior a los modelos USB de 25 euros"
+      ],
+      "analysis": "Si estás harto de pelear con drivers chinos y pantallas negras en mitad de una reparación o clase, el Dino-Lite AM2111 ofrece software profesional mantenido y electrónica estable que no cae por picos de consumo USB.",
+      "queryES": "Dino-Lite AM2111 microscopio USB",
+      "queryUS": "Dino-Lite AM2111 digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "permisos-privacidad-y-camara-ocupada",
+      "heading": "1. Permisos de privacidad y cámara bloqueada por otra aplicación",
+      "level": 2,
+      "paragraphs": [
+        "Es la causa número uno en Windows 10, Windows 11 y macOS. El sistema detecta el microscopio y enciende sus LED, pero la ventana de vídeo aparece completamente negra porque el sistema operativo bloquea el acceso de las aplicaciones de escritorio a la cámara.",
+        "En Windows, entra en Configuración > Privacidad y seguridad > Cámara y asegúrate de que 'Acceso a la cámara' y 'Permitir que las aplicaciones de escritorio accedan a la cámara' estén activados. En macOS, ve a Ajustes del Sistema > Privacidad y seguridad > Cámara y marca la aplicación que estás usando. Además, cierra por completo Zoom, OBS, Discord o Teams antes de abrir el visor, ya que solo un programa puede leer el flujo UVC a la vez."
+      ]
+    },
+    {
+      "id": "cambiar-camara-activa-y-formato-uvc",
+      "heading": "2. El programa está leyendo tu webcam integrada en lugar del microscopio",
+      "level": 2,
+      "paragraphs": [
+        "En portátiles, la aplicación Cámara de Windows o Photo Booth suele abrir por defecto la webcam de la pantalla. Si la tienes tapada con un deslizador físico de privacidad, verás una pantalla negra y pensarás que es el microscopio.",
+        "Busca el icono de cambiar de cámara (dos flechas en círculo o menú 'Cámara' arriba en macOS) y selecciona 'USB2.0 PC CAMERA', 'USB Microscope' o 'General UVC'. Si usas el software incluido con el microscopio y sigue negro, prueba a abrir la app nativa Cámara de Windows para descartar un fallo del programa del fabricante."
+      ]
+    },
+    {
+      "id": "hubs-usb-y-otg-en-android",
+      "heading": "3. Puertos USB sin energía suficiente y el fallo de OTG en móviles",
+      "level": 2,
+      "paragraphs": [
+        "Los microscopios USB transmiten vídeo sin comprimir (YUY2) o MJPEG que consume casi todo el ancho de banda de un bus USB 2.0 y exige alimentación estable para el sensor y los 8 LED. Si lo conectas a un hub USB pasivo junto a un ratón o disco duro, el vídeo se queda en negro.",
+        "Conéctalo siempre directamente a un puerto USB de la placa base o del portátil. En teléfonos Android (Xiaomi, Oppo, Realme, OnePlus), recuerda activar manualmente la opción 'Conexión OTG' en Ajustes adicionales antes de enchufar el adaptador USB-C y usa una app compatible con UVC como 'USB Camera'."
+      ],
+      "callout": {
+        "label": "Nota sobre iPhone e iPad",
+        "text": "Los microscopios USB estándar con cable NO funcionan en iPhone con puerto Lightning ni en la mayoría de iPads antiguos por bloqueo del protocolo UVC de iOS; para iPhone necesitas un modelo WiFi o un iPadOS 17+ con USB-C."
+      }
+    },
+    {
+      "id": "comprobaciones-fisicas-tapa-led-y-enfoque",
+      "heading": "4. Tapa protectora, rueda LED al cero y desenfoque extremo",
+      "level": 3,
+      "paragraphs": [
+        "Parece obvio, pero ocurre a diario: muchos microscopios USB traen una tapa transparente o negra encajada en la punta del barrilete que tapa el sensor si es opaca o difumina todo si está muy cerca. Además, si la rueda de brillo en el cable está al mínimo y apoyas el microscopio sobre una superficie oscura, el sensor solo captará negro puro. Retira la tapa, sube el LED al máximo y apunta hacia una hoja blanca bien iluminada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito instalar el mini-CD que viene en la caja del microscopio USB?",
+      "answer": "No es recomendable ni necesario en el 95% de modelos actuales. Casi todos funcionan como cámara UVC estándar usando la app Cámara de Windows, Photo Booth en Mac o OBS Studio sin instalar software antiguo."
+    },
+    {
+      "question": "¿Por qué en mi móvil Android se enciende la luz del microscopio pero no sale imagen?",
+      "answer": "Porque el puerto USB entrega corriente (5V) pero la transferencia de datos OTG está desactivada en los ajustes del teléfono o la aplicación que descargaste no tiene permisos de cámara y almacenamiento."
+    },
+    {
+      "question": "¿Qué hago si el microscopio funciona 3 segundos y luego se queda negro?",
+      "answer": "Suele ser un problema de ancho de banda USB o cable dañado. Enchúfalo directo a otro puerto USB del ordenador sin alargadores ni hubs, y prueba a bajar la resolución de captura de 1080p a 720p en el software."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-usb-wifi-pc-movil",
+    "plugable-usb2-micro-250x",
+    "mejores-microscopios-portatiles-bolsillo",
+    "dino-lite-am2111"
+  ]
+}

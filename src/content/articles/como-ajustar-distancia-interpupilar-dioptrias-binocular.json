@@ -1,0 +1,191 @@
+{
+  "id": 220,
+  "slug": "como-ajustar-distancia-interpupilar-dioptrias-binocular",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Cómo Ajustar Distancia Interpupilar y Dioptrías en Binoculares",
+  "metaDescription": "Elimina la visión doble y el dolor de cabeza en estereomicroscopios y microscopios binoculares calibrando ambos oculares en menos de un minuto.",
+  "primaryKeyword": "ajustar distancia interpupilar lupa binocular",
+  "secondaryKeywords": [
+    "ajustar distancia interpupilar lupa binocular guia",
+    "ajustar distancia interpupilar lupa binocular explicacion",
+    "ajustar distancia interpupilar lupa binocular consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre ajustar distancia interpupilar lupa binocular con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "Bresser Junior Biolux SEL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Estándar en binoculares 7x–45x (estéreo) y 40x–1000x (biológicos)",
+    "workingDistanceMm": "Distancia interpupilar típica: 55 mm – 75 mm",
+    "lensType": "Cabezal binocular Siedentopf o deslizante + anillo de dioptrías ±5D",
+    "illumination": "Luz LED transmitida o incidente para ajuste con muestra contrastada",
+    "outputOrMount": "Oculares WF10x de 23,2 mm o 30 mm con copas de goma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1048,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar un microscopio binocular sin visión doble ni fatiga, primero acerca o separa los tubos oculares hasta fundir ambos círculos de luz en uno solo (distancia interpupilar, 55–75 mm). Después enfoca una muestra con el ojo fijo usando la rueda principal y, por último, ajusta el anillo de dioptrías del otro ocular hasta verlo nítido.",
+  "comparisonTable": {
+    "caption": "Guía rápida de diagnóstico: síntomas de mal ajuste binocular y solución inmediata",
+    "headers": [
+      "Síntoma al mirar",
+      "Causa óptica probable",
+      "Qué pieza ajustar",
+      "Tiempo de corrección"
+    ],
+    "rows": [
+      [
+        "Ves dos círculos superpuestos o media luna negra",
+        "Distancia interpupilar mal cerrada o abierta",
+        "Tubos oculares (cabezal Siedentopf o deslizante)",
+        "5 segundos"
+      ],
+      [
+        "Un ojo ve nítido y el otro ligeramente borroso",
+        "Diferencia de graduación entre ambos ojos",
+        "Anillo de dioptrías (±5D) del ocular izquierdo o derecho",
+        "15 segundos"
+      ],
+      [
+        "Se desenfoca al cambiar de 45x a 7x en estéreo",
+        "Enfoque inicial hecho en aumento bajo en lugar de alto",
+        "Recalibrar enfoque en máximo zoom (parfocalidad)",
+        "30 segundos"
+      ],
+      [
+        "Sombras negras en los bordes al mover la cabeza",
+        "Ojos demasiado cerca o lejos de las lentes oculares",
+        "Plegar o desplegar copas de goma (si usas gafas)",
+        "5 segundos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Swift SW350B",
+      "badge": "Binocular Compuesto",
+      "bestFor": "Laboratorio y biología con cabezal Siedentopf cómodo de regular",
+      "category": "Microscopio binocular compuesto 40x–2500x",
+      "magnificationSpec": "40x – 2500x con oculares WF10x y WF25x",
+      "workingDistanceSpec": "Distancia interpupilar 48 – 75 mm",
+      "priceRange": "210 – 260 € / $220 – $270",
+      "keySpecs": [
+        "Cabezal binocular Siedentopf giratorio 360° sin cambiar la altura de enfoque",
+        "Anillo de ajuste de dioptrías integrado en el tubo ocular izquierdo",
+        "Platina mecánica de doble capa con pinzas de precisión"
+      ],
+      "pros": [
+        "El mecanismo Siedentopf mantiene la nitidez aunque ajustes la anchura de ojos",
+        "Escala milimetrada visible para recordar tu distancia interpupilar exacta"
+      ],
+      "cons": [
+        "Para uso con gafas conviene retirar las copas de goma"
+      ],
+      "analysis": "El Swift SW350B incorpora un cabezal Siedentopf con escala grabada de 48 a 75 mm y ajuste de dioptrías independiente en el ocular izquierdo. Esto permite que dos personas compartan el microscopio y vuelvan a su calibración exacta en segundos sin perder el enfoque de la muestra.",
+      "queryES": "Swift SW350B microscopio binocular",
+      "queryUS": "Swift SW350B binocular microscope"
+    },
+    {
+      "name": "AmScope SE306R-PZ",
+      "badge": "Estéreo para Taller",
+      "bestFor": "Electrónica, relojería y mineralogía con visión 3D real",
+      "category": "Estereomicroscopio binocular 10x–80x",
+      "magnificationSpec": "10x, 20x, 40x y 80x según oculares",
+      "workingDistanceSpec": "Distancia interpupilar 55 – 75 mm",
+      "priceRange": "170 – 215 € / $175 – $225",
+      "keySpecs": [
+        "Cabezal binocular inclinado 45° con ajuste de dioptrías en tubo izquierdo",
+        "Iluminación LED superior e inferior para objetos opacos y translúcidos",
+        "Visión estereoscópica real con percepción de profundidad"
+      ],
+      "pros": [
+        "Fácil de fusionar ambos campos visuales para trabajar con pinzas y cautín",
+        "Buena tolerancia para usuarios con astigmatismo ligero o gafas"
+      ],
+      "cons": [
+        "Los oculares de 20x reducen la distancia pupilar respecto a los de 10x"
+      ],
+      "analysis": "En un estereomicroscopio como el AmScope SE306R-PZ, ajustar bien las dioptrías es aún más importante que en uno biológico: la visión tridimensional depende de que ambos ojos reciban una imagen perfectamente nítida al mismo tiempo para que el cerebro fusione la profundidad sin fatiga.",
+      "queryES": "AmScope SE306R-PZ estereomicroscopio",
+      "queryUS": "AmScope SE306R-PZ stereo microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-distancia-interpupilar",
+      "heading": "Paso 1: Ajustar la distancia interpupilar para fusionar los dos círculos",
+      "level": 2,
+      "paragraphs": [
+        "Cada persona tiene una separación distinta entre las pupilas (normalmente entre 55 y 75 mm). Si los tubos del microscopio están demasiado abiertos o cerrados, verás dos círculos solapados o sombras negras en forma de media luna que obligan a tus ojos a bizquear.",
+        "Enciende la luz del microscopio, coloca una muestra plana y mira por ambos oculares manteniendo tus ojos a unos 15 mm de las lentes. Sujeta ambos tubos con las dos manos y acércalos o sepáralos despacio hasta que los dos círculos de luz se fundan en un único círculo blanco perfecto. Anota el número que marca la escala central del cabezal para futuras sesiones."
+      ]
+    },
+    {
+      "id": "paso-2-ajuste-dioptrias",
+      "heading": "Paso 2: Calibrar el anillo de dioptrías en cuatro gestos",
+      "level": 2,
+      "paragraphs": [
+        "Es rarísimo que el ojo izquierdo y el derecho tengan exactamente la misma graduación. Si solo usas la rueda de enfoque principal, un ojo quedará nítido y el otro hará un esfuerzo constante por compensar el desenfoque, provocando dolor de cabeza a los 15 minutos.",
+        "Sigue este orden exacto:"
+      ],
+      "bullets": [
+        "Gira el anillo de dioptrías (normalmente en el ocular izquierdo, marcado con + y -) hasta la marca \"0\".",
+        "Cierra el ojo izquierdo (o tapa ese ocular con una tarjeta, sin apretar el párpado) y mira solo con el ojo derecho.",
+        "Enfoca la muestra con la rueda macrométrica/micrométrica del microscopio hasta ver el detalle completamente nítido.",
+        "Ahora cierra el ojo derecho, mira solo por el izquierdo y NO toques la rueda del microscopio: gira únicamente el anillo de dioptrías del ocular izquierdo hasta lograr la misma nitidez."
+      ]
+    },
+    {
+      "id": "parfocalidad-estereomicroscopios",
+      "heading": "El secreto de la parfocalidad en lupas binoculares con zoom",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un estereomicroscopio con zoom continuo (por ejemplo 7x–45x) en electrónica o relojería, hay un truco clave para no perder el enfoque al hacer zoom. Haz el ajuste inicial siempre en el aumento máximo (45x), no en el mínimo (7x).",
+        "A 45x la profundidad de campo es mínima y el ojo no puede disimular un mal enfoque. Si calibras la rueda principal y las dioptrías a 45x y luego bajas el zoom a 10x o 7x, toda la imagen permanecerá enfocada a lo largo de todo el recorrido del zoom."
+      ],
+      "callout": {
+        "label": "Si usas gafas graduadas",
+        "text": "Si tus gafas solo corrigen miopía o hipermetropía simple, puedes quitártelas y dejar que el anillo de dioptrías del microscopio (±5D) haga la corrección. Si tienes astigmatismo alto, déjate las gafas puestas y pliega hacia abajo las copas de goma de los oculares."
+      }
+    },
+    {
+      "id": "vision-doble-persistente",
+      "heading": "¿Qué hacer si sigues viendo doble tras calibrar?",
+      "level": 3,
+      "paragraphs": [
+        "Si después de ajustar distancia interpupilar y dioptrías sigues viendo dos imágenes desplazadas vertical u horizontalmente, aparta la vista 10 segundos y relaja los ojos mirando a un objeto lejano de la habitación. Si al volver el problema persiste en cualquier persona que mire por el aparato, es posible que uno de los prismas internos del cabezal esté descolimado tras un golpe."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi microscopio binocular solo tiene anillo de dioptrías en un ojo y no en los dos?",
+      "answer": "Porque no hace falta en ambos: el ocular fijo se ajusta con la rueda principal del microscopio y el ocular con anillo de dioptrías compensa la diferencia relativa entre tus dos ojos. Algunos estereomicroscopios de gama alta sí traen ajuste en ambos tubos para calibrar la parfocalidad."
+    },
+    {
+      "question": "¿Debo cerrar un ojo apretando el párpado mientras ajusto el otro?",
+      "answer": "No. Apretar el párpado deforma ligeramente la córnea y cambia la nitidez durante unos segundos al abrirlo. Es mucho mejor tapar el otro ocular con la mano o una cartulina manteniendo ambos ojos abiertos y relajados."
+    },
+    {
+      "question": "¿Cuál es la distancia interpupilar media en adultos?",
+      "answer": "En la mayoría de adultos oscila entre 58 mm y 68 mm, aunque todos los cabezales binoculares estándar cubren al menos el rango de 55 a 75 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

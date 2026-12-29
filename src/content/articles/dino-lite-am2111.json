@@ -1,0 +1,235 @@
+{
+  "id": 24,
+  "slug": "dino-lite-am2111",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-usb-wifi-portatiles",
+  "title": "Dino-Lite AM2111: Análisis del Microscopio USB Profesional",
+  "metaDescription": "Review del Dino-Lite AM2111, el acceso a la microscopía USB industrial de calidad óptica real. Evaluamos su software DinoCapture, enfoque y alternativas.",
+  "primaryKeyword": "dino lite am2111",
+  "secondaryKeywords": [
+    "dino lite am2111 analisis",
+    "dino lite am2111 opiniones",
+    "microscopio profesional usb dino lite",
+    "dino lite precio amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir dino lite am2111 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Dino-Lite AM2111",
+    "Dino-Lite AF4915ZT",
+    "Plugable USB2-MICRO-250X"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 70x y 200x óptico continuo (sin cambio de lente)",
+    "workingDistanceMm": "Hasta ~150 mm en 10x / ~8 mm en 200x",
+    "lensType": "Lente óptica de vidrio profesional + sensor CMOS 0,3 MP (640x480)",
+    "illumination": "4 LED blancos integrados",
+    "outputOrMount": "USB 2.0 a PC/Mac (software DinoCapture 2.0 / DinoXcope)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1487,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Dino-Lite AM2111 es la puerta de entrada más económica al ecosistema profesional de Dino-Lite: ofrece óptica de vidrio calibrable, enfoque suave sin holguras y compatibilidad con el software DinoCapture para medir piezas. Su gran limitación es su sensor VGA de 0,3 MP (640x480), suficiente para inspección en vivo, docencia y control de calidad básico, pero escaso si buscas fotografía de alta resolución, donde compensa mirar al Plugable USB2-MICRO-250X o a un Dino-Lite de la serie Edge.",
+  "comparisonTable": {
+    "caption": "Dino-Lite AM2111 frente a su hermano superior y una alternativa económica de 2 MP",
+    "headers": [
+      "Modelo",
+      "Resolución nativa",
+      "Aumento óptico",
+      "Software y medición",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Dino-Lite AM2111",
+        "0,3 MP (640x480)",
+        "10x – 70x, 200x",
+        "DinoCapture 2.0 / DinoXcope (calibrable)",
+        "115 – 145 € / $115 – $140"
+      ],
+      [
+        "Dino-Lite AF4915ZT",
+        "1,3 MP (1280x1024)",
+        "20x – 220x",
+        "DinoCapture + polarizador + EDOF",
+        "650 – 790 € / $690 – $820"
+      ],
+      [
+        "Plugable USB2-MICRO-250X",
+        "2,0 MP (1600x1200)",
+        "10x – 250x efectivo",
+        "Cámara nativa OS (sin medición pro)",
+        "40 – 55 € / $39 – $49"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dino-Lite AM2111",
+      "badge": "Acceso Profesional",
+      "bestFor": "Control de calidad básico, docencia, textiles y taller con DinoCapture",
+      "category": "Microscopio USB profesional de entrada",
+      "magnificationSpec": "10x – 70x y 200x óptico",
+      "workingDistanceSpec": "0 – 150 mm según aumento",
+      "priceRange": "115 – 145 € / $115 – $140",
+      "keySpecs": [
+        "Óptica de vidrio diseñada para enfoque continuo de 10x a 70x y 200x",
+        "Carcasa robusta de polímero industrial con rueda de enfoque bloqueable",
+        "4 LED blancos de iluminación uniforme sin parpadeo",
+        "Incluye licencia oficial de DinoCapture 2.0 (Windows) y DinoXcope (macOS)"
+      ],
+      "pros": [
+        "Software DinoCapture estable, con calibración y herramientas de medición",
+        "Construcción mecánica muy superior a los tubos USB genéricos",
+        "Óptica limpia con mínima distorsión geométrica en bordes"
+      ],
+      "cons": [
+        "Resolución nativa limitada a 640x480 píxeles (0,3 MP)",
+        "No incluye soporte metálico de columna en el paquete estándar",
+        "Sin filtro polarizador integrado (refleja en metales pulidos)"
+      ],
+      "analysis": "El Dino-Lite AM2111 suele sorprender a quienes vienen de microscopios chinos de 30 euros que prometen 12 megapíxeles en la caja. Aunque sobre el papel su sensor de 0,3 megapíxeles (640x480) parece modesto, la calidad del cristal óptico y la limpieza de la señal en directo ofrecen una imagen fluida a 30 fps sin compresión agresiva ni retardos al mover la pieza. Donde realmente justifica su precio frente a modelos domésticos es en el software DinoCapture 2.0: permite calibrar con regla patrón, dibujar cotas, ángulos, áreas y exportar informes repetibles en laboratorio o industria. Sin embargo, si tu objetivo principal es sacar fotografías detalladas para publicar o archivar en alta resolución, los 640x480 píxeles se quedan cortos hoy en día.",
+      "queryES": "Dino-Lite AM2111 microscopio USB",
+      "queryUS": "Dino-Lite AM2111 USB digital microscope"
+    },
+    {
+      "name": "Dino-Lite AF4915ZT",
+      "badge": "Salto de Gama Edge",
+      "bestFor": "Laboratorios, metrología, joyería y electrónica profesional diaria",
+      "category": "Microscopio USB serie Edge",
+      "magnificationSpec": "20x – 220x óptico",
+      "workingDistanceSpec": "10 – 60 mm (mayor distancia libre en Edge)",
+      "priceRange": "650 – 790 € / $690 – $820",
+      "keySpecs": [
+        "Óptica serie Edge de altísima nitidez esquina a esquina",
+        "Polarizador ajustable integrado para anular reflejos metálicos",
+        "Funciones EDOF (apilamiento de enfoque) y EDR en DinoCapture",
+        "Preparado para adaptador WiFi opcional WF-20"
+      ],
+      "pros": [
+        "Diferencia abismal en nitidez, contraste y profundidad de campo",
+        "El polarizador elimina brillos en soldaduras, gemas y monedas",
+        "Lectura automática del aumento (AMR) en pantalla"
+      ],
+      "cons": [
+        "Precio multiplicado por cinco respecto al AM2111",
+        "Sigue requiriendo un buen soporte rígido (como el RK-10A) aparte"
+      ],
+      "analysis": "El Dino-Lite AF4915ZT muestra hasta dónde llega la ingeniería de la marca cuando el presupuesto no es un freno. Pertenece a la gama Edge, que no solo cuadruplica la resolución frente al AM2111, sino que incorpora óptica corregida de borde a borde, filtro polarizador giratorio y apilamiento de enfoque automático (EDOF) para conseguir objetos tridimensionales totalmente nítidos de arriba abajo. También añade lectura automática de aumentos (AMR), de modo que el software recalcula las mediciones en tiempo real cuando giras la rueda. Es una herramienta de producción seria para talleres de microelectrónica, peritaje o control industrial, aunque claramente sobredimensionada para un aficionado.",
+      "queryES": "Dino-Lite AF4915ZT Edge microscopio",
+      "queryUS": "Dino-Lite AF4915ZT Edge digital microscope"
+    },
+    {
+      "name": "Plugable USB2-MICRO-250X",
+      "badge": "Alternativa Económica",
+      "bestFor": "Aficionados, PC/Mac doméstico y presupuesto por debajo de 55 €",
+      "category": "Microscopio USB doméstico 2 MP",
+      "magnificationSpec": "10x – 250x efectivo",
+      "workingDistanceSpec": "10 – 100 mm",
+      "priceRange": "40 – 55 € / $39 – $49",
+      "keySpecs": [
+        "Sensor CMOS de 2,0 megapíxeles (1600x1200)",
+        "Base flexible con ventosa y regla de calibración básica",
+        "Anillo LED regulable mediante potenciómetro en el cable",
+        "Reconocimiento UVC plug-and-play en Windows, macOS y Linux"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Dino-Lite AM2111",
+        "Mayor resolución de imagen fija (1600x1200 vs 640x480)",
+        "Funciona sin instalar drivers propietarios"
+      ],
+      "cons": [
+        "Mecánica de enfoque menos precisa y algo de holgura al girar",
+        "No incluye software avanzado de metrología ni soporte industrial"
+      ],
+      "analysis": "El Plugable USB2-MICRO-250X es la alternativa lógica cuando te planteas el AM2111 pero dudas por su precio y su sensor VGA. Por alrededor de 45 euros, Plugable entrega un sensor de 2 megapíxeles reales que genera capturas más grandes y detalladas para hobbies como numismática, revisión de placas o botánica doméstica. Además, viene con una base articulada con ventosa y ventanita de calibración que resulta suficiente para empezar nada más sacarlo de la caja. No tiene la durabilidad mecánica ni el ecosistema de medición certificada de DinoCapture, pero para uso ocasional en casa ofrece mejor relación resolución-precio.",
+      "queryES": "Plugable USB2-MICRO-250X microscopio",
+      "queryUS": "Plugable USB2-MICRO-250X digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensor-vga-vs-optica-real",
+      "heading": "El dilema del AM2111: sensor de 0,3 MP con óptica de verdad",
+      "level": 2,
+      "paragraphs": [
+        "El dato técnico que más dudas genera en el Dino-Lite AM2111 es su resolución nativa de 640x480 píxeles. En una época donde cualquier webcam alcanza 1080p, pagar más de 120 euros por un sensor VGA requiere entender qué estás comprando exactamente.",
+        "Dino-Lite prioriza aquí la velocidad de refresco en vivo, la ausencia de compresión destructiva y la fidelidad geométrica de su tren óptico de vidrio. Para comprobar si una costura textil está bien rematada, verificar un filo de cuchilla en clase o inspeccionar un defecto superficial en tiempo real, la fluidez y el contraste de esta lente superan a muchos sensores chinos de supuestos 5 MP con óptica de plástico."
+      ],
+      "bullets": [
+        "Ventaja clave: cero latencia perceptible al mover piezas bajo la lente.",
+        "Limitación clave: si amplías una foto del AM2111 en un monitor 4K, verás píxeles enseguida."
+      ]
+    },
+    {
+      "id": "software-dinocapture",
+      "heading": "DinoCapture 2.0 y DinoXcope: el verdadero valor añadido",
+      "level": 2,
+      "paragraphs": [
+        "Quien compra Dino-Lite en entornos técnicos rara vez lo hace solo por el cilindro USB; lo hace por DinoCapture. El programa permite calibrar cada aumento con una escala de referencia, medir distancias entre dos puntos, radios, ángulos y áreas poligonales directamente sobre la imagen congelada o en vivo.",
+        "Además, incluye funciones de dibujo de anotaciones, superposición de cuadrículas, ajuste fino de exposición y exportación directa a formatos compatibles con informes de calidad. En macOS funciona mediante DinoXcope, algo más sencillo que la versión de Windows pero igualmente estable."
+      ],
+      "callout": {
+        "label": "Nota sobre calibración",
+        "text": "El AM2111 no tiene lectura automática de aumentos (AMR). Para medir con precisión en DinoCapture debes anotar el aumento marcado en el barrilete e introducirlo manualmente tras calibrar con la plantilla incluida."
+      }
+    },
+    {
+      "id": "soporte-y-ergonomia",
+      "heading": "Qué soporte necesitas para sacarle partido al AM2111",
+      "level": 2,
+      "paragraphs": [
+        "En la caja del AM2111 viene un pequeño soporte de plástico ligero pensado para apoyarlo rápido sobre una mesa, pero si vas a trabajar a 70x o 200x de forma habitual te quedarás corto de estabilidad. A 200x cualquier vibración en el escritorio hace bailar la imagen.",
+        "Si el uso va a ser serio en taller o laboratorio, conviene presupuestar una columna vertical metálica con cremallera fina (como los soportes MS35B o RK-06 de la propia marca, o un brazo articulado compatible con diámetro de 32 mm)."
+      ]
+    },
+    {
+      "id": "am2111-vs-alternativas-economicas",
+      "heading": "¿Cuándo elegir el AM2111 y cuándo ahorrar con un Plugable?",
+      "level": 3,
+      "paragraphs": [
+        "Elige el Dino-Lite AM2111 si trabajas en un entorno educativo, dermatológico básico, de control de calidad o industrial donde necesitas factura de marca reconocida, software de medición fiable y durabilidad mecánica para años de uso diario.",
+        "Si eres un aficionado a las monedas, la electrónica doméstica o la fotografía macro en casa, el Plugable USB2-MICRO-250X o un microscopio de sobremesa con pantalla de 7 pulgadas te dará imágenes más grandes por menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena el Dino-Lite AM2111?",
+    "paragraphs": [
+      "El Dino-Lite AM2111 sigue teniendo sentido como microscopio USB de entrada en empresas, colegios, talleres textiles y laboratorios con presupuesto ajustado que necesitan estabilidad de drivers, óptica calibrable y el respaldo de DinoCapture sin gastar 500 euros.",
+      "Para uso particular en casa, en cambio, su sensor de 640x480 píxeles se queda corto frente a la resolución que ofrecen hoy alternativas como el Plugable USB2-MICRO-250X o un microscopio digital con pantalla IPS. Y si buscas calidad profesional con alta definición y sin reflejos, el salto lógico dentro de la marca está en la serie Edge como el AF4915ZT."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Dino-Lite AM2111 sirve para microsoldadura SMD?",
+      "answer": "Sirve para inspección puntual tras soldar, pero no es cómodo para soldar debajo en vivo: a 70x–200x la distancia de trabajo es corta y el sensor de 640x480 muestra poco detalle fino en pines diminutos frente a un microscopio trinocular o un digital HDMI."
+    },
+    {
+      "question": "¿Funciona el Dino-Lite AM2111 en Mac y Windows 11?",
+      "answer": "Sí. Es compatible con Windows 10/11 mediante DinoCapture 2.0 y con macOS mediante la aplicación oficial DinoXcope descargable desde la web de Dino-Lite."
+    },
+    {
+      "question": "¿Cuántos LED tiene y se pueden apagar?",
+      "answer": "Integra 4 LED blancos alrededor de la lente. Desde el software DinoCapture puedes encenderlos o apagarlos por completo, aunque este modelo básico no permite regular la intensidad por pasos ni polarizar la luz."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre el Dino-Lite AM2111 y el AM3111?",
+      "answer": "Ambos comparten diseño compacto y óptica básica, pero el AM2111 monta un sensor de 0,3 MP (640x480) mientras que los modelos superiores de la serie suben a 1,3 MP o 5 MP y añaden bloqueo de enfoque o polarizador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-usb-wifi-pc-movil",
+    "plugable-usb2-micro-250x",
+    "mejores-microscopios-portatiles-bolsillo",
+    "microscopios-wifi-iphone-android"
+  ]
+}

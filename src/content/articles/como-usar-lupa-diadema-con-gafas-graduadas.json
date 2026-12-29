@@ -1,0 +1,190 @@
+{
+  "id": 64,
+  "slug": "como-usar-lupa-diadema-con-gafas-graduadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Cómo Usar una Lupa de Diadema Sobre Gafas Graduadas sin Molestias",
+  "metaDescription": "Consejos de ajuste para miopía, astigmatismo y progresivos al combinar gafas recetadas con viseras abatibles o clips ópticos.",
+  "primaryKeyword": "usar lupa de cabeza con gafas graduadas",
+  "secondaryKeywords": [
+    "usar lupa de cabeza con gafas graduadas guia",
+    "usar lupa de cabeza con gafas graduadas explicacion",
+    "usar lupa de cabeza con gafas graduadas consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre usar lupa de cabeza con gafas graduadas con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.5x – 3.5x (4 a 10 dioptrías en visera)",
+    "workingDistanceMm": "150 mm – 350 mm según placa y graduación",
+    "lensType": "Visera abatible ancha vs gafas lupa sobre montura",
+    "illumination": "LED integrado o flexo externo de mesa",
+    "outputOrMount": "Diadema circunferencial o clip óptico sobre puente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 1038,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes usar una lupa de diadema sobre tus gafas graduadas siempre que elijas una visera abatible con suficiente holgura frontal y sujeción circunferencial (como la Donegan OptiVISOR) en lugar de lupas tipo gafa con puente nasal rígido. Si tienes miopía simple puedes trabajar incluso sin gafas acercando ligeramente la pieza, pero con astigmatismo o gafas progresivas debes mantenerlas puestas y mirar siempre por la zona superior de visión lejana.",
+  "comparisonTable": {
+    "caption": "Cómo interactúa cada defecto visual con una lupa de diadema",
+    "headers": [
+      "Graduación del usuario",
+      "¿Llevar gafas debajo?",
+      "Efecto en la distancia focal",
+      "Tipo de soporte recomendado"
+    ],
+    "rows": [
+      [
+        "Miopía baja/media",
+        "Opcional (preferible sí para ver de lejos al levantar)",
+        "Sin gafas se acorta unos cm el enfoque",
+        "Visera abatible ancha o diadema con rueda"
+      ],
+      [
+        "Astigmatismo (>0,75 D)",
+        "Obligatorio mantenerlas puestas",
+        "Mantiene la nitidez de líneas y bordes",
+        "Visera profunda con espacio para montura"
+      ],
+      [
+        "Presbicia / Gafas de lectura",
+        "No sumar ambas salvo cálculo experto",
+        "Sumar +2,5 D acorta mucho la distancia",
+        "Usar solo la visera o gafas de lejos debajo"
+      ],
+      [
+        "Lentes progresivas",
+        "Sí, mirando por la zona superior",
+        "Evita la distorsión lateral del pasillo",
+        "Visera abatible de ángulo regulable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Mejor con monturas",
+      "bestFor": "Quien lleva gafas graduadas anchas y busca cero presión en nariz y sienes",
+      "category": "Visera lupa de diadema",
+      "magnificationSpec": "2.5x (5 dioptrías)",
+      "workingDistanceSpec": "20 cm (8 pulgadas)",
+      "priceRange": "55 – 75 € / $45 – $60",
+      "keySpecs": [
+        "Visera profunda que deja 3–4 cm libres delante de las gafas",
+        "Banda de cuero acolchada y ajuste trasero por rueda",
+        "Vidrio óptico crown prismático sin fatiga de convergencia"
+      ],
+      "pros": [
+        "No toca ni raya los cristales de tus gafas recetadas",
+        "Reparte el peso en la frente, sin apoyar nada sobre el tabique nasal"
+      ],
+      "cons": [
+        "Sin luz LED integrada de serie"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 es el formato más agradecido si usas gafas graduadas a diario. Al apoyarse únicamente en la frente y la nuca mediante su banda de cuero, el tabique nasal queda totalmente libre para tus propias gafas y las lentes prismáticas pasan por delante sin rozar monturas anchas.",
+      "queryES": "Donegan OptiVISOR DA-5",
+      "queryUS": "Donegan OptiVISOR DA-5"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Formato híbrido LED",
+      "bestFor": "Presupuestos ajustados que necesitan luz frontal y banda elástica",
+      "category": "Gafa-lupa con cinta",
+      "magnificationSpec": "1x a 3.5x (5 lentes acrílicas)",
+      "workingDistanceSpec": "15 – 35 cm",
+      "priceRange": "18 – 28 € / $19 – $28",
+      "keySpecs": [
+        "Permite quitar las patillas y montar cinta elástica trasera",
+        "Foco LED recargable por USB con dos intensidades",
+        "Soporte nasal engomado regulable"
+      ],
+      "pros": [
+        "Precio económico con cinco aumentos intercambiables",
+        "La cinta elástica evita que las patillas compitan detrás de la oreja"
+      ],
+      "cons": [
+        "El puente nasal puede apoyarse encima de gafas de montura gruesa"
+      ],
+      "analysis": "La YOCTOSUN LED Recargable funciona mejor con gafas graduadas cuando sustituyes sus patillas rígidas por la cinta elástica incluida. Aun así, al tener puente nasal propio, encaja mejor sobre monturas metálicas finas que sobre gafas de pasta gruesa.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN magnifying glasses LED rechargeable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-duelen-las-orejas-y-nariz",
+      "heading": "El doble error de las gafas-lupa con patillas sobre gafas graduadas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lupas económicas de Amazon imitan la forma de unas gafas deportivas con patillas rígidas y puente nasal. Si ya llevas gafas graduadas, intentar encajar unas encima de otras provoca dos molestias inmediatas: las patillas aprietan detrás de las orejas contra las de tu montura y los dos puentes nasales se amontonan sobre el tabique.",
+        "Para evitar dolores de cabeza en menos de veinte minutos, busca siempre una diadema de cinta o aro circunferencial completo. Todo el peso descansa en el hueso frontal y la parte posterior del cráneo, dejando las orejas y la nariz completamente libres para tus gafas."
+      ],
+      "bullets": [
+        "Asegura al menos 2,5 cm de espacio entre el cristal graduado y la placa de la lupa.",
+        "Evita patillas rígidas dobles sobre las sienes.",
+        "Prioriza mecanismos abatibles para mirar el entorno sin quitarte el equipo."
+      ]
+    },
+    {
+      "id": "miopia-astigmatismo-y-progresivos",
+      "heading": "Cómo ajustar según tengas miopía, astigmatismo o gafas progresivas",
+      "level": 2,
+      "paragraphs": [
+        "Cada graduación modifica la óptica de la lupa de forma distinta. Si solo tienes miopía pura y te quitas las gafas, tus ojos actúan como una lupa adicional: enfocarás más cerca pero perderás nitidez al levantar la vista hacia la mesa o el ordenador.",
+        "Con astigmatismo es obligatorio mantener tus gafas puestas, porque la lupa de diadema es esférica y no corrige la distorsión cilíndrica de tu córnea. En el caso de las gafas progresivas, el truco clave está en inclinar ligeramente la visera hacia arriba o bajar un poco la barbilla para mirar siempre a través de la zona superior de tus cristales (visión de lejos), evitando la zona inferior de lectura que deformaría los bordes."
+      ],
+      "callout": {
+        "label": "Cuidado con sumar gafas de lectura de farmacia",
+        "text": "Si usas gafas premontadas de +2.50 dioptrías para leer de cerca y te pones encima una lupa de 5 dioptrías (2.25x), obtendrás 7.5 dioptrías totales. Eso acortará la distancia focal de 20 cm a unos 13 cm, obligándote a encorvar el cuello."
+      }
+    },
+    {
+      "id": "regla-distancia-interpupilar-y-reflejos",
+      "heading": "Controlar reflejos dobles entre dos cristales",
+      "level": 2,
+      "paragraphs": [
+        "Al colocar una lente de lupa delante de unas gafas graduadas creas cuatro superficies reflectantes entre tus ojos y la mesa. Si tienes una lámpara de techo justo detrás de ti, verás fantasmas luminosos rebotando en la cara interna de la visera.",
+        "Una visera cerrada en la parte superior bloquea esa luz parásita del techo. Además, si la lupa incorpora luz LED frontal, inclínala unos grados hacia abajo para que el haz ilumine la pieza sin golpear el borde inferior de tu montura."
+      ]
+    },
+    {
+      "id": "clips-opticos-para-gafas",
+      "heading": "¿Son buena alternativa los clips de lupa acoplables a la montura?",
+      "level": 3,
+      "paragraphs": [
+        "Los clips con pinza engomada que se sujetan al puente de tus gafas pesan muy poco (unos 20–30 gramos), pero si tu montura es ligera o sin marco (al aire), el peso extra hace que las gafas resbalen por la nariz hacia la punta. Resultan útiles solo para revisiones rápidas de pocos minutos; para sesiones largas de modelismo o soldadura sigue ganando la diadema independiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una lupa de diadema si tengo vista cansada (presbicia)?",
+      "answer": "Sí, y de hecho es muy recomendable. Lo ideal es quitarte las gafas de lectura de cerca y usar únicamente la lupa de diadema, o bien usar la visera sobre tus gafas de lejos si también las necesitas para enfocar correctamente."
+    },
+    {
+      "question": "¿Las lentes de la visera pueden rayar mis gafas graduadas?",
+      "answer": "No si eliges un diseño con visera profunda tipo OptiVISOR que mantiene varios centímetros de separación al abatirse. Ten cuidado únicamente con las lupas tipo gafa con lentes intercambiables muy pegadas al rostro."
+    },
+    {
+      "question": "¿Qué aumento es más cómodo si llevo gafas progresivas?",
+      "answer": "Un aumento moderado de 2x (4 dioptrías) o 2.5x (5 dioptrías) con 20 a 25 cm de distancia focal es el más sencillo de adaptar sin mareos al mirar por la parte superior de las lentes progresivas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

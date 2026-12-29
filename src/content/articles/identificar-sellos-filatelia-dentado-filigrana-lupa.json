@@ -1,0 +1,190 @@
+{
+  "id": 142,
+  "slug": "identificar-sellos-filatelia-dentado-filigrana-lupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Cómo Examinar Sellos en Filatelia: Trama, Dentado y Repintes",
+  "metaDescription": "Qué aumentos (8x–15x), lupa cuentahílos e iluminación UV emplear para detectar reengomados, roturas invisibles y variedades de impresión.",
+  "primaryKeyword": "como examinar sellos filatelia con lupa",
+  "secondaryKeywords": [
+    "como examinar sellos filatelia con lupa guia",
+    "como examinar sellos filatelia con lupa explicacion",
+    "como examinar sellos filatelia con lupa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como examinar sellos filatelia con lupa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "4x–6x (inspección general) y 10x–15x (trama/repintes)",
+    "workingDistanceMm": "15 mm – 35 mm según aumento del triplete",
+    "lensType": "Lupa triplete acromática aplática (sin distorsión en bordes)",
+    "illumination": "Luz natural rasante + lámpara UV 365 nm",
+    "outputOrMount": "Lupa de mano plegable o cuentahílos con base"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1044,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para examinar sellos en filatelia necesitas dos niveles de aumento: una lupa de 4x–6x para revisar centrado y cancelaciones completas, y un triplete acromático de 10x para analizar fibras del papel, bordes de perforación, reengomados y trazos de plancha. Combínala con luz rasante, un odontómetro para medir el dentado y una lámpara UV de 365 nm para detectar reparaciones y blanqueadores.",
+  "comparisonTable": {
+    "caption": "Qué aumento y herramienta óptica usar en cada inspección filatélica",
+    "headers": [
+      "Elemento del sello",
+      "Aumento ideal",
+      "Tipo de lupa / herramienta",
+      "Qué buscas exactamente"
+    ],
+    "rows": [
+      [
+        "Centrado, márgenes y matasellos",
+        "3x – 6x",
+        "Lupa de lectura o doblete amplio",
+        "Márgenes iguales, falsificación de fecha o tinta"
+      ],
+      [
+        "Trama, variedades y retoques",
+        "10x",
+        "Triplete acromático (18–21 mm)",
+        "Huecograbado vs litografía, roturas de plancha, repintes"
+      ],
+      [
+        "Dentado y perforaciones",
+        "8x – 10x + odontómetro",
+        "Lupa cuentahílos o regla calibrada",
+        "Dientes cortos, añadidos o reperforados falsos"
+      ],
+      [
+        "Fibras, reparaciones y goma",
+        "10x + Luz rasante / UV 365 nm",
+        "Triplete + linterna UV onda larga",
+        "Adelgazamientos (fines), goma nueva sobre dientes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Estándar Filatélico",
+      "bestFor": "Inspeccionar planchas grabadas, fibras de papel y dientes sin aberración cromática",
+      "category": "Lupa triplete 10x (21 mm)",
+      "magnificationSpec": "10x reales",
+      "workingDistanceSpec": "~20 – 25 mm",
+      "priceRange": "38 – 52 € / $39 – $49",
+      "keySpecs": [
+        "Lente triplete de 21 mm de diámetro completamente acromática",
+        "Recubrimiento antirreflejo sobre vidrio óptico de alta transparencia",
+        "Carcasa metálica negra mate que elimina brillos parásitos"
+      ],
+      "pros": [
+        "Campo visual muy amplio para ser un 10x (21 mm)",
+        "Bordes planos sin curvatura ni halos de color en líneas finas"
+      ],
+      "cons": [
+        "No lleva luz LED integrada; requiere buena lámpara de mesa"
+      ],
+      "analysis": "La BelOMO 10x Triplet es la lupa favorita de muchos filatelistas y numismáticos porque su lente de 21 mm ofrece una nitidez de borde a borde imposible en lupas baratas de plástico o dobletes simples. Permite distinguir al instante entre una impresión calcográfica (tinta con relieve) y una litográfica plana.",
+      "queryES": "BelOMO 10x Triplet lupa",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Óptica Histórica",
+      "bestFor": "Coleccionistas que buscan máxima compacidad y precisión óptica estadounidense",
+      "category": "Lupa Hastings Triplet 10x",
+      "magnificationSpec": "10x reales",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "48 – 65 € / $45 – $59",
+      "keySpecs": [
+        "Diseño óptico Hastings de tres lentes cementadas",
+        "Distancia focal fija de 25 mm muy cómoda",
+        "Chasis metálico plegable ultracompacto de bolsillo"
+      ],
+      "pros": [
+        "Cero distorsión geométrica al revisar retículas o dentados",
+        "Construcción metálica eterna para llevar a ferias y subastas"
+      ],
+      "cons": [
+        "Diámetro de lente algo menor (~15,8 mm) que la BelOMO"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x es un clásico en mesas de subastas y peritaje filatélico. Su diseño de tres elementos cementados corrige tanto el color como la esfericidad, lo que evita que las líneas rectas de un marco de sello parezcan curvadas en los extremos.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x lupa",
+      "queryUS": "Bausch & Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-10x-triplete-es-clave",
+      "heading": "Por qué 10x en triplete es el aumento perfecto (y por qué 30x empeora)",
+      "level": 2,
+      "paragraphs": [
+        "Quien empieza en filatelia suele comprar una lupa barata de 30x o 40x pensando que verá más defectos. En la práctica, las lupas de mano por encima de 15x tienen un campo minúsculo, una profundidad de campo de apenas décimas de milímetro y producen dolor de cabeza al menor movimiento de la mano.",
+        "Un buen triplete acromático de 10x abarca de una sola mirada la esquina completa de un sello o una cifra de valor, manteniendo planos los bordes sin halos azules ni amarillos. Esa corrección óptica es vital para distinguir sobrecargas falsas, puntos secretos en sellos clásicos o el trazo característico de cada sistema de impresión."
+      ],
+      "bullets": [
+        "Calcografía (huecograbado): la tinta forma un ligero relieve físico sobre el papel y los bordes son nítidos.",
+        "Tipografía: se aprecia un leve hundimiento del papel en los trazos oscuros por la presión del molde.",
+        "Litografía / Offset: la tinta queda completamente plana y los bordes de los puntos de trama son uniformes."
+      ]
+    },
+    {
+      "id": "detectar-reengomados-y-repintes",
+      "heading": "Cómo detectar reengomados, dientes añadidos y repintes",
+      "level": 2,
+      "paragraphs": [
+        "En sellos nuevos de alto valor, los falsificadores suelen aplicar goma nueva sobre ejemplares lavados (reengomado) o reparar dientes rotos con pulpa de papel. Coloca el sello boca abajo sobre una cartulina negra y obsérvalo con tu lupa 10x inclinando una luz blanca rasante casi paralela a la mesa.",
+        "En un sello original, la goma termina justo en el borde del papel antes del corte de los dientes. Si ves gotas o brillo de goma invadiendo las fibras peludas de la punta de los dientes, es señal clara de reengomado posterior a la perforación. Con la misma luz rasante sobre la cara impresa delatarás repintes que tapan raspaduras o restos de matasellos."
+      ],
+      "callout": {
+        "label": "Prueba rápida de luz transmitida",
+        "text": "Para localizar adelgazamientos ocultos (\"fines\" por haber arrancado mal una charnela), coloca el sello sobre una mesa de luz fría o frente a una ventana usando pinzas de pala ancha: las zonas finas brillan mucho más que el resto del papel."
+      }
+    },
+    {
+      "id": "dentado-odontometro-y-filigrana",
+      "heading": "Medición de dentado (odontómetro) y búsqueda de filigranas",
+      "level": 2,
+      "paragraphs": [
+        "Dos sellos idénticos a simple vista pueden valer 1 euro o 500 euros según su dentado (número de perforaciones en 20 mm). Usa un odontómetro plástico o metálico transparente junto con una lupa cuentahílos de 8x–10x apoyada encima para alinear los puntos sin error de paralaje.",
+        "Para ver marcas de agua (filigranas) que no se distinguen a contraluz, coloca el sello boca abajo en una cubeta negra de filatelia y aplica un par de gotas de líquido detector de filigranas (bencina rectificada pura o fluido específico sin residuos). El papel se vuelve temporalmente translúcido y el dibujo de la filigrana resalta en negro bajo la lupa."
+      ]
+    },
+    {
+      "id": "papel-de-la-luz-uv",
+      "heading": "Uso de la lámpara UV de 365 nm y 254 nm",
+      "level": 3,
+      "paragraphs": [
+        "Una linterna ultravioleta de onda larga (365 nm) revela al instante papeles blanqueados químicamente, pegamentos modernos en reparaciones invisibles a luz normal y sellos con bandas fluorescentes. Para sellos modernos con etiquetado fosforescente (como emisiones de EE. UU. o Reino Unido), necesitarás además onda corta (254 nm) usando gafas protectoras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una lupa cuentahílos plegable para filatelia?",
+      "answer": "Sí, es muy práctica sobre la mesa porque deja las dos manos libres para manejar las pinzas y el odontómetro, manteniendo siempre la distancia focal exacta sobre el álbum o la cubeta."
+    },
+    {
+      "question": "¿Por qué no debo tocar los sellos con los dedos al usar la lupa?",
+      "answer": "La grasa natural y la humedad de los dedos dejan huellas permanentes en la goma trasera y pueden manchar papeles antiguos. Usa siempre pinzas filatélicas de punta plana o redondeada."
+    },
+    {
+      "question": "¿Es mejor una lupa con luz LED integrada o sin luz?",
+      "answer": "Para filatelia suelen preferirse tripletes sin LED incorporado (como BelOMO o Bausch & Lomb) combinados con un flexo orientable, porque la luz fija del aro de una lupa aplana las sombras y dificulta ver el relieve de la tinta o los repintes en ángulo rasante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

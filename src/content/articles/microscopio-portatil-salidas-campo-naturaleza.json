@@ -1,0 +1,191 @@
+{
+  "id": 234,
+  "slug": "microscopio-portatil-salidas-campo-naturaleza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-usb-wifi-portatiles",
+  "title": "Guía para Usar un Microscopio Portátil en Salidas de Campo",
+  "metaDescription": "Qué llevar en tu kit de campo (pinzas, placas, pilas, toallitas) y cómo observar insectos vivos, musgos y arenas sin dañar el entorno.",
+  "primaryKeyword": "usar microscopio portatil en el campo",
+  "secondaryKeywords": [
+    "usar microscopio portatil en el campo guia",
+    "usar microscopio portatil en el campo explicacion",
+    "usar microscopio portatil en el campo consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre usar microscopio portatil en el campo con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Plugable USB2-MICRO-250X",
+    "Dino-Lite AM2111"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 250x en campo (USB / Wi-Fi / Óptico bolsillo)",
+    "workingDistanceMm": "Contacto directo a 40 mm según aumento",
+    "lensType": "Cámara CMOS portátil o microscopio óptico de mano",
+    "illumination": "Anillo LED regulable alimentado por USB/móvil o pila",
+    "outputOrMount": "Conexión OTG a smartphone, portátil o uso autónomo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar un microscopio portátil en salidas de campo, prepara un kit ligero con pinzas blandas, placas de Petri plásticas, paños de microfibra y batería externa si es USB/Wi-Fi. Apoya el cono del microscopio sobre una libreta o roca plana para evitar temblores, trabaja a la sombra para controlar la luz y devuelve los insectos vivos a su hábitat.",
+  "comparisonTable": {
+    "caption": "Componentes esenciales del kit de campo según el tipo de muestra natural",
+    "headers": [
+      "Elemento del kit",
+      "Función principal",
+      "Muestras ideales",
+      "Consejo práctico en ruta"
+    ],
+    "rows": [
+      [
+        "Placa de Petri acrílica / tapa",
+        "Contener muestras sin aplastarlas",
+        "Insectos vivos, arenas y semillas",
+        "El plástico no se rompe en la mochila"
+      ],
+      [
+        "Pinzas entomológicas blandas",
+        "Mover hojas, musgo o escarabajos",
+        "Botánica e insectos pequeños",
+        "Evita apretar alas o antenas frágiles"
+      ],
+      [
+        "Cuentagotas y portaobjetos",
+        "Tomar gotas de charca o rocío",
+        "Algas, larvas y polen húmedo",
+        "Lleva 2–3 de plástico o en caja rígida"
+      ],
+      [
+        "Libreta rígida o tabla base",
+        "Crear mesa plana sobre el suelo",
+        "Todo tipo de observaciones",
+        "Elimina el temblor de la mano al aire"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plugable USB2-MICRO-250X",
+      "badge": "Campo con Portátil/Android",
+      "bestFor": "Excursiones escolares y naturalistas que graban fotos en tablet o portátil",
+      "category": "Microscopio digital USB portátil",
+      "magnificationSpec": "10x – 250x efectivos (óptico + digital)",
+      "workingDistanceSpec": "Contacto directo hasta 30 mm",
+      "priceRange": "38 – 48 € / $39 – $45",
+      "keySpecs": [
+        "Sensor de 2 MP reales con carcasa flexible y base de ventosa",
+        "Anillo LED regulable con botón táctil superior de captura",
+        "Funciona sin baterías propias alimentado por USB/OTG"
+      ],
+      "pros": [
+        "Ligero y fácil de apoyar directamente sobre cortezas de árboles o rocas",
+        "Precio contenido sin miedo a ensuciarlo en el monte"
+      ],
+      "cons": [
+        "Requiere cable conectado a portátil o móvil Android con OTG"
+      ],
+      "analysis": "El Plugable USB2-MICRO-250X es un clásico en salidas educativas porque su cono frontal transparente permite apoyarlo directamente sobre el tronco de un árbol o una hoja sin necesidad de llevar un trípode pesado.",
+      "queryES": "Plugable USB2-MICRO-250X microscopio",
+      "queryUS": "Plugable USB2-MICRO-250X digital microscope"
+    },
+    {
+      "name": "Dino-Lite AM2111",
+      "badge": "Robusto Profesional",
+      "bestFor": "Biólogos, geólogos y estudios de campo exigentes con óptica superior",
+      "category": "Microscopio digital USB profesional",
+      "magnificationSpec": "10x – 70x y 200x continuos",
+      "workingDistanceSpec": "10 mm – 50 mm según aumento",
+      "priceRange": "110 – 145 € / $109 – $135",
+      "keySpecs": [
+        "Óptica calibrable con anillo de bloqueo de enfoque",
+        "Carcasa reforzada resistente al polvo y uso intenso en exteriores",
+        "Software DinoCapture muy fiable para medir arenas y esporas"
+      ],
+      "pros": [
+        "Imagen mucho más limpia y fiel en colores naturales de plantas e insectos",
+        "El bloqueo de enfoque evita que se mueva dentro de la mochila"
+      ],
+      "cons": [
+        "No tiene Wi-Fi integrado; requiere cable USB"
+      ],
+      "analysis": "Para trabajo de campo serio en botánica, entomología o geología, el Dino-Lite AM2111 destaca por su fidelidad cromática bajo luz mixta de exterior y su robustez mecánica frente a modelos genéricos frágiles.",
+      "queryES": "Dino-Lite AM2111 microscopio USB",
+      "queryUS": "Dino-Lite AM2111 basic digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparar-kit-campo-ligero",
+      "heading": "Qué meter en tu estuche de campo (sin cargar peso inútil)",
+      "level": 2,
+      "paragraphs": [
+        "En una ruta de senderismo o práctica escolar no hace falta cargar con un maletín de laboratorio. Todo el material necesario cabe en una bolsa con cremallera de 20x15 cm dentro de la mochila.",
+        "El truco está en sustituir el vidrio frágil por plástico transparente ligero y llevar elementos de sujeción rápida para que el viento no te vuele una hoja o un pétalo mientras intentas enfocar."
+      ],
+      "bullets": [
+        "Dos placas de Petri de plástico (sirven como mini mesa limpia y para tapar insectos sin aplastarlos).",
+        "Pinzas de punta blanda o pincel fino húmedo para recoger polen o escarabajos pequeños.",
+        "Cinta adhesiva transparente: ideal para pegar granos de arena o esporas de helecho y observarlas quietas.",
+        "Toallitas secas de microfibra y pilas de repuesto (o powerbank si usas microscopio Wi-Fi)."
+      ]
+    },
+    {
+      "id": "como-estabilizar-en-naturaleza",
+      "heading": "Cómo enfocar sin temblores sobre hierba, rocas o troncos",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de la microscopía de campo a más de 50x es el pulso de la mano y la brisa. Si intentas sostener un microscopio USB o de bolsillo en el aire sobre una flor que se mueve con el viento, la imagen será un borrón constante.",
+        "Apoya siempre el borde del cono transparente del microscopio sobre una libreta de campo de tapa dura o sobre la propia placa de Petri cerrada. Si observas líquenes o corteza directamente en un árbol, apoya el canto de tu mano izquierda contra el tronco y sujeta el microscopio con ambas manos formando un trípode humano."
+      ]
+    },
+    {
+      "id": "controlar-luz-solar-exterior",
+      "heading": "El sol directo frente a la sombra abierta",
+      "level": 2,
+      "paragraphs": [
+        "Aunque parezca contradictorio, el sol directo de mediodía es pésimo para usar un microscopio portátil en el campo. La luz solar intensa crea reflejos durísimos en las hojas cerosas y en los caparazones de insectos, además de impedir ver bien la pantalla del móvil o del portátil.",
+        "Colócate siempre a la sombra de un árbol o haz sombra con tu propio cuerpo sobre la muestra. De ese modo, el anillo LED regulable del microscopio tomará el control de la iluminación con un ángulo constante y colores fieles."
+      ],
+      "callout": {
+        "label": "Respeto al entorno",
+        "text": "Si colocas un insecto vivo en un bote o placa de Petri para observarlo, no lo dejes al sol ni más de 3 o 4 minutos encerrado: el calor del plástico y de los LED puede matarlo. Devuélvelo a la misma planta donde lo encontraste."
+      }
+    },
+    {
+      "id": "muestras-faciles-para-empezar",
+      "heading": "Cinco muestras fascinantes fáciles de encontrar en cualquier ruta",
+      "level": 3,
+      "paragraphs": [
+        "Si sales con niños o estás probando tu equipo por primera vez, busca el envés de las hojas de helecho (lleno de soros con esporas), musgo húmedo sobre piedras, granos de arena de playa o río, flores de diente de león y plumas caídas. Todas se mantienen quietas, resisten bien la observación y muestran estructuras espectaculares entre 40x y 150x."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor un microscopio Wi-Fi o uno USB con cable para salir al campo?",
+      "answer": "El Wi-Fi es más cómodo para no tropezar con cables y funciona tanto en iPhone como en Android, pero depende de su propia batería interna. El USB con cable OTG es más ligero y no se queda sin batería mientras tu móvil o portátil tenga carga."
+    },
+    {
+      "question": "¿Sirve un microscopio portátil de campo para ver microorganismos en agua de charca?",
+      "answer": "Con aumentos reales de 100x a 250x en un modelo como el Carson MicroFlip o un buen USB puedes ver larvas de mosquito, pulgas de agua (Daphnia) y algas filamentosas, aunque para bacterias o protozoos diminutos necesitarás un microscopio biológico óptico."
+    },
+    {
+      "question": "¿Cómo evito que se empañe la lente por la mañana en el campo?",
+      "answer": "Si sales temprano con frío y humedad, deja que el microscopio se aclimate unos minutos fuera de la funda antes de apoyar el cono sobre musgo o tierra húmeda, y evita respirar directamente sobre el objetivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-usb-wifi-pc-movil",
+    "plugable-usb2-micro-250x",
+    "mejores-microscopios-portatiles-bolsillo",
+    "dino-lite-am2111"
+  ]
+}

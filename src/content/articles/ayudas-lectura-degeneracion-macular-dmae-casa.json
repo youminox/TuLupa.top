@@ -1,0 +1,190 @@
+{
+  "id": 132,
+  "slug": "ayudas-lectura-degeneracion-macular-dmae-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Cómo Adaptar el Rincón de Lectura en Casa para Personas con DMAE",
+  "metaDescription": "Atriles inclinados, iluminación directa sin reflejos sobre papel satinado, contraste de mesa y pausas visuales recomendadas.",
+  "primaryKeyword": "consejos lectura en casa degeneracion macular",
+  "secondaryKeywords": [
+    "consejos lectura en casa degeneracion macular guia",
+    "consejos lectura en casa degeneracion macular explicacion",
+    "consejos lectura en casa degeneracion macular consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre consejos lectura en casa degeneracion macular con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "MagniPros 3X Página Completa SMD LED",
+    "Eschenbach Mobilux LED 3.5x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2.5x – 5x (lupas ópticas) / 4x – 16x (electrónicas)",
+    "workingDistanceMm": "60 mm – 180 mm según potencia y atril",
+    "lensType": "Lente asférica de alto contraste o Fresnel de página completa",
+    "illumination": "LED direccional de alto contraste (3000K–5000K sin deslumbramiento)",
+    "outputOrMount": "Lupa de mano iluminada o soporte atril inclinado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1089,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Adaptar el rincón de lectura en casa para personas con degeneración macular (DMAE) multiplica la eficacia de cualquier lupa. Combina un atril inclinado a 30–45 grados para evitar fatiga cervical, un flexo de brazo largo colocado por encima del hombro sin reflejar sobre el papel y un tapete oscuro mate que aumente el contraste alrededor de la página.",
+  "comparisonTable": {
+    "caption": "Ajustes clave del entorno doméstico para mejorar la lectura con DMAE",
+    "headers": [
+      "Elemento del rincón",
+      "Configuración recomendada",
+      "Error habitual a evitar",
+      "Beneficio directo"
+    ],
+    "rows": [
+      [
+        "Plano de lectura",
+        "Atril inclinado 30° – 45°",
+        "Leer con el libro plano sobre la mesa",
+        "Mantiene distancia focal constante sin doblar el cuello"
+      ],
+      [
+        "Iluminación",
+        "Flexo LED lateral desde el hombro (4000K–5000K)",
+        "Luz cenital del techo o foco frontal",
+        "Triple contraste en tinta sin reflejo blanco en papel"
+      ],
+      [
+        "Superficie de mesa",
+        "Mantel o tapete oscuro mate",
+        "Mesa de cristal o madera muy brillante",
+        "Elimina deslumbramiento periférico y facilita hallar objetos"
+      ],
+      [
+        "Guía de renglón",
+        "Regla o cartulina negra con ventana (typoscope)",
+        "Seguir líneas densas sin marcador",
+        "Evita saltar de línea con visión excéntrica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Óptica Asférica",
+      "bestFor": "Lectura de prensa, etiquetas, recetas médicas y libros con luz uniforme",
+      "category": "Lupa de mano iluminada baja visión",
+      "magnificationSpec": "3.5x (10 dioptrías) lente asférica 75x50 mm",
+      "workingDistanceSpec": "~100 mm",
+      "priceRange": "75 – 105 € / $85 – $115",
+      "keySpecs": [
+        "Lente asférica PXM con revestimiento antiarañazos Cera-tec",
+        "Incluye 3 filtros acoplables para elegir temperatura de color (cálida, neutra, fría)",
+        "Interruptor deslizante grande y fácil de palpar sin mirar"
+      ],
+      "pros": [
+        "Nitidez limpia hasta los bordes sin deformar las letras",
+        "Regulación de tono de luz útil para reducir deslumbramiento en DMAE"
+      ],
+      "cons": [
+        "Campo pensado para leer columnas o frases, no páginas enteras"
+      ],
+      "analysis": "La Eschenbach Mobilux LED 3.5x (10D) es una de las ayudas ópticas más recetadas por optometristas de baja visión. Su lente asférica rectangular aprovecha mejor el espacio horizontal de los renglones que una lupa redonda tradicional, y los filtros de color intercambiables permiten suavizar el blanco del papel si la persona sufre fotofobia.",
+      "queryES": "Eschenbach Mobilux LED 3.5x lupa",
+      "queryUS": "Eschenbach Mobilux LED 3.5x 10D magnifier"
+    },
+    {
+      "name": "MagniPros 3X Página Completa SMD LED",
+      "badge": "Página Completa",
+      "bestFor": "Estadios iniciales de DMAE o lectura relajada de novelas sin mover tanto la lupa",
+      "category": "Lupa de página completa con LED",
+      "magnificationSpec": "3x (óptico aprox. 1.8x–2x en área completa)",
+      "workingDistanceSpec": "100 mm – 140 mm",
+      "priceRange": "20 – 30 € / $22 – $32",
+      "keySpecs": [
+        "Lámina Fresnel rígida de grado óptico tamaño página",
+        "Marco con 12 LED SMD regulables en intensidad",
+        "Muy ligera para sostener o apoyar sobre un atril"
+      ],
+      "pros": [
+        "Permite abarcar párrafos enteros de un vistazo",
+        "Iluminación perimetral uniforme a un precio accesible"
+      ],
+      "cons": [
+        "En DMAE avanzada suele quedarse corta de aumento frente a 3.5x–5x"
+      ],
+      "analysis": "Cuando la pérdida de agudeza central aún es moderada, la MagniPros 3X de página completa resulta muy cómoda sobre un atril porque ilumina todo el libro de manera uniforme y reduce el movimiento constante de muñeca.",
+      "queryES": "MagniPros 3X lupa pagina completa LED",
+      "queryUS": "MagniPros 3X full page magnifier LED"
+    }
+  ],
+  "sections": [
+    {
+      "id": "luz-sin-reflejos-papel-satinado",
+      "heading": "Cómo colocar la luz para ganar contraste sin deslumbrar",
+      "level": 2,
+      "paragraphs": [
+        "Las personas con degeneración macular asociada a la edad (DMAE) necesitan entre dos y tres veces más luz sobre el texto que un ojo joven, pero al mismo tiempo son mucho más sensibles al deslumbramiento. Si pones una bombilla potente justo delante de la cara o bajo una lámpara de techo, la luz rebota en el papel satinado de las revistas y borra las letras.",
+        "La posición óptima es un flexo de cuello flexible situado por detrás y por encima del hombro (del lado del ojo con mejor agudeza visual si hay diferencia entre ambos), apuntando en ángulo de 45 grados hacia el libro. De ese modo el haz ilumina la tinta y el reflejo especular rebota hacia fuera, lejos de los ojos."
+      ],
+      "bullets": [
+        "Usa bombillas LED de 4000K (neutro) o 5000K (día) con alto CRI (>90) y cero parpadeo.",
+        "Evita pantallas de lámpara transparentes donde se vea el diodo LED directamente.",
+        "Si el libro tiene papel muy brillante, inclínalo ligeramente en un atril para desviar el reflejo."
+      ]
+    },
+    {
+      "id": "atril-inclinado-y-distancia-focal",
+      "heading": "Por qué un atril inclinado cambia por completo la lectura con lupa",
+      "level": 2,
+      "paragraphs": [
+        "Cuanto mayor es el aumento de una lupa óptica (3.5x, 5x o 7x), más cerca hay que mantener el papel de la lente y de los ojos. Si el libro descansa plano sobre la mesa, la persona acaba doblando el cuello hacia abajo en una postura agotadora que limita la lectura a diez minutos.",
+        "Un atril regulable inclinado entre 30 y 45 grados eleva el texto hacia la línea natural de la mirada y mantiene una distancia fija entre el papel y la lupa. Esto también ayuda a quienes tienen temblor leve en las manos, ya que pueden apoyar la muñeca o una lupa con soporte directamente sobre la base del atril."
+      ]
+    },
+    {
+      "id": "contraste-mesa-y-typoscope",
+      "heading": "Contraste en la mesa y el truco del marcador negro (typoscope)",
+      "level": 2,
+      "paragraphs": [
+        "Colocar un mantel individual o tapete de goma mate en color negro, azul marino o verde oscuro sobre la mesa elimina reflejos residuales de la madera barnizada y crea un marco claro alrededor de los folios blancos.",
+        "Para leer columnas de periódico o facturas sin perder el renglón al usar visión excéntrica (mirar ligeramente por encima o al lado de la mancha central), funciona muy bien un typoscope: una cartulina negra mate con una ranura rectangular recortada que deja ver únicamente dos o tres líneas de texto cada vez, bloqueando el blanco brillante del resto de la hoja."
+      ],
+      "callout": {
+        "label": "Pausas visuales recomendadas",
+        "text": "En DMAE, forzar sesiones largas de golpe agota la retina y reduce la nitidez temporalmente. Es mucho más efectivo leer en bloques de 15 a 20 minutos, descansar 5 minutos mirando a lo lejos y retomar."
+      }
+    },
+    {
+      "id": "cuando-pasar-a-lupa-electronica",
+      "heading": "¿Cuándo conviene dar el salto a una lupa electrónica con pantalla?",
+      "level": 3,
+      "paragraphs": [
+        "Si incluso con buena luz, atril y una lupa óptica de 5x–6x cuesta distinguir las palabras o el campo de lectura se vuelve demasiado estrecho (solo dos o tres letras a la vez), es el momento de valorar una lupa electrónica portátil o de sobremesa. Estas permiten ampliar hasta 16x–20x y activar el modo de alto contraste (letras amarillas o blancas sobre fondo negro), que elimina por completo el deslumbramiento del papel blanco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué color de luz es mejor para leer con degeneración macular?",
+      "answer": "La mayoría de personas con DMAE leen mejor con luz blanca neutra o fría (4000K–5000K) porque maximiza el contraste entre la tinta negra y el papel, aunque quienes sufren fotofobia intensa suelen preferir luz cálida (3000K) o filtros amarillos."
+    },
+    {
+      "question": "¿Por qué una lupa de 10x no sirve para leer un libro entero?",
+      "answer": "A 10x el diámetro de la lente es muy pequeño (unos 20–25 mm) y solo caben unas pocas letras en el campo visual. Para lectura continua se recomiendan entre 2.5x y 5x en lupas ópticas, o pasar a lupa electrónica si hace falta más aumento."
+    },
+    {
+      "question": "¿Ayuda aumentar el tamaño de letra en una tablet o e-reader?",
+      "answer": "Sí, mucho. Los lectores electrónicos con tinta electrónica mate y luz frontal regulable (o tablets en modo fondo negro con texto blanco/amarillo grande) suelen resultar más cómodos que el papel impreso en DMAE."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

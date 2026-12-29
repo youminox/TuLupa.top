@@ -1,0 +1,199 @@
+{
+  "id": 120,
+  "slug": "resolucion-sensor-cmos-megapixeles-microscopio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Resolución de Sensor CMOS y Megapíxeles en Microscopios Digitales",
+  "metaDescription": "Por qué un sensor Sony IMX nativo de 4 MP o 8 MP supera a cámaras interpoladas de 48 MP: tamaño de píxel, rango dinámico y nitidez real.",
+  "primaryKeyword": "resolucion sensor cmos microscopio digital",
+  "secondaryKeywords": [
+    "resolucion sensor cmos microscopio digital guia",
+    "resolucion sensor cmos microscopio digital explicacion",
+    "resolucion sensor cmos microscopio digital consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre resolucion sensor cmos microscopio digital con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Depende de óptica + tamaño de píxel CMOS",
+    "workingDistanceMm": "15 mm – 220 mm según lente objetivo",
+    "lensType": "Sensor CMOS retroiluminado (2 MP, 4 MP u 8 MP nativos)",
+    "illumination": "Luz reflejada LED regulable",
+    "outputOrMount": "HDMI 1080p / 4K, USB 3.0 o pantalla IPS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1079,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un microscopio digital importan los megapíxeles nativos del sensor CMOS y el tamaño físico de cada píxel, no las cifras infladas de 24 MP o 48 MP interpolados por software. Un sensor nativo de 2 MP (1080p), 4 MP o 8 MP (4K) con buena sensibilidad y bajo ruido ofrece mucha más nitidez y fluidez real en soldadura o numismática.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre resoluciones nativas reales y resoluciones interpoladas",
+    "headers": [
+      "Especificación de sensor",
+      "Resolución nativa real",
+      "Uso en vídeo HDMI",
+      "Comportamiento con poca luz",
+      "Valor real en taller"
+    ],
+    "rows": [
+      [
+        "1080p nativo (2 MP reales)",
+        "1920 × 1080 px",
+        "Fluido a 30–60 fps",
+        "Bueno si el píxel es >= 2,8 µm",
+        "Suficiente para pantallas de 7\"–10\""
+      ],
+      [
+        "UHD / 4 MP nativos",
+        "2560 × 1440 / 2688 × 1520",
+        "Muy nítido a 60 fps en 1080p/2K",
+        "Excelente equilibrio detalle/luz",
+        "Punto dulce en monitores de 24\""
+      ],
+      [
+        "4K real (8 MP Sony IMX)",
+        "3840 × 2160 px",
+        "Máximo detalle (30 fps 4K / 60 fps FHD)",
+        "Requiere buena luz LED en mesa",
+        "Ideal para inspección y fotografía"
+      ],
+      [
+        "\"48 MP\" interpolados",
+        "2 MP estirados por software",
+        "Igual o peor que 1080p básico",
+        "Ruido alto y bordes lavados",
+        "Marketing engañoso sin detalle extra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Equilibrio 10,1\" IPS",
+      "bestFor": "Trabajar directamente sobre pantalla IPS amplia con sensor limpio sin interpolación excesiva",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x marketing (~180x óptico efectivo)",
+      "workingDistanceSpec": "20 mm – 160 mm",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Panel IPS de 10,1 pulgadas con buena reproducción cromática",
+        "Salida HDMI 1080p estable para monitor auxiliar",
+        "Columna alta de 260 mm con base amplia"
+      ],
+      "pros": [
+        "Imagen limpia en su pantalla nativa sin depender de PC",
+        "Excelente relación entre tamaño de píxel y luminosidad"
+      ],
+      "cons": [
+        "No es 4K nativo en grabación de vídeo"
+      ],
+      "analysis": "El TOMLOV DM9 Max demuestra que un sensor bien ajustado a la resolución nativa de su panel IPS de 10,1 pulgadas rinde mucho mejor en el día a día que modelos baratos que presumen de decenas de megapíxeles interpolados.",
+      "queryES": "TOMLOV DM9 Max microscopio digital",
+      "queryUS": "TOMLOV DM9 Max digital microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "Sensor UHD Real",
+      "bestFor": "Conectar a monitores externos de 24–27 pulgadas exigiendo máxima definición",
+      "category": "Microscopio digital HDMI UHD",
+      "magnificationSpec": "Hasta 270x en monitor 27\"",
+      "workingDistanceSpec": "50 mm – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Sensor CMOS UHD de 4 MP reales con gran rango dinámico",
+        "Salida HDMI 2160p y 1080p a 60 fps",
+        "Óptica de larga distancia con filtro UV"
+      ],
+      "pros": [
+        "Mantiene bordes afilados al proyectar sobre pantallas grandes",
+        "Control sobresaliente de reflejos en soldadura brillante"
+      ],
+      "cons": [
+        "Su pantalla integrada en el chasis es de 7 pulgadas"
+      ],
+      "analysis": "El Andonstar AD407 Pro aprovecha un sensor de 4 MP reales combinado con una óptica superior para entregar vídeo a 60 fps sin estelas ni pixelación en monitores grandes.",
+      "queryES": "Andonstar AD407 Pro microscopio",
+      "queryUS": "Andonstar AD407 Pro microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nativos-vs-interpolados",
+      "heading": "Megapíxeles nativos vs interpolados: cómo detectar el truco en la ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común ver microscopios digitales de menos de 70 euros anunciando \"12 MP\", \"24 MP\" o incluso \"48 MP\" en el título de Amazon. En la enorme mayoría de esos equipos, el sensor físico CMOS montado dentro del objetivo es de apenas 2 megapíxeles (1920 × 1080) o 3 megapíxeles.",
+        "Cuando disparas una foto en la tarjeta microSD, el procesador interno inventa píxeles intermedios mediante interpolación matemática para generar un archivo enorme de 8000 × 6000 píxeles. Ese archivo pesa más en la tarjeta, pero no contiene ni un micrómetro adicional de información óptica: solo suaviza los bordes o añade ruido digital."
+      ],
+      "bullets": [
+        "Señal de alarma: si graba vídeo máximo a 1080p 30 fps pero promete fotos de 24 MP, la foto es interpolada.",
+        "Dato fiable: busca la resolución nativa del sensor (ej. Sony IMX335 de 5 MP o IMX415 de 8 MP).",
+        "En vídeo en directo por HDMI, casi todo ocurre a 1080p (2 MP) o 4K (8,3 MP)."
+      ]
+    },
+    {
+      "id": "tamano-pixel-y-rango-dinamico",
+      "heading": "Por qué el tamaño de píxel y el rango dinámico valen más que los megapíxeles",
+      "level": 2,
+      "paragraphs": [
+        "En microscopía, capturar luz limpia es tan crítico como tener píxeles. Si metes 16 millones de fotodiodos en un chip diminuto de 1/3\", cada píxel individual resulta minúsculo (cercano a 1,1 micras) y recoge muy pocos fotones. El resultado en una placa electrónica oscura es imagen con grano, colores apagados y pérdida de fluidez.",
+        "Por el contrario, un sensor moderno retroiluminado (BSI) de 2 MP, 4 MP o 5 MP con píxeles más grandes (de 2,0 a 2,9 micras) ofrece un rango dinámico muy superior. Esto significa que puedes ver al mismo tiempo la textura de una pista de cobre en sombra y el brillo metálico de una gota de estaño sin que la imagen se queme por completo."
+      ],
+      "callout": {
+        "label": "Regla para microsoldadura",
+        "text": "Para soldar en directo frente a un monitor, prioriza 60 fotogramas por segundo (fps) limpios en 1080p o 2K antes que un modo 4K lento a 24 fps con retardo al mover el cautín."
+      }
+    },
+    {
+      "id": "limite-difraccion-optica",
+      "heading": "El cuello de botella óptico: cuando la lente limita al sensor",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si conectaras un sensor de 20 megapíxeles reales detrás de una lente plástica barata, la imagen seguiría viéndose blanda. La nitidez final de un microscopio digital depende de la cadena completa: calidad de la lente objetivo, precisión del enfoque mecánico, iluminación sin reflejos y capacidad del sensor CMOS.",
+        "Aumentar la resolución del sensor solo aporta detalle real si los elementos de vidrio de la lente tienen suficiente poder de resolución para proyectar líneas finas sobre esos píxeles."
+      ]
+    },
+    {
+      "id": "que-resolucion-necesitas-segun-uso",
+      "heading": "Qué resolución real elegir según tu pantalla y tarea",
+      "level": 3,
+      "paragraphs": [
+        "Si vas a trabajar únicamente en la pantalla integrada de 7 pulgadas del propio microscopio, un buen sensor de 2 MP nativos (1080p) iguala o supera la resolución física del panel LCD. Si conectas el equipo por HDMI a un monitor de escritorio de 24 o 27 pulgadas, o si necesitas hacer recortes digitales en fotografía numismática y biológica, dar el salto a un sensor nativo de 4 MP u 8 MP (4K real) marca una diferencia visible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un sensor de 48 MP en un microscopio de 100 euros es real?",
+      "answer": "No. Se trata de interpolación por software a partir de un sensor físico mucho más pequeño (normalmente de 2 MP a 5 MP reales). Nunca mejora la nitidez real."
+    },
+    {
+      "question": "¿Por qué los sensores Sony IMX tienen tanta fama en microscopios?",
+      "answer": "La serie Sony STARVIS / IMX combina estructura retroiluminada con buena sensibilidad y bajo ruido en poca luz, lo que evita zonas quemadas en metales y ofrece colores más fieles."
+    },
+    {
+      "question": "¿Es mejor 1080p a 60 fps o 4K a 30 fps para soldar?",
+      "answer": "Para soldar en tiempo real suele ser más cómodo 1080p o 1440p a 60 fps porque el movimiento de las pinzas y la punta del soldador se ve fluido y sin latencia."
+    },
+    {
+      "question": "¿Afecta el tamaño del sensor al aumento que veo en pantalla?",
+      "answer": "Sí. A igualdad de lente, un sensor físicamente más pequeño recorta una porción menor de la imagen proyectada, lo que produce un encuadre más cerrado (mayor aumento aparente)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

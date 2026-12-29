@@ -1,0 +1,233 @@
+{
+  "id": 73,
+  "slug": "eschenbach-smartlux-digital",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Eschenbach Smartlux Digital (5\"): Análisis de la Lupa Electrónica",
+  "metaDescription": "Evaluamos la lupa electrónica portátil Eschenbach Smartlux Digital de 5\" con 5 modos de alto contraste, pie abatible de escritura y botones táctiles intuitivos.",
+  "primaryKeyword": "eschenbach smartlux digital",
+  "secondaryKeywords": [
+    "smartlux digital 5 pulgadas opiniones",
+    "lupa electronica eschenbach",
+    "smartlux baja vision analisis",
+    "smartlux precio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir eschenbach smartlux digital con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Eschenbach Smartlux Digital 5",
+    "Eschenbach Visolux Digital HD 7",
+    "HumanWare Explore 5"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "5x, 7x, 9x y 12x (en modo apoyo sobre página)",
+    "workingDistanceMm": "Apoyo directo sobre el texto o hasta ~15 cm en mano",
+    "lensType": "Cámara digital centrada + pantalla LCD antirreflejo de 5\"",
+    "illumination": "Doble LED integrado desconectable para pantallas",
+    "outputOrMount": "Pie abatible de 2 posiciones (lectura y escritura)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1487,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eschenbach Smartlux Digital de 5 pulgadas es una lupa electrónica portátil pensada específicamente para personas mayores o con baja visión (DMAE, cataratas, glaucoma) que necesitan máxima sencillez de uso. Sus botones táctiles grandes, el pie abatible con posición para firmar y los 5 modos de alto contraste la convierten en una referencia muy fiable, aunque frente a la Visolux Digital HD 7 o la HumanWare Explore 5 ofrece menor rango de zoom máximo.",
+  "comparisonTable": {
+    "caption": "Eschenbach Smartlux Digital frente a otras lupas electrónicas de gama médica",
+    "headers": [
+      "Modelo",
+      "Pantalla",
+      "Rango de aumento",
+      "Soporte integrado",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "Eschenbach Smartlux Digital 5",
+        "5\" LCD antirreflejo",
+        "5x – 12x (en apoyo)",
+        "Pie abatible lectura + escritura",
+        "Botones táctiles enormes y manejo muy simple"
+      ],
+      [
+        "Eschenbach Visolux Digital HD 7",
+        "7\" HD antirreflejo",
+        "2x – 22x",
+        "Soporte inclinado + HDMI",
+        "Línea de lectura dinámica y salida a TV"
+      ],
+      [
+        "HumanWare Explore 5",
+        "5\" IPS HD",
+        "2x – 22x",
+        "Mango plegable + pie de apoyo",
+        "Chasis metálico y pantalla IPS de alta nitidez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach Smartlux Digital 5",
+      "badge": "Fácil de usar",
+      "bestFor": "Personas mayores con degeneración macular que buscan botones claros sin menús complejos",
+      "category": "Lupa electrónica portátil 5\"",
+      "magnificationSpec": "5x, 7x, 9x y 12x (hasta 1,7x–12x según distancia)",
+      "workingDistanceSpec": "Apoyo directo sobre papel o mano alzada",
+      "priceRange": "490 – 620 € / $520 – $650",
+      "keySpecs": [
+        "Pantalla TFT LCD mate de 5 pulgadas (12,7 cm) sin reflejos molestos",
+        "5 modos de visualización: color real + 4 de alto contraste",
+        "Pie integrado con dos ángulos: lectura plana y escritura inclinada",
+        "Función de congelación de imagen (guarda hasta 20 capturas)"
+      ],
+      "pros": [
+        "Solo cuatro botones grandes en distinto color y relieve, imposibles de confundir",
+        "Cámara centrada bajo la pantalla que facilita orientarse sobre la línea de texto",
+        "Pie abatible muy estable que permite firmar cheques o hacer crucigramas"
+      ],
+      "cons": [
+        "Aumento máximo limitado a 12x frente a los 22x de modelos más modernos",
+        "Sin salida HDMI ni puerto USB para descargar fotos al ordenador"
+      ],
+      "analysis": "La Eschenbach Smartlux Digital está diseñada desde el punto de vista de la optometría de baja visión: aquí no hay menús ocultos ni pantallas táctiles que confundan a una persona de 80 años. Todo se controla con cuatro botones físicos grandes, de tacto firme y colores diferenciados: encendido, aumento (5x, 7x, 9x, 12x), modo de color y congelación de imagen. Su mayor acierto ergonómico es el pie abatible trasero. Totalmente desplegado, apoya la lupa con una inclinación cómoda sobre el periódico para deslizarla sin que tiemble el pulso; a medio abrir, deja espacio libre debajo para meter un bolígrafo y firmar documentos o rellenar sudokus viendo la punta en tiempo real. Además, permite apagar los LED con una pulsación larga para leer precios en pantallas iluminadas o etiquetas brillantes sin reflejos.",
+      "queryES": "Eschenbach Smartlux Digital 5 lupa electronica",
+      "queryUS": "Eschenbach Smartlux Digital 5 electronic magnifier"
+    },
+    {
+      "name": "Eschenbach Visolux Digital HD 7",
+      "badge": "Para lectura larga",
+      "bestFor": "Lectores habituales de libros que necesitan pantalla de 7\", hasta 22x y salida HDMI",
+      "category": "Lupa electrónica portátil 7\"",
+      "magnificationSpec": "2x – 22x",
+      "workingDistanceSpec": "Apoyo directo sobre libro",
+      "priceRange": "790 – 950 € / $850 – $990",
+      "keySpecs": [
+        "Pantalla antirreflejo HD de 7 pulgadas",
+        "Desplazamiento dinámico de línea sin mover la lupa lateralmente",
+        "Salida HDMI directa para conectar al televisor del salón",
+        "Ranura para tarjeta SD y hasta 14 combinaciones de color"
+      ],
+      "pros": [
+        "Muestra muchas más palabras por línea gracias a las 7 pulgadas",
+        "La función de desplazamiento lateral evita mover tanto la muñeca",
+        "Conectividad HDMI para proyectar en TV"
+      ],
+      "cons": [
+        "Menos cómoda para llevar en el bolso o bolsillo del abrigo",
+        "Precio notablemente más elevado que la Smartlux"
+      ],
+      "analysis": "Cuando 5 pulgadas se quedan cortas porque a 9x o 12x solo caben dos o tres palabras en pantalla, la Eschenbach Visolux Digital HD de 7 pulgadas supone un salto enorme en comodidad lectora. Además de duplicar prácticamente la superficie útil y llegar a 22x, añade desplazamiento digital dentro de la propia columna de texto y salida HDMI para ver la imagen en un televisor. Sin embargo, ya no cabe en un bolsillo: es un equipo pensado para la mesa de casa, mientras que la Smartlux brilla en el supermercado, el banco o la consulta médica.",
+      "queryES": "Eschenbach Visolux Digital HD 7",
+      "queryUS": "Eschenbach Visolux Digital HD 7"
+    },
+    {
+      "name": "HumanWare Explore 5",
+      "badge": "Alternativa HD 5\"",
+      "bestFor": "Quien busca un formato de 5\" más nítido y con mango ergonómico plegable",
+      "category": "Lupa electrónica portátil 5\"",
+      "magnificationSpec": "2x – 22x",
+      "workingDistanceSpec": "Apoyo directo o mano alzada con mango",
+      "priceRange": "550 – 680 € / $595 – $695",
+      "keySpecs": [
+        "Pantalla IPS HD de 5 pulgadas con cámara de enfoque automático",
+        "Mango ergonómico plegable + soporte inclinado",
+        "Chasis de aluminio resistente a caídas cotidianas",
+        "Salida TV y galería interna de imágenes"
+      ],
+      "pros": [
+        "Mayor nitidez HD y rango de zoom de 2x a 22x",
+        "El mango plegable resulta comodísimo para leer etiquetas en estanterías altas",
+        "Construcción muy sólida en aluminio"
+      ],
+      "cons": [
+        "Botones algo más pequeños y planos que los de la Smartlux",
+        "Requiere acostumbrarse al encendido automático al abrir el mango"
+      ],
+      "analysis": "La HumanWare Explore 5 compite exactamente en el mismo tamaño de 5 pulgadas que la Smartlux Digital, pero con una generación de sensor y pantalla IPS HD más moderna que alcanza hasta 22x. Su mango plegable es excelente para mirar precios en el supermercado sin sostener la carcasa por los bordes. A cambio, la Eschenbach Smartlux gana en simplicidad pura para usuarios muy mayores o con menor destreza táctil en los dedos, gracias a sus botones grandes en relieve y su pie ancho de escritura.",
+      "queryES": "HumanWare Explore 5 lupa electronica",
+      "queryUS": "HumanWare Explore 5 electronic magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modos-contraste-y-pantalla-mate",
+      "heading": "Cinco modos de alto contraste sobre pantalla mate sin reflejos",
+      "level": 2,
+      "paragraphs": [
+        "En patologías como la degeneración macular asociada a la edad (DMAE), el glaucoma o las cataratas, aumentar el tamaño de la letra no siempre basta si el papel tiene poco contraste o el techo genera reflejos sobre una lente de cristal.",
+        "La Eschenbach Smartlux Digital procesa la imagen en tiempo real y ofrece cinco modos: color verdadero (útil para fotos o billetes) y cuatro combinaciones de alto contraste —blanco sobre negro, negro sobre blanco, amarillo sobre negro y amarillo sobre azul—. Al mostrar letra amarilla o blanca sobre fondo negro mate, reduces drásticamente el deslumbramiento interno del ojo y puedes leer durante más tiempo sin lagrimeo."
+      ],
+      "bullets": [
+        "Amarillo sobre negro: el modo preferido en DMAE y fotofobia por su suavidad.",
+        "Blanco sobre negro: máximo contraste para letra impresa fina.",
+        "LED desconectable: evita reflejos al apuntar a la pantalla del móvil o a un envase brillante."
+      ]
+    },
+    {
+      "id": "pie-abatible-lectura-y-escritura",
+      "heading": "El pie abatible de dos posiciones: leer sin temblores y firmar cómodo",
+      "level": 2,
+      "paragraphs": [
+        "Sostener una lupa electrónica a pulso cansa el brazo en cinco minutos y desenfoca el texto si hay temblor esencial. El soporte trasero de la Smartlux resuelve esto con dos posiciones mecánicas claras.",
+        "En la posición abierta completa, la lupa descansa directamente sobre el libro o factura formando un ángulo inclinado hacia tus ojos, manteniendo la distancia focal exacta mientras la deslizas suavemente. En la posición intermedia, la parte inferior queda elevada unos centímetros para que puedas introducir un bolígrafo y firmar viendo el trazo en la pantalla."
+      ],
+      "callout": {
+        "label": "Botón de congelación para estanterías",
+        "text": "En el supermercado o la farmacia puedes acercar la Smartlux a un prospecto o etiqueta alta, pulsar el botón azul de congelar imagen y bajar la lupa a la altura de tus ojos para leer los ingredientes con calma y zoom."
+      }
+    },
+    {
+      "id": "camara-centrada-y-autonomia",
+      "heading": "Cámara centrada y batería para el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que se agradece respecto a lupas digitales baratas es que la cámara de la Smartlux está centrada exactamente debajo de la pantalla. Cuando la mueves sobre una línea de texto, lo que ves en pantalla coincide con el punto físico donde apoyas la carcasa, evitando perderte entre renglones. Su batería recargable por USB ofrece alrededor de 2,5 a 3 horas de uso continuo y se apaga sola tras unos minutos de inactividad."
+      ]
+    },
+    {
+      "id": "cuando-basta-lupa-optica-led",
+      "heading": "¿Cuándo elegir una lupa electrónica frente a una lupa óptica con LED?",
+      "level": 3,
+      "paragraphs": [
+        "Si necesitas menos de 4 aumentos y no sufres pérdida severa de sensibilidad al contraste, una lupa óptica iluminada como la Eschenbach Mobilux LED cuesta cinco veces menos y ofrece mayor campo visual. La Smartlux Digital cobra todo su sentido a partir de 5x–12x o cuando el alto contraste en fondo negro es imprescindible para poder leer."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿merece la pena la Eschenbach Smartlux Digital?",
+    "paragraphs": [
+      "La Eschenbach Smartlux Digital de 5 pulgadas es una de las lupas electrónicas portátiles mejor pensadas para personas mayores que valoran la fiabilidad alemana, los botones grandes imposibles de confundir y un pie abatible muy práctico para leer y firmar.",
+      "Solo te recomendamos saltar a la Eschenbach Visolux Digital HD 7 si vas a leer libros largos en casa y necesitas pantalla de 7 pulgadas con HDMI, o elegir la HumanWare Explore 5 si buscas mayor resolución HD hasta 22x con mango plegable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar la Eschenbach Smartlux Digital para leer la pantalla del teléfono móvil?",
+      "answer": "Sí. Manteniendo pulsado el botón de contraste o luz según la versión, puedes apagar los LED de iluminación inferiores para evitar reflejos sobre el cristal del móvil."
+    },
+    {
+      "question": "¿Cuántas fotos guarda en memoria y se pueden pasar al PC?",
+      "answer": "Permite almacenar hasta 20 imágenes congeladas en su memoria interna para revisarlas luego con zoom, aunque no dispone de salida USB de datos para descargarlas a un ordenador."
+    },
+    {
+      "question": "¿Cuánto pesa y cabe en un bolso?",
+      "answer": "Pesa unos 220 gramos y mide aproximadamente 17,4 x 9 cm, con funda rígida de cremallera y cordón de muñeca incluidos para llevarla en el bolso o chaqueta."
+    },
+    {
+      "question": "¿Tiene enfoque automático o hay que ajustar algo?",
+      "answer": "Está optimizada con profundidad de foco fija para rendir nítida al apoyarla sobre el papel con el pie abierto, y también enfoca objetos cercanos a pocos centímetros en mano alzada sin necesidad de tocar diales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

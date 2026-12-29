@@ -1,0 +1,301 @@
+{
+  "id": 225,
+  "slug": "mejores-microscopios-amscope",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Mejores Microscopios AmScope: Guía de Series M, B, SE y SM",
+  "metaDescription": "Desglosamos las nomenclaturas de AmScope en Amazon (escolares M150, binoculares B120, estéreo SE306/SE400 y trinoculares Boom SM) para acertar al primer intento.",
+  "primaryKeyword": "mejores microscopios amscope",
+  "secondaryKeywords": [
+    "catalogo amscope amazon",
+    "amscope m150c b120c se306 sm4tpz",
+    "que microscopio amscope comprar",
+    "amscope opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) orientada a comparar y elegir mejores microscopios amscope con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "AmScope B120C",
+    "AmScope SE306R-P",
+    "AmScope SE400-Z",
+    "AmScope SM-4TPZ"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "7x – 45x (estéreo) / 40x – 2500x (biológicos)",
+    "workingDistanceMm": "53 mm – 200 mm en estéreo; 0,13 mm – 4 mm en biológicos",
+    "lensType": "Objetivos acromáticos DIN / Zoom Greenough y Simul-Focal",
+    "illumination": "LED transmitido Abbe o incidente dual / anillo",
+    "outputOrMount": "Monocular, binocular, brazo boom y trinocular"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1646,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de AmScope en Amazon se divide en cuatro familias: serie M (monoculares escolares como M150C-I), serie B (binoculares biológicos como B120C), serie SE (estéreo de aumento fijo como SE306R-P y SE400-Z) y serie SM (trinoculares profesionales con zoom continuo y brazo boom como SM-4TPZ). Elegir la letra correcta evita comprar un equipo biológico para soldar o viceversa.",
+  "comparisonTable": {
+    "caption": "Comparativa de las series principales de AmScope disponibles en Amazon",
+    "headers": [
+      "Modelo AmScope",
+      "Serie y tipo",
+      "Aumento real",
+      "Distancia de trabajo",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "AmScope M150C-I",
+        "M (Biológico monocular)",
+        "40x – 1000x",
+        "Portamuestras estándar",
+        "Estudiantes y biología inicial"
+      ],
+      [
+        "AmScope B120C",
+        "B (Biológico binocular)",
+        "40x – 2500x",
+        "Portamuestras + condensador Abbe",
+        "Universidad, laboratorio y veterinaria"
+      ],
+      [
+        "AmScope SE306R-P",
+        "SE (Estéreo binocular)",
+        "20x y 40x fijos",
+        "~53 mm",
+        "Minerales, monedas y botánica básica"
+      ],
+      [
+        "AmScope SE400-Z",
+        "SE (Estéreo brazo boom)",
+        "10x y 20x",
+        "~200 mm (larga distancia)",
+        "Soldadura electrónica y piezas grandes"
+      ],
+      [
+        "AmScope SM-4TPZ",
+        "SM (Trinocular zoom)",
+        "3,5x – 90x continuo",
+        "100 mm – 165 mm (con Barlow)",
+        "Microsoldadura profesional y cámara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope M150C-I",
+      "badge": "Escolar Top",
+      "bestFor": "Estudiantes de secundaria, bachillerato y aprendizaje doméstico de biología",
+      "category": "Microscopio biológico monocular",
+      "magnificationSpec": "40x, 100x, 250x, 400x y 1000x (objetivos 4x, 10x, 40x)",
+      "workingDistanceSpec": "Platina mecánica simple con pinzas (muestras en portaobjetos)",
+      "priceRange": "110 – 145 € / $115 – $149",
+      "keySpecs": [
+        "Cabezal monocular inclinado 45° y giratorio 360°",
+        "Oculares WF10x y WF25x de gran campo incluidos",
+        "Estructura metálica sólida con enfoque grueso y fino coaxial",
+        "Iluminación LED inferior regulable con batería recargable o cable"
+      ],
+      "pros": [
+        "Chasis totalmente metálico sin holguras plásticas en la cremallera",
+        "Enfoque fino real indispensable para trabajar a 400x y 1000x"
+      ],
+      "cons": [
+        "Carece de platina mecánica X-Y con mandos micrométricos",
+        "Solo permite observar preparaciones translúcidas en portaobjetos"
+      ],
+      "analysis": "El AmScope M150C-I es la referencia de entrada seria para estudiar células vegetales, protozoos de charca o preparaciones histológicas. Frente a microscopios de juguete con cuerpos de plástico, su enfoque fino coaxial permite clavar el plano focal a 400x sin que la muestra desaparezca al soltar la rueda. Aunque el ocular WF25x lleva la cifra comercial hasta 1000x en seco, el rendimiento óptico más nítido y luminoso se obtiene entre 40x y 400x con el ocular WF10x.",
+      "queryES": "AmScope M150C-I microscopio monocular",
+      "queryUS": "AmScope M150C-I compound monocular microscope"
+    },
+    {
+      "name": "AmScope B120C",
+      "badge": "Estándar Laboratorio",
+      "bestFor": "Estudiantes universitarios, análisis de heces veterinarios y hematología",
+      "category": "Microscopio biológico binocular",
+      "magnificationSpec": "40x – 2500x (incluye objetivo de inmersión 100x)",
+      "workingDistanceSpec": "Platina mecánica doble capa X-Y con condensador Abbe 1.25 NA",
+      "priceRange": "240 – 295 € / $235 – $285",
+      "keySpecs": [
+        "Cabezal binocular Siedentopf con ajuste interpupilar y dióptrico",
+        "4 objetivos acromáticos DIN: 4x, 10x, 40xS y 100xS (aceite)",
+        "Condensador Abbe 1.25 NA con diafragma iris regulable",
+        "Platina mecánica de precisión con escalas Vernier"
+      ],
+      "pros": [
+        "Condensador Abbe y diafragma iris reales para controlar el contraste",
+        "Platina X-Y suave para recorrer frotis sin tocar el cristal con los dedos"
+      ],
+      "cons": [
+        "El aumento 2500x (100x + WF25x) supera el límite útil de resolución óptica",
+        "No incluye puerto trinocular dedicado para cámara"
+      ],
+      "analysis": "El AmScope B120C es el microscopio binocular más equilibrado de la marca para quien necesita trabajar con aceite de inmersión a 1000x reales. La presencia de un condensador Abbe con diafragma iris marca una diferencia abismal respecto a la serie M: permite ajustar el cono de luz para distinguir bacterias teñidas, esporas o glóbulos rojos con bordes definidos. Su cabezal Siedentopf evita que se pierda el enfoque al ajustar la distancia entre ojos.",
+      "queryES": "AmScope B120C microscopio binocular",
+      "queryUS": "AmScope B120C Siedentopf binocular compound microscope"
+    },
+    {
+      "name": "AmScope SE306R-P",
+      "badge": "Estéreo Iniciación",
+      "bestFor": "Inspección de minerales, insectos, sellos y monedas en 3D",
+      "category": "Estereomicroscopio binocular",
+      "magnificationSpec": "20x y 40x (objetivos 2x/4x + oculares WF10x)",
+      "workingDistanceSpec": "53 mm de distancia libre bajo el objetivo",
+      "priceRange": "175 – 220 € / $169 – $215",
+      "keySpecs": [
+        "Cabezal binocular inclinado a 45° con visión estereoscópica 3D",
+        "Doble iluminación halógena/LED superior incidente y base transmitida",
+        "Soporte de pilar estable con placa reversible blanco/negro",
+        "Ajuste dióptrico en el tubo ocular izquierdo"
+      ],
+      "pros": [
+        "Visión tridimensional real sin invertir la imagen izquierda-derecha",
+        "Iluminación superior e inferior para objetos opacos y translúcidos"
+      ],
+      "cons": [
+        "Los 53 mm de distancia de trabajo son demasiado justos para soldar con cautín",
+        "Solo ofrece dos aumentos fijos sin zoom continuo"
+      ],
+      "analysis": "El AmScope SE306R-P introduce la microscopía estereoscópica de verdad a un precio contenido. Al tener dos caminos ópticos independientes, percibes la profundidad real de un cristal de cuarzo, las estrías de una moneda o las antenas de un insecto. Eso sí, no lo compres para microsoldadura electrónica: con apenas 53 mm entre la lente y la mesa, apenas cabe un soldador y el humo del flux acabaría manchando los objetivos.",
+      "queryES": "AmScope SE306R-P estereomicroscopio",
+      "queryUS": "AmScope SE306R-P stereo microscope"
+    },
+    {
+      "name": "AmScope SE400-Z",
+      "badge": "Mejor Distancia Económica",
+      "bestFor": "Soldadura de placas, relojería y objetos voluminosos con presupuesto contenido",
+      "category": "Estereomicroscopio brazo boom",
+      "magnificationSpec": "10x y 20x (objetivo 1x + oculares WF10x y WF20x)",
+      "workingDistanceSpec": "200 mm (8 pulgadas) de espacio libre",
+      "priceRange": "220 – 275 € / $210 – $260",
+      "keySpecs": [
+        "Brazo articulado tipo boom para posicionar el cabezal sobre placas grandes",
+        "Distancia de trabajo extralarga de 200 mm bajo el objetivo",
+        "Foco LED cuello de ganso orientable integrado",
+        "Oculares WF10x y WF20x intercambiables incluidos"
+      ],
+      "pros": [
+        "Espacio libre sobrado para cautín, pistola de aire caliente y pinzas",
+        "El brazo boom permite apartar el cabezal cuando no se usa"
+      ],
+      "cons": [
+        "Sin zoom continuo: cambiar de 10x a 20x exige cambiar los oculares",
+        "La versión base no admite puerto trinocular para cámara"
+      ],
+      "analysis": "El AmScope SE400-Z resuelve el gran problema del SE306 en el taller de electrónica: multiplica casi por cuatro la distancia de trabajo hasta alcanzar los 200 mm. Gracias a su objetivo 1x, puedes trabajar cómodamente con pistola de aire caliente sobre placas base de portátiles o consolas sin quemar la óptica. Es la puerta de entrada más económica a un estereomicroscopio real para reparar electrónica.",
+      "queryES": "AmScope SE400-Z microscopio brazo boom",
+      "queryUS": "AmScope SE400-Z boom arm stereo microscope"
+    },
+    {
+      "name": "AmScope SM-4TPZ",
+      "badge": "Referencia Taller Pro",
+      "bestFor": "Microsoldadura SMD avanzada, reparación de teléfonos y grabación por cámara",
+      "category": "Estereomicroscopio trinocular zoom",
+      "magnificationSpec": "3,5x – 90x continuo (incluye lentes Barlow 0.5x y 2.0x)",
+      "workingDistanceSpec": "100 mm nativos / hasta 165 mm con Barlow 0.5x",
+      "priceRange": "580 – 690 € / $560 – $670",
+      "keySpecs": [
+        "Cabezal trinocular Simul-Focal (oculares y cámara activos a la vez)",
+        "Zoom continuo 0.7x–4.5x con cremallera de doble brazo boom rodante",
+        "Incluye lentes auxiliares Barlow 0.5x y 2.0x de serie",
+        "Base de acero pesada con doble barra de acero inoxidable"
+      ],
+      "pros": [
+        "Sistema Simul-Focal real: no oscurece un ocular al activar la cámara",
+        "Brazo doble boom ultraestable sin vibraciones al mover placas grandes"
+      ],
+      "cons": [
+        "Pesa más de 20 kg y requiere una mesa robusta",
+        "El anillo LED de iluminación suele venderse aparte según el pack"
+      ],
+      "analysis": "El AmScope SM-4TPZ es el rey indiscutible de los talleres de microsoldadura y reballing. Su óptica trinocular Simul-Focal permite mirar por ambos oculares en 3D mientras un cliente o una pantalla HDMI ven exactamente lo mismo por el tercer tubo sin perder luminosidad. Con la lente Barlow 0.5x montada alcanzas 165 mm de altura libre y un campo visual enorme para soldar chips BGA con total soltura.",
+      "queryES": "AmScope SM-4TPZ microscopio trinocular",
+      "queryUS": "AmScope SM-4TPZ simul-focal trinocular stereo microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "decodificar-letras-amscope",
+      "heading": "Cómo descifrar las siglas de AmScope (M, B, T, SE y SM)",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de AmScope en Amazon supera el centenar de referencias, pero sigue una lógica alfabética estricta. Conocer la letra inicial te evita devolver un paquete por haber confundido un microscopio biológico con uno de taller.",
+        "M, B y T identifican microscopios biológicos de luz transmitida (para muestras finas en portaobjetos): Monocular, Binocular y Trinocular. SE y SM designan estereomicroscopios de luz reflejada en 3D para objetos opacos."
+      ],
+      "bullets": [
+        "Serie M (ej. M150C): Biológicos monoculares escolares de 40x a 1000x.",
+        "Serie B y T (ej. B120C, T490B): Biológicos binoculares y trinoculares con condensador Abbe.",
+        "Serie SE (ej. SE306, SE400): Estéreo de aumentos fijos por revólver o cambio de ocular.",
+        "Serie SM (ej. SM-4TPZ): Estéreo profesionales con zoom continuo 0.7x–4.5x."
+      ]
+    },
+    {
+      "id": "sufijos-y-accesorios-clave",
+      "heading": "Qué significan los sufijos -I, -Z, -TP y -P en el nombre",
+      "level": 2,
+      "paragraphs": [
+        "Además de la serie principal, el final del código indica la configuración exacta de iluminación, soporte y lentes auxiliares incluidas en la caja. En modelos como el SM-4TPZ, la letra T indica cabezal trinocular, la P señala que es Simul-Focal (permite usar cámara y dos ojos simultáneamente) y la Z confirma que incluye las lentes Barlow 0.5x y 2.0x.",
+        "En la serie M150C, el sufijo -I señala iluminación LED con batería recargable integrada, mientras que en el SE400-Z la Z añade el segundo juego de oculares WF20x para doblar el aumento base."
+      ],
+      "callout": {
+        "label": "Consejo de compra en Amazon",
+        "text": "Antes de pulsar en comprar un AmScope SM, comprueba si la ficha incluye el anillo de luz LED (como el LED-144B) o si es solo el cuerpo óptico y el soporte. Muchos kits SM vienen sin iluminación."
+      }
+    },
+    {
+      "id": "biologico-vs-estereo-cual-elegir",
+      "heading": "Biológico (M/B) frente a Estéreo (SE/SM): el error más común",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente busca un aumento enorme como 1000x pensando que verá mejor una placa base o una moneda, y acaba comprando un M150C o un B120C. Bajo un microscopio biológico, una moneda se ve completamente negra porque la luz viene desde abajo y el objetivo 40x choca físicamente con el metal.",
+        "Si tu objetivo es inspeccionar circuitos impresos, relojes, insectos completos, semillas o gemas, necesitas obligatoriamente un estereomicroscopio de la serie SE o SM. Sus aumentos de 7x a 45x parecen modestos sobre el papel, pero en visión estereoscópica 3D llenan todo tu campo visual con una nitidez imposible de igualar por un modelo digital barato."
+      ]
+    },
+    {
+      "id": "donde-invertir-segun-uso",
+      "heading": "Qué modelo AmScope elegir según tu presupuesto y proyecto",
+      "level": 3,
+      "paragraphs": [
+        "Para un estudiante de instituto, el M150C-I es suficiente y durará años. Si cursas medicina, biología o veterinaria y usarás tinción de Gram o inmersión, salta al B120C por su condensador Abbe y platina X-Y.",
+        "En electrónica, evita el SE306 salvo para observación estática. Empieza en el SE400-Z con presupuesto ajustado o invierte en el SM-4TPZ para microsoldar a diario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final para comprar un microscopio AmScope",
+    "paragraphs": [
+      "AmScope mantiene una relación calidad-precio sólida en Amazon gracias a sus chasis metálicos y ópticas estandarizadas DIN/SM. La clave está en emparejar la serie con tu tipo de muestra.",
+      "Elige M150C-I o B120C para preparaciones transparentes en portaobjetos; quédate con SE400-Z o SM-4TPZ si necesitas espacio bajo la lente para manipular objetos sólidos y soldadores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor microscopio AmScope para microsoldadura de móviles?",
+      "answer": "El AmScope SM-4TPZ es el estándar más recomendado en talleres de reparación porque ofrece zoom continuo, sistema Simul-Focal para conectar cámara HDMI sin perder un ocular y 165 mm de distancia libre con su lente Barlow 0.5x."
+    },
+    {
+      "question": "¿Sirve el AmScope B120C para ver placas electrónicas o monedas?",
+      "answer": "No. El B120C es un microscopio biológico compuesto con iluminación inferior transmitida y distancia de trabajo de milímetros; está diseñado únicamente para preparaciones finas sobre portaobjetos de vidrio."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Simul-Focal y trinocular estándar en AmScope?",
+      "answer": "En un trinocular estándar (como el SM-4T sin la P), al tirar de la palanca para enviar imagen a la cámara se apaga uno de los dos oculares. En el Simul-Focal (SM-4TP), ambos oculares y el puerto de cámara funcionan a la vez."
+    },
+    {
+      "question": "¿Los microscopios AmScope incluyen preparaciones o muestras?",
+      "answer": "Los modelos base suelen incluir solo el microscopio y funda antipolvo, aunque en Amazon existen packs del M150C-I y B120C con cajas de 25 o 50 portaobjetos preparados y aceite de inmersión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

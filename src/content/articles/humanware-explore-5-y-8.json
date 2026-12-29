@@ -1,0 +1,234 @@
+{
+  "id": 137,
+  "slug": "humanware-explore-5-y-8",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "HumanWare Explore 5 y 8: Análisis de las Lupas Electrónicas HD",
+  "metaDescription": "Análisis de las lupas electrónicas portátiles HumanWare Explore 5 y Explore 8 con doble cámara (lectura cercana y letreros a distancia) y pantalla táctil HD.",
+  "primaryKeyword": "humanware explore 5",
+  "secondaryKeywords": [
+    "humanware explore 8",
+    "lupa electronica humanware opiniones",
+    "explore 5 baja vision",
+    "humanware vs eschenbach"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir humanware explore 5 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "HumanWare Explore 5",
+    "HumanWare Explore 8",
+    "Eschenbach Smartlux Digital 5"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x – 22x (Explore 5) / 2x – 30x (Explore 8)",
+    "workingDistanceMm": "Contacto con soporte abatible o 5 cm – 3 m (cámara distancia)",
+    "lensType": "Cámara CMOS autofocus HD de 13 MP / doble 21 MP",
+    "illumination": "LED integrado antideslumbramiento + 16 modos de alto contraste",
+    "outputOrMount": "Pantalla IPS táctil 5\" / 8\" + salida HDMI a televisor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1543,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las HumanWare Explore 5 y Explore 8 son lupas electrónicas portátiles de gama clínica pensadas para personas con baja visión o degeneración macular que necesitan lectura nítida sin aberraciones ópticas. La Explore 5 cabe en un bolsillo con mango plegable y hasta 22x, mientras que la Explore 8 añade pantalla táctil de 8 pulgadas, hasta 30x y doble cámara para leer tanto libros en la mesa como carteles lejanos.",
+  "comparisonTable": {
+    "caption": "HumanWare Explore 5 frente a Explore 8 y Eschenbach Smartlux Digital",
+    "headers": [
+      "Modelo",
+      "Pantalla y peso",
+      "Aumento digital HD",
+      "Cámara de distancia",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "HumanWare Explore 5",
+        "5\" LCD IPS (228 g)",
+        "2x – 22x continuo",
+        "No (lectura y cerca)",
+        "Mango plegable de bolsillo y botones físicos grandes"
+      ],
+      [
+        "HumanWare Explore 8",
+        "8\" táctil IPS (580 g)",
+        "2x – 30x continuo",
+        "Sí (doble cámara 21 MP)",
+        "Lee pizarras/carteles a distancia y texto en mesa"
+      ],
+      [
+        "Eschenbach Smartlux Digital",
+        "5\" mate antirreflejo (220 g)",
+        "5x – 12x escalonado",
+        "No (soporte integrado)",
+        "Interfaz ultra sencilla sin menús complejos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HumanWare Explore 5",
+      "badge": "Bolsillo con Mango",
+      "bestFor": "Salir de casa, leer etiquetas de supermercado, menús de restaurante y facturas",
+      "category": "Lupa electrónica portátil 5\"",
+      "magnificationSpec": "2x – 22x continuo con nitidez HD",
+      "workingDistanceSpec": "Apoyada sobre papel o a pulso hasta ~15 cm",
+      "priceRange": "580 – 690 € / $595 – $695",
+      "keySpecs": [
+        "Pantalla brillante de 5 pulgadas con 16 combinaciones de alto contraste",
+        "Mango ergonómico plegable y soporte inclinado de escritorio",
+        "Cámara de 13 megapíxeles con enfoque automático rápido",
+        "Salida HDMI a TV y autonomía aproximada de 3 horas"
+      ],
+      "pros": [
+        "Pesa solo 228 gramos y entra en cualquier bolso o bolsillo de chaqueta",
+        "Botones físicos grandes con relieve táctil muy fácil de memorizar",
+        "Texto nítido incluso en letra diminuta de prospectos médicos"
+      ],
+      "cons": [
+        "Precio elevado frente a lupas electrónicas básicas de importación",
+        "Sin cámara dedicada para carteles a varios metros de distancia"
+      ],
+      "analysis": "La HumanWare Explore 5 resuelve la principal queja de las lupas electrónicas baratas: el desenfoque al deslizar la mano rápido sobre una revista o una factura. Su cámara de 13 MP procesa el texto con gran velocidad y permite alternar al instante entre color real y modos de alto contraste (amarillo sobre negro, blanco sobre negro, azul sobre amarillo). El mango plegable permite sujetarla frente a un estante de supermercado como una lupa tradicional, o abrir su pie trasero para apoyarla directamente sobre un libro manteniendo un ángulo cómodo para el cuello.",
+      "queryES": "HumanWare Explore 5 lupa electronica",
+      "queryUS": "HumanWare Explore 5 electronic magnifier"
+    },
+    {
+      "name": "HumanWare Explore 8",
+      "badge": "Doble Cámara 8\"",
+      "bestFor": "Lectura prolongada en casa, estudiantes y ver carteles o pizarras a distancia",
+      "category": "Lupa electrónica portátil 8\"",
+      "magnificationSpec": "2x – 30x continuo",
+      "workingDistanceSpec": "Mesa (lectura) y distancia hasta varios metros",
+      "priceRange": "950 – 1.150 € / $995 – $1.195",
+      "keySpecs": [
+        "Pantalla táctil IPS de 8 pulgadas con gestos de pinza o botones físicos",
+        "Doble cámara HD de 21 MP (una dedicada a lectura, otra a distancia)",
+        "Hasta 4,5 horas de batería y puerto USB-C",
+        "Salida HDMI para usarla como telelupa conectada al televisor"
+      ],
+      "pros": [
+        "Muestra frases completas sin perder el hilo al aumentar a 10x–15x",
+        "La cámara de distancia sirve para horarios de estación, señales o pizarras",
+        "Permite guardar capturas en galería y explorarlas luego con zoom"
+      ],
+      "cons": [
+        "Sus 580 gramos se notan si la sostienes mucho tiempo a pulso",
+        "Inversión alta para uso muy esporádico"
+      ],
+      "analysis": "La HumanWare Explore 8 da un salto enorme en comodidad para leer libros o periódicos completos. En una pantalla de 5 pulgadas, cuando subes el zoom a 12x apenas caben dos palabras por línea y acabas mareado moviendo la lupa de izquierda a derecha; en las 8 pulgadas de la Explore 8 ves suficiente contexto horizontal para leer con fluidez. Además, al incorporar una segunda cámara trasera de 21 MP enfocada al infinito, basta con pulsar un botón o levantarla ligeramente para leer el número de un autobús, una pizarra o un cartel elevado, y congelar la imagen para acercarla con calma.",
+      "queryES": "HumanWare Explore 8 lupa electronica",
+      "queryUS": "HumanWare Explore 8 electronic magnifier"
+    },
+    {
+      "name": "Eschenbach Smartlux Digital 5",
+      "badge": "Alternativa Alemana",
+      "bestFor": "Personas mayores que prefieren botones mínimos y pantalla mate sin reflejos",
+      "category": "Lupa electrónica portátil 5\"",
+      "magnificationSpec": "5x, 7x, 9x y 12x (en modo soporte)",
+      "workingDistanceSpec": "Apoyo directo sobre documento o escritura",
+      "priceRange": "490 – 590 € / $520 – $620",
+      "keySpecs": [
+        "Pantalla TFT antirreflejo de 5 pulgadas con gran contraste",
+        "Tres botones grandes codificados por color y relieve",
+        "Soporte abatible con posición específica para escribir debajo",
+        "Batería integrada con hasta 2,5–3 horas de autonomía"
+      ],
+      "pros": [
+        "Panel mate que evita reflejos molestos de lámparas de techo",
+        "Curva de aprendizaje casi nula para usuarios poco tecnológicos",
+        "Óptica y construcción alemana muy robusta"
+      ],
+      "cons": [
+        "Aumento máximo de 12x frente a los 22x de la Explore 5",
+        "Sin pantalla táctil ni cámara de larga distancia"
+      ],
+      "analysis": "La Eschenbach Smartlux Digital es la gran rival europea de la HumanWare Explore 5. Aunque llega hasta 12x frente a los 22x de HumanWare, muchas personas mayores la prefieren por su pantalla mate antirreflejo y porque prescinde de pantallas táctiles o menús profundos: tiene tres botones enormes para encender, cambiar contraste y congelar imagen. También permite inclinar su pie en una posición intermedia pensada para firmar cheques o hacer crucigramas mirando la pantalla.",
+      "queryES": "Eschenbach Smartlux Digital lupa",
+      "queryUS": "Eschenbach Smartlux Digital magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-5-vs-8-pulgadas",
+      "heading": "Explore 5 vs Explore 8: la diferencia real al leer un libro",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista parece que elegir entre 5 y 8 pulgadas es solo cuestión de tamaño de bolso, pero en baja visión el ancho de pantalla determina cuántas letras caben juntas a un aumento determinado. Si necesitas ampliar un texto a 10x para distinguirlo, en 5 pulgadas verás una palabra por vez; en 8 pulgadas verás varias palabras seguidas, reduciendo drásticamente el esfuerzo de seguir la línea.",
+        "La Explore 5 brilla como compañera diaria fuera de casa gracias a su mango plegable y sus 228 gramos. La Explore 8, con 580 gramos y soporte plano abatible, está pensada para deslizarse suavemente sobre libros, facturas y periódicos en la mesa, aunque también pueda llevarse en su funda."
+      ],
+      "bullets": [
+        "Elige Explore 5 si priorizas ligereza en el bolsillo, compras y lectura puntual.",
+        "Elige Explore 8 si lees más de 20 minutos seguidos en casa o estudias.",
+        "Ambas permiten conectarlas por HDMI al televisor del salón para obtener una telelupa gigante."
+      ]
+    },
+    {
+      "id": "modos-contraste-y-congelacion",
+      "heading": "Modos de alto contraste y función de congelar imagen",
+      "level": 2,
+      "paragraphs": [
+        "Una lupa óptica tradicional amplía el tamaño de la letra, pero no mejora el contraste entre la tinta y el papel. En patologías como la degeneración macular asociada a la edad (DMAE), el glaucoma o la retinopatía diabética, leer texto negro sobre papel blanco brillante genera deslumbramiento.",
+        "Tanto la Explore 5 como la Explore 8 ofrecen hasta 16 paletas de alto contraste (texto amarillo sobre fondo negro, blanco sobre negro, azul sobre amarillo) que eliminan el brillo del papel y engrosan los trazos. Además, el botón de congelación captura la página para que puedas apartar la lupa, acercártela a los ojos y desplazarte por la foto sin que tiemble la mano."
+      ],
+      "callout": {
+        "label": "Función oculta útil en la Explore 8",
+        "text": "Puedes desactivar las funciones avanzadas en el menú para dejar únicamente los 3 botones esenciales activos (zoom, contraste y congelar), ideal si la configuras para un familiar mayor."
+      }
+    },
+    {
+      "id": "doble-camara-explore-8",
+      "heading": "Cómo funciona la doble cámara de la HumanWare Explore 8",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la Explore 5 enfoca desde contacto directo hasta unos pocos centímetros, la Explore 8 monta dos sensores independientes de 21 megapíxeles. El sensor inferior apunta en ángulo hacia el documento sobre la mesa cuando el soporte está abierto.",
+        "Al plegar el soporte, la cámara trasera toma el relevo automáticamente para enfocar objetos situados a uno o varios metros: carteles de pasillo, horarios de tren, precios en estanterías altas o la pizarra en un aula. Con un toque congelas ese cartel lejano y luego haces zoom hasta 30x sobre la pantalla táctil."
+      ]
+    },
+    {
+      "id": "cuando-compensan-frente-a-movil",
+      "heading": "¿Por qué pagar por una HumanWare en lugar de usar la lupa del móvil?",
+      "level": 3,
+      "paragraphs": [
+        "Muchos usuarios prueban primero aplicaciones de lupa en el teléfono, pero el móvil carece de soporte rígido que mantenga la distancia focal constante, produce reflejos molestos con su flash puntual y obliga a abrir menús pequeños. Las HumanWare ofrecen iluminación LED difusa sin sombras, soporte calibrado para deslizar sobre hojas, botones físicos palpables y óptica pensada exclusivamente para lectura sin fatiga."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: cuál elegir entre Explore 5, Explore 8 o Eschenbach",
+    "paragraphs": [
+      "Si buscas una lupa electrónica portátil para llevar siempre encima al supermercado, farmacia o banco, la HumanWare Explore 5 es difícil de superar por su mango plegable, su peso ligero y sus 22x reales de ampliación limpia.",
+      "Si el uso principal será leer libros, revistas y correspondencia en mesa —o si un estudiante necesita ver tanto sus apuntes como la pizarra— da el salto a la HumanWare Explore 8 por la amplitud de su pantalla y su cámara de distancia. Y si prefieres una pantalla completamente mate y máxima sencillez sin menús táctiles, la Eschenbach Smartlux Digital sigue siendo una apuesta segura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede escribir o firmar debajo de la HumanWare Explore 5 o 8?",
+      "answer": "La Explore 5 tiene mango de mano y soporte inclinado para lectura, pero deja poco hueco para meter un bolígrafo debajo. La Explore 8 ofrece mayor altura con el soporte parcialmente abierto o apoyada en un atril, aunque para escribir largos ratos es más cómoda una telelupa de sobremesa o la posición de escritura de la Eschenbach Smartlux."
+    },
+    {
+      "question": "¿Leen en voz alta (OCR) los modelos Explore 5 y Explore 8?",
+      "answer": "No. Las Explore 5 y 8 son lupas electrónicas visuales de alta definición sin síntesis de voz OCR integrada. Si necesitas lectura en voz alta, tendrías que pasar a dispositivos específicos como la línea HumanWare Connect 12 o lectores OCR dedicados."
+    },
+    {
+      "question": "¿Cuánto tarda en cargarse y qué cable utilizan?",
+      "answer": "La Explore 5 utiliza puerto micro-USB (en revisiones anteriores) o cargador dedicado con carga completa en unas 3,5 horas; la Explore 8 utiliza puerto USB-C moderno con carga rápida."
+    },
+    {
+      "question": "¿Se pueden conectar directamente a una televisión?",
+      "answer": "Sí, ambos modelos incorporan salida HDMI (incluyendo el cable en la mayoría de kits oficiales) para proyectar la imagen ampliada en un televisor o monitor grande."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

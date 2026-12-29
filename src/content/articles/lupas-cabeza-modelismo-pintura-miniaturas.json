@@ -1,0 +1,302 @@
+{
+  "id": 181,
+  "slug": "lupas-cabeza-modelismo-pintura-miniaturas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Mejores Lupas de Cabeza para Pintar Miniaturas y Modelismo",
+  "metaDescription": "Guía práctica de lupas de diadema y viseras con distancia focal cómoda (20–30 cm) para pintar miniaturas Warhammer y maquetas sin chocar el pincel.",
+  "primaryKeyword": "mejores lupas de cabeza para pintar miniaturas",
+  "secondaryKeywords": [
+    "lupa manos libres warhammer",
+    "gafas aumento modelismo",
+    "que aumento usar pintar miniaturas",
+    "optivisor modelismo"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir mejores lupas de cabeza para pintar miniaturas con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-4",
+    "Donegan OptiVISOR DA-5",
+    "Carson MagniVisor Deluxe CP-60",
+    "YOCTOSUN LED Recargable",
+    "Eschenbach maxDETAIL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2.0x – 2.5x (4D a 6D) recomendados para pintura",
+    "workingDistanceMm": "200 mm – 250 mm (margen real para pincel largo)",
+    "lensType": "Placas binoculares de vidrio óptico / acrílico / lentes galileanas",
+    "illumination": "Preferible lámpara de banco CRI >90 (LED integrado opcional)",
+    "outputOrMount": "Visera abatible / Gafas telescópicas manos libres"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1581,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pintar miniaturas de 28–32 mm (Warhammer, Dungeons & Dragons o maquetas 1/35) sin chocar el pincel contra la lente ni perder percepción de profundidad, el rango ideal está entre 2.0x (DA-4, 25 cm de distancia focal) y 2.5x (DA-5, 20 cm). Las viseras binoculares de vidrio como Donegan OptiVISOR ofrecen la mejor nitidez, mientras que Eschenbach maxDETAIL aporta 40 cm de distancia.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores lupas de cabeza para modelismo y pintura de miniaturas",
+    "headers": [
+      "Modelo",
+      "Aumento útil",
+      "Distancia focal",
+      "Material óptica",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Donegan OptiVISOR DA-4",
+        "2.0x (4 dioptrías)",
+        "250 mm (25 cm)",
+        "Vidrio óptico",
+        "Capas base, perfilado y sesiones largas"
+      ],
+      [
+        "Donegan OptiVISOR DA-5",
+        "2.5x (6 dioptrías)",
+        "200 mm (20 cm)",
+        "Vidrio óptico",
+        "Ojos, caras, luces extremas y freehand"
+      ],
+      [
+        "Carson MagniVisor Deluxe CP-60",
+        "1.5x / 2x / 2.5x / 3x",
+        "150 – 350 mm",
+        "Acrílico intercambiable",
+        "Quien busca varios aumentos + luz LED"
+      ],
+      [
+        "YOCTOSUN LED Recargable",
+        "1.0x a 3.5x",
+        "150 – 350 mm",
+        "Acrílico intercambiable",
+        "Presupuesto ajustado y uso ocasional"
+      ],
+      [
+        "Eschenbach maxDETAIL",
+        "2.0x galileano",
+        "400 mm (40 cm)",
+        "Lentes PXM",
+        "Máxima distancia para pincel y aerógrafo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-4",
+      "badge": "Favorita Pincel",
+      "bestFor": "Pintura general de miniaturas, perfilado y modelismo con margen amplio de manos",
+      "category": "Visera binocular de vidrio 2.0x",
+      "magnificationSpec": "2.0x (4 dioptrías)",
+      "workingDistanceSpec": "250 mm (25 cm)",
+      "priceRange": "50 – 68 € / $45 – $62",
+      "keySpecs": [
+        "Placa prismática binocular de vidrio óptico rectificado",
+        "Distancia de trabajo de 25 cm para mover pinceles largos sin golpear",
+        "Diadema acolchada con ajuste de rueda y visera abatible",
+        "Compatible con gafas graduadas debajo sin presionar las patillas"
+      ],
+      "pros": [
+        "Nitidez cristalina y cero mareo incluso tras 3 horas pintando",
+        "Los 25 cm permiten apoyar los codos en la mesa con postura natural",
+        "Permite intercambiar placas a DA-5 o DA-7 si quieres más aumento"
+      ],
+      "cons": [
+        "No incluye luz LED de serie (pensada para usar con flexo de mesa)",
+        "Precio más alto que las viseras acrílicas chinas"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-4 (2.0x) es la recomendación más equilibrada para la mayoría de pintores de miniaturas. Sus 25 centímetros de distancia focal dejan espacio de sobra para sujetar la miniatura y mover el pincel sin chocar contra la visera. Al usar vidrio óptico real con tallado prismático binocular, tus ojos convergen sin esfuerzo y conservas la percepción de profundidad necesaria para acertar en ojos y aristas.",
+      "queryES": "Donegan OptiVISOR DA-4 lupa cabeza",
+      "queryUS": "Donegan OptiVISOR DA-4 headband magnifier"
+    },
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Detalle Extremo",
+      "bestFor": "Pintar ojos, pupilas, escudos heráldicos, NMM y microfotograbados",
+      "category": "Visera binocular de vidrio 2.5x",
+      "magnificationSpec": "2.5x (6 dioptrías)",
+      "workingDistanceSpec": "200 mm (20 cm)",
+      "priceRange": "50 – 70 € / $45 – $65",
+      "keySpecs": [
+        "Placa óptica de vidrio de 2.5x con convergencia binocular calibrada",
+        "Distancia de trabajo de 20 cm (8 pulgadas)",
+        "Visera abatible con un toque para comprobar la miniatura a escala real",
+        "Construcción estadounidense robusta y repuestos disponibles"
+      ],
+      "pros": [
+        "Extra de aumento decisivo para detalles faciales en escala 28 mm",
+        "Visera opaca que bloquea reflejos molestos de la lámpara superior",
+        "Misma calidad óptica sin aberraciones que la DA-4"
+      ],
+      "cons": [
+        "20 cm exige acercarse un poco más que con la DA-4",
+        "Sin iluminación integrada"
+      ],
+      "analysis": "Si a 2.0x sigues sufriendo al pintar pupilas, luces en aristas o fotograbados navales, la Donegan OptiVISOR DA-5 (2.5x) es el estándar del hobby. Reduce la distancia focal a 20 centímetros —todavía muy cómoda para pinceles del 000 al 1— y ofrece ese extra de ampliación decisivo en escala 28 mm. Su bisagra firme permite abatir la visera en un segundo para revisar el contraste general a ojo desnudo.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa cabeza",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "Carson MagniVisor Deluxe CP-60",
+      "badge": "Kit Versátil",
+      "bestFor": "Modelistas que alternan montaje de piezas grandes con pintura fina y quieren LED",
+      "category": "Visera multifocal acrílica con LED",
+      "magnificationSpec": "1.5x, 2x, 2.5x y 3x (4 lentes)",
+      "workingDistanceSpec": "150 mm – 350 mm",
+      "priceRange": "35 – 48 € / $30 – $42",
+      "keySpecs": [
+        "4 placas acrílicas intercambiables con estuche protector",
+        "Lámpara LED magnética desmontable (sirve como linterna aparte)",
+        "Diadema ajustable con acolchado suave y rueda trasera",
+        "Ligera y compatible con gafas de lectura"
+      ],
+      "pros": [
+        "Incluye los cuatro aumentos más útiles desde el primer día",
+        "El módulo LED se puede quitar para ahorrar peso bajo tu flexo"
+      ],
+      "cons": [
+        "Las lentes acrílicas se rayan más fácil que el vidrio y tienen menor nitidez en bordes",
+        "El módulo LED usa pilas AAA (no recargable por USB)"
+      ],
+      "analysis": "La Carson MagniVisor Deluxe CP-60 ocupa el escalón intermedio entre viseras económicas y las Donegan de vidrio. Incluye cuatro lentes (1.5x, 2x, 2.5x y 3x) con una diadema cómoda para empezar en el modelismo sin saber aún qué aumento prefieres. Su luz LED magnética se desmonta fácilmente para ahorrar peso bajo tu flexo habitual.",
+      "queryES": "Carson MagniVisor Deluxe CP-60 lupa",
+      "queryUS": "Carson MagniVisor Deluxe CP-60 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Mejor Económica",
+      "bestFor": "Presupuesto ajustado o sesiones puntuales de montaje y pintura",
+      "category": "Lupa de cabeza económica con 5 lentes",
+      "magnificationSpec": "1.0x, 1.5x, 2.0x, 2.5x, 3.5x",
+      "workingDistanceSpec": "150 mm – 350 mm",
+      "priceRange": "20 – 28 € / $20 – $29",
+      "keySpecs": [
+        "5 placas acrílicas con ranura de cambio rápido",
+        "Batería recargable por USB con doble LED frontal",
+        "Patillas intercambiables por cinta elástica de cabeza",
+        "Peso ligero (~75 gramos sin batería pesada)"
+      ],
+      "pros": [
+        "Muy económica para probar si te adaptas a pintar con lupa",
+        "Batería USB recargable sin gastar pilas"
+      ],
+      "cons": [
+        "La lente de 3.5x tiene distancia focal demasiado corta para pintar cómodo",
+        "Óptica acrílica con ligera distorsión periférica y soporte menos firme"
+      ],
+      "analysis": "La YOCTOSUN LED Recargable es la puerta de entrada más popular para probar si te adaptas a pintar con lupa. Aunque trae 5 placas hasta 3.5x, acabarás usando las de 2.0x o 2.5x, ya que la de 3.5x obliga a acercar demasiado la figura. No iguala la claridad ni la diadema de una OptiVISOR, pero cumple para empezar o para montaje ocasional.",
+      "queryES": "YOCTOSUN lupa cabeza LED recargable",
+      "queryUS": "YOCTOSUN rechargeable headband magnifier"
+    },
+    {
+      "name": "Eschenbach maxDETAIL",
+      "badge": "Distancia 40 cm",
+      "bestFor": "Quien sufre dolor cervical o usa aerógrafo y necesita trabajar a 40 cm",
+      "category": "Gafas lupa galileanas de precisión",
+      "magnificationSpec": "2.0x (sistema telescópico galileano)",
+      "workingDistanceSpec": "400 mm (40 cm)",
+      "priceRange": "95 – 125 € / $99 – $130",
+      "keySpecs": [
+        "Óptica galileana de origen alemán con enfoque independiente por ojo (±3 dpt)",
+        "Distancia de trabajo excepcional de 40 cm",
+        "Formato de gafa ligera (49 gramos) sin peso frontal de visera",
+        "Tratamiento antirreflejo y estuche rígido incluido"
+      ],
+      "pros": [
+        "Postura de espalda y cuello completamente erguida mientras pintas",
+        "Campo visual muy limpio y ajuste dióptrico individual sin gafas"
+      ],
+      "cons": [
+        "Precio elevado y aumento fijo de 2.0x",
+        "No se pueden llevar sobre gafas graduadas convencionales"
+      ],
+      "analysis": "Las Eschenbach maxDETAIL resuelven el problema postural de casi todas las lupas de modelismo. Su óptica galileana logra 2.0x reales manteniendo 40 centímetros de distancia de trabajo, permitiéndote pintar o usar aerógrafo con la espalda recta y ajuste independiente de ±3 dioptrías por ojo. Su única pega es el precio y no poder llevarlas sobre gafas graduadas.",
+      "queryES": "Eschenbach maxDETAIL gafas lupa",
+      "queryUS": "Eschenbach maxDETAIL magnifying glasses"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-distancia-focal",
+      "heading": "Por qué la distancia focal manda más que el aumento al pintar",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar una lupa para pintar miniaturas, el impulso inicial es pedir el máximo aumento posible (3.5x o 5x). En las lentes simples de diadema, subir la potencia acorta drásticamente la distancia focal.",
+        "Con 3.5x enfocas a unos 12–14 cm: el extremo del pincel choca contra la lente o trabajas con los hombros en tensión. Por eso los pintores experimentados eligen 2.0x (25 cm) o 2.5x (20 cm)."
+      ],
+      "bullets": [
+        "1.5x (3D): ~35 cm. Útil para montaje y capas base.",
+        "2.0x (4D): ~25 cm. Punto dulce universal para pintar miniaturas.",
+        "2.5x (6D): ~20 cm. Ideal para ojos, cara y luces finas.",
+        "3.5x (10D): ~12 cm. Demasiado cerca para manejar el pincel."
+      ]
+    },
+    {
+      "id": "vidrio-vs-acrilico-fatiga",
+      "heading": "Vidrio óptico vs placas acrílicas: impacto en la fatiga visual",
+      "level": 2,
+      "paragraphs": [
+        "Las viseras económicas usan placas acrílicas (PMMA): son ligeras, pero se rayan con facilidad y distorsionan los laterales.",
+        "Las placas de vidrio óptico rectificado (como Donegan OptiVISOR) ofrecen nitidez limpia y natural, evitando el cansancio visual en sesiones largas."
+      ]
+    },
+    {
+      "id": "luz-de-visera-vs-flexo-pintura",
+      "heading": "El LED de la lupa de cabeza falsea las luces y sombras de tu miniatura",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que pocos principiantes tienen en cuenta: la luz LED frontal integrada en una visera apunta en la misma dirección que tus ojos, lo que aplana por completo los volúmenes de la miniatura y genera brillos engañosos sobre la pintura húmeda.",
+        "Para pintar miniaturas con fidelidad de color y apreciar dónde caen las sombras reales, apaga el LED de la visera y trabaja bajo una lámpara de escritorio neutra (4500K–5000K) con buen índice de reproducción cromática (CRI >90)."
+      ],
+      "callout": {
+        "label": "Si usas gafas graduadas",
+        "text": "Si llevas gafas de vista de forma habitual, evita las gafas lupa cerradas tipo maxDETAIL y elige una visera abierta de diadema (OptiVISOR o Carson CP-60): dejan espacio suficiente delante de tus cristales y se abaten hacia arriba sin quitarte las gafas."
+      }
+    },
+    {
+      "id": "consejos-adaptacion-profundidad",
+      "heading": "Cómo acostumbrarse a pintar con lupa sin perder el pulso",
+      "level": 3,
+      "paragraphs": [
+        "Durante los primeros 15 minutos con una lupa de cabeza es normal fallar ligeramente el cálculo de dónde toca la punta del pincel sobre la miniatura. El truco es apoyar ambas muñecas juntas sobre el borde de la mesa (formando un triángulo estable) y acercar la figura al plano de enfoque manteniendo la cabeza quieta, en lugar de mover la cabeza hacia la mano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: qué lupa de cabeza elegir según tu perfil",
+    "paragraphs": [
+      "Para pintar durante años sin fatiga ocular, elige la Donegan OptiVISOR DA-4 (2.0x) en uso general o la DA-5 (2.5x) para detalles faciales.",
+      "Con presupuesto ajustado, la Carson MagniVisor CP-60 o la YOCTOSUN recargable permiten probar varios aumentos. Si priorizas mantener la espalda recta a 40 cm sin gafas debajo, elige las Eschenbach maxDETAIL."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué aumento es mejor para pintar Warhammer 40k o Age of Sigmar?",
+      "answer": "Entre 2.0x y 2.5x. Con 2.0x (25 cm de distancia) pintas casi toda la miniatura con comodidad; con 2.5x (20 cm) afinas ojos, caras y perfilados sin que el pincel choque con la visera."
+    },
+    {
+      "question": "¿Se pueden usar lupas de cabeza si llevo gafas de ver o presbicia?",
+      "answer": "Sí, todas las viseras de diadema abiertas (Donegan OptiVISOR, Carson MagniVisor, YOCTOSUN) están diseñadas para colocarse por delante de tus gafas graduadas habituales."
+    },
+    {
+      "question": "¿Por qué no usar una lupa de mesa con brazo articulado en lugar de una de cabeza?",
+      "answer": "La lupa de mesa fija te obliga a mirar a través de un aro concreto y puede estorbar al mover el pincel o la lámpara de pintura. La lupa de cabeza acompaña tu mirada de forma natural y deja el espacio frente al pecho despejado."
+    },
+    {
+      "question": "¿Conviene usar la luz LED que traen algunas viseras para pintar?",
+      "answer": "Solo para montaje o reparaciones puntuales. Al pintar, la luz frontal aplana las sombras y suele tener un tono frío que altera los colores; es mucho mejor usar una lámpara de mesa difusa de 4500K–5000K."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

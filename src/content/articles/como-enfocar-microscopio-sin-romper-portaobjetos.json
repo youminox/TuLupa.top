@@ -1,0 +1,195 @@
+{
+  "id": 108,
+  "slug": "como-enfocar-microscopio-sin-romper-portaobjetos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Cómo Enfocar un Microscopio sin Romper el Portaobjetos",
+  "metaDescription": "Método seguro empezando siempre por el objetivo 4x, ajustando la distancia interpupilar y calibrando la dioptría del ocular izquierdo.",
+  "primaryKeyword": "como enfocar un microscopio correctamente",
+  "secondaryKeywords": [
+    "como enfocar un microscopio correctamente guia",
+    "como enfocar un microscopio correctamente explicacion",
+    "como enfocar un microscopio correctamente consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como enfocar un microscopio correctamente con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "Bresser Junior Biolux SEL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "40x – 1000x con objetivos 4x, 10x, 40x y 100x",
+    "workingDistanceMm": "18 mm (4x) hasta 0,15 mm (100x inmersión)",
+    "lensType": "Objetivos acromáticos parfocales con muelle retráctil en 40x/100x",
+    "illumination": "Luz transmitida inferior con condensador y diafragma",
+    "outputOrMount": "Platina mecánica X-Y con tope de seguridad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 958,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para enfocar un microscopio compuesto sin romper el portaobjetos debes empezar siempre con el objetivo de menor aumento (4x), subir la platina mirando por fuera —nunca por el ocular— hasta casi rozar la muestra y enfocar bajando suavemente con el tornillo macrométrico. Al cambiar a 10x y 40x en objetivos parfocales, bastará un ligero toque del micrométrico.",
+  "comparisonTable": {
+    "caption": "Distancia de trabajo y tornillo recomendado según el objetivo montado",
+    "headers": [
+      "Objetivo",
+      "Aumento total (ocular 10x)",
+      "Distancia de trabajo típica",
+      "Tornillo permitido",
+      "Riesgo de rotura"
+    ],
+    "rows": [
+      [
+        "4x (Rojo - Lupa)",
+        "40x",
+        "17 – 20 mm",
+        "Macrométrico y micrométrico",
+        "Muy bajo (gran margen libre)"
+      ],
+      [
+        "10x (Amarillo - Seco)",
+        "100x",
+        "6 – 8 mm",
+        "Micrométrico (ajuste fino)",
+        "Bajo si vienes enfocado desde 4x"
+      ],
+      [
+        "40x (Azul - Seco fuerte)",
+        "400x",
+        "0,5 – 0,7 mm",
+        "Solo micrométrico",
+        "Alto si usas el macrométrico"
+      ],
+      [
+        "100x (Blanco - Inmersión)",
+        "1000x",
+        "0,13 – 0,18 mm",
+        "Solo micrométrico",
+        "Crítico (casi toca el cubreobjetos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope M150C-I",
+      "badge": "Mecánica Fiable",
+      "bestFor": "Estudiantes y aficionados que quieren tornillo macrométrico y micrométrico coaxiales",
+      "category": "Microscopio biológico monocular",
+      "magnificationSpec": "40x – 1000x",
+      "workingDistanceSpec": "Platina con tope mecánico y objetivos retráctiles 40x/100x",
+      "priceRange": "95 – 125 € / $99 – $129",
+      "keySpecs": [
+        "Enfoque grueso y fino (coaxial) preciso sin holguras",
+        "Objetivos 40x y 100x con resorte retráctil de protección",
+        "Cuerpo metálico estable con iluminación LED regulable"
+      ],
+      "pros": [
+        "Mandos macro y micro separados que facilitan el enfoque seguro en 40x",
+        "Óptica acromática estándar DIN fácil de ampliar"
+      ],
+      "cons": [
+        "Platina simple con pinzas (sin carros X-Y de serie salvo versión B/MS)"
+      ],
+      "analysis": "El AmScope M150C-I es un excelente primer microscopio para practicar la técnica correcta de enfoque porque separa con claridad el tornillo grueso del fino y equipa objetivos con muelle en 40x y 100x, evitando que un despiste parta el cristal al instante.",
+      "queryES": "AmScope M150C-I microscopio",
+      "queryUS": "AmScope M150C-I compound microscope"
+    },
+    {
+      "name": "Bresser Junior Biolux SEL",
+      "badge": "Kit Escolar",
+      "bestFor": "Niños y jóvenes que empiezan con preparaciones ya montadas",
+      "category": "Microscopio escolar con maletín",
+      "magnificationSpec": "40x – 1600x (con Barlow 2x)",
+      "workingDistanceSpec": "Objetivos 4x, 10x y 40x",
+      "priceRange": "95 – 130 € / $105 – $139",
+      "keySpecs": [
+        "Maletín rígido con muestras preparadas y accesorios",
+        "Adaptador de smartphone para capturar imágenes",
+        "Doble iluminación LED incidente y transmitida"
+      ],
+      "pros": [
+        "Incluye preparaciones listas para practicar el enfoque desde el primer minuto",
+        "Fácil de transportar y guardar"
+      ],
+      "cons": [
+        "Solo tiene un mando de enfoque (sin tornillo micrométrico independiente)"
+      ],
+      "analysis": "En modelos escolares como el Bresser Junior Biolux SEL, que carecen de tornillo micrométrico separado, respetar el orden de empezar siempre en 4x y ajustar primero la luz es todavía más importante para no aplastar el cubreobjetos al pasar a 40x.",
+      "queryES": "Bresser Junior Biolux SEL microscopio",
+      "queryUS": "Bresser Junior Biolux SEL microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-objetivo-4x",
+      "heading": "Paso 1 y 2: empieza siempre por el objetivo 4x y mira desde fuera",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de portaobjetos rotos es intentar buscar la muestra directamente con el objetivo de 40x. A 40x la lente queda a menos de un milímetro del cristal y el campo visual es tan minúsculo que es casi imposible encontrar una célula perdida sin pasarse de largo.",
+        "Gira siempre el revólver hasta que encaje el objetivo rojo (4x) con un clic claro. Coloca el portaobjetos con el cubreobjetos hacia arriba, centra la muestra sobre el haz de luz y, mirando el microscopio de perfil desde fuera, sube la platina con el tornillo macrométrico hasta el tope superior."
+      ],
+      "bullets": [
+        "Nunca subas la platina mirando por los oculares.",
+        "Una vez arriba, mira por el ocular y baja lentamente la platina con el macrométrico hasta que aparezca la imagen nítida.",
+        "Centra justo en el medio del círculo la zona que quieres ampliar antes de cambiar de objetivo."
+      ]
+    },
+    {
+      "id": "parfocalidad-cambio-10x-40x",
+      "heading": "Paso 3: aprovecha la parfocalidad al pasar a 10x y 40x",
+      "level": 2,
+      "paragraphs": [
+        "Los microscopios modernos están diseñados para ser parfocales: cuando enfocas en 4x y giras el revólver a 10x o 40x, la imagen sigue prácticamente enfocada. Si ya la ves borrosa, nunca toques el tornillo macrométrico (grande).",
+        "Utiliza exclusivamente el tornillo micrométrico (pequeño), girándolo apenas un cuarto de vuelta hacia delante o atrás hasta recuperar la nitidez. Si el objetivo 40x roza una gota de líquido o parece atascado, vuelve inmediatamente a 4x y comprueba que no hayas puesto el portaobjetos al revés."
+      ],
+      "callout": {
+        "label": "Por qué se rompe al ponerlo al revés",
+        "text": "Un portaobjetos mide 1 mm de grosor, mientras que el objetivo 40x solo tiene 0,6 mm de distancia de trabajo. Si pones el cubreobjetos mirando hacia abajo, intentar enfocar atravesando el vidrio grueso hará que la lente choque inevitablemente contra el cristal."
+      }
+    },
+    {
+      "id": "ajuste-interpupilar-y-dioptrias",
+      "heading": "Cómo ajustar distancia interpupilar y dioptría en modelos binoculares",
+      "level": 2,
+      "paragraphs": [
+        "Si usas un microscopio binocular o trinocular y ves dos círculos solapados o sientes fatiga visual al cabo de diez minutos, el problema no es la óptica sino la calibración previa de tus ojos.",
+        "Primero desliza los dos tubos oculares acercándolos o separándolos hasta que ambos círculos se fundan en un único campo visual perfecto. Después, enfoca con el ojo derecho mirando por el ocular derecho (el que no tiene anillo de ajuste) usando el micrométrico. Por último, cierra el ojo derecho, mira solo por el izquierdo y gira el anillo de dioptrías del ocular izquierdo hasta verlo igual de nítido."
+      ]
+    },
+    {
+      "id": "luz-y-diafragma-para-ver-contraste",
+      "heading": "Ajuste del diafragma: el secreto cuando todo se ve blanco",
+      "level": 3,
+      "paragraphs": [
+        "Muchas veces el usuario cree que no ha enfocado nada simplemente porque la muestra es transparente (como células de cebolla o protozoos) y el exceso de luz la borra por completo. Cierra parcialmente el diafragma iris bajo la platina y baja la intensidad del LED: ganarás contraste al instante y distinguirás los contornos con facilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no consigo enfocar con el objetivo 40x aunque mueva el tornillo?",
+      "answer": "El motivo más común es haber colocado el portaobjetos boca abajo (con el cubreobjetos hacia la luz) o haber intentado enfocar directamente en 40x sin centrar primero la muestra en 4x."
+    },
+    {
+      "question": "¿Qué hago si el objetivo 40x tiene un muelle que se hunde?",
+      "answer": "Ese resorte retráctil es un sistema de seguridad para amortiguar el contacto con el cubreobjetos. Si notas que se hunde, detente de inmediato, baja la platina unos milímetros y vuelve al objetivo 4x."
+    },
+    {
+      "question": "¿El objetivo 100x se puede usar en seco?",
+      "answer": "No. El objetivo 100x está calculado para trabajar con una gota de aceite de inmersión entre el cubreobjetos y la lente frontal; en seco se verá oscuro y desenfocado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

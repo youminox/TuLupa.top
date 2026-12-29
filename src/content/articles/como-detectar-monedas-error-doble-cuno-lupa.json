@@ -1,0 +1,195 @@
+{
+  "id": 52,
+  "slug": "como-detectar-monedas-error-doble-cuno-lupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Cómo Detectar Monedas con Error (Double Die) Usando Lupa",
+  "metaDescription": "Aprende a distinguir un doble cuño genuino de un desgaste mecánico o daño post-acuñación usando una lupa 10x y luz lateral oblicua.",
+  "primaryKeyword": "como detectar monedas con error con lupa",
+  "secondaryKeywords": [
+    "como detectar monedas con error con lupa guia",
+    "como detectar monedas con error con lupa explicacion",
+    "como detectar monedas con error con lupa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como detectar monedas con error con lupa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "7x – 10x ideal (15x máximo para confirmar serifas)",
+    "workingDistanceMm": "25 mm – 35 mm",
+    "lensType": "Triplet aplanático sin distorsión de borde",
+    "illumination": "Luz rasante oblicua a 20°–30°",
+    "outputOrMount": "Lupa de mano numismática"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1038,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para detectar un error de doble cuño (Double Die) auténtico frente a un falso positivo, inspecciona la moneda con una lupa Triplet 10x bajo luz lateral oblicua a 20°–30°. Un doble cuño real presenta dos relieves redondeados a altura similar y serifas claramente divididas en forma de \"V\", mientras que la duplicación mecánica (Machine Doubling) es plana, escalonada y reduce el grosor de la letra original.",
+  "comparisonTable": {
+    "caption": "Cómo distinguir un Doble Cuño real (DDO/DDR) de falsos positivos comunes",
+    "headers": [
+      "Rasgo observable a 10x",
+      "Doble Cuño genuino (Double Die)",
+      "Duplicación mecánica (Machine Doubling)",
+      "Deterioro de cuño (Die Deterioration)"
+    ],
+    "rows": [
+      [
+        "Altura del segundo relieve",
+        "Similar a la letra principal (relieve lleno)",
+        "Más baja, plana y tipo escalón",
+        "Muy baja, difusa hacia el canto"
+      ],
+      [
+        "Perfil de los bordes",
+        "Redondeados y bien definidos",
+        "Aplastados o cizallados",
+        "Estriados y borrosos"
+      ],
+      [
+        "Serifas (remates de letras)",
+        "Divididas con muesca clara (split serifs)",
+        "Sin división real, solo sombra desplazada",
+        "Deformadas hacia el exterior"
+      ],
+      [
+        "Ancho de la letra original",
+        "Conservado (se suman dos trazos)",
+        "Estrechado (el rebote aplasta el trazo)",
+        "Irregular"
+      ],
+      [
+        "Valor numismático",
+        "Alto (error de fabricación del cuño)",
+        "Nulo o mínimo (variedad común)",
+        "Nulo (desgaste normal)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Óptica plana numismática",
+      "bestFor": "Revisar fechas, cecas y leyendas completas de monedas sin curvatura engañosa",
+      "category": "Lupa Triplet 10x",
+      "magnificationSpec": "10x reales",
+      "workingDistanceSpec": "25 mm",
+      "priceRange": "35 – 48 € / $38 – $49",
+      "keySpecs": [
+        "Lente de 21 mm con corrección aplanática de esquina a esquina",
+        "Sin halos cromáticos que confundan sombras con doble cuño",
+        "Carcasa negra mate antirreflejo"
+      ],
+      "pros": [
+        "Permite comparar varias letras de una fecha dentro del mismo campo visual",
+        "Distingue con claridad el escalón plano de la duplicación mecánica"
+      ],
+      "cons": [
+        "No tiene luz integrada; requiere flexo lateral"
+      ],
+      "analysis": "En numismática, una lupa con aberración cromática puede generar sombras azuladas alrededor de los números que engañan al ojo principiante. La BelOMO 10x Triplet ofrece un plano limpio y neutro ideal para confirmar muescas en las serifas de fechas y leyendas.",
+      "queryES": "BelOMO 10x Triplet lupa",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Estándar de certificación",
+      "bestFor": "Autenticación minuciosa de marcas de ceca, regrabados (RPM) y microerrores",
+      "category": "Lupa Triplet Hastings",
+      "magnificationSpec": "10x",
+      "workingDistanceSpec": "25 mm",
+      "priceRange": "55 – 75 € / $55 – $70",
+      "keySpecs": [
+        "Triplet Hastings de altísimo contraste en relieve metálico",
+        "Aumento exacto de 10x usado por casas de certificación",
+        "Diseño plegable metálico duradero"
+      ],
+      "pros": [
+        "Resuelve microfisuras de cuño y marcas de pulido con total nitidez",
+        "Nula distorsión geométrica"
+      ],
+      "cons": [
+        "Lente más estrecha (15,8 mm) que exige algo más de pulso"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x es el estándar de referencia en las principales entidades de graduación numismática (como PCGS o NGC) porque permite evaluar el relieve real y la textura superficial del metal sin distorsiones ópticas.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x lupa",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-10x-y-no-40x-para-monedas",
+      "heading": "Por qué 10x es el aumento óptimo (y por qué 30x–40x te engaña)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes compran una lupa de 30x o 40x pensando que cuanto más grande vean los números de la moneda, mejor detectarán los errores. En realidad ocurre lo contrario: las grandes casas de certificación exigen que cualquier error de doble cuño significativo sea visible a 5x–10x.",
+        "Al subir a 30x o 40x en una lupa de mano, pierdes casi toda la profundidad de campo y empiezas a amplificar microarañazos de circulación, brillo del metal o pequeños rebotes de acuñación sin valor que parecen errores espectaculares cuando no lo son."
+      ]
+    },
+    {
+      "id": "tecnica-de-luz-rasante-oblicua",
+      "heading": "El secreto de la luz lateral oblicua para revelar el relieve real",
+      "level": 2,
+      "paragraphs": [
+        "Mirar una moneda bajo una lámpara de techo justo encima de tu cabeza aplana visualmente los relieves y crea brillos cegadores en monedas sin circular. Para evaluar un posible Double Die (DDO en anverso o DDR en reverso), necesitas proyectar sombras controladas.",
+        "Usa un único foco de luz cálida o neutra (un flexo pequeño o una linterna difusa) colocado lateralmente a unos 20° o 30° sobre el plano de la moneda. Gira lentamente la moneda 360 grados mientras mantienes fija la lupa y la luz: así verás si la segunda imagen proyecta sombra propia como un relieve redondo independiente o si es solo un escalón aplastado al lado del diseño principal."
+      ],
+      "callout": {
+        "label": "La prueba de la serifa dividida",
+        "text": "Fíjate en las esquinas de letras como la \"E\", \"T\", \"S\" o en las puntas de los números \"2\" y \"5\". En un doble cuño genuino verás dos puntas redondeadas separadas por una pequeña muesca en V. Si el borde secundario es plano y parece haber sido empujado como mantequilla con un cuchillo, es duplicación mecánica sin valor extra."
+      }
+    },
+    {
+      "id": "tres-falsos-positivos-mas-comunes",
+      "heading": "Los tres falsos positivos que confunden a todo coleccionista nuevo",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de las monedas que se publican en foros creyendo que son un doble cuño millonario pertenecen en realidad a una de estas tres categorías:"
+      ],
+      "bullets": [
+        "Duplicación mecánica (Machine Doubling): ocurre cuando el cuño vibra ligeramente al separarse tras el golpe. Aplasta el borde de la letra ya acuñada dejando una sombra plana y escalonada más baja que el relieve principal.",
+        "Deterioro del cuño (Die Deterioration Doubling): tras acuñar cientos de miles de piezas, el acero del cuño se fatiga y forma surcos radiales hacia el borde que crean un halo fantasma plano junto a las letras.",
+        "Daño post-acuñación (PMD) y restos de plástico: un golpe lateral en circulación o un reflejo en el cartón/cápsula de plástico puede simular un trazo doble bajo luz directa."
+      ]
+    },
+    {
+      "id": "otros-errores-que-buscar-con-lupa",
+      "heading": "Otros errores auténticos fáciles de confirmar a 10x",
+      "level": 3,
+      "paragraphs": [
+        "Además del doble cuño, una lupa Triplet 10x te permite identificar roturas de cuño en relieve (Die Cracks y Cuds, que sobresalen sobre el campo de la moneda a diferencia de los arañazos que están hundidos), marcas de ceca regrabadas (RPM) y sobrefechas históricas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo detectar un Double Die sin sacar la moneda de su cartón o cápsula?",
+      "answer": "Se puede hacer una inspección inicial, pero el plástico del cartón o la cápsula introduce reflejos dobles y reduce el contraste de la luz rasante. Para confirmar un hallazgo dudoso conviene observar la moneda desnuda sujetándola por el canto."
+    },
+    {
+      "question": "¿Sirve un microscopio USB en lugar de una lupa 10x para buscar errores?",
+      "answer": "El microscopio USB es muy útil para fotografiar el error y compartirlo en foros, pero suele iluminar desde arriba con un anillo LED frontal que aplana el relieve y genera reflejos blancos. Para revisar decenas de monedas rápido, la lupa 10x con luz lateral es mucho más ágil y fiable."
+    },
+    {
+      "question": "¿Qué diferencia visual hay entre un arañazo y una grieta de cuño (Die Crack)?",
+      "answer": "Un arañazo es un surco hundido en el metal que suele desplazar material brillante hacia los lados; una grieta de cuño es una línea irregular en relieve positivo que sobresale por encima de la superficie plana de la moneda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

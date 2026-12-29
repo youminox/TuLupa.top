@@ -1,0 +1,184 @@
+{
+  "id": 240,
+  "slug": "como-medir-distancia-interpupilar-gafas-lupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Cómo Medir tu Distancia Interpupilar (DIP) para Lupas Binoculares",
+  "metaDescription": "Método exacto con regla milimetrada frente al espejo para configurar lupas galileanas y gafas maxDETAIL con una sola imagen fusionada.",
+  "primaryKeyword": "como medir distancia interpupilar en casa",
+  "secondaryKeywords": [
+    "como medir distancia interpupilar en casa guia",
+    "como medir distancia interpupilar en casa explicacion",
+    "como medir distancia interpupilar en casa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como medir distancia interpupilar en casa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.5x – 3.5x binocular / galileana",
+    "workingDistanceMm": "150 mm – 450 mm según dioptrías o sistema galileano",
+    "lensType": "Placas binoculares prismáticas o tubos galileanos ajustables",
+    "illumination": "LED frontal en visera o luz ambiental de banco",
+    "outputOrMount": "Diadema ajustable o montura de gafas (DIP 54 – 74 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 979,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir tu distancia interpupilar (DIP) en casa con precisión de ±1 mm, ponte a 20 cm de un espejo iluminado, apoya una regla milimetrada sobre la nariz y alinea el cero con el centro de tu pupila izquierda cerrando el ojo derecho. Sin mover la regla, abre el derecho, cierra el izquierdo y lee el milímetro que coincide con la pupila derecha.",
+  "comparisonTable": {
+    "caption": "Diferencia entre DIP de lejos, DIP de cerca y ajuste en lupas manos libres",
+    "headers": [
+      "Tipo de medición",
+      "Rango adulto habitual",
+      "Uso en lupas",
+      "Margen de tolerancia"
+    ],
+    "rows": [
+      [
+        "DIP de lejos (infinito)",
+        "58 – 70 mm",
+        "Base para gafas lupa galileanas ajustables",
+        "±1,0 mm"
+      ],
+      [
+        "DIP de cerca (30–40 cm)",
+        "2 a 4 mm menos que lejos",
+        "Lupas binoculares fijas y lectura cercana",
+        "±1,5 mm"
+      ],
+      [
+        "Visera binocular de placa única",
+        "Universal (no requiere DIP)",
+        "Donegan OptiVISOR / YOCTOSUN de placa",
+        "Ajuste automático por convergencia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Sin Ajuste DIP",
+      "bestFor": "Quienes buscan visión binocular sin dolor de cabeza ni calibración interpupilar",
+      "category": "Lupa visera profesional vidrio óptico",
+      "magnificationSpec": "2.5x (placa vidrio óptico)",
+      "workingDistanceSpec": "~200 mm (8 pulgadas)",
+      "priceRange": "52 – 72 € / $45 – $65",
+      "keySpecs": [
+        "Lente binocular de cristal óptico rectificado sin distorsión",
+        "Visera abatible con diadema acolchada de cuero genuino",
+        "Compatible con gafas graduadas debajo sin rozar"
+      ],
+      "pros": [
+        "Al usar una placa prismática continua se adapta a cualquier DIP automáticamente",
+        "Nitidez superior y cero mareo en sesiones largas de relojería o modelismo"
+      ],
+      "cons": [
+        "No incorpora luz LED de serie (se acopla módulo lateral aparte)"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 evita por completo los problemas de desalineación interpupilar propios de las gafas lupa baratas de dos tubos. Su placa de vidrio óptico prismático abarca todo el campo visual horizontal, permitiendo que ambos ojos converjan de forma natural sobre la pieza a 20 cm.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa visera",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Versátil Económica",
+      "bestFor": "Manualidades, costura, electrónica ligera y lectura con luz integrada",
+      "category": "Gafas-lupa diadema con lentes intercambiables",
+      "magnificationSpec": "1.0x, 1.5x, 2.0x, 2.5x, 3.5x",
+      "workingDistanceSpec": "150 – 350 mm según lente",
+      "priceRange": "20 – 30 € / $19 – $28",
+      "keySpecs": [
+        "5 placas de lentes acrílicas intercambiables en estuche",
+        "Doble foco LED orientable con batería recargable USB",
+        "Puente nasal engomado y cinta elástica intercambiable"
+      ],
+      "pros": [
+        "Lentes anchas que toleran casi cualquier distancia interpupilar",
+        "Muy ligera y lista para usar con su propia iluminación"
+      ],
+      "cons": [
+        "Lentes acrílicas más sensibles a arañazos que el vidrio óptico"
+      ],
+      "analysis": "Las gafas lupa YOCTOSUN LED Recargable utilizan placas rectangulares continuas en lugar de barriles circulares estrechos. Esto significa que aunque tu DIP sea de 56 mm o de 72 mm, mirarás siempre a través de una zona amplia y cómoda sin ver bordes dobles.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN LED head magnifier rechargeable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-dip-en-lupas",
+      "heading": "Por qué una DIP mal medida provoca visión doble y fatiga visual",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras a través de unas gafas lupa galileanas (como las Eschenbach maxDETAIL, lupas dentales o modelos de relojero con dos barriles independientes), cada tubo óptico tiene un eje central muy estrecho. Si la separación entre ambos tubos no coincide con la separación real entre tus pupilas, tu cerebro recibe dos círculos desplazados.",
+        "Durante los primeros minutos, tus músculos oculares intentan forzar la fusión de ambas imágenes. El resultado al cabo de un cuarto de hora es escozor de ojos, dolor en el entrecejo, sensación de mareo y pérdida de percepción de profundidad."
+      ],
+      "bullets": [
+        "DIP demasiado estrecha: ves sombras oscuras en los bordes exteriores de la imagen.",
+        "DIP demasiado ancha: aparece una banda oscura en el centro o ves dos objetos superpuestos.",
+        "DIP correcta: ambos círculos se funden en un único círculo perfecto y descansado."
+      ]
+    },
+    {
+      "id": "metodo-regla-espejo-paso-a-paso",
+      "heading": "Método exacto con regla frente al espejo en 4 pasos",
+      "level": 2,
+      "paragraphs": [
+        "Necesitas una regla escolar rígida con escala clara en milímetros y un espejo en una habitación bien iluminada. Si usas gafas de lejos habitualmente, quítatelas salvo que vayas a medir sobre la montura.",
+        "Ponte de pie a unos 20 centímetros del espejo, apoya la regla horizontalmente sobre el puente de la nariz justo debajo de los ojos y sujétala firme con ambas manos para que no resbale. Cierra el ojo derecho y mira con el izquierdo directamente a tu pupila izquierda en el espejo, deslizando la regla hasta que la marca de 0 mm quede exactamente en el centro de esa pupila."
+      ],
+      "callout": {
+        "label": "Paso crítico para no falsear la medida",
+        "text": "Mantén la cabeza y la regla totalmente inmóviles al cambiar de ojo. Cierra el ojo izquierdo, abre el derecho mirando recto hacia el centro de tu pupila derecha en el espejo y lee el milímetro exacto. Repite la medición tres veces y quédate con la media."
+      }
+    },
+    {
+      "id": "dip-de-lejos-vs-dip-de-cerca",
+      "heading": "Diferencia entre DIP de lejos y DIP de trabajo cercano",
+      "level": 2,
+      "paragraphs": [
+        "Tus ojos no permanecen paralelos cuando miras un circuito o una joya a 30 centímetros: convergen ligeramente hacia la nariz. Por eso la DIP de cerca suele ser entre 2 y 4 milímetros menor que la DIP de lejos (infinito).",
+        "Si vas a comprar lupas médicas o galileanas que piden tu DIP en el pedido, especifica siempre si trabajas a 30–40 cm o entrega tu DIP de lejos indicando la distancia de trabajo para que el fabricante ajuste el ángulo de convergencia de los barriles."
+      ]
+    },
+    {
+      "id": "como-ajustar-gafas-lupa-paso-a-paso",
+      "heading": "Cómo calibrar manualmente unas gafas lupa con ajuste independiente",
+      "level": 3,
+      "paragraphs": [
+        "En modelos con perilla central o dos barriles deslizantes, coloca las gafas frente a una pared lisa y enfoca un punto a tu distancia de trabajo habitual. Cierra el ojo izquierdo y mueve el tubo derecho hasta ver el círculo perfectamente centrado y sin sombras en los bordes; luego repite con el ojo izquierdo. Cuando abras ambos ojos a la vez, deberías percibir un único campo circular limpio sin esfuerzo muscular."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo medir mi DIP con una aplicación del teléfono móvil?",
+      "answer": "Sí, existen aplicaciones fiables que usan la cámara frontal y una tarjeta de crédito como referencia de tamaño (85,6 mm de ancho), aunque el método manual de la regla frente al espejo suele tener menos error por distorsión de gran angular."
+    },
+    {
+      "question": "¿Qué distancia interpupilar se considera normal en adultos?",
+      "answer": "La gran mayoría de adultos tiene una DIP comprendida entre 58 mm y 70 mm, siendo 62–64 mm el promedio más habitual. Casi todas las lupas ajustables cubren de 54 mm a 74 mm."
+    },
+    {
+      "question": "¿Necesito medir mi DIP si compro una visera tipo Donegan OptiVISOR?",
+      "answer": "No. Las viseras con placa rectangular única no tienen barriles individuales estrechos, por lo que funcionan con cualquier separación ocular sin necesidad de calibración."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": 272,
+  "slug": "lupa-cuello-vs-diadema-vs-lampara-costura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Lupa de Cuello, Diadema o Lámpara de Mesa para Bordar",
+  "metaDescription": "Comparamos las tres soluciones manos libres en movilidad, estabilidad del tejido, iluminación sobre telas negras y comodidad en sofá o escritorio.",
+  "primaryKeyword": "lupa de cuello vs diadema vs lampara costura",
+  "secondaryKeywords": [
+    "lupa de cuello vs diadema vs lampara costura guia",
+    "lupa de cuello vs diadema vs lampara costura explicacion",
+    "lupa de cuello vs diadema vs lampara costura consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre lupa de cuello vs diadema vs lampara costura con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1,75x – 3,5x típico para costura y punto de cruz",
+    "workingDistanceMm": "150 mm – 350 mm según tipo de soporte",
+    "lensType": "Lente grande biconvexa (cuello/mesa) o doble placa óptica (diadema)",
+    "illumination": "Anillo LED de 5000K–6000K recomendado para hilos oscuros",
+    "outputOrMount": "Colgante al pecho, visera craneal o pinza/base de escritorio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1121,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para bordar o coser en el sofá con libertad de postura, la lupa de diadema LED ofrece el enfoque más estable porque lente y luz siguen tu mirada. La lupa de cuello evita presión en la cabeza, pero vibra al respirar. La lámpara lupa de mesa es la más descansada en escritorio al no cargar peso.",
+  "comparisonTable": {
+    "caption": "Comparativa ergonómica y óptica: lupa de cuello vs diadema vs lámpara de mesa para costura",
+    "headers": [
+      "Factor clave",
+      "Lupa de cuello (pecho)",
+      "Lupa de diadema / visera",
+      "Lámpara lupa de mesa"
+    ],
+    "rows": [
+      [
+        "Comodidad en el sofá",
+        "Buena (sin presión en cabeza)",
+        "Excelente (miras donde quieras)",
+        "Mala (requiere mesa cercana)"
+      ],
+      [
+        "Estabilidad de imagen",
+        "Media (se mueve al respirar/mover brazos)",
+        "Alta (fija a tu cabeza)",
+        "Máxima (brazo articulado rígido)"
+      ],
+      [
+        "Iluminación sobre tela negra",
+        "Limitada (LED suele ser débil)",
+        "Muy buena (apunta justo donde miras)",
+        "Superior (anillo LED potente 800+ lm)"
+      ],
+      [
+        "Peso sobre el cuerpo",
+        "150–250 g en cuello/pecho",
+        "100–220 g en la cabeza",
+        "0 g (todo el peso va a la mesa)"
+      ],
+      [
+        "Rango útil en costura",
+        "1,8x – 2x",
+        "1,5x – 2,5x (3,5x para enhebrar)",
+        "1,75x – 2,25x (3 a 5 dioptrías)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Óptica de Vidrio",
+      "bestFor": "Costura fina, encaje de bolillos y bordado exigente sin fatiga ocular",
+      "category": "Visera binocular de vidrio óptico",
+      "magnificationSpec": "2,5x (placa n.º 5)",
+      "workingDistanceSpec": "~200 mm (20 cm)",
+      "priceRange": "48 – 65 € / $45 – $59",
+      "keySpecs": [
+        "Lentes prismáticas binoculares de vidrio óptico pulido (no plástico)",
+        "Diadema acolchada con ajuste por rueda trasera",
+        "Visera abatible hacia arriba con una mano",
+        "Compatible con gafas graduadas debajo"
+      ],
+      "pros": [
+        "Claridad de cristal muy superior a las lupas acrílicas baratas",
+        "Sin distorsión lateral en largas sesiones de punto de cruz",
+        "Placas intercambiables de repuesto disponibles en varios aumentos"
+      ],
+      "cons": [
+        "No incluye luz LED integrada de serie (se vende módulo aparte)"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 es un clásico en talleres de joyería y costura avanzada porque utiliza placas binoculares de vidrio óptico tallado en lugar de acrílico moldeado. A unos 20 cm de distancia de trabajo, te permite pasar la aguja por tejidos de alta trama (lino 32 o 40 count) sin que las líneas del tejido se curven ni aparezcan reflejos molestos.",
+      "queryES": "Donegan OptiVISOR DA-5 visera lupa",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Mejor con Luz LED",
+      "bestFor": "Bordar telas oscuras en el sofá por la noche con luz integrada recargable",
+      "category": "Diadema lupa con LED recargable USB",
+      "magnificationSpec": "1x / 1,5x / 2x / 2,5x / 3,5x (5 lentes)",
+      "workingDistanceSpec": "150 mm – 350 mm según lente",
+      "priceRange": "22 – 30 € / $21 – $28",
+      "keySpecs": [
+        "5 lentes acrílicas intercambiables en estuche rígido",
+        "2 LED frontales orientables con 2 niveles de brillo",
+        "Batería recargable por USB (sin gastar pilas AAA)",
+        "Puente nasal blando y correa elástica opcional"
+      ],
+      "pros": [
+        "Luz dirigida exactamente a la zona de la aguja sin sombras",
+        "Muy ligera y versátil para cambiar de aumento al enhebrar",
+        "Precio económico con batería recargable incluida"
+      ],
+      "cons": [
+        "Lentes acrílicas requieren más cuidado al limpiarlas que el vidrio"
+      ],
+      "analysis": "Si sueles bordar por la tarde o noche en el sofá sobre telas azul marino o negras, la YOCTOSUN LED Recargable resuelve de golpe los dos problemas principales: te da un haz de luz blanco directo justo donde miras y te permite usar 1,5x–2x para bordar cómodo o cambiar en diez segundos a la lente de 3,5x cuando toca enhebrar una aguja fina.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN Rechargeable Headband Magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lupa-de-cuello-pros-y-limites",
+      "heading": "Lupa de cuello: libertad en la cabeza, pero ojo al movimiento",
+      "level": 2,
+      "paragraphs": [
+        "La lupa de cuello se apoya sobre el esternón o las clavículas mediante un cordón y coloca una gran lente acrílica de unos 100–110 mm frente al bastidor. Su mayor ventaja es psicológica y física: no llevas nada apretando la frente ni despeinándote, y si levantas la vista para mirar la televisión no tienes que quitarte una visera.",
+        "Sin embargo, en la práctica presenta dos inconvenientes claros: primero, al estar apoyada sobre el pecho, cada respiración profunda o movimiento del brazo al tirar del hilo hace oscilar ligeramente la lente. Segundo, te obliga a mantener la labor siempre frente al pecho a una distancia fija; si cambias de postura en el sofá, tienes que recolocar el soporte."
+      ],
+      "bullets": [
+        "Ventaja: cero peso en cabeza o nariz; ideal si sufres migrañas por diademas.",
+        "Inconveniente: ángulo fijo y menor potencia LED que una lámpara o diadema."
+      ]
+    },
+    {
+      "id": "diadema-vs-lampara-de-mesa",
+      "heading": "Diadema frente a lámpara lupa de mesa: sofá contra escritorio",
+      "level": 2,
+      "paragraphs": [
+        "La lupa de diadema o visera gana siempre en movilidad: puedes bordar recostada en el sillón, viajar con ella en la bolsa de labores y girar el bastidor en cualquier ángulo manteniendo la aguja siempre enfocada e iluminada. Su único punto débil es el peso acumulado tras dos o tres horas seguidas si no ajustas bien la correa trasera.",
+        "La lámpara lupa de mesa con brazo articulado (normalmente de 3 o 5 dioptrías, equivalentes a 1,75x y 2,25x) es la reina indiscutible si trabajas sentada junto a una mesa auxiliar o escritorio. No cargas ni un gramo en el cuerpo, su anillo LED de 800 a 1200 lúmenes ilumina toda la tela sin sombras y la lente de vidrio de 12–15 cm permanece inmóvil como una roca."
+      ],
+      "callout": {
+        "label": "Regla para bordar telas negras (Aida 14/16 o lino)",
+        "text": "Sobre tela negra o azul marino, el aumento sin luz potente no sirve de nada. Además de usar luz LED fría de 5000K–6000K desde arriba, coloca un paño blanco o una tablet con pantalla blanca sobre tu regazo debajo del bastidor para que los agujeros de la trama resalten por contraste."
+      }
+    },
+    {
+      "id": "aumento-optimo-costura",
+      "heading": "Qué aumento elegir para no marearte al coser",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico es comprar una lupa de 3,5x o 5x para bordar todo el proyecto. A 3,5x la distancia focal se acorta a unos 12–15 cm, lo que te obliga a pegar la nariz al bastidor y deja poco espacio para mover la aguja sin chocar con la lente.",
+        "Para punto de cruz, petit point o costura general, el rango ideal está entre 1,5x y 2,25x (equivalente a 2–5 dioptrías). A ese aumento trabajas de forma natural a 25–35 cm de distancia con un campo visual amplio donde ves varias filas de puntadas a la vez."
+      ]
+    },
+    {
+      "id": "uso-con-gafas-graduadas",
+      "heading": "Compatibilidad con gafas progresivas o de lectura",
+      "level": 3,
+      "paragraphs": [
+        "Si usas gafas progresivas, las lupas de diadema abiertas (como la OptiVISOR o la YOCTOSUN) y las lámparas de mesa son más cómodas que las lupas tipo gafas con patillas, porque permiten dejar tus lentes graduadas puestas debajo sin superponer dos puentes sobre la nariz."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor opción si bordo siempre en el sofá?",
+      "answer": "Una lupa de diadema ligera con LED recargable (como la YOCTOSUN) suele ser la más práctica porque te deja moverte con libertad, ilumina directamente el bastidor y no depende de tener una mesa rígida al lado."
+    },
+    {
+      "question": "¿Qué dioptrías equivalen a 2x en una lámpara lupa de costura?",
+      "answer": "En lupas de mesa se usa la fórmula aproximada Aumento = 1 + (Dioptrías / 4). Por tanto, una lente de 3 dioptrías ofrece 1,75x y una de 5 dioptrías ofrece 2,25x, siendo ambas las más cómodas para costura."
+    },
+    {
+      "question": "¿Por qué me marea la lupa de cuello al bordar?",
+      "answer": "Al apoyarse sobre el pecho, la lupa sube y baja levemente con la respiración y al mover los brazos, provocando microcambios constantes de enfoque que fatigan la vista más rápido que una lente fija en mesa o cabeza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

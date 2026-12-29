@@ -1,0 +1,190 @@
+{
+  "id": 168,
+  "slug": "enfoque-automatico-tof-vs-enfoque-manual-microscopio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Enfoque Automático TOF vs Enfoque Manual en Microscopios 4K",
+  "metaDescription": "Cuándo acelera el trabajo un microscopio con autofocus láser TOF y en qué tareas de microsoldadura conviene bloquear el enfoque manual.",
+  "primaryKeyword": "microscopio digital autofocus vs manual",
+  "secondaryKeywords": [
+    "microscopio digital autofocus vs manual guia",
+    "microscopio digital autofocus vs manual explicacion",
+    "microscopio digital autofocus vs manual consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre microscopio digital autofocus vs manual con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "15x – 270x efectivos en pantalla",
+    "workingDistanceMm": "40 mm – 220 mm según modelo",
+    "lensType": "Motor paso a paso + sensor TOF vs cremallera manual",
+    "illumination": "Anillo LED + focos laterales en base",
+    "outputOrMount": "Salida HDMI 1080p/4K o pantalla IPS integrada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 955,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El enfoque automático por tiempo de vuelo (TOF) mide la distancia con un haz infrarrojo y ajusta la lente en menos de un segundo, acelerando la inspección de piezas de distintas alturas o monedas. En cambio, en microsoldadura continua conviene bloquear el enfoque manual porque el movimiento de las pinzas, el cautín o el humo de flux engañan al sensor y provocan desenfoques molestos.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre enfoque automático TOF y enfoque manual por barrilete",
+    "headers": [
+      "Criterio",
+      "Autofocus Láser TOF",
+      "Enfoque Manual (Rueda)",
+      "Ganador práctico"
+    ],
+    "rows": [
+      [
+        "Velocidad al cambiar de altura",
+        "Instantánea (~0,3–0,8 s)",
+        "Requiere girar rueda 2–4 s",
+        "Autofocus TOF"
+      ],
+      [
+        "Estabilidad con cautín y pinzas",
+        "Puede saltar si cruzas la mano",
+        "100 % fijo en el plano elegido",
+        "Enfoque Manual"
+      ],
+      [
+        "Piezas con varios niveles (PCB + conectores)",
+        "Reenfoca solo al mover la placa",
+        "Ajuste constante a mano",
+        "Autofocus TOF"
+      ],
+      [
+        "Mantenimiento y fiabilidad mecánica",
+        "Motor interno adicional",
+        "Mecánica simple muy duradera",
+        "Enfoque Manual"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Enfoque Manual Preciso",
+      "bestFor": "Quien busca cremallera manual fiable sin saltos de foco y gran pantalla 10,1\"",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "Hasta ~180x óptico efectivo",
+      "workingDistanceSpec": "20 mm – 160 mm",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Pantalla IPS 10,1 pulgadas con salida HDMI 1080p",
+        "Columna de 260 mm con rueda de enfoque manual suave",
+        "Doble iluminación LED lateral en la base"
+      ],
+      "pros": [
+        "Cero saltos de enfoque al meter pinzas o soldador bajo la lente",
+        "Mecánica sencilla muy resistente al uso diario"
+      ],
+      "cons": [
+        "Exige reajustar la rueda si pasas de una moneda fina a una pieza alta"
+      ],
+      "analysis": "El TOMLOV DM9 Max demuestra por qué el enfoque manual bien calibrado sigue siendo el favorito en electrónica de precisión: una vez clavas el plano focal sobre la placa base, nada lo altera por mucho que muevas herramientas delante del objetivo.",
+      "queryES": "TOMLOV DM9 Max microscopio digital",
+      "queryUS": "TOMLOV DM9 Max digital microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "Referencia Taller HDMI",
+      "bestFor": "Microsoldadura en monitor externo 4K/1080p con gran distancia de trabajo",
+      "category": "Microscopio digital HDMI Pro",
+      "magnificationSpec": "Hasta 270x en monitor 27\"",
+      "workingDistanceSpec": "50 mm – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Sensor UHD de 4 MP reales con salida HDMI 60 fps",
+        "Enfoque manual de largo recorrido con filtro UV protector",
+        "Soporte metálico profesional con ajuste de altura"
+      ],
+      "pros": [
+        "Nitidez sobresaliente sin latencia en monitor grande",
+        "Enfoque fijo inmune al humo de flux y reflejos metálicos"
+      ],
+      "cons": [
+        "No cuenta con autofocus TOF para inspección rápida en serie"
+      ],
+      "analysis": "En el Andonstar AD407 Pro, la combinación de gran distancia de trabajo y enfoque manual bloqueado permite usar pistola de aire caliente y cautín sin que la imagen bombee ni pierda nitidez en el momento crítico de asentar un chip.",
+      "queryES": "Andonstar AD407 Pro microscopio",
+      "queryUS": "Andonstar AD407 Pro microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-autofocus-tof",
+      "heading": "Cómo funciona el enfoque automático TOF en microscopios modernos",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del enfoque automático por contraste que usaban las cámaras antiguas (lento y propenso a dudar adelante y atrás), los microscopios digitales 4K modernos integran un pequeño emisor láser infrarrojo TOF (Time of Flight) junto a la lente.",
+        "Este sensor calcula en milisegundos el tiempo que tarda en rebotar el pulso de luz contra el objeto situado justo en el centro de la imagen y envía la orden exacta al motor paso a paso del objetivo. En menos de un segundo, la imagen queda enfocada sin tocar ninguna rueda."
+      ],
+      "bullets": [
+        "Mide distancia física real, por lo que funciona incluso sobre superficies lisas o con poco contraste.",
+        "Suele incluir un botón de disparo único (AF-S) y un modo continuo (AF-C).",
+        "Permite revisar lotes de placas, monedas o piezas mecánicas de distinto grosor a gran velocidad."
+      ]
+    },
+    {
+      "id": "cuando-molesta-autofocus-en-microsoldadura",
+      "heading": "Por qué el autofocus continuo falla al soldar con pinzas y cautín",
+      "level": 2,
+      "paragraphs": [
+        "El mismo sensor TOF que brilla inspeccionando objetos estáticos se convierte en un estorbo cuando introduces herramientas bajo la lente. Como el láser mide el objeto más cercano en el centro del encuadre, cada vez que cruzas la punta del soldador o unas pinzas por encima de un componente SMD, el microscopio reenfoca instantáneamente sobre la herramienta y borra la placa.",
+        "Además, las columnas densas de humo de flux o los reflejos intensos sobre estaño líquido pueden confundir brevemente la lectura infrarroja, provocando un efecto de bombeo continuo que fatiga la vista."
+      ],
+      "callout": {
+        "label": "La función clave: el botón de bloqueo AF/MF",
+        "text": "Si compras un microscopio con enfoque automático TOF, verifica siempre que disponga de un botón físico o acceso rápido para cambiar a enfoque manual (MF) o bloquear el foco actual (AF Lock) antes de encender el soldador."
+      }
+    },
+    {
+      "id": "ventajas-enfoque-manual-por-barrilete",
+      "heading": "Cuándo sigue ganando el enfoque manual tradicional",
+      "level": 2,
+      "paragraphs": [
+        "En un microscopio con rueda manual, el plano focal queda clavado mecánicamente hasta que tú decides moverlo. Esto aporta dos ventajas claras: sabes con exactitud en qué capa de altura estás trabajando (muy útil en placas con componentes altos como condensadores o conectores) y evitas piezas motorizadas susceptibles de coger holgura con los años.",
+        "Por otro lado, el enfoque manual permite hacer pequeños ajustes finos sobre una grieta o una pata de chip doblada sin depender de lo que decida el algoritmo del sensor."
+      ]
+    },
+    {
+      "id": "tabla-decision-rapida-segun-uso",
+      "heading": "Qué sistema elegir según tu tarea principal",
+      "level": 3,
+      "paragraphs": [
+        "Elige autofocus TOF (con opción de bloqueo manual) si haces control de calidad en serie, revisas monedas de distintos grosores, enseñas muestras en clase o alternas constantemente entre piezas altas y planas. Quédate con enfoque manual puro si tu prioridad es la microsoldadura diaria de móviles y consolas, donde la estabilidad absoluta del plano de trabajo vale más que el reenfocado automático."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El enfoque automático TOF funciona con objetos transparentes o muy brillantes?",
+      "answer": "En superficies metálicas brillantes funciona bastante bien porque mide tiempo de vuelo y no contraste, aunque en cristal transparente o agua el haz puede atravesar la primera capa y enfocar el fondo en lugar de la superficie."
+    },
+    {
+      "question": "¿Un microscopio con autofocus TOF permite seguir enfocando a mano?",
+      "answer": "Casi todos los modelos serios incluyen modo manual o botones de ajuste fino (+ / -) en el mando para corregir el foco cuando el sensor elige un punto distinto al que te interesa."
+    },
+    {
+      "question": "¿Aumenta el zoom óptico por tener enfoque automático?",
+      "answer": "No. El sistema TOF únicamente mueve la lente para enfocar a la distancia actual más rápido; el aumento óptico real sigue dependiendo del sensor, la óptica y la altura de la columna."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

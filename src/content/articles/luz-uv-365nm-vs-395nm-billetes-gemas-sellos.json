@@ -1,0 +1,196 @@
+{
+  "id": 62,
+  "slug": "luz-uv-365nm-vs-395nm-billetes-gemas-sellos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Luz UV 365 nm vs 395 nm: Cuál Sirve para Billetes, Sellos y Gemas",
+  "metaDescription": "Por qué la longitud de onda de 365 nm revela marcas de seguridad y fluorescencia ocultas que los LEDs morados baratos de 395 nm ocultan.",
+  "primaryKeyword": "diferencia luz uv 365 nm y 395 nm",
+  "secondaryKeywords": [
+    "diferencia luz uv 365 nm y 395 nm guia",
+    "diferencia luz uv 365 nm y 395 nm explicacion",
+    "diferencia luz uv 365 nm y 395 nm consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre diferencia luz uv 365 nm y 395 nm con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x triplete + linterna UV 365 nm",
+    "workingDistanceMm": "20 mm – 25 mm (lupa) / 50–150 mm (UV)",
+    "lensType": "Lente triplete acromática + filtro Wood ZWB2",
+    "illumination": "Ultravioleta UVA 365 nm frente a violeta 395 nm",
+    "outputOrMount": "Lupa plegable de bolsillo + linterna UV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1091,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para autenticar billetes, revisar sellos fosforescentes y evaluar fluorescencia en gemas o minerales, necesitas luz ultravioleta de 365 nm (idealmente con filtro negro ZWB2). Los LEDs económicos de 395 nm emiten principalmente luz violeta visible que baña el objeto de morado y enmascara las tintas de seguridad y fluorescencias débiles; los de 365 nm emiten UVA real casi invisible, haciendo brillar únicamente las marcas fluorescentes.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre linternas/lupas UV de 365 nm y 395 nm",
+    "headers": [
+      "Parámetro",
+      "UV 365 nm (UVA real)",
+      "UV 395 nm (cercano al visible)",
+      "Resultado práctico"
+    ],
+    "rows": [
+      [
+        "Color de la luz emitida",
+        "Blanco azulado muy tenue (casi invisible con filtro ZWB2)",
+        "Morado/violeta intenso muy visible",
+        "365 nm no tiñe de morado el papel ni la piedra"
+      ],
+      [
+        "Billetes (Euro, Dólar, documentos)",
+        "Revela fibrillas, hilos y tintas multicolor limpias",
+        "Solo activa marcas muy fuertes, oculta tintas sutiles",
+        "Imprescindible 365 nm para detección real"
+      ],
+      [
+        "Filatelia (sellos y papel)",
+        "Distingue papel fosforescente y reparaciones",
+        "Confunde el brillo del papel con luz morada",
+        "365 nm muestra blanqueadores ópticos y fosforescencia"
+      ],
+      [
+        "Gemología y minerales",
+        "Activa fluorescencia en rubí, diamante, ópalo y calcita",
+        "Muy limitada; solo minerales de reacción intensa",
+        "365 nm es el estándar de onda larga (LWUV)"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "18 – 45 € (linterna con filtro)",
+        "6 – 14 € (linternas genéricas)",
+        "Los LEDs de 365 nm son más caros de fabricar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Óptica 10x sin Halos",
+      "bestFor": "Inspeccionar microimpresión en billetes, inclusiones en gemas y dentado de sellos junto a luz UV de 365 nm",
+      "category": "Lupa triplete acromática 10x",
+      "magnificationSpec": "10x reales (21 mm de diámetro)",
+      "workingDistanceSpec": "25 mm",
+      "priceRange": "42 – 55 € / $45 – $59",
+      "keySpecs": [
+        "Triple lente de vidrio óptico cementada (acromática y aplanática)",
+        "Tratamiento antirreflejo que evita destellos parásitos",
+        "Chasis metálico plegable resistente"
+      ],
+      "pros": [
+        "Sin aberración cromática al observar detalles iluminados con UV",
+        "Campo visual muy amplio para ser un triplete 10x"
+      ],
+      "cons": [
+        "No lleva LED integrado; se combina con una linterna externa de 365 nm"
+      ],
+      "analysis": "Muchas lupas de joyero baratas con LED UV incorporado montan diodos de 395 nm que tiñen todo de morado y lentes simples con aberraciones. Combinar una lupa triplete pura como la BelOMO 10x con una linterna dedicada de 365 nm con filtro ZWB2 ofrece el contraste más limpio posible en billetes, sellos y piedras preciosas.",
+      "queryES": "BelOMO 10x Triplet lupa joyero",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Estándar Gemológico",
+      "bestFor": "Gemólogos, tasadores y coleccionistas exigentes que buscan máxima fidelidad de color",
+      "category": "Lupa Hastings Triplet 10x",
+      "magnificationSpec": "10x (15,8 mm de diámetro)",
+      "workingDistanceSpec": "25 mm",
+      "priceRange": "45 – 65 € / $45 – $62",
+      "keySpecs": [
+        "Diseño óptico Hastings Triplet de tres elementos cementados",
+        "Cuerpo metálico abatible compacto",
+        "Cero distorsión geométrica hasta los bordes"
+      ],
+      "pros": [
+        "Reproducción cromática neutra para evaluar fluorescencia real en gemas",
+        "Durabilidad de por vida en bolsillo"
+      ],
+      "cons": [
+        "Lente ligeramente más pequeña (15,8 mm) que la BelOMO"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x es un clásico en gemología y numismática. Al carecer de tintes amarillentos o halos cromáticos, permite observar el color exacto de la fluorescencia provocada por una fuente de 365 nm en diamantes, rubíes o fibras de seguridad.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x lupa",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisica-365-vs-395",
+      "heading": "Por qué 30 nanómetros cambian todo: espectro visible vs UVA real",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano percibe longitudes de onda entre aproximadamente 400 nm (violeta) y 700 nm (rojo). Un LED etiquetado como 395 nm tiene su pico justo en la frontera del espectro visible, pero su curva de emisión se extiende ampliamente hacia los 405–420 nm. Por eso, al encender una linterna barata de 395 nm, ves un haz morado brillante que ilumina toda la habitación.",
+        "Un LED de 365 nm emite en pleno ultravioleta de onda larga (UVA), por debajo del umbral de visión humana. Si además incorpora un cristal oscuro frontal llamado filtro Wood o ZWB2, este bloquea la poca luz azul-violeta residual del diodo. El resultado es un haz prácticamente invisible hasta que toca una sustancia fluorescente."
+      ]
+    },
+    {
+      "id": "billetes-y-documentos",
+      "heading": "Billetes y pasaportes: lo que 395 nm oculta",
+      "level": 2,
+      "paragraphs": [
+        "Los billetes modernos (como los euros de la serie Europa o los dólares actuales) incorporan medidas de seguridad diseñadas específicamente para excitarse alrededor de los 365 nm: fibrillas verdes, rojas y azules incrustadas en el papel de algodón, hilos de seguridad y elementos arquitectónicos que brillan en varios colores.",
+        "Si apuntas con una linterna de 395 nm, la luz morada reflejada por el papel blanco del billete inunda la escena y apaga los tonos verdes o anaranjados sutiles de las tintas de seguridad. Con 365 nm filtrada, el papel permanece oscuro y las fibrillas destacan como neones."
+      ],
+      "bullets": [
+        "Papel moneda auténtico: permanece mate y oscuro bajo 365 nm (no contiene blanqueadores ópticos).",
+        "Papel de folio común (falsificaciones): brilla en azul intenso por los blanqueadores fluorescentes.",
+        "Hilo de seguridad: muestra fluorescencia definida según denominación."
+      ]
+    },
+    {
+      "id": "gemas-sellos-y-minerales",
+      "heading": "Aplicaciones en gemología, filatelia y minerales",
+      "level": 2,
+      "paragraphs": [
+        "En filatelia, los sellos modernos utilizan bandas fosforescentes invisibles para que las máquinas clasificadoras detecten el franqueo, y muchos coleccionistas comprueban restauraciones o lavados químicos detectando cambios en el brillo del papel bajo 365 nm.",
+        "En gemología, la luz de 365 nm (onda larga estándar) revela la fluorescencia azul característica en ciertos diamantes, el rojo intenso del rubí natural o la reacción verdosa del ópalo y el vidrio de uranio, además de delatar resinas epoxi usadas para rellenar fisuras en esmeraldas o turquesas."
+      ],
+      "callout": {
+        "label": "Seguridad ocular con UVA 365 nm",
+        "text": "Aunque la luz de 365 nm parece tenue porque tu ojo no la ve, sigue transportando energía ultravioleta. Nunca apuntes directamente a los ojos ni mires al emisor encendido; si trabajas sesiones largas con minerales, usa gafas con filtro UV400."
+      }
+    },
+    {
+      "id": "por-que-separar-lupa-y-linterna",
+      "heading": "Por qué es mejor usar una lupa triplete buena + linterna 365 nm aparte",
+      "level": 3,
+      "paragraphs": [
+        "Muchas lupas plegables de 10–15 euros presumen de traer \"luz LED blanca + luz UV\" en el cabezal. Casi sin excepción, ese diodo UV integrado es de 395 nm sin filtro, lo que ofrece un resultado pobre. Llevar una lupa triplete acromática de calidad junto a una pequeña linterna dedicada de 365 nm con filtro ZWB2 te permite orientar la luz desde el ángulo ideal y ver detalles nítidos sin reflejos morados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si una linterna UV que compré en Amazon es realmente de 365 nm?",
+      "answer": "Apunta a un billete auténtico de euro o dólar o a un folio blanco: si la linterna tiene filtro negro ZWB2 en la lente y al iluminar un billete ves el papel oscuro con fibras de colores vivos sin baño morado, es 365 nm real."
+    },
+    {
+      "question": "¿Sirve la luz de 365 nm para detectar escorpiones, fugas o resina UV?",
+      "answer": "Sí. De hecho, los escorpiones fluorescen con más contraste bajo 365 nm, y las resinas de curado UV o tintas trazadoras de aire acondicionado responden con mayor rapidez."
+    },
+    {
+      "question": "¿Qué diferencia hay entre 365 nm y 254 nm?",
+      "answer": "365 nm es onda larga (LWUV), segura para inspección habitual de billetes y gemas. 254 nm es onda corta (SWUV/UVC), germicida y peligrosa para ojos y piel sin protección cerrada, usada solo en laboratorios de mineralogía avanzada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

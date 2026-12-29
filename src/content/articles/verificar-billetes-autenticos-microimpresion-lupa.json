@@ -1,0 +1,195 @@
+{
+  "id": 190,
+  "slug": "verificar-billetes-autenticos-microimpresion-lupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Cómo Verificar Billetes con Lupa: Microimpresión y Relieve",
+  "metaDescription": "Los 5 detalles microscópicos de euros y dólares (microletras, tinta ópticamente variable, fibrillas UV y calcografía) visibles con lupa 10x.",
+  "primaryKeyword": "verificar microimpresion billetes con lupa",
+  "secondaryKeywords": [
+    "verificar microimpresion billetes con lupa guia",
+    "verificar microimpresion billetes con lupa explicacion",
+    "verificar microimpresion billetes con lupa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre verificar microimpresion billetes con lupa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x acromático (ideal) o 8x–12x",
+    "workingDistanceMm": "15 mm – 25 mm",
+    "lensType": "Lente triplete acromática y aplanática (21 mm)",
+    "illumination": "Luz natural rasante + linterna UV 365 nm opcional",
+    "outputOrMount": "Lupa plegable de bolsillo para billetes y sellos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1158,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Con una lupa triplete de 10x puedes comprobar la autenticidad de billetes de euro y dólar en segundos observando cinco elementos que las impresoras domésticas e industriales falsas no logran replicar con nitidez: la microimpresión de letras nítidas (de apenas 0,2 mm), los surcos en relieve de la calcografía, la transición de color de la tinta ópticamente variable, el patrón de puntos del papel algodón y las fibrillas fluorescentes bajo luz UV.",
+  "comparisonTable": {
+    "caption": "Qué buscar con una lupa 10x al comparar un billete auténtico frente a una falsificación",
+    "headers": [
+      "Elemento de seguridad",
+      "Billete auténtico (10x)",
+      "Falsificación común (10x)",
+      "Tipo de luz recomendada"
+    ],
+    "rows": [
+      [
+        "Microimpresión (letras)",
+        "Bordes nítidos y continuos sin puntos",
+        "Letras borrosas o formadas por puntos CMYK",
+        "Luz blanca directa"
+      ],
+      [
+        "Calcografía (relieve)",
+        "Tinta elevada con microestrías finas",
+        "Superficie plana o relieve plástico falso",
+        "Luz rasante lateral (30°)"
+      ],
+      [
+        "Tinta esmeralda / OVI",
+        "Microescamas metálicas con cambio limpio",
+        "Purpurina gruesa o color estático",
+        "Inclinación bajo luz natural"
+      ],
+      [
+        "Papel de algodón",
+        "Fibras entrelazadas sin brillo blanco",
+        "Trama de puntos uniforme sobre celulosa",
+        "Luz blanca + UV 365 nm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Óptica de Campo Plano",
+      "bestFor": "Coleccionistas de notafilia, joyeros y comercios que buscan nitidez perfecta en los bordes",
+      "category": "Lupa triplete 10x",
+      "magnificationSpec": "10x real (lente de 21 mm)",
+      "workingDistanceSpec": "20 mm – 25 mm",
+      "priceRange": "32 – 42 € / $34 – $44",
+      "keySpecs": [
+        "Triple lente pegada acromática y aplanática (sin halos de color)",
+        "Campo amplio de 21 mm con carcasa metálica antirreflejos",
+        "Cuerpo plegable resistente para llevar en bolsillo o caja"
+      ],
+      "pros": [
+        "Muestra las microletras de 0,2 mm perfectamente definidas de centro a esquina",
+        "No introduce aberración cromática que confunda bordes de tinta"
+      ],
+      "cons": [
+        "No lleva luz LED ni UV integrada (requiere buena luz ambiental o linterna aparte)"
+      ],
+      "analysis": "La BelOMO 10x Triplet es una referencia en notafilia y gemología porque su diseño de tres elementos elimina la distorsión cromática. Al revisar microimpresiones diminutas en billetes de 50 euros o 100 dólares, una lupa barata de una sola lente crea bordes azulados y borrosos que dificultan distinguir si la letra es nítida; la BelOMO mantiene cada trazo afilado.",
+      "queryES": "BelOMO 10x Triplet lupa joyero",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Estándar Profesional",
+      "bestFor": "Peritos, numismáticos y casas de cambio que exigen máxima fidelidad óptica",
+      "category": "Lupa triplete profesional 10x",
+      "magnificationSpec": "10x real (15,8 mm / 21 mm)",
+      "workingDistanceSpec": "20 mm",
+      "priceRange": "48 – 65 € / $49 – $68",
+      "keySpecs": [
+        "Diseño óptico Hastings de tres lentes cementadas",
+        "Carcasa metálica giratoria clásica de precisión",
+        "Distorsión geométrica prácticamente nula"
+      ],
+      "pros": [
+        "Claridad de laboratorio para detectar puntos de inyección o láser",
+        "Construcción metálica prácticamente eterna"
+      ],
+      "cons": [
+        "Campo visual algo más estrecho que las lupas de 21 mm si eliges la versión compacta"
+      ],
+      "analysis": "El diseño Hastings Triplet de Bausch & Lomb lleva décadas siendo el estándar para examinar documentos y billetes. Permite detectar al instante si una línea continua de seguridad está en realidad compuesta por micro-puntos de impresora offset o inyección de tinta.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x lupa",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-10x-triplete-para-billetes",
+      "heading": "Por qué 10x acromático es el aumento exacto para examinar billetes",
+      "level": 2,
+      "paragraphs": [
+        "Las lupas de lectura domésticas de 2x o 3x amplían el papel, pero no alcanzan a resolver los detalles tipográficos de seguridad que miden entre 0,15 y 0,3 milímetros. Por otro lado, una lupa barata de 30x o 40x tiene un campo visual minúsculo y mucha aberración cromática en los bordes.",
+        "El estándar bancario y de coleccionismo de billetes (notafilia) es una lupa triplete de 10x. A ese aumento ves con comodidad un área de unos 15–20 mm, suficiente para leer líneas enteras de microtexto y detectar la diferencia entre tinta calcográfica sólida y puntos de impresora CMYK (cian, magenta, amarillo y negro)."
+      ],
+      "bullets": [
+        "Impresión auténtica (calcografía/offset de seguridad): trazos limpios, continuos y bordes afilados.",
+        "Impresión doméstica o comercial falsa: bordes dentados rodeados de diminutos puntos de colores separados."
+      ]
+    },
+    {
+      "id": "5-detalles-euros-y-dolares",
+      "heading": "Los 5 detalles microscópicos clave en euros (serie Europa) y dólares",
+      "level": 2,
+      "paragraphs": [
+        "Tanto los billetes de euro de la serie Europa como los dólares estadounidenses modernos concentran sus defensas más difíciles de falsificar en zonas concretas que conviene revisar en orden:"
+      ],
+      "bullets": [
+        "1. Microimpresión: en los euros aparece dentro del valor numérico grande, en los bordes del mapa y junto al retrato; en los dólares (especialmente 20 $, 50 $ y 100 $) está oculta en el cuello de la chaqueta del presidente y alrededor del número de serie. A 10x debes leer letras nítidas, nunca manchas.",
+        "2. Relieve calcográfico con luz rasante: ilumina el billete de lado con una linterna. En los bordes rayados laterales de los euros y en el retrato principal se aprecian pequeños surcos físicos de tinta en relieve.",
+        "3. Tinta ópticamente variable (número esmeralda): en la esquina inferior izquierda de los euros, el número brillante cambia de verde esmeralda a azul oscuro al inclinarlo. Con la lupa 10x se distinguen microescamas metálicas muy finas y una banda luminosa que sube y baja.",
+        "4. Hilo de seguridad incrustado: al trasluz con lupa 10x, el hilo oscuro no está pintado encima sino entretejido dentro del papel, y muestra repetido el símbolo € y el valor del billete.",
+        "5. Fibras del papel y respuesta UV: el papel moneda es fibra de algodón puro, no celulosa de folio. Bajo lupa no brilla blanco uniforme; si añades luz UV de 365 nm verás diminutas fibrillas rojas, azules y verdes repartidas al azar (y no impresas)."
+      ],
+      "callout": {
+        "label": "Señal de alerta inmediata en 10x",
+        "text": "Si al mirar una zona que debería ser negra o gris sólida ves puntitos rojos, azules y amarillos dispersos a su alrededor, estás ante una reproducción por inyección de tinta o láser en cuatricromía."
+      }
+    },
+    {
+      "id": "diferencia-papel-algodon-falso",
+      "heading": "Cómo delata la lupa al papel común lavado o blanqueado",
+      "level": 2,
+      "paragraphs": [
+        "Una técnica conocida de falsificación consiste en lavar billetes auténticos de menor valor (por ejemplo de 5 dólares) para reimprimir encima uno de 100 dólares, aprovechando el tacto real del papel algodón y sus fibrillas.",
+        "Con una lupa 10x esa trampa queda expuesta rápidamente: la nueva tinta impresa carece de los surcos profundos de la calcografía original en el retrato, las microletras del cuello aparecen pastosas y la marca de agua al trasluz no coincide con el personaje impreso."
+      ]
+    },
+    {
+      "id": "errores-al-inspeccionar-billetes",
+      "heading": "Cómo sujetar correctamente la lupa triplete 10x",
+      "level": 3,
+      "paragraphs": [
+        "Muchas personas usan mal una lupa de joyero alejándola del ojo como si fuera una lupa de lectura grande. Para obtener el campo completo y nítido de una triplete 10x, acerca la lupa a unos 2–3 centímetros de tu ojo y acércate con todo el conjunto hasta que el billete esté a unos 2 cm de la lente. Apoya el meñique sobre la mesa para estabilizar el enfoque al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una lupa de 3x o 5x para ver la microimpresión de los billetes?",
+      "answer": "A 3x o 5x cuesta mucho distinguir si las letras diminutas de 0,2 mm tienen bordes nítidos o están formadas por puntos de impresora. El aumento recomendado para verificar microimpresión con seguridad es 10x."
+    },
+    {
+      "question": "¿Es mejor una lupa 10x con luz LED o una triplete clásica sin luz?",
+      "answer": "Para verificar billetes resulta muy útil combinar buena óptica acromática con una fuente de luz externa móvil (linterna blanca y UV de 365 nm), ya que iluminar en ángulo rasante permite apreciar mucho mejor el relieve calcográfico que un LED frontal fijo."
+    },
+    {
+      "question": "¿Qué longitud de onda UV necesito para ver las fibrillas de los euros?",
+      "answer": "Necesitas luz ultravioleta de onda larga de 365 nm. Las linternas moradas baratas de 395–405 nm emiten demasiada luz violeta visible y dificultan distinguir con claridad las fibrillas rojas, azules y verdes del billete."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

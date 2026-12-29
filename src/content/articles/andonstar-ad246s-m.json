@@ -1,0 +1,230 @@
+{
+  "id": 77,
+  "slug": "andonstar-ad246s-m",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Andonstar AD246S-M: Análisis del Microscopio 3 Lentes HDMI",
+  "metaDescription": "Análisis del versátil Andonstar AD246S-M con tres objetivos intercambiables (soldadura, monedas y portaobjetos biológicos). ¿Vale la pena su sistema modular?",
+  "primaryKeyword": "andonstar ad246s m",
+  "secondaryKeywords": [
+    "andonstar ad246s m 3 lentes",
+    "microscopio 3 lentes intercambiables",
+    "andonstar ad246s opiniones",
+    "andonstar biologia y soldadura"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir andonstar ad246s m con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Andonstar AD246S-M",
+    "TOMLOV DM602 Pro",
+    "Andonstar AD249S-M"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Hasta 2040x en monitor (3 lentes ópticas dedicadas A, D y L)",
+    "workingDistanceMm": "12 mm – 320 mm según la lente montada",
+    "lensType": "Sistema modular con Lente L (soldadura), Lente A (monedas) y Lente D (biología)",
+    "illumination": "8 LED en objetivo + 2 focos flexibles en base + etapa retroiluminada para lente D",
+    "outputOrMount": "Pantalla LCD 7\" + salida HDMI 2160p/1080p + USB a PC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1417,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Andonstar AD246S-M es el microscopio digital más polivalente de su rango de precio gracias a sus tres lentes ópticas intercambiables: la lente L ofrece gran distancia libre para soldar, la lente A cubre monedas enteras y la lente D permite observar portaobjetos biológicos con luz transmitida. Aunque exige desenroscar y cambiar la lente al pasar de electrónica a biología, evita tener que comprar dos equipos distintos y suma salida HDMI real.",
+  "comparisonTable": {
+    "caption": "Andonstar AD246S-M frente a sus rivales directos de 3 lentes con salida HDMI",
+    "headers": [
+      "Modelo",
+      "Pantalla integrada",
+      "Lentes incluidas",
+      "Soporte / Brazo",
+      "Diferencia principal"
+    ],
+    "rows": [
+      [
+        "Andonstar AD246S-M",
+        "7\" LCD orientable",
+        "3 lentes (L, A, D)",
+        "Columna metálica + base Pro",
+        "Compacto y equilibrado en precio"
+      ],
+      [
+        "Andonstar AD249S-M",
+        "10,1\" LCD",
+        "3 lentes (L, A, D)",
+        "Columna metálica Pro",
+        "Misma óptica con pantalla de 10,1\""
+      ],
+      [
+        "TOMLOV DM602 Pro",
+        "10,1\" IPS",
+        "3 lentes (L, A, D)",
+        "Brazo articulado / columna",
+        "Panel IPS de mayor ángulo de visión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Andonstar AD246S-M",
+      "badge": "3 Lentes HDMI",
+      "bestFor": "Usuarios híbridos que alternan soldadura SMD, numismática y microscopía escolar",
+      "category": "Microscopio digital HDMI modular 7\"",
+      "magnificationSpec": "Lente A: 18x–720x | Lente L: 60x–240x | Lente D: 1560x–2040x (en TV 28\")",
+      "workingDistanceSpec": "Lente L: 90–300 mm | Lente A: 12–320 mm | Lente D: 4–5 mm",
+      "priceRange": "155 – 195 € / $169 – $209",
+      "keySpecs": [
+        "Tres objetivos ópticos roscados intercambiables (L, A y D)",
+        "Grabación UHD 2160p en microSD y salida HDMI fluida a monitor",
+        "Soporte metálico Pro con mayor altura y base retroiluminada para portaobjetos",
+        "Incluye pinzas, caja de portaobjetos preparados y filtro UV"
+      ],
+      "pros": [
+        "Cada lente está optimizada ópticamente para su distancia de trabajo",
+        "Salida HDMI sin retardo notable para trabajar en monitor externo",
+        "La lente L permite meter cautín y pistola de aire caliente cómodamente"
+      ],
+      "cons": [
+        "Cambiar de lente lleva unos 20–30 segundos y hay que guardar la otra sin polvo",
+        "La pantalla integrada de 7\" se queda justa si lo usas sin monitor externo"
+      ],
+      "analysis": "La gran virtud del Andonstar AD246S-M es que no intenta hacer todo con una única lente de compromiso. La lente L (60x–240x) trabaja entre 90 mm y 300 mm de altura, dejando espacio real para mover un cautín o estación de aire caliente sin quemar el plástico ni manchar el cristal, gracias también al filtro UV roscado. Si quieres revisar una moneda completa de 40 mm o un billete, cambias a la lente A. Y si te pica la curiosidad biológica, montas la lente D, colocas el pequeño escenario retroiluminado sobre la base y puedes ver células vegetales o preparaciones teñidas con nitidez sorprendente para un equipo digital. Es un todo-terreno honesto que brilla especialmente cuando lo conectas por HDMI a un monitor de 24 pulgadas.",
+      "queryES": "Andonstar AD246S-M microscopio",
+      "queryUS": "Andonstar AD246S-M microscope"
+    },
+    {
+      "name": "Andonstar AD249S-M",
+      "badge": "Hermano Mayor 10,1\"",
+      "bestFor": "Quien no va a conectar monitor HDMI externo y prefiere pantalla grande integrada",
+      "category": "Microscopio digital HDMI modular 10,1\"",
+      "magnificationSpec": "Idénticas 3 lentes (A, D y L) con mayor proyección en pantalla",
+      "workingDistanceSpec": "12 mm – 320 mm según lente",
+      "priceRange": "195 – 245 € / $215 – $259",
+      "keySpecs": [
+        "Pantalla integrada de 10,1 pulgadas en lugar de 7 pulgadas",
+        "Mismo juego de 3 lentes intercambiables y soporte Pro metálico",
+        "Salida HDMI y software de medición en PC vía USB",
+        "Mando a distancia infrarrojo completo"
+      ],
+      "pros": [
+        "Mucho más cómodo para usar de forma autónoma sin monitor de PC",
+        "Misma calidad óptica probada que el AD246S-M"
+      ],
+      "cons": [
+        "Ocupa más espacio vertical y cuesta unos 40–50 € más"
+      ],
+      "analysis": "El Andonstar AD249S-M es básicamente el mismo microscopio que el AD246S-M en óptica, sensor, base metálica y juego de tres lentes, pero sustituye el monitor de 7 pulgadas por uno de 10,1 pulgadas. Si tienes un monitor HDMI libre en tu mesa de trabajo, quédate con el AD246S-M y ahórrate la diferencia. Si por el contrario vas a trabajar mirando directamente la pantalla del microscopio durante sesiones de una o dos horas, las 10,1 pulgadas del AD249S-M descansan mucho más la vista.",
+      "queryES": "Andonstar AD249S-M microscopio",
+      "queryUS": "Andonstar AD249S-M microscope"
+    },
+    {
+      "name": "TOMLOV DM602 Pro",
+      "badge": "Rival Panel IPS",
+      "bestFor": "Quien busca 3 lentes con pantalla IPS de 10,1\" y software de medición",
+      "category": "Microscopio digital 3 lentes IPS",
+      "magnificationSpec": "Sistema equivalente de 3 lentes (monedas, soldadura, portaobjetos)",
+      "workingDistanceSpec": "Hasta 280 mm en lente de soldadura",
+      "priceRange": "185 – 230 € / $199 – $245",
+      "keySpecs": [
+        "Pantalla IPS de 10,1 pulgadas con mejores ángulos de visión",
+        "Tres objetivos intercambiables y base con luz transmitida",
+        "Salida HDMI 1080p y tarjeta microSD incluida en muchos packs",
+        "Columna de 10 pulgadas con base amplia"
+      ],
+      "pros": [
+        "Panel IPS con colores más fieles que el TFT clásico de Andonstar",
+        "Suele venir con tarjeta microSD y accesorios completos de serie"
+      ],
+      "cons": [
+        "El mecanismo de cremallera en Andonstar suele tener algo menos de holgura"
+      ],
+      "analysis": "El TOMLOV DM602 Pro nació para competir cara a cara con la serie AD246S/AD249S de Andonstar replicando la fórmula de los tres objetivos roscados. Su punto fuerte frente al AD246S-M es incorporar un panel IPS de 10,1 pulgadas con excelente ángulo de visión lateral. Sin embargo, en robustez del soporte metálico y control de exposición por HDMI en soldadura, Andonstar mantiene una ligera ventaja en fluidez y precisión mecánica del enfoque.",
+      "queryES": "TOMLOV DM602 Pro microscopio 3 lentes",
+      "queryUS": "TOMLOV DM602 Pro 3 lens microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-las-3-lentes",
+      "heading": "Qué hace cada una de las 3 lentes del Andonstar AD246S-M",
+      "level": 2,
+      "paragraphs": [
+        "El mayor acierto del AD246S-M es especializar la óptica en lugar de forzar una sola lente macro a cubrirlo todo. Cada objetivo se enrosca en la base de la cámara mediante una bayoneta o rosca metálica con tope:",
+        "La lente L (Soldadura) tiene una distancia focal larga pensada para trabajar entre 9 y 30 cm de la placa. La lente A (Monedas y uso general) ofrece un gran rango de enfoque desde 12 mm hasta 32 cm, permitiendo encuadrar monedas enteras o pequeños insectos. Por último, la lente D (Biología) enfoca a apenas 4–5 mm de un portaobjetos iluminado desde abajo con el bloque LED auxiliar incluido en la caja."
+      ],
+      "bullets": [
+        "Lente L: ideal para reparar móviles, placas base y conectores sin chocar con el soldador.",
+        "Lente A: perfecta para monedas, sellos, minerales y PCB completas.",
+        "Lente D: diseñada para preparaciones biológicas finas en portaobjetos de vidrio."
+      ]
+    },
+    {
+      "id": "calidad-hdmi-y-sensor",
+      "heading": "Rendimiento por HDMI y grabación UHD: qué esperar en un monitor",
+      "level": 2,
+      "paragraphs": [
+        "Conectar el AD246S-M por cable HDMI a un monitor de 24 o 27 pulgadas transforma por completo la experiencia. La imagen fluye sin el molesto retardo de algunos microscopios USB baratos, permitiéndote mover pinzas finas o alinear pistas de cobre de 0,2 mm en tiempo real.",
+        "Aunque el equipo permite grabar vídeo 2160p en tarjeta microSD a 24 fps, la configuración más práctica para trabajar en directo es 1080p a 60 fps por HDMI, donde la suavidad de movimiento es prioritaria."
+      ],
+      "callout": {
+        "label": "Diferencia entre AD246S y AD246S-M",
+        "text": "La letra -M al final del nombre identifica la versión con el soporte metálico Pro mejorado (más alto y estable, con dos focos LED robustos en la base). Evita confundirlo con soportes de plástico más cortos si vas a soldar."
+      }
+    },
+    {
+      "id": "limitaciones-lente-biologica",
+      "heading": "¿Sustituye la lente D a un microscopio óptico biológico?",
+      "level": 3,
+      "paragraphs": [
+        "Para uso escolar, observar polen, células de cebolla, patas de insectos o preparaciones comerciales de histología, la lente D cumple muy bien y permite compartir la imagen en pantalla con toda la familia. No obstante, no alcanza la resolución real de un microscopio óptico compuesto con objetivo 100x de inmersión ni tiene condensador Abbe para bacteriología clínica."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-cambio-lentes",
+      "heading": "Consejos prácticos al intercambiar objetivos en el taller",
+      "level": 2,
+      "paragraphs": [
+        "Al desenroscar una lente para poner otra, el sensor CMOS queda expuesto brevemente al polvo del taller. Haz siempre el cambio con el microscopio apagado, boca abajo o en una zona limpia, y coloca de inmediato la tapa protectora en la lente que guardes.",
+        "Si utilizas la lente L para soldadura frecuente, mantén puesto el filtro UV protector incluido delante de la lente: es mucho más barato sustituir ese cristal si recibe una salpicadura de estaño o vapor de flux."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿para quién es el Andonstar AD246S-M?",
+    "paragraphs": [
+      "El Andonstar AD246S-M es la compra más inteligente si quieres un solo microscopio digital capaz de resolver tareas muy distintas: hoy soldar un puerto USB-C con espacio de sobra, mañana fotografiar monedas por HDMI y el fin de semana explorar portaobjetos biológicos con tus hijos.",
+      "Si nunca vas a mirar preparaciones biológicas y solo haces microsoldadura intensiva en monitor HDMI, un modelo dedicado de distancia larga como el Andonstar AD407 Pro te ahorrará andar cambiando lentes. Y si no tienes monitor externo cerca, valora dar el salto al AD249S-M o al TOMLOV DM602 Pro de 10,1 pulgadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Andonstar AD246S-M incluye las tres lentes y el soporte metálico?",
+      "answer": "Sí, el paquete completo AD246S-M incluye los objetivos L, A y D, el soporte metálico alto con doble foco LED, el bloque retroiluminado para portaobjetos, filtro UV, pinzas y mando a distancia."
+    },
+    {
+      "question": "¿Se puede usar conectado a un ordenador por USB?",
+      "answer": "Sí, dispone de modo cámara PC por USB compatible con Windows (software de medición incluido por Andonstar o Cámara de Windows) y con macOS mediante aplicaciones estándar de captura."
+    },
+    {
+      "question": "¿Tiene batería interna recargable?",
+      "answer": "No. A diferencia de los microscopios portátiles tipo DM9, el AD246S-M se alimenta por cable de corriente/USB 5V, lo que garantiza potencia estable para los focos y la salida HDMI sin degradación de batería."
+    },
+    {
+      "question": "¿Cuánto mide la distancia libre con la lente L para soldar?",
+      "answer": "La lente L enfoca cómodamente entre 90 mm y 300 mm, ofreciendo entre 12 y 20 cm reales muy cómodos para manejar cautín y pistola de aire caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

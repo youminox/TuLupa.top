@@ -1,0 +1,199 @@
+{
+  "id": 192,
+  "slug": "por-que-no-sirven-gafas-lupa-25x-para-soldar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Por Qué las Gafas Lupa de 20x–25x No Sirven para Soldar",
+  "metaDescription": "Análisis de la distancia focal real (menos de 2 cm) en gafas tipo relojero 25x y qué aumentos de 2x–3.5x o microscopios debes usar en electrónica.",
+  "primaryKeyword": "gafas lupa 20x 25x sirven para soldar",
+  "secondaryKeywords": [
+    "gafas lupa 20x 25x sirven para soldar guia",
+    "gafas lupa 20x 25x sirven para soldar explicacion",
+    "gafas lupa 20x 25x sirven para soldar consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre gafas lupa 20x 25x sirven para soldar con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x – 3,5x ideal en visera vs 20x–25x relojero",
+    "workingDistanceMm": "200 – 250 mm (visera 2,5x) vs 10 – 20 mm (gafas 25x)",
+    "lensType": "Lente binocular prismática vs lupa monocular de alta dioptría",
+    "illumination": "LED frontal en visera sin obstruir las manos",
+    "outputOrMount": "Diadema de cabeza abierta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 992,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las gafas lupa de 20x o 25x tipo relojero no sirven para soldar porque la óptica impone una distancia focal de apenas 1 a 2 centímetros: tendrías que pegar la cara a la placa de circuito, respirarías el humo tóxico del flux y no cabría la punta del soldador entre tus ojos y el componente. Para soldar cómodamente con manos libres debes usar viseras binoculares de 2x a 3,5x (20–25 cm de distancia) o un microscopio.",
+  "comparisonTable": {
+    "caption": "Relación real entre aumento, distancia de trabajo y viabilidad para soldadura electrónica",
+    "headers": [
+      "Aumento real",
+      "Distancia focal aproximada",
+      "¿Cabe soldador y pinzas?",
+      "Visión binocular 3D",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "2x – 2,5x (visera)",
+        "200 – 250 mm",
+        "Sí, muy holgado",
+        "Sí (ambos ojos)",
+        "Soldadura general, placas Arduino, cables"
+      ],
+      [
+        "3,5x (visera / lupa)",
+        "100 – 130 mm",
+        "Sí, con cautín fino",
+        "Sí (en visera binocular)",
+        "SMD medianos (0805/0603), conectores"
+      ],
+      [
+        "10x (lupa relojero)",
+        "25 – 35 mm",
+        "No (solo inspección)",
+        "No (monocular)",
+        "Revisar soldaduras frías tras soldar"
+      ],
+      [
+        "20x – 25x (gafas baratas)",
+        "10 – 18 mm",
+        "Imposible y peligroso",
+        "No (doble imagen)",
+        "Solo inspección extrema con un ojo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Estándar Profesional",
+      "bestFor": "Técnicos electrónicos, joyeros y modelistas que necesitan 2,5x reales en cristal óptico sin fatiga visual",
+      "category": "Visera lupa binocular",
+      "magnificationSpec": "2,5x (lente placa nº 5 de vidrio)",
+      "workingDistanceSpec": "200 mm (8 pulgadas)",
+      "priceRange": "42 – 58 € / $44 – $59",
+      "keySpecs": [
+        "Lentes prismáticas de vidrio óptico rectificado (no plástico)",
+        "Distancia de trabajo cómoda de 20 cm para manejar cautín",
+        "Visera abatible con banda acolchada ajustable"
+      ],
+      "pros": [
+        "Cero mareo ni doble imagen gracias al ángulo prismático binocular",
+        "Espacio de sobra para pistola de aire, pinzas y aspirador de humos"
+      ],
+      "cons": [
+        "No incluye luz LED integrada de serie (se compra aparte o con lámpara de mesa)"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 demuestra por qué 2,5x reales de vidrio prismático valen diez veces más para soldar que unas gafas chinas de 25x. Trabajas a 20 cm de distancia con la espalda recta, ambos ojos enfocan el mismo punto en relieve 3D y puedes manipular el soldador con total seguridad.",
+      "queryES": "Donegan OptiVISOR DA-5 visera lupa",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Mejor Económica",
+      "bestFor": "Aficionados que buscan una diadema ligera con luz LED y lentes intercambiables de 1x a 3,5x",
+      "category": "Gafas lupa de diadema LED",
+      "magnificationSpec": "1x / 1,5x / 2x / 2,5x / 3,5x",
+      "workingDistanceSpec": "110 mm – 350 mm según lente",
+      "priceRange": "18 – 26 € / $19 – $27",
+      "keySpecs": [
+        "5 lentes acrílicas intercambiables (hasta 3,5x utilizables)",
+        "Doble LED frontal recargable por USB",
+        "Posibilidad de combinar dos lentes o usar sobre gafas graduadas"
+      ],
+      "pros": [
+        "Muy económica y lista para soldar desde el primer día con luz propia",
+        "Las placas de 2x y 2,5x cubren el 90 % de reparaciones domésticas"
+      ],
+      "cons": [
+        "Lentes acrílicas más sensibles a rayaduras que el vidrio de Donegan"
+      ],
+      "analysis": "La diadema YOCTOSUN LED Recargable incluye el rango exacto que sí funciona sobre una estación de soldadura: placas de 1,5x a 3,5x. Con la lente de 2,5x colocada trabajas a unos 20 cm de la placa, con iluminación LED directa y las manos completamente libres.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN LED head magnifier rechargeable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-distancia-focal-25x",
+      "heading": "La trampa física de las gafas 20x–25x: menos de 2 cm de foco",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon abundan unas gafas negras tipo relojero con dos cilindros de plástico y luz LED que prometen 10x, 15x, 20x y hasta 25x intercambiables. Muchos compradores las adquieren pensando que verán los pines de un chip HDMI enormes mientras sueldan.",
+        "El problema es la ley básica de las lentes convergentes simples: la distancia focal es inversamente proporcional a la potencia dióptrica. Una lupa de 25x tiene una distancia focal aproximada de 10 a 15 milímetros. Eso significa que, para ver enfocada una soldadura, la placa debe estar a un centímetro de la punta de la lupa… y a tres centímetros de tu nariz."
+      ],
+      "bullets": [
+        "Riesgo de quemadura: un soldador a 350 °C mide más de 15 cm y no cabe entre tu cara y la placa.",
+        "Inhalación de flux: trabajas literalmente encima de la columna de humo de colofonia.",
+        "Visión monocular forzada: es físicamente imposible converger ambos ojos a 1,5 cm de distancia, por lo que ves doble o tienes que cerrar un ojo."
+      ]
+    },
+    {
+      "id": "como-saber-si-es-25x-real",
+      "heading": "Por qué algunas gafas baratas dicen 25x pero enfocan a 5 cm",
+      "level": 2,
+      "paragraphs": [
+        "Algunas gafas de Amazon etiquetadas como \"20x\" o \"25x\" permiten enfocar a 4 o 5 centímetros, lo cual delata inmediatamente que el fabricante ha inflado la cifra comercial y el aumento óptico real ronda en realidad 5x o 6x.",
+        "Incluso en ese caso, 5 cm de distancia de trabajo sigue siendo demasiado cerca para soldar con seguridad usando aire caliente o cautín, y la profundidad de campo es tan estrecha que en cuanto mueves la cabeza un milímetro pierdes el foco."
+      ],
+      "callout": {
+        "label": "Regla de oro para electrónica",
+        "text": "Para soldar con gafas o visera de cabeza nunca superes los 3,5x. Si necesitas ver componentes 0402, 0201 o pistas rotas más pequeñas, pasa directamente a un microscopio digital o estereoscópico."
+      }
+    },
+    {
+      "id": "que-aumento-usar-soldar",
+      "heading": "Qué herramientas usar según el tamaño del componente electrónico",
+      "level": 2,
+      "paragraphs": [
+        "La elección correcta depende del tamaño de las piezas que vayas a manipular sobre la mesa:"
+      ],
+      "bullets": [
+        "Soldadura pasante (THT), cables, potenciómetros y Arduino: visera binocular de 2x o 2,5x (20–25 cm de distancia).",
+        "SMD medianos (0805, 0603, puertos USB-C ocasionales): visera de 3,5x o lámpara lupa de mesa 5D (2,25x) con buena luz.",
+        "Microsoldadura avanzada (0402, 0201, BGA, puentes de 0,1 mm): microscopio estereoscópico trinocular 7x–45x o microscopio digital HDMI con poste alto."
+      ]
+    },
+    {
+      "id": "para-que-si-sirven-gafas-25x",
+      "heading": "¿Tienen alguna utilidad real las gafas tipo relojero de 20x–25x?",
+      "level": 3,
+      "paragraphs": [
+        "Únicamente para inspecciones puntuales sin herramientas en las manos: comprobar la marca de contraste en una sortija, revisar un sello, leer un número de serie borrado o verificar una soldadura ya terminada y fría usando solo uno de los dos cilindros oculares."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el aumento máximo cómodo en unas gafas lupa para soldar?",
+      "answer": "Entre 2,5x y 3,5x reales en formato visera binocular. A 2,5x mantienes unos 20 cm de distancia libre y a 3,5x alrededor de 11–13 cm, suficiente para manejar el soldador sin riesgo."
+    },
+    {
+      "question": "¿Por qué me mareo usando gafas lupa de mucho aumento?",
+      "answer": "Porque tus ojos intentan converger a pocos centímetros de distancia sin corrección prismática, lo que genera visión doble y fatiga muscular inmediata en los ojos."
+    },
+    {
+      "question": "¿Es mejor una visera como la Donegan OptiVISOR o un microscopio digital?",
+      "answer": "La visera es más rápida, portátil y conserva la percepción natural de profundidad 3D para soldaduras generales. El microscopio es imprescindible cuando trabajas con microcomponentes de móvil o portátil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

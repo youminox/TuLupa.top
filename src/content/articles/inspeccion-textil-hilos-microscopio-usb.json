@@ -1,0 +1,188 @@
+{
+  "id": 106,
+  "slug": "inspeccion-textil-hilos-microscopio-usb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-usb-wifi-portatiles",
+  "title": "Inspección Textil y Conteo de Hilos con Microscopio USB",
+  "metaDescription": "Cómo medir densidad de trama, identificar fibras naturales frente a sintéticas y detectar microdefectos de tejido con óptica portátil.",
+  "primaryKeyword": "inspeccion textil con microscopio digital",
+  "secondaryKeywords": [
+    "inspeccion textil con microscopio digital guia",
+    "inspeccion textil con microscopio digital explicacion",
+    "inspeccion textil con microscopio digital consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre inspeccion textil con microscopio digital con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Plugable USB2-MICRO-250X",
+    "Dino-Lite AM2111"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "20x – 200x óptico efectivo",
+    "workingDistanceMm": "0 mm (apoyo directo con capuchón) a 40 mm",
+    "lensType": "Objetivo macro USB con regla de calibración en pantalla",
+    "illumination": "Anillo LED regulable para evitar brillos en fibras sintéticas",
+    "outputOrMount": "USB 2.0 / USB-C a portátil con software de medición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 977,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un microscopio USB con aumento real entre 20x y 200x sustituye con ventaja al cuentahilos clásico en control de calidad textil: permite contar pasadas de urdimbre y trama sobre una regla calibrada en pantalla, distinguir fibras naturales torsionadas frente a filamentos sintéticos uniformes y guardar fotografías de enganches o pilling con iluminación LED regulable.",
+  "comparisonTable": {
+    "caption": "Rangos ópticos útiles en inspección textil según el parámetro a evaluar",
+    "headers": [
+      "Objetivo textil",
+      "Aumento real recomendado",
+      "Campo visual aproximado",
+      "Iluminación ideal",
+      "Qué se observa con claridad"
+    ],
+    "rows": [
+      [
+        "Conteo de hilos (urdimbre/trama)",
+        "20x – 50x",
+        "8 – 15 mm de ancho",
+        "LED medio difuso",
+        "Cruces de ligamento (tafetán, sarga, raso)"
+      ],
+      [
+        "Defectos de punto y costuras",
+        "30x – 80x",
+        "4 – 10 mm de ancho",
+        "Luz rasante lateral",
+        "Roturas de filamento, saltos de puntada, pilling"
+      ],
+      [
+        "Morfología de fibra individual",
+        "120x – 220x",
+        "1,5 – 3 mm de ancho",
+        "LED bajo (sin reflejo)",
+        "Torsión de algodón, escamas de lana, extrusión sintética"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plugable USB2-MICRO-250X",
+      "badge": "Calidad/Precio",
+      "bestFor": "Talleres de confección, tapicería y sastrería que buscan conteo fiable en PC/Mac",
+      "category": "Microscopio USB 2.0",
+      "magnificationSpec": "Hasta 250x en monitor (20x–150x óptico efectivo)",
+      "workingDistanceSpec": "Contacto directo con difusor o 10–40 mm",
+      "priceRange": "35 – 48 € / $39 – $49",
+      "keySpecs": [
+        "Sensor de 2 MP reales con óptica de enfoque continuo",
+        "Dial capacitivo para regular la intensidad LED sin vibrar",
+        "Capuchón transparente para apoyar plano sobre la tela"
+      ],
+      "pros": [
+        "Regulador de luz muy útil para telas satinadas o poliéster brillante",
+        "Compatible directo con Windows, macOS y Linux sin drivers raros"
+      ],
+      "cons": [
+        "No incluye software avanzado de medición automática sin calibrar"
+      ],
+      "analysis": "El Plugable USB2-MICRO-250X destaca en uso textil porque su capuchón transparente permite apoyar el microscopio directamente sobre la prenda estirada y enfocar de inmediato el ligamento. El regulador táctil de brillo evita quemar los reflejos cuando inspeccionas raso, nailon o tejidos técnicos.",
+      "queryES": "Plugable USB2-MICRO-250X microscopio",
+      "queryUS": "Plugable USB2-MICRO-250X digital microscope"
+    },
+    {
+      "name": "Dino-Lite AM2111",
+      "badge": "Uso Profesional",
+      "bestFor": "Laboratorios textiles y control de calidad con calibración en milímetros",
+      "category": "Microscopio USB de precisión",
+      "magnificationSpec": "10x – 70x y 200x óptico calibrado",
+      "workingDistanceSpec": "0 – 45 mm",
+      "priceRange": "115 – 140 € / $119 – $149",
+      "keySpecs": [
+        "Software DinoCapture con herramientas de medición y conteo",
+        "Bloqueo de enfoque para repetir mediciones por lotes",
+        "Óptica de vidrio con mínima distorsión geométrica"
+      ],
+      "pros": [
+        "Mediciones fiables en mm o pulgadas tras calibrar con la plantilla incluida",
+        "Construcción robusta para uso diario en fábrica o almacén"
+      ],
+      "cons": [
+        "Resolución de 640x480 en el modelo básico AM2111"
+      ],
+      "analysis": "Si necesitas documentar informes de densidad de hilos o medir el grosor exacto de un hilo frente a proveedores, el Dino-Lite AM2111 aporta el software DinoCapture con líneas de referencia, cuadrículas y exportación directa de medidas calibradas.",
+      "queryES": "Dino-Lite AM2111 microscopio USB",
+      "queryUS": "Dino-Lite AM2111 USB digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "conteo-hilos-urdimbre-trama",
+      "heading": "Cómo contar hilos por pulgada o centímetro sin cansar la vista",
+      "level": 2,
+      "paragraphs": [
+        "Un cuentahilos óptico tradicional obliga a acercar el ojo a pocos centímetros de la tela y contar manualmente dentro de una ventana de 1 cm² o 1/4 de pulgada. Con un microscopio USB a 25x–40x, proyectas ese mismo centímetro en la pantalla del portátil y puedes marcar cada hilo o usar una cuadrícula digital.",
+        "Para obtener una lectura precisa, coloca primero una regla milimetrada física sobre el tejido y enfoca a la altura deseada. Sin mover la rueda de enfoque, calibra la escala en el software de captura o toma una foto de referencia; a partir de ahí podrás medir pasadas por centímetro en toda la pieza de tela."
+      ],
+      "bullets": [
+        "Estira la muestra de forma plana sobre una superficie mate oscura (para telas claras) o blanca (para telas oscuras).",
+        "Usa aumentos bajos (20x–40x) para abarcar al menos 10 mm completos de urdimbre y trama.",
+        "Cuenta por separado los hilos longitudinales (urdimbre) y transversales (trama), ya que rara vez coinciden en densidad."
+      ]
+    },
+    {
+      "id": "distinguir-fibras-naturales-sinteticas",
+      "heading": "Cómo distinguir fibras naturales de sintéticas bajo la lente",
+      "level": 2,
+      "paragraphs": [
+        "Al subir a 120x–200x en el borde deshilachado de una muestra, la morfología de cada material se vuelve evidente. Las fibras naturales presentan irregularidades orgánicas, mientras que los filamentos sintéticos muestran un cilindro uniforme fruto de la extrusión industrial.",
+        "El algodón se reconoce por su aspecto de cinta plana retorcida sobre sí misma; el lino aparece más grueso, recto y con nudos transversales parecidos al bambú; y la lana muestra pequeñas escamas superpuestas en la cutícula. Por el contrario, el poliéster y el nailon exhiben hebras perfectamente lisas, translúcidas y de diámetro constante."
+      ]
+    },
+    {
+      "id": "control-iluminacion-y-reflejos",
+      "heading": "El papel crítico del regulador de luz en tejidos técnicos y satinados",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al inspeccionar textiles con microscopio USB es dejar el anillo LED al 100 % de potencia. En tejidos de poliéster, seda o acabados impermeables, la luz frontal directa satura el sensor y borra el relieve del trenzado.",
+        "Bajar la intensidad LED al 30 %–40 % o apoyar una lámina difusora de papel vegetal sobre la boca del microscopio devuelve el volumen tridimensional a las hebras. Si buscas microenganchones o abrasión superficial (pilling), ilumina lateralmente con una linterna de escritorio a 20 grados y apaga los LED integrados."
+      ],
+      "callout": {
+        "label": "Truco con difusor casero",
+        "text": "Si tu microscopio USB no tiene polarizador integrado y los tejidos sintéticos brillan demasiado, coloca un trozo fino de papel cebolla o cinta mate translúcida sobre el anillo de LED para suavizar el reflejo especular."
+      }
+    },
+    {
+      "id": "deteccion-defectos-y-acabados",
+      "heading": "Inspección de costuras, estampados y defectos de tejeduría",
+      "level": 3,
+      "paragraphs": [
+        "Más allá del conteo de hilos, un aumento moderado de 30x–60x permite detectar agujas despuntadas que rompen fibras alrededor de la costura, grietas tempranas en tintas de serigrafía textil o migración de relleno en prendas acolchadas. Guardar capturas fechadas facilita reclamar lotes defectuosos a proveedores con evidencia visual clara."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta un microscopio de 1000x para contar hilos en tela?",
+      "answer": "No. A 1000x digitales el campo visual es tan pequeño que apenas verías una sola fibra desenfocada. Para contar hilos de urdimbre y trama necesitas aumentos reales bajos, entre 20x y 50x, donde caben 10 mm completos en pantalla."
+    },
+    {
+      "question": "¿Se puede distinguir algodón puro de mezcla con poliéster a simple vista con el USB?",
+      "answer": "Sí, especialmente en los cabos sueltos de un corte o costura a 150x–200x: verás mezcladas fibras irregulares y mates (algodón) junto a filamentos perfectamente cilíndricos y brillantes (poliéster)."
+    },
+    {
+      "question": "¿Es mejor un microscopio USB con soporte o sujetarlo con la mano?",
+      "answer": "Para inspección rápida en rollos grandes de almacén resulta práctico apoyarlo con la mano usando su capuchón transparente, pero para contar hilos o medir con precisión conviene fijarlo en un soporte vertical para evitar vibraciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-usb-wifi-pc-movil",
+    "plugable-usb2-micro-250x",
+    "mejores-microscopios-portatiles-bolsillo",
+    "dino-lite-am2111"
+  ]
+}

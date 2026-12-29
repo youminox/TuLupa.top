@@ -1,0 +1,198 @@
+{
+  "id": 104,
+  "slug": "como-ver-moneda-completa-microscopio-digital",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Cómo Ver una Moneda Completa en un Microscopio Digital",
+  "metaDescription": "Calcula la altura de columna necesaria según el diámetro de tu moneda (2 euros, Morgan Dollar, onza) y cómo configurar luz rasante sin reflejos.",
+  "primaryKeyword": "como ver moneda completa en microscopio digital",
+  "secondaryKeywords": [
+    "como ver moneda completa en microscopio digital guia",
+    "como ver moneda completa en microscopio digital explicacion",
+    "como ver moneda completa en microscopio digital consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como ver moneda completa en microscopio digital con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 40x efectivos para encuadre completo",
+    "workingDistanceMm": "130 mm – 220 mm según diámetro de la moneda",
+    "lensType": "Objetivo macro de distancia larga + columna alta",
+    "illumination": "Luz lateral rasante (45°) sin anillo frontal",
+    "outputOrMount": "Columna de 200–260 mm o tubo extensor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1059,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ver una moneda completa en un microscopio digital necesitas elevar el objetivo entre 130 mm y 210 mm sobre la base según el diámetro de la pieza: una moneda de 2 euros (25,75 mm) cabe en casi cualquier columna estándar, pero un dólar Morgan (38,1 mm) o una onza de plata (40,6 mm) exige una columna alta de 260 mm o un tubo extensor, además de luz lateral rasante para no quemar el brillo del metal.",
+  "comparisonTable": {
+    "caption": "Altura aproximada de lente necesaria para encuadrar monedas completas (formato 16:9)",
+    "headers": [
+      "Moneda de referencia",
+      "Diámetro real",
+      "Distancia lente-moneda aprox.",
+      "¿Cabe en columna estándar (16 cm)?",
+      "Qué necesitas"
+    ],
+    "rows": [
+      [
+        "1 euro / 25 centavos USD",
+        "23,25 – 24,26 mm",
+        "110 – 130 mm",
+        "Sí, sin accesorios",
+        "Subir el cabezal al tercio superior"
+      ],
+      [
+        "2 euros",
+        "25,75 mm",
+        "125 – 145 mm",
+        "Sí, casi al tope",
+        "Columna estándar en posición alta"
+      ],
+      [
+        "Morgan / Peace Dollar",
+        "38,1 mm",
+        "175 – 205 mm",
+        "No (se cortan los bordes)",
+        "Extensor de columna o poste 260 mm"
+      ],
+      [
+        "Onza Silver Eagle / Maple",
+        "38 – 40,6 mm",
+        "185 – 220 mm",
+        "No en modelos de 7\"",
+        "Columna alta (DM9 Max / AD407 Pro)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Columna 260 mm",
+      "bestFor": "Ver onzas de plata, dólares grandes y monedas de 40 mm completas en pantalla",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x marketing (~180x óptico efectivo)",
+      "workingDistanceSpec": "Hasta ~200+ mm con columna alta de 260 mm",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Poste vertical de 260 mm (10 pulgadas) incluido de serie",
+        "Pantalla IPS de 10,1 pulgadas con colores fieles para pátinas",
+        "Dos focos cuello de ganso en la base para iluminación lateral"
+      ],
+      "pros": [
+        "Encuadra monedas de 40 mm enteras sin comprar tubos extensores aparte",
+        "Panel IPS reproduce fielmente tonos de cobre, plata y bronce"
+      ],
+      "cons": [
+        "Ocupa más altura sobre la mesa que un modelo compacto de 7\""
+      ],
+      "analysis": "El TOMLOV DM9 Max soluciona la queja número uno de los numismáticos con los microscopios de 7 pulgadas: su poste de 260 mm sube la lente lo bastante alto como para mostrar una onza de plata entera con margen alrededor.",
+      "queryES": "TOMLOV DM9 Max microscopio digital",
+      "queryUS": "TOMLOV DM9 Max digital microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "Detalle Numismático",
+      "bestFor": "Fotografía de errores de acuñación y monedas grandes en monitor 4K/HDMI",
+      "category": "Microscopio digital HDMI Pro",
+      "magnificationSpec": "Hasta 270x en monitor 27\"",
+      "workingDistanceSpec": "50 mm – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Columna alta metálica con gran distancia libre de trabajo",
+        "Salida HDMI sin compresión agresiva y sensor UHD de 4 MP",
+        "Base con dos focos LED articulados independientes"
+      ],
+      "pros": [
+        "Óptica de larga distancia focal ideal para monedas en cápsula",
+        "Gran nitidez en marcas de ceca y micro-golpes"
+      ],
+      "cons": [
+        "Precio más elevado que las opciones de iniciación"
+      ],
+      "analysis": "Gracias a su lente diseñada para trabajar lejos del objeto, el Andonstar AD407 Pro permite encuadrar monedas grandes con menos distorsión de perspectiva y con espacio cómodo para orientar la luz lateral.",
+      "queryES": "Andonstar AD407 Pro microscopio",
+      "queryUS": "Andonstar AD407 Pro microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-cortan-las-monedas-grandes",
+      "heading": "Por qué tu microscopio corta los bordes de las monedas de 38–40 mm",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de microscopios digitales económicos de 4,3 o 7 pulgadas vienen montados sobre una columna vertical de apenas 15 o 16 centímetros. Como el cuerpo de la cámara mide unos centímetros y la lente enfoca hacia abajo, la distancia real máxima entre el objetivo y la moneda suele quedarse entre 125 y 135 mm.",
+        "En un sensor 16:9 estándar, la altura vertical de la pantalla es el límite crítico. A 130 mm de altura, el campo visual vertical ronda los 26–30 mm: perfecto para monedas de 1 euro, 2 euros o cuartos de dólar, pero insuficiente para un dólar Morgan (38,1 mm) o una onza Silver Eagle (40,6 mm), cuyos bordes superior e inferior quedan cortados."
+      ],
+      "bullets": [
+        "Recuerda que el diámetro de la moneda debe caber en el lado corto (vertical) de la pantalla 16:9.",
+        "Si la moneda está dentro de una cápsula acrílica o slab certificado, su grosor resta otros 5–10 mm de altura libre."
+      ]
+    },
+    {
+      "id": "soluciones-para-ganar-altura",
+      "heading": "Cómo ganar altura en un microscopio que ya tienes",
+      "level": 2,
+      "paragraphs": [
+        "Si ya posees un microscopio de columna corta y no quieres cambiar de equipo, existen tres formas prácticas de conseguir los 4 o 5 centímetros extra necesarios para ver la moneda entera:"
+      ],
+      "bullets": [
+        "Tubo extensor de columna: muchas marcas (TOMLOV, Elikliv) venden un tramo roscado metálico de 50–80 mm que se enrosca en el poste original.",
+        "Calzar la base por debajo: no sirve si pones la moneda sobre la misma base; debes apoyar la moneda directamente sobre la mesa y elevar la columna sobre un bloque o libro estable.",
+        "Girar el cabezal hacia el borde de la mesa: si tu base lo permite, orienta la lente fuera de la plataforma y coloca la moneda en un nivel inferior (por ejemplo, una silla o caja baja) ajustando el enfoque."
+      ],
+      "callout": {
+        "label": "Atención al anillo de enfoque",
+        "text": "Al subir mucho el microscopio, recuerda girar la rueda de enfoque del barrilete hacia el extremo de 'enfoque lejano' (normalmente hacia la izquierda) hasta recuperar la nitidez."
+      }
+    },
+    {
+      "id": "iluminacion-rasante-sin-reflejos",
+      "heading": "Cómo iluminar monedas sin quemar el brillo ni reflejar los LED",
+      "level": 3,
+      "paragraphs": [
+        "Encender el anillo LED que rodea la lente justo encima de una moneda nueva (SC / Proof) o dentro de una cápsula de plástico es el error más frecuente: crea un círculo blanco cegador en medio del retrato y aplana por completo el relieve.",
+        "La técnica correcta en numismática es apagar por completo el anillo frontal del objetivo y utilizar únicamente los dos focos flexibles de la base inclinados a unos 35–45 grados desde los lados (luz rasante). Además, colocar un trozo de papel vegetal o difusor blanco delante de los focos suaviza los reflejos y resalta rayas de limpieza, errores de cuño (DDO/DDR) y pátinas reales."
+      ]
+    },
+    {
+      "id": "balance-blancos-y-fondo",
+      "heading": "Fondo neutro y balance de blancos para fotos fieles",
+      "level": 2,
+      "paragraphs": [
+        "Si fotografías cobre o plata sobre la base negra brillante del microscopio, el sensor puede alterar el color de la pátina. Coloca la moneda sobre una cartulina mate gris neutra o negra aterciopelada para absorber reflejos parásitos y obtener capturas limpias para catalogar tu colección."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no enfoca mi microscopio cuando lo subo al máximo de la columna?",
+      "answer": "Cada altura exige reajustar la rueda de enfoque del tubo óptico. Si llegas al tope del recorrido de la rueda y sigue borroso, es que has superado la distancia focal máxima de ese objetivo concreto."
+    },
+    {
+      "question": "¿Puedo usar un microscopio digital con monedas dentro de cartones con ventana Mylar?",
+      "answer": "Sí, pero debes apagar el anillo LED superior e iluminar desde los lados con un ángulo bajo (~30–40°) para que la lámina transparente del cartón no refleje los diodos hacia la lente."
+    },
+    {
+      "question": "¿Qué altura mínima de columna recomiendas para coleccionistas de monedas de 40 mm?",
+      "answer": "Busca un microscopio con poste de al menos 220 a 260 mm de altura (como el TOMLOV DM9 Max o el Andonstar AD407 Pro) o asegúrate de que el pack incluya tubo de extensión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

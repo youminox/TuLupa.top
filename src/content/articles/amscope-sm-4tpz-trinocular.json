@@ -1,0 +1,234 @@
+{
+  "id": 97,
+  "slug": "amscope-sm-4tpz-trinocular",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "AmScope SM-4TPZ: Análisis del Trinocular Boom para Microsoldadura",
+  "metaDescription": "Review del referente profesional AmScope SM-4TPZ simul-focal (3.5x–90x con Barlow 0.5x y 2.0x) sobre soporte doble barra Boom para talleres de microsoldadura.",
+  "primaryKeyword": "amscope sm 4tpz",
+  "secondaryKeywords": [
+    "estereomicroscopio trinocular microsoldadura",
+    "amscope sm 4tpz simul focal",
+    "microscopio brazo boom soldadura",
+    "amscope sm 4tpz opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir amscope sm 4tpz con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "AmScope SM-4TPZ",
+    "AmScope SE400-Z",
+    "TOMLOV TM4K-AF Max"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "3.5x – 90x continuo (con Barlow 0.5x y 2.0x incluidas)",
+    "workingDistanceMm": "Hasta 165 mm con Barlow 0.5x (100 mm nativo)",
+    "lensType": "Cabezal estereoscópico trinocular simul-focal 0.7x–4.5x",
+    "illumination": "Requiere anillo LED externo (habitualmente 144 LED)",
+    "outputOrMount": "Soporte doble barra Boom pesado + puerto foto 23.2 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "9 min de lectura",
+  "wordCount": 1698,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AmScope SM-4TPZ es el estándar de referencia en talleres de microsoldadura de placas base, telefonía y consolas gracias a su cabezal trinocular simul-focal, su soporte de doble barra Boom de acero macizo y las lentes Barlow 0.5x y 2.0x incluidas (rango 3.5x–90x). Permite trabajar con pistola de aire caliente a 165 mm de altura y grabar por HDMI al mismo tiempo sin perder un ocular.",
+  "comparisonTable": {
+    "caption": "AmScope SM-4TPZ frente a alternativas binoculares y digitales de taller en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de visión",
+      "Rango de aumento",
+      "Distancia de trabajo máx.",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "AmScope SM-4TPZ",
+        "Estéreo 3D trinocular simul-focal",
+        "3.5x – 90x continuo",
+        "~165 mm (con Barlow 0.5x)",
+        "Ve por ambos oculares y cámara a la vez"
+      ],
+      [
+        "AmScope SE400-Z",
+        "Estéreo 3D binocular",
+        "5x / 10x / 20x (pasos fijos)",
+        "~220 mm (con Barlow 0.5x)",
+        "Sin zoom continuo ni puerto para cámara"
+      ],
+      [
+        "TOMLOV TM4K-AF Max",
+        "Digital 2D en pantalla / HDMI 4K",
+        "Hasta ~200x en pantalla",
+        "~180 mm con brazo articulado",
+        "Autofoco 4K sin oculares, pero sin relieve 3D"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope SM-4TPZ",
+      "badge": "Estándar de Taller",
+      "bestFor": "Microsoldadura BGA/SMD diaria, reparación de móviles, portátiles y grabación simultánea",
+      "category": "Estereomicroscopio trinocular Boom",
+      "magnificationSpec": "3.5x – 90x continuo (objetivo 0.7x–4.5x + Barlow 0.5x y 2.0x)",
+      "workingDistanceSpec": "165 mm (Barlow 0.5x) / 100 mm (sin Barlow) / 30 mm (Barlow 2.0x)",
+      "priceRange": "460 – 590 € / $450 – $580",
+      "keySpecs": [
+        "Sistema óptico simul-focal: cámara y dos oculares activos simultáneamente",
+        "Oculares WH10x/20 mm super-gran angular aptos para usuarios con gafas",
+        "Soporte Boom de doble barra con deslizamiento suave por rodamientos",
+        "Incluye lentes auxiliares Barlow 0.5x (amplía distancia) y 2.0x (duplica zoom)"
+      ],
+      "pros": [
+        "Visión estereoscópica 3D real con latencia cero para posicionar chips BGA y cables de 0,02 mm",
+        "El brazo doble Boom cubre placas grandes de portátil o TV sin desmontar nada",
+        "Puerto trinocular dedicado para enseñar, grabar reparaciones o revisar en monitor"
+      ],
+      "cons": [
+        "Pesa más de 22 kg: exige una mesa de trabajo muy sólida",
+        "Muchas versiones del SM-4TPZ se venden sin anillo LED ni cámara C-Mount incluidos"
+      ],
+      "analysis": "El AmScope SM-4TPZ ocupa el banco de trabajo de miles de técnicos de microsoldadura por una razón técnica muy concreta: su arquitectura simul-focal. En los trinoculares económicos convencionales, al activar el puerto de cámara mediante una palanca se corta la imagen de uno de los oculares, dejándote sin visión binocular mientras grabas. El SM-4TPZ divide el haz óptico de forma permanente para que tú operes con ambos ojos en 3D real mientras una cámara HDMI en el tercer tubo muestra o graba la reparación para clientes o alumnos. A esto se suma la lente Barlow 0.5x incluida de serie, que eleva la distancia de trabajo hasta unos 165 mm: espacio sobrado para maniobrar con la boquilla de aire caliente, el cautín y las pinzas curvas sin quemar la óptica. El soporte de doble barra con rodamientos se desliza con un dedo y se bloquea al instante. Es una inversión seria, pero prácticamente eterna.",
+      "queryES": "AmScope SM-4TPZ microscopio trinocular",
+      "queryUS": "AmScope SM-4TPZ simul-focal trinocular microscope"
+    },
+    {
+      "name": "AmScope SE400-Z",
+      "badge": "Opción Económica 3D",
+      "bestFor": "Aficionados a la electrónica y reparación ocasional con presupuesto ajustado",
+      "category": "Estereomicroscopio binocular Boom",
+      "magnificationSpec": "5x y 10x / 10x y 20x (según Barlow 0.5x)",
+      "workingDistanceSpec": "Hasta ~220 mm",
+      "priceRange": "195 – 260 € / $190 – $250",
+      "keySpecs": [
+        "Cabezal binocular inclinado a 45° con objetivos fijos intercambiables",
+        "Lente Barlow 0.5x incluida para ampliar la altura de trabajo",
+        "Brazo Boom de una sola barra con foco LED cuello de ganso integrado",
+        "Gran distancia libre vertical pensada para objetos voluminosos"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el SM-4TPZ manteniendo visión 3D real",
+        "Distancia de trabajo enorme (~22 cm) para trabajar muy cómodo con herramientas",
+        "Incluye luz LED integrada en el propio chasis del brazo"
+      ],
+      "cons": [
+        "No tiene zoom continuo: solo aumento fijo al cambiar la Barlow",
+        "Carece de puerto trinocular para conectar cámara dedicada"
+      ],
+      "analysis": "Si quieres verdadera visión estereoscópica 3D para soldar conectores HDMI, pines de carga o componentes SMD medianos sin desembolsar 500 euros, el AmScope SE400-Z es el escalón de entrada lógico. Sacrifica el zoom continuo y el puerto de cámara del SM-4TPZ, trabajando a un aumento fijo (10x nativo o 5x con la Barlow 0.5x puesta; 20x con oculares opcionales). A cambio ofrece una distancia libre enorme bajo el objetivo y un foco cuello de ganso integrado de serie. Para microsoldadura avanzada de pistas de 0,1 mm en teléfonos modernos se queda algo corto de aumento, pero para electrónica general, guitarras, relojería gruesa o consolas retro cumple con nota.",
+      "queryES": "AmScope SE400-Z microscopio estereoscopico",
+      "queryUS": "AmScope SE400-Z stereo microscope"
+    },
+    {
+      "name": "TOMLOV TM4K-AF Max",
+      "badge": "Alternativa Digital 4K",
+      "bestFor": "Quien prefiere trabajar mirando un monitor 4K sin pegar la cara a oculares",
+      "category": "Microscopio digital 4K brazo articulado",
+      "magnificationSpec": "Hasta ~200x efectivos en monitor",
+      "workingDistanceSpec": "70 mm – 180 mm",
+      "priceRange": "280 – 360 € / $299 – $379",
+      "keySpecs": [
+        "Sensor Sony IMX 4K con enfoque automático (ToF / contraste) rápido",
+        "Brazo articulado tipo pantógrafo con mordaza de mesa",
+        "Pantalla integrada de 10,1\" + salida HDMI 4K simultánea",
+        "Anillo de luz LED integrado y filtro protector inferior"
+      ],
+      "pros": [
+        "Postura de cuello mucho más relajada al trabajar frente a un monitor grande",
+        "El autoenfoque reenfoca solo al cambiar de altura o girar la placa",
+        "Incluye iluminación y grabación directa sin comprar accesorios aparte"
+      ],
+      "cons": [
+        "Imagen plana en 2D: pierdes la percepción de profundidad al bajar el cautín",
+        "Ligerísima latencia en movimientos muy bruscos frente a la óptica pura"
+      ],
+      "analysis": "El TOMLOV TM4K-AF Max representa la alternativa digital moderna frente al enfoque óptico clásico del AmScope SM-4TPZ. Su brazo articulado ahorra muchísimo espacio en mesas pequeñas y su autoenfoque 4K resulta sorprendentemente ágil cuando pasas de inspeccionar una placa plana a levantar un chip. Además, viene completo con pantalla, anillo LED y salida HDMI. ¿Dónde sigue ganando el AmScope SM-4TPZ? En la percepción de profundidad 3D y la inmediatez óptica: cuando tienes que pasar un hilo esmaltado de 0,02 mm entre dos bolas de estaño sin tocarlas, mirar por los dos oculares del SM-4TPZ te da una precisión espacial que ninguna pantalla 2D iguala.",
+      "queryES": "TOMLOV TM4K-AF Max microscopio 4K",
+      "queryUS": "TOMLOV TM4K-AF Max 4K digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-simul-focal",
+      "heading": "Por qué el sistema simul-focal del SM-4TPZ marca la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores novatos adquieren un microscopio trinocular genérico pensando que verán por los dos oculares y por el monitor a la vez, y al recibirlo descubren que al tirar de la varilla lateral se apaga el ocular izquierdo. El AmScope SM-4TPZ evita ese problema mediante prismas divisores permanentes (simul-focal).",
+        "Esto permite trabajar cómodamente con visión estereoscópica 3D mientras un monitor HDMI muestra la reparación en directo o una cámara USB graba la sesión para documentar fallos de garantía. Si ajustas correctamente la distancia interpupilar y las dioptrías de ambos oculares, la transición entre mirar por el microscopio y revisar el monitor es totalmente natural."
+      ],
+      "bullets": [
+        "Puerto trinocular superior con rosca estándar para adaptador C-Mount 0.5x (recomendado para sensores 1/2\" o 1/3\").",
+        "Oculares WH10x/20 mm con copas de goma abatibles para usar con gafas graduadas.",
+        "Ajuste independiente de dioptrías en ambos tubos para compensar diferencias entre tus ojos."
+      ]
+    },
+    {
+      "id": "lentes-barlow-y-altura-libre",
+      "heading": "El papel clave de las lentes Barlow 0.5x y 2.0x incluidas",
+      "level": 2,
+      "paragraphs": [
+        "Sin lentes auxiliares, el cabezal zoom 0.7x–4.5x con oculares 10x ofrece un rango de 7x a 45x y una distancia de trabajo de unos 100 mm. Esa altura es suficiente para inspeccionar, pero resulta algo justa cuando inclinas una pistola de aire caliente sobre la placa.",
+        "Al roscar la lente Barlow 0.5x (WD165) incluida en la caja, el aumento pasa a ser de 3.5x a 22.5x —el rango más útil para localizar componentes y soldar integrados completos— y la distancia libre sube hasta los 165 mm. Por el contrario, si en algún momento necesitas revisar microfisuras extremas o hacer reballing diminuto, la Barlow 2.0x te lleva hasta los 90x sacrificando altura libre (unos 30 mm)."
+      ],
+      "callout": {
+        "label": "Consejo de montaje en taller",
+        "text": "Deja instalada la Barlow 0.5x de forma permanente y añade un cristal protector o un anillo LED con rosca de 48 mm para que el humo del flux nunca llegue a condensarse sobre el vidrio óptico de la Barlow."
+      }
+    },
+    {
+      "id": "soporte-doble-boom-y-accesorios",
+      "heading": "Soporte de doble barra Boom y qué debes comprar aparte",
+      "level": 3,
+      "paragraphs": [
+        "La base del SM-4TPZ pesa alrededor de 20 kg para contrarrestar el peso del cabezal cuando extiendes el brazo hacia delante. El sistema de doble barra sobre rodamientos de bolas permite apartar el microscopio hacia un lado con suavidad cuando necesitas usar toda la mesa.",
+        "Ten muy en cuenta antes de pulsar el botón de compra qué incluye exactamente el vendedor en Amazon: la referencia base SM-4TPZ suele traer el cabezal, los oculares, el soporte Boom y las dos Barlow, pero no siempre incluye el anillo de luz LED (como el AmScope LED-144B-ZK) ni la cámara C-Mount ni el adaptador reductor 0.5x para igualar el encuadre de la cámara con los oculares."
+      ]
+    },
+    {
+      "id": "sm-4tpz-vs-digitales",
+      "heading": "Cuándo compensa frente a un microscopio digital con pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Si reparas placas dos veces al mes o tu prioridad es la fotografía de monedas, un microscopio digital HDMI de 200 euros ocupa menos espacio y ya incluye luz y pantalla. En cambio, si te dedicas profesionalmente a reparar teléfonos, portátiles, tarjetas gráficas o relojería mecánica, la percepción de profundidad real del AmScope SM-4TPZ reduce los errores al manipular componentes diminutos y acelera notablemente el ritmo de trabajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿es el AmScope SM-4TPZ para tu taller?",
+    "paragraphs": [
+      "El AmScope SM-4TPZ es una herramienta profesional pensada para durar décadas. Su combinación de óptica simul-focal, zoom continuo nítido, doble barra Boom y las dos lentes Barlow incluidas lo convierten en el punto de partida más equilibrado para montar una estación seria de microsoldadura o inspección industrial.",
+      "Antes de cerrar el pedido, revisa tu espacio de mesa (necesitas fondo suficiente para la base de 26×20 cm y sus 22 kg) y añade al carrito un anillo de 144 LED regulable si el pack elegido no lo trae de serie. Si tu presupuesto es más ajustado y no necesitas grabar por cámara, el AmScope SE400-Z te dará visión 3D real por menos de la mitad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El AmScope SM-4TPZ incluye anillo de luz LED y cámara en la caja?",
+      "answer": "Depende del kit concreto del vendedor, pero la configuración estándar SM-4TPZ trae el microscopio trinocular, soporte doble Boom, oculares 10x y lentes Barlow 0.5x y 2.0x; el anillo LED (144 LED) y la cámara C-Mount suelen venderse aparte o en packs específicos."
+    },
+    {
+      "question": "¿Qué adaptador necesito para que la cámara HDMI enfoque igual que los oculares?",
+      "answer": "Necesitas un adaptador C-Mount con lente reductora 0.5x (o 0.35x para sensores pequeños de 1/3\") compatible con el puerto trinocular de 23,2 mm de AmScope. Así consigues parfocalidad y un campo de visión parecido al de los oculares."
+    },
+    {
+      "question": "¿Se puede usar el AmScope SM-4TPZ con gafas graduadas?",
+      "answer": "Sí. Los oculares WH10x/20 mm tienen un relieve ocular amplio y copas de goma blanda que puedes plegar o retirar para trabajar cómodamente con tus gafas puestas."
+    },
+    {
+      "question": "¿Cuánta altura libre queda para soldar con aire caliente?",
+      "answer": "Con la lente Barlow 0.5x instalada dispones de unos 165 mm (16,5 cm) entre el objetivo y la placa, espacio más que suficiente para inclinar la pistola de aire caliente y el soldador sin obstaculizar la visión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

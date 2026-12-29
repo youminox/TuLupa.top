@@ -1,0 +1,301 @@
+{
+  "id": 189,
+  "slug": "microscopios-digitales-monedas-columna-alta",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Mejores Microscopios Digitales de Columna Alta para Monedas",
+  "metaDescription": "Descubre qué microscopios digitales permiten encuadrar monedas de 38 mm completas sin cortar bordes y hacer zoom en marcas de ceca y errores de acuñación.",
+  "primaryKeyword": "microscopio digital para ver monedas completas",
+  "secondaryKeywords": [
+    "microscopio columna alta numismatica",
+    "microscopio lcd monedas enteras",
+    "microscopio errores monedas",
+    "tomlov dm202 monedas"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) orientada a comparar y elegir microscopio digital para ver monedas completas con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "TOMLOV DM202 Max",
+    "TOMLOV DM9 Max",
+    "TOMLOV DM4W",
+    "Elikliv EDM9 Pro",
+    "Andonstar AD208"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "5x – 1500x en pantalla (campo amplio 45 mm hasta detalle 2 mm)",
+    "workingDistanceMm": "15 mm – 260 mm con poste extendido",
+    "lensType": "Objetivo gran angular / macro con enfoque manual",
+    "illumination": "Anillo LED + 2 focos laterales cuello de ganso",
+    "outputOrMount": "Pantalla LCD/IPS 7\"–10,1\" + poste metálico de 200–320 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1680,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ver monedas grandes completas (38–40 mm como dólares Morgan, 8 reales o onzas de plata) sin cortar los bordes necesitas un microscopio digital con columna alta de al menos 250 mm o tubo extensor incluido. Modelos como el TOMLOV DM202 Max y el TOMLOV DM9 Max encuadran la pieza entera de golpe con iluminación lateral antirreflejos y permiten bajar luego a 1 mm de detalle para detectar doble acuñación.",
+  "comparisonTable": {
+    "caption": "Microscopios digitales con mayor altura de columna para numismática en Amazon",
+    "headers": [
+      "Modelo",
+      "Pantalla",
+      "Altura poste",
+      "Moneda 40 mm completa",
+      "Salida HDMI"
+    ],
+    "rows": [
+      [
+        "TOMLOV DM202 Max",
+        "10,1\" IPS",
+        "320 mm (12,6\")",
+        "Sí, holgada con margen",
+        "Sí (1080p)"
+      ],
+      [
+        "TOMLOV DM9 Max",
+        "10,1\" IPS",
+        "260 mm (10\")",
+        "Sí, encuadre completo",
+        "Sí (1080p)"
+      ],
+      [
+        "Elikliv EDM9 Pro",
+        "7\" IPS",
+        "Extensor incluido",
+        "Sí, con tubo extensor",
+        "Sí (1080p)"
+      ],
+      [
+        "Andonstar AD208",
+        "8,5\" LCD",
+        "Poste alto + brazo",
+        "Sí, en posición superior",
+        "No (solo pantalla/SD)"
+      ],
+      [
+        "TOMLOV DM4W",
+        "4,3\" LCD",
+        "Estándar corto",
+        "No (corta monedas grandes)",
+        "No (USB / WiFi)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM202 Max",
+      "badge": "Rey Numismática",
+      "bestFor": "Coleccionistas de onzas de plata, dólares Morgan y monedas encapsuladas (slabs)",
+      "category": "Microscopio digital columna extra alta",
+      "magnificationSpec": "5x – 1500x en pantalla (campo hasta ~55 mm)",
+      "workingDistanceSpec": "Hasta 260 mm libres (poste de 320 mm)",
+      "priceRange": "140 – 175 € / $149 – $185",
+      "keySpecs": [
+        "Columna extra alta de 320 mm (12,6 pulgadas) incluida de serie",
+        "Pantalla IPS de 10,1 pulgadas con colores fieles y bisagra inclinable",
+        "Doble foco LED lateral en base metálica ancha + anillo principal",
+        "Salida HDMI 1080p + USB y ranura microSD"
+      ],
+      "pros": [
+        "Encuadra monedas de 40 mm e incluso cápsulas cuadradas enteras sin recortes",
+        "Excelente nitidez en pantalla IPS grande sin forzar la vista",
+        "Estabilidad superior gracias a la base amplia de aleación"
+      ],
+      "cons": [
+        "Ocupa más altura en estanterías o escritorios bajos",
+        "Precio superior a los modelos clásicos de 7 pulgadas"
+      ],
+      "analysis": "El TOMLOV DM202 Max fue diseñado pensando precisamente en la queja número uno de los coleccionistas de monedas: que los microscopios normales cortan los bordes de las piezas grandes. Gracias a su poste de 320 mm y a una lente con mayor rango de enfoque lejano, puedes meter debajo una onza de plata de 40 mm o incluso una moneda encapsulada por PCGS/NGC y ver el anverso completo en la pantalla IPS de 10,1 pulgadas. Los dos focos laterales permiten apagar el anillo frontal para evitar reflejos blancos sobre monedas sin circular (proof o UNC) y sacar fotografías limpias directamente en la tarjeta SD.",
+      "queryES": "TOMLOV DM202 Max microscopio monedas",
+      "queryUS": "TOMLOV DM202 Max coin microscope 10.1"
+    },
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Equilibrio 10,1\"",
+      "bestFor": "Quien busca pantalla de 10,1\" y columna de 260 mm para monedas y electrónica",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x en pantalla",
+      "workingDistanceSpec": "20 mm – 160 mm (poste 260 mm)",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Pantalla IPS de 10,1 pulgadas de alto contraste",
+        "Poste metálico de 260 mm (10 pulgadas) más largo que el DM9 estándar",
+        "Salida HDMI 1080p y USB para PC/Mac",
+        "Mando a distancia inalámbrico para disparar fotos sin vibrar"
+      ],
+      "pros": [
+        "Suficiente altura para monedas de 38–40 mm sin accesorios extra",
+        "Mando inalámbrico muy práctico para capturar errores sin mover la base",
+        "Más compacto y algo más barato que el DM202 Max"
+      ],
+      "cons": [
+        "Si trabajas con billetes o medallas de 50 mm queda justo frente al DM202",
+        "Sin filtro UV protector si también sueldas con él"
+      ],
+      "analysis": "El TOMLOV DM9 Max es el punto dulce para la mayoría de aficionados a la numismática que también quieren usar el microscopio en casa para reparar algún circuito. Su columna de 260 mm permite ver completa una moneda de 2 euros (25,75 mm), un cuarto de dólar o una moneda de 38 mm en la parte superior del poste, manteniendo el panel IPS de 10,1 pulgadas que facilita revisar pátinas y marcas de ceca sin fatiga visual.",
+      "queryES": "TOMLOV DM9 Max microscopio 10.1",
+      "queryUS": "TOMLOV DM9 Max 10.1 IPS digital microscope"
+    },
+    {
+      "name": "Elikliv EDM9 Pro",
+      "badge": "Mejor 7\" con Extensor",
+      "bestFor": "Presupuestos ajustados que necesitan HDMI y tubo extensor para monedas grandes",
+      "category": "Microscopio digital IPS 7\"",
+      "magnificationSpec": "5x – 1200x en pantalla",
+      "workingDistanceSpec": "20 mm – 155 mm con extensor",
+      "priceRange": "85 – 110 € / $89 – $115",
+      "keySpecs": [
+        "Pantalla IPS de 7 pulgadas con ángulo de visión amplio",
+        "Incluye tubo extensor roscado en la caja para ganar altura",
+        "Puerto HDMI + USB + batería integrada",
+        "Tarjeta microSD de 32 GB incluida habitualmente"
+      ],
+      "pros": [
+        "Resuelve el encuadre de monedas grandes gastando menos de 110 euros",
+        "Incluye HDMI y panel IPS frente a las versiones básicas",
+        "Fácil de guardar en un cajón cuando no se usa"
+      ],
+      "cons": [
+        "La pantalla de 7 pulgadas muestra menos detalle fino que una de 10,1\"",
+        "Montar el extensor añade una unión extra al poste"
+      ],
+      "analysis": "Si no quieres gastar más de 110 euros ni tener un aparato grande sobre la mesa, el Elikliv EDM9 Pro da en el clavo al incluir de serie el tubo de extensión metálico. Con ese tramo adicional colocado en la columna, logra el margen necesario para encuadrar monedas de 38 mm completas en su pantalla IPS de 7 pulgadas y además ofrece salida HDMI por si algún día quieres verlo en el televisor.",
+      "queryES": "Elikliv EDM9 Pro microscopio HDMI",
+      "queryUS": "Elikliv EDM9 Pro HDMI digital microscope"
+    },
+    {
+      "name": "Andonstar AD208",
+      "badge": "Pantalla 8,5\"",
+      "bestFor": "Inspección autónoma en mesa sin conectar a PC ni TV",
+      "category": "Microscopio digital LCD 8,5\"",
+      "magnificationSpec": "5x – 260x óptico-digital realista",
+      "workingDistanceSpec": "40 mm – 200 mm",
+      "priceRange": "95 – 125 € / $99 – $129",
+      "keySpecs": [
+        "Pantalla de 8,5 pulgadas en formato panorámico orientable",
+        "Soporte metálico inclinable con buena distancia libre",
+        "Dos luces laterales flexibles integradas en la base",
+        "Sensor de 2 MP con captura directa en microSD"
+      ],
+      "pros": [
+        "Tamaño intermedio de 8,5 pulgadas muy agradable a la vista",
+        "Óptica honesta sin cifras infladas absurdas en especificaciones"
+      ],
+      "cons": [
+        "Carece de salida HDMI y conexión USB en las versiones estándar",
+        "No incluye batería interna (funciona enchufado)"
+      ],
+      "analysis": "El Andonstar AD208 destaca por su pantalla de 8,5 pulgadas y un brazo inclinable robusto que permite colocar monedas medianas y grandes con comodidad. Aunque renuncia al puerto HDMI, su óptica mantiene una nitidez limpia y unos focos laterales bien orientados para evitar reflejos en plata o cobre.",
+      "queryES": "Andonstar AD208 microscopio digital",
+      "queryUS": "Andonstar AD208 digital microscope"
+    },
+    {
+      "name": "TOMLOV DM4W",
+      "badge": "Solo Detalle / Portátil",
+      "bestFor": "Presupuesto mínimo para revisar marcas de ceca concretas (no monedas enteras grandes)",
+      "category": "Microscopio digital 4,3\"",
+      "magnificationSpec": "50x – 1000x en pantalla pequeña",
+      "workingDistanceSpec": "15 mm – 95 mm",
+      "priceRange": "40 – 55 € / $45 – $59",
+      "keySpecs": [
+        "Pantalla compacta de 4,3 pulgadas + WiFi",
+        "Columna corta ligera",
+        "8 LEDs en el objetivo (sin focos laterales)"
+      ],
+      "pros": [
+        "Muy barato para iniciarse en marcas de ceca y fechas",
+        "Conexión WiFi a móvil incluida"
+      ],
+      "cons": [
+        "Su columna corta impide ver monedas grandes completas",
+        "Sin focos laterales, las monedas brillantes reflejan el anillo LED"
+      ],
+      "analysis": "Incluimos el TOMLOV DM4W precisamente como advertencia útil: aunque es muy barato y se vende bien, su columna corta y su ausencia de focos laterales lo hacen incómodo para fotografía numismática completa. Solo merece la pena si tu presupuesto no pasa de 50 euros y únicamente quieres acercarte a leer fechas borrosas o errores puntuales.",
+      "queryES": "TOMLOV DM4W microscopio digital",
+      "queryUS": "TOMLOV DM4W digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cortan-monedas-microscopios-normales",
+      "heading": "Por qué los microscopios de 7\" normales cortan las monedas de 38 mm",
+      "level": 2,
+      "paragraphs": [
+        "Un dólar Morgan, un 8 reales colonial o una onza de plata moderna miden entre 38 y 40,6 mm de diámetro. Si colocas una de estas piezas bajo un microscopio digital estándar con poste de 150–180 mm, incluso subiendo el cabezal al tope verás solo el centro de la moneda.",
+        "La razón es doble: la distancia focal mínima necesaria para abrir el ángulo hasta cubrir 45 mm exige elevar la lente unos 190–230 mm sobre la base, y muchas ópticas económicas pierden foco cuando las alejas tanto si su barrilete no está calibrado para ello."
+      ],
+      "bullets": [
+        "Monedas de 1 € / 2 € (23–25,75 mm): caben en casi cualquier microscopio de 7 pulgadas.",
+        "Monedas de 38–40 mm: exigen poste de 250–320 mm o tubo extensor.",
+        "Monedas encapsuladas (slabs de 60x85 mm): requieren el poste de 320 mm del DM202 Max."
+      ]
+    },
+    {
+      "id": "iluminacion-sin-reflejos-monedas-plata",
+      "heading": "Cómo iluminar monedas brillantes sin quemar la foto con el anillo LED",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de la numismática digital es el anillo LED integrado alrededor de la lente. Al apuntar perpendicularmente sobre una moneda de plata o cobre con brillo original, la luz rebota directa hacia el sensor creando un halo blanco que borra el relieve.",
+        "Por eso es imprescindible que el microscopio cuente con dos focos laterales en cuello de ganso. Apaga por completo el anillo superior y orienta ambos focos laterales en un ángulo rasante de 30 a 45 grados respecto a la mesa: las microfisuras, el desgaste en los puntos altos y las letras dobles aparecerán con un relieve tridimensional nítido."
+      ],
+      "callout": {
+        "label": "Truco con papel vegetal",
+        "text": "Si tu moneda es acabado Proof (espejo) y hasta los focos laterales brillan demasiado, coloca un trozo de papel vegetal o un vaso de plástico blanco traslúcido cortado alrededor de la moneda para difundir la luz."
+      }
+    },
+    {
+      "id": "errores-acunacion-zoom-necesario",
+      "heading": "¿Qué aumento real necesitas para detectar errores de acuñación?",
+      "level": 3,
+      "paragraphs": [
+        "No necesitas 1000x. Para identificar el 95 % de las variantes numismáticas (doble cuño o DDO/DDR, marcas de ceca repunzadas RPM, grietas de cuño o exceso de metal), el rango ideal está entre 15x y 60x reales en pantalla. Un microscopio de columna alta te da ese encuadre completo arriba para catalogar la pieza y, con solo bajar el cabezal por la cremallera, te acerca al detalle milimétrico."
+      ]
+    },
+    {
+      "id": "pantalla-ips-vs-hdmi-externo",
+      "heading": "Pantalla IPS de 10,1\" vs conectar por HDMI a un monitor",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a revisar cientos de monedas de una caja o álbum, una pantalla IPS de 10,1 pulgadas como la del TOMLOV DM202 Max o DM9 Max te permite trabajar de forma autónoma en cualquier mesa sin encender el ordenador.",
+        "Si además quieres comparar dos monedas lado a lado en alta resolución o grabar vídeos para subastas, elige siempre un modelo con salida HDMI 1080p para conectarlo a un monitor de 24 pulgadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida: cuál elegir según tu colección",
+    "paragraphs": [
+      "Si coleccionas monedas grandes de plata, dólares antiguos o piezas encapsuladas y quieres la experiencia más cómoda sin recortes, el TOMLOV DM202 Max es la apuesta más segura gracias a su poste de 320 mm y pantalla IPS de 10,1 pulgadas.",
+      "Si buscas gastar algo menos manteniendo pantalla grande, el TOMLOV DM9 Max cubre prácticamente todas las monedas circulantes y de 38 mm. Y si tu presupuesto ronda los 90–100 euros, el Elikliv EDM9 Pro con tubo extensor incluido ofrece HDMI y panel IPS sin ocupar demasiado espacio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con el TOMLOV DM202 Max cabe una moneda encapsulada (slab) entera?",
+      "answer": "Sí. Su columna de 320 mm permite elevar la óptica lo suficiente para encuadrar la ventana central y buena parte o la totalidad de la cápsula protectora sin desenfocar."
+    },
+    {
+      "question": "¿Puedo hacer fotos de las monedas y pasarlas al ordenador?",
+      "answer": "Sí, todos los modelos con ranura microSD guardan las imágenes en formato JPG directamente en la tarjeta al pulsar el botón de captura o el mando a distancia inalámbrico."
+    },
+    {
+      "question": "¿Hace falta ordenador para usar estos microscopios?",
+      "answer": "No. Al llevar pantalla integrada y alimentación propia (por USB a la pared o batería), funcionan de manera totalmente independiente sobre cualquier mesa."
+    },
+    {
+      "question": "¿Por qué no usar un microscopio biológico para ver monedas?",
+      "answer": "Porque los microscopios biológicos iluminan desde abajo (luz transmitida) y tienen muy poca distancia entre la lente y la platina; las monedas son opacas y necesitan luz superior reflejada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

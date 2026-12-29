@@ -1,0 +1,191 @@
+{
+  "id": 214,
+  "slug": "conservacion-muestras-biologicas-permanentes-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Cómo Conservar y Etiquetar Muestras Permanentes en Casa",
+  "metaDescription": "Almacenamiento horizontal en cajas oscuras, sellado temporal de bordes con esmalte transparente y catalogación por aumento y fecha.",
+  "primaryKeyword": "como conservar muestras microscopio permanentes",
+  "secondaryKeywords": [
+    "como conservar muestras microscopio permanentes guia",
+    "como conservar muestras microscopio permanentes explicacion",
+    "como conservar muestras microscopio permanentes consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como conservar muestras microscopio permanentes con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "40x – 1000x (microscopía biológica) / 10x – 45x (estereoscopía)",
+    "workingDistanceMm": "0,13 mm – 20 mm según objetivo y espesor del cubreobjetos (0,17 mm)",
+    "lensType": "Portaobjetos 76x26 mm + cubreobjetos nº 1,5 (0,17 mm)",
+    "illumination": "Sensible a degradación UV: almacenar en cajas opacas",
+    "outputOrMount": "Cajas de almacenamiento horizontal con ranuras numeradas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 987,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conservar preparaciones microscópicas en casa durante años sin que se sequen ni pierdan color, debes sustituir el agua por un medio de montaje estable (como glicerina gelatinada o resina sintética), sellar los cuatro bordes del cubreobjetos con esmalte de uñas transparente, etiquetar un extremo con fecha y tinción, y guardar los portaobjetos en cajas opacas en posición horizontal.",
+  "comparisonTable": {
+    "caption": "Métodos accesibles de montaje y sellado de muestras en casa según duración esperada",
+    "headers": [
+      "Técnica / Medio",
+      "Apto para",
+      "Duración aproximada",
+      "Requisitos clave de conservación"
+    ],
+    "rows": [
+      [
+        "Montaje húmedo en agua + sellado esmalte",
+        "Protozoos, algas, polen fresco",
+        "Días a 2 semanas",
+        "Evitar calor de lámpara; uso temporal"
+      ],
+      [
+        "Glicerina líquida o glicerina-gelatina + esmalte",
+        "Epidermis vegetal, esporas, insectos pequeños",
+        "Meses a varios años",
+        "Sellado doble de bordes y caja horizontal"
+      ],
+      [
+        "Montaje en seco (cinta o anillo) + cubreobjetos",
+        "Alas de insecto, escamas, fibras, arena",
+        "Indefinida (décadas)",
+        "Proteger del polvo y humedad ambiental"
+      ],
+      [
+        "Resina sintética (Eukitt / bálsamo de Canadá)",
+        "Tejidos teñidos deshidratados (histología)",
+        "Décadas (nivel museo)",
+        "Requiere deshidratación previa en alcoholes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Luz Fría para Muestras",
+      "bestFor": "Inspeccionar y fotografiar muestras montadas en seco o en caja bajo estereomicroscopio",
+      "category": "Anillo de luz LED 144 diodos",
+      "magnificationSpec": "Compatible con microscopios estéreo 7x–45x",
+      "workingDistanceSpec": "50 – 160 mm",
+      "priceRange": "32 – 45 € / $34 – $46",
+      "keySpecs": [
+        "144 LED de luz fría regulable que no derrite sellados de cera o glicerina",
+        "Diámetro interior de 64 mm con adaptador de 48 mm",
+        "Iluminación uniforme sin sombras para etiquetado y montaje"
+      ],
+      "pros": [
+        "No calienta las preparaciones delicadas durante sesiones largas",
+        "Aporta luz blanca neutra ideal para distinguir tintes"
+      ],
+      "cons": [
+        "Diseñado para microscopios estereoscópicos de luz superior, no para platina biológica inferior"
+      ],
+      "analysis": "Al montar o revisar insectos, polen y tejidos en seco bajo un estereomicroscopio, una bombilla halógena caliente puede ablandar la glicerina o deformar alas finas. El anillo LED frío AmScope LED-144B-ZK ilumina con claridad manteniendo la muestra estable.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Sin Reflejos en Vidrio",
+      "bestFor": "Fotografiar portaobjetos sellados y minerales reduciendo brillos del cubreobjetos",
+      "category": "Anillo LED con polarizador",
+      "magnificationSpec": "Uso en microscopios estéreo e inspección",
+      "workingDistanceSpec": "50 – 150 mm",
+      "priceRange": "48 – 68 € / $49 – $69",
+      "keySpecs": [
+        "64 LED con filtro polarizador y analizador giratorio integrados",
+        "Elimina reflejos especulares en cristal, resinas y esmalte",
+        "Control de brillo independiente"
+      ],
+      "pros": [
+        "Permite fotografiar muestras montadas sin destellos blancos del cubreobjetos",
+        "Realza estructuras cristalinas y fibras vegetales"
+      ],
+      "cons": [
+        "El filtro polarizador reduce ligeramente la luminosidad máxima"
+      ],
+      "analysis": "Cuando sellas una preparación con esmalte transparente o resina, la luz superior suele rebotar en el cristal. Un anillo polarizado como el AmScope LED-64S corta esos brillos molestos y deja ver el interior de la muestra.",
+      "queryES": "AmScope LED-64S polarizado microscopio",
+      "queryUS": "AmScope LED-64S polarized ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-estropean-las-preparaciones-caseras",
+      "heading": "Por qué se secan y decoloran las muestras caseras en pocos días",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al empezar en microscopía en casa es hacer un montaje en una gota de agua, disfrutarlo diez minutos y guardarlo esperando verlo igual al mes siguiente. El agua se evapora por los bordes en menos de una hora, dejando cristales de sales, burbujas y tejidos arrugados.",
+        "Además, los colorantes biológicos más comunes (azul de metileno, eosina, safranina) sufren **fotodegradación** si las preparaciones se quedan encima de la mesa expuestas a la luz solar directa."
+      ]
+    },
+    {
+      "id": "montaje-semipermanente-en-casa-paso-a-paso",
+      "heading": "Cómo hacer preparaciones semipermanentes en casa sin resinas tóxicas",
+      "level": 2,
+      "paragraphs": [
+        "Las resinas profesionales como el bálsamo de Canadá o el DPX requieren deshidratar la muestra en baterías de alcoholes y usar xileno, un disolvente tóxico poco recomendable en un dormitorio o cocina. Para aficionados y estudiantes, la alternativa segura más eficaz es la **glicerina** (o glicerina-gelatina) sellada con esmalte de uñas transparente."
+      ],
+      "bullets": [
+        "Limpia el portaobjetos y el cubreobjetos (espesor estándar nº 1,5 de 0,17 mm) con alcohol y papel sin pelusa.",
+        "Coloca la muestra fina y cubre con una gota pequeña de glicerina pura (no se evapora como el agua).",
+        "Apoya el cubreobjetos formando un ángulo de 45° y bájalo despacio con una aguja para expulsar burbujas de aire.",
+        "Absorbe el exceso de glicerina que sobresalga por los bordes con papel secante: si queda glicerina fuera, el esmalte no agarrará.",
+        "Aplica una capa fina de esmalte de uñas transparente por todo el perímetro del cubreobjetos y deja secar 24 horas antes de aplicar una segunda mano."
+      ],
+      "callout": {
+        "label": "Cuidado con el aceite de inmersión",
+        "text": "Si observas una preparación sellada con esmalte de uñas usando el objetivo 100x con aceite de inmersión, limpia el aceite suavemente al terminar con papel para lentes humedecido en unas gotas de limpiador óptico, evitando arrastrar disolventes fuertes sobre el borde de esmalte."
+      }
+    },
+    {
+      "id": "almacenamiento-horizontal-y-cajas-oscuras",
+      "heading": "Almacenamiento horizontal vs vertical: el detalle que evita fugas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la mayoría de cajas plásticas de 25, 50 o 100 portaobjetos están diseñadas para guardarlos de canto (en vertical) y ahorrar espacio, **nunca guardes en vertical muestras recientes o montadas en glicerina**. Con el paso de las semanas y los cambios de temperatura, el medio fluido tiende a desplazarse por gravedad hacia un lado y puede terminar pegando el cristal a la ranura.",
+        "Guarda la caja tumbada de lado (de forma que los portaobjetos queden horizontales) en un cajón fresco, seco y totalmente oscuro. La oscuridad preserva los tintes durante años."
+      ]
+    },
+    {
+      "id": "sistema-de-etiquetado-y-catalogacion",
+      "heading": "Cómo etiquetar y catalogar tu colección de muestras",
+      "level": 3,
+      "paragraphs": [
+        "Una preparación sin etiqueta pierde casi todo su valor educativo a los tres meses. Pega una etiqueta autoadhesiva blanca en uno de los extremos del portaobjetos (o escribe con rotulador permanente ultrafino sobre el extremo esmerilado) anotando siempre cuatro datos breves: **nombre de la muestra, tinción o medio usado, fecha de montaje y aumento óptimo recomendado** (por ejemplo, 'Epidermis cebolla | Azul metileno + glicerina | 16/03/27 | 100x–400x')."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura una muestra sellada con esmalte de uñas transparente?",
+      "answer": "Si el borde del cubreobjetos estaba completamente limpio y seco antes de aplicar dos capas de esmalte, un montaje en glicerina o en seco puede mantenerse en buen estado entre 1 y 5 años, repasando el sello si se agrieta."
+    },
+    {
+      "question": "¿Puedo guardar muestras vivas de agua de charca selladas permanentemente?",
+      "answer": "No. Los protozoos y bacterias mueren por falta de oxígeno en cuestión de horas o días al sellar el cubreobjetos. El sellado con esmalte en muestras acuosas solo sirve para ralentizar la evaporación durante una sesión larga de observación."
+    },
+    {
+      "question": "¿Qué grosor de cubreobjetos debo comprar para que enfoquen bien los objetivos 40x y 100x?",
+      "answer": "Compra cubreobjetos estándar nº 1,5 (0,17 mm de espesor). Los objetivos biológicos de 40x y 100x están calibrados ópticamente para ese grosor exacto de vidrio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

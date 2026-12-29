@@ -1,0 +1,196 @@
+{
+  "id": 198,
+  "slug": "estacion-microsoldadura-organizacion-banco-optico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Cómo Organizar un Banco de Microsoldadura Alrededor del Microscopio",
+  "metaDescription": "Ubicación ergonómica del tapete térmico, extractor de humos, estación de aire caliente, soporte Boom y monitor HDMI para trabajar fluido.",
+  "primaryKeyword": "como organizar mesa microsoldadura microscopio",
+  "secondaryKeywords": [
+    "como organizar mesa microsoldadura microscopio guia",
+    "como organizar mesa microsoldadura microscopio explicacion",
+    "como organizar mesa microsoldadura microscopio consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como organizar mesa microsoldadura microscopio con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "7x – 45x estereoscópico típico",
+    "workingDistanceMm": "100 mm – 165 mm (con Barlow 0.5x)",
+    "lensType": "Cabezal trinocular sobre brazo articulado Boom",
+    "illumination": "Anillo LED 144 o LED polarizado sin reflejos",
+    "outputOrMount": "Salida HDMI a monitor 24\" + brazo doble"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 993,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Organizar un banco de microsoldadura alrededor del microscopio exige despejar la zona frontal para el tapete de silicona ESD, fijar el brazo Boom en la esquina trasera opuesta a tu mano dominante y colocar el extractor de humos a menos de 15 cm del objetivo. Así evitas chocar con columnas rígidas, proteges la lente de vapores de flux y trabajas sin forzar cuello ni hombros.",
+  "comparisonTable": {
+    "caption": "Distribución recomendada de elementos en un banco de microsoldadura (diestro)",
+    "headers": [
+      "Elemento del banco",
+      "Posición recomendada",
+      "Distancia / Altura clave",
+      "Motivo ergonómico y técnico"
+    ],
+    "rows": [
+      [
+        "Base del brazo Boom",
+        "Esquina trasera izquierda",
+        "Columna fuera del tapete",
+        "Permite apartar el cabezal al usar piezas grandes"
+      ],
+      [
+        "Tapete térmico ESD",
+        "Centro frontal de la mesa",
+        "Borde a 5 cm del borde mesa",
+        "Apoyo completo de antebrazos al usar pinzas"
+      ],
+      [
+        "Estación cautín y aire",
+        "Lado derecho (mano hábil)",
+        "Mangos hacia el usuario",
+        "Evita cruzar cables por delante del microscopio"
+      ],
+      [
+        "Extractor de humos",
+        "Lateral izquierdo o trasero",
+        "Boquilla a 12–15 cm del chip",
+        "Aspira el flux antes de que empañe el anillo LED"
+      ],
+      [
+        "Monitor HDMI 24\"",
+        "Detrás del eje óptico",
+        "Borde superior a nivel ojos",
+        "Permite alternar oculares y pantalla sin girar el cuello"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Iluminación Estándar",
+      "bestFor": "Iluminar placas base con 4 zonas independientes y sin sombras",
+      "category": "Anillo LED para microscopio",
+      "magnificationSpec": "Compatible con objetivos de 48 mm – 60 mm",
+      "workingDistanceSpec": "40 mm – 180 mm de alcance útil",
+      "priceRange": "38 – 55 € / $39 – $58",
+      "keySpecs": [
+        "144 LED blancos fríos con control de intensidad continuo",
+        "Control independiente de 4 cuadrantes para resaltar relieves",
+        "Rosca estándar compatible con la mayoría de trinoculares"
+      ],
+      "pros": [
+        "Apagar dos cuadrantes ayuda a ver grietas y soldaduras frías",
+        "Mantiene la mesa libre de flexos laterales estorbando"
+      ],
+      "cons": [
+        "Sin difusor o polarizador puede reflejar en flux líquido brillante"
+      ],
+      "analysis": "El AmScope LED-144B-ZK libera espacio vital en el banco al sustituir lámparas de cuello de ganso que chocan con la pistola de aire caliente. Su control por cuadrantes permite iluminar de lado cuando necesitas detectar un pad levantado o una fisura en una pista.",
+      "queryES": "AmScope LED-144B-ZK anillo LED microscopio",
+      "queryUS": "AmScope LED-144B-ZK ring light microscope"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Cero Reflejos",
+      "bestFor": "Soldar sobre placas brillantes con abundante flux sin deslumbramiento",
+      "category": "Anillo LED polarizado",
+      "magnificationSpec": "Ajuste para cabezales estéreo estándar",
+      "workingDistanceSpec": "60 mm – 165 mm",
+      "priceRange": "75 – 105 € / $79 – $110",
+      "keySpecs": [
+        "Doble filtro polarizador giratorio integrado",
+        "64 LED de alta eficiencia con baja emisión de calor",
+        "Elimina reflejos especulares en estaño fresco y resinas"
+      ],
+      "pros": [
+        "Mejora drásticamente el contraste en placas móviles y MacBook",
+        "Reduce la fatiga visual en sesiones largas de reparación"
+      ],
+      "cons": [
+        "La polarización resta algo de luminosidad máxima"
+      ],
+      "analysis": "Cuando trabajas con abundante flux sobre integrados BGA, un anillo LED normal devuelve un destello blanco cegador. El AmScope LED-64S Polarizado filtra esa luz reflejada para que veas el color real del cobre y el estaño fundido sin forzar la vista.",
+      "queryES": "AmScope LED-64S anillo LED polarizado",
+      "queryUS": "AmScope LED-64S polarized ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "altura-mesa-y-silla",
+      "heading": "Altura de la mesa, silla y oculares: la base de todo el banco",
+      "level": 2,
+      "paragraphs": [
+        "Antes de colocar una sola herramienta, ajusta la relación entre tu silla y la mesa. Los oculares de un microscopio trinocular suelen quedar unos 30 a 38 cm por encima de la placa base. Si tu mesa es demasiado alta, acabarás encogiendo los hombros hacia las orejas cada vez que mires por ellos.",
+        "Lo ideal es una mesa ligeramente más baja que un escritorio de oficina (entre 68 y 72 cm) o una silla regulable con reposabrazos que te permita mantener los codos a 90 grados y apoyar ambos antebrazos sobre el tapete de silicona mientras el cuello permanece neutro."
+      ],
+      "bullets": [
+        "Usa un soporte Boom articulado o de doble barra en lugar de base plana pequeña.",
+        "Coloca la columna del soporte en la esquina trasera izquierda (si eres diestro).",
+        "Deja libre todo el borde delantero para apoyar muñecas y mover la placa."
+      ]
+    },
+    {
+      "id": "flujo-herramientas-cautin-aire",
+      "heading": "Dónde situar el cautín, la estación de aire caliente y los cables",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico es poner la estación de soldadura detrás del microscopio, obligando a que el cable del cautín y la manguera gruesa de aire caliente pasen por encima del tapete o choquen con el cuerpo óptico. Coloca la estación principal a tu lado dominante (derecho para diestros), ligeramente retrasada respecto al tapete.",
+        "En el lado izquierdo agrupa los consumibles de mano pasiva: dispensador de flux, malla desoldadora, pinzas curvas, bisturí y alcohol isopropílico en bote dosificador. Así nunca cruzas los brazos ni golpeas el microscopio al coger una herramienta."
+      ]
+    },
+    {
+      "id": "extraccion-humos-y-proteccion-optica",
+      "heading": "Extractor de humos y filtro protector: salva tu lente del flux",
+      "level": 2,
+      "paragraphs": [
+        "El vapor de colofonia y flux caliente sube en vertical directo hacia el objetivo y el anillo LED. En pocas semanas forma una película pegajosa que resta nitidez y es difícil de limpiar sin rayar el cristal.",
+        "Sitúa la boca del extractor de carbón activo o manguera flexible a unos 12–15 cm del punto de soldadura, en el lateral opuesto al aire caliente para no desviar el flujo térmico. Además, roscar siempre un filtro UV transparente o cristal protector bajo la lente Barlow evita daños permanentes en la óptica principal."
+      ],
+      "callout": {
+        "label": "Distancia de trabajo mínima",
+        "text": "Si usas pistola de aire caliente bajo el microscopio, necesitas al menos 140–165 mm de distancia libre (lograda con una lente Barlow 0.5x). Con menos de 100 mm acabarás derritiendo la carcasa plástica del anillo LED."
+      }
+    },
+    {
+      "id": "integracion-monitor-hdmi",
+      "heading": "Cómo integrar un monitor HDMI sin estorbar al microscopio",
+      "level": 3,
+      "paragraphs": [
+        "Si trabajas con cámara HDMI en un puerto trinocular, monta el monitor de 22 a 27 pulgadas en un brazo VESA detrás de la línea del microscopio, justo por encima del cabezal. De este modo puedes alternar entre los oculares para soldadura fina 3D y la pantalla grande para inspecciones generales o mostrar averías al cliente sin torcer las cervicales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor un soporte de doble barra (boom) o uno articulado de brazo largo?",
+      "answer": "El soporte de doble barra ofrece mayor rigidez sin vibraciones cuando trabajas a 30x–45x. El brazo articulado gana si necesitas apartar el microscopio por completo con frecuencia para reparar portátiles grandes."
+    },
+    {
+      "question": "¿Qué tamaño de tapete térmico ESD conviene usar bajo el microscopio?",
+      "answer": "Un tapete de 45 x 30 cm o 50 x 35 cm es el tamaño ideal: cabe cómodo entre la columna del soporte y el borde de la mesa sin doblarse."
+    },
+    {
+      "question": "¿Cómo evito que la pistola de aire caliente dañe el anillo LED?",
+      "answer": "Instala una lente auxiliar Barlow 0.5x para subir el cabezal a unos 165 mm de altura y protege la parte inferior con un filtro de vidrio transparente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

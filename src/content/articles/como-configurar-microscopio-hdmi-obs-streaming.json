@@ -1,0 +1,195 @@
+{
+  "id": 136,
+  "slug": "como-configurar-microscopio-hdmi-obs-streaming",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Cómo Configurar un Microscopio Digital en OBS para Grabar",
+  "metaDescription": "Paso a paso para capturar vídeo 1080p/4K limpio desde tu microscopio HDMI o USB en OBS Studio, ajustar balance de blancos y evitar flickering.",
+  "primaryKeyword": "configurar microscopio digital en obs",
+  "secondaryKeywords": [
+    "configurar microscopio digital en obs guia",
+    "configurar microscopio digital en obs explicacion",
+    "configurar microscopio digital en obs consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre configurar microscopio digital en obs con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Salida UVC USB o HDMI 1080p/4K sin compresión",
+    "workingDistanceMm": "50 mm – 220 mm según óptica",
+    "lensType": "Sensor CMOS con captura vía OBS Studio",
+    "illumination": "LED continuo DC (sin PWM) para evitar parpadeo",
+    "outputOrMount": "USB-C / UVC o HDMI mediante capturadora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1161,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar un microscopio digital en OBS Studio, conéctalo por USB en modo \"Cámara PC\" o por HDMI a una capturadora USB 3.0. Añade una fuente de \"Dispositivo de captura de vídeo\", fija la resolución nativa (1920x1080 a 30 o 60 fps en MJPEG o NV12) y bloquea exposición y balance de blancos para evitar parpadeos.",
+  "comparisonTable": {
+    "caption": "Conexión USB directa vs HDMI con capturadora al grabar un microscopio en OBS",
+    "headers": [
+      "Método de conexión",
+      "Resolución y fluidez real",
+      "Latencia en pantalla",
+      "Hardware adicional",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "USB directo (modo UVC)",
+        "720p o 1080p a 30 fps (MJPEG)",
+        "Media (60–120 ms)",
+        "Ninguno (cable USB)",
+        "Inspección ocasional, clases y fotografía fija"
+      ],
+      [
+        "HDMI + Capturadora USB 2.0",
+        "1080p a 30 fps (MJPEG comprimido)",
+        "Media-baja (~50 ms)",
+        "Capturadora HDMI económica",
+        "Streaming básico y tutoriales en YouTube"
+      ],
+      [
+        "HDMI + Capturadora USB 3.0",
+        "1080p 60 fps / 4K 30 fps (NV12/YUY2)",
+        "Muy baja (< 30 ms)",
+        "Capturadora USB 3.0 (MS2130 / Cam Link)",
+        "Microsoldadura en directo y grabación profesional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Estable en OBS",
+      "bestFor": "Grabar reparaciones o numismática combinando pantalla IPS de 10,1\" y salida HDMI",
+      "category": "Microscopio digital IPS HDMI 10,1\"",
+      "magnificationSpec": "5x – 1500x marketing (~180x óptico efectivo)",
+      "workingDistanceSpec": "20 mm – 160 mm",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Salida HDMI 1080p limpia y puerto USB modo cámara UVC",
+        "Pantalla IPS 10,1\" para monitorizar sin mirar el PC",
+        "Columna de 260 mm con buena separación para herramientas"
+      ],
+      "pros": [
+        "Reconocimiento inmediato en OBS como cámara UVC sin drivers",
+        "Permite ocultar iconos en pantalla al sacar señal por HDMI"
+      ],
+      "cons": [
+        "La salida HDMI está limitada a 1080p, no 4K"
+      ],
+      "analysis": "El TOMLOV DM9 Max funciona de forma muy predecible tanto en modo USB directo como a través de una capturadora HDMI conectada a OBS Studio. Su ventaja al grabar tutoriales es que la señal HDMI limpia prescinde de los menús superpuestos de batería o fecha cuando desactivas el OSD en ajustes.",
+      "queryES": "TOMLOV DM9 Max microscopio digital",
+      "queryUS": "TOMLOV DM9 Max digital microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "60 fps Reales",
+      "bestFor": "Streaming fluido de microsoldadura SMD a 60 fotogramas por segundo",
+      "category": "Microscopio digital HDMI Pro",
+      "magnificationSpec": "Hasta 270x en monitor externo",
+      "workingDistanceSpec": "50 mm – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Sensor UHD de 4 MP reales con salida HDMI 1080p 60 fps",
+        "Óptica de larga distancia con filtro UV protector",
+        "Iluminación lateral regulable sin parpadeo apreciable"
+      ],
+      "pros": [
+        "Fluidez de 60 fps reales por HDMI al capturar con USB 3.0",
+        "Excelente rango dinámico sobre estaño brillante"
+      ],
+      "cons": [
+        "Requiere capturadora HDMI para aprovechar los 60 fps en OBS"
+      ],
+      "analysis": "Si grabas vídeos de microsoldadura en OBS, el Andonstar AD407 Pro marca la diferencia al sacar 60 fps reales por su puerto mini-HDMI. Al pasar por una capturadora USB 3.0, los movimientos de pinzas y cautín se ven suaves y sin estelas borrosas.",
+      "queryES": "Andonstar AD407 Pro microscopio",
+      "queryUS": "Andonstar AD407 Pro microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "usb-vs-hdmi-capturadora",
+      "heading": "Conexión USB directa frente a salida HDMI con capturadora",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los microscopios digitales actuales ofrecen dos caminos para entrar en OBS Studio: el cable USB directo o la salida HDMI acoplada a una capturadora externa. Aunque el cable USB parece lo más rápido, muchos microscopios limitan su modo \"PC Camera\" a 720p o 1080p a 30 fps con compresión MJPEG bastante agresiva.",
+        "Cuando conectas la salida HDMI del microscopio a una capturadora USB 3.0 (basada en chip MS2130 o Elgato Cam Link), obtienes la imagen completa a 1080p 60 fps sin caídas de fotogramas y con mucha menos latencia. Además, puedes dejar el microscopio funcionando con su propia interfaz mientras OBS recibe una señal limpia."
+      ],
+      "bullets": [
+        "Usa USB directo si solo grabas objetos estáticos (monedas, sellos, minerales).",
+        "Elige HDMI + capturadora USB 3.0 si haces streaming en directo o soldadura con movimiento rápido.",
+        "Desactiva la fecha, la hora y el icono de batería en el menú del microscopio para conseguir una señal limpia."
+      ]
+    },
+    {
+      "id": "configuracion-fuente-obs",
+      "heading": "Ajustes exactos de la fuente en OBS Studio",
+      "level": 2,
+      "paragraphs": [
+        "Una vez conectado el microscopio (o la capturadora), abre OBS Studio y pulsa el icono \"+\" en el panel de Fuentes para añadir un \"Dispositivo de captura de vídeo\". Selecciona el nombre de tu cámara o capturadora en el desplegable.",
+        "No dejes la configuración en \"Predeterminado del dispositivo\", ya que Windows y macOS suelen negociar por defecto una resolución baja de 640x480 o 15 fps para ahorrar ancho de banda USB. Cambia el tipo de resolución a \"Personalizado\" y fija los valores manualmente."
+      ],
+      "bullets": [
+        "Resolución: 1920x1080 (o 3840x2160 si tu microscopio y capturadora son 4K reales).",
+        "FPS: 60 (si usas HDMI 60p) o 30 (si vas por USB UVC estándar).",
+        "Formato de vídeo: NV12 o YUY2 para menor compresión por HDMI; MJPEG si el puerto USB 2.0 no da más ancho de banda.",
+        "Espacio de color: Rec. 709 y rango de color Parcial (Limitado) para no aplastar negros en placas oscuras."
+      ]
+    },
+    {
+      "id": "eliminar-flickering-balance-blancos",
+      "heading": "Cómo evitar el parpadeo (flickering) y el tinte azulado en PCB",
+      "level": 2,
+      "paragraphs": [
+        "El problema más habitual al grabar un microscopio en OBS son las bandas horizontales móviles o el parpadeo rápido de la luz. Esto ocurre cuando los LED del microscopio usan atenuación PWM (modulación por ancho de pulso) a baja frecuencia y chocan con la velocidad de obturación del sensor o con la luz fluorescente del techo (50 Hz en Europa, 60 Hz en América).",
+        "Para solucionarlo, pon los LED del microscopio al 100 % de brillo (donde el PWM desaparece) y regula la luz físicamente alejando los focos o usando un difusor de papel vegetal. Después, entra en \"Configurar vídeo\" dentro de las propiedades de la fuente en OBS, cambia la frecuencia anti-parpadeo a 50 Hz o 60 Hz según tu país y desmarca la casilla de \"Exposición automática\" y \"Balance de blancos automático\"."
+      ],
+      "callout": {
+        "label": "Tip para soldar placas verdes y azules",
+        "text": "Si dejas el balance de blancos automático, cada vez que metas una pinza metálica bajo la lente la imagen cambiará de verde a magenta. Coloca un trozo de papel blanco bajo el microscopio, ajusta la temperatura manualmente y bloquea la casilla."
+      }
+    },
+    {
+      "id": "filtros-reticula-y-grabacion",
+      "heading": "Filtros de nitidez, retícula de medición y formato de grabación",
+      "level": 3,
+      "paragraphs": [
+        "Dentro de OBS puedes hacer clic derecho sobre la fuente del microscopio y abrir \"Filtros\" para añadir un ligero filtro de Enfoque (Sharpen al 0,08–0,15) o Corrección de color si tu placa se ve demasiado contrastada. También puedes añadir una imagen PNG transparente encima como escena superpuesta para tener retículas o tu logotipo.",
+        "Para grabar en disco sin perder detalle en pines diminutos, configura la salida en formato MKV o MP4 fragmentado con codificador por hardware (NVENC o Apple VT) usando control de tasa CQP/CRF entre 16 y 18 en lugar de bitrates bajos de streaming."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué OBS solo muestra una pantalla negra o el menú de almacenamiento del microscopio?",
+      "answer": "Al enchufar un microscopio por USB suele preguntar en su pantalla si quieres \"Memoria masiva\" o \"Cámara PC\". Debes elegir \"Cámara PC\" y asegurarte de que ningún otro programa (como Cámara de Windows o Zoom) esté usando la lente al mismo tiempo."
+    },
+    {
+      "question": "¿Necesito una capturadora cara como Elgato Cam Link para usar el HDMI en OBS?",
+      "answer": "No necesariamente. Una capturadora USB 3.0 HDMI económica basada en el chip MacroSilicon MS2130 (unos 15–25 €) entrega 1080p a 60 fps reales en OBS con latencia mínima."
+    },
+    {
+      "question": "¿Puedo usar el microscopio en OBS y ver la imagen en un monitor a la vez?",
+      "answer": "Sí. Si conectas por USB al ordenador, puedes usar la función \"Proyector en ventana/pantalla completa\" de OBS. Si usas HDMI, muchas capturadoras incluyen un puerto HDMI Loop-Out para sacar la señal directa a un monitor auxiliar sin retraso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

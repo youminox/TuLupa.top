@@ -1,0 +1,232 @@
+{
+  "id": 157,
+  "slug": "tomlov-dm4w-bascula",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "TOMLOV DM4W: Análisis del Microscopio con Báscula Numismática",
+  "metaDescription": "Evaluamos el TOMLOV DM4W, el microscopio digital diseñado para coleccionistas de monedas con báscula de precisión integrada en la base. Pros, contras y precio.",
+  "primaryKeyword": "tomlov dm4w",
+  "secondaryKeywords": [
+    "tomlov dm4w bascula monedas",
+    "microscopio con bascula integrada",
+    "tomlov dm4w numismatica",
+    "tomlov dm4s vs dm4w"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir tomlov dm4w con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "TOMLOV DM4W",
+    "TOMLOV DM4S",
+    "Elikliv EDM4"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "50x – 1000x en pantalla (aprox. 10x – 90x óptico efectivo)",
+    "workingDistanceMm": "15 mm – 130 mm (con tubo extensor para monedas)",
+    "lensType": "Lente macro digital con enfoque manual y sensor 1080p",
+    "illumination": "8 LED integrados en cabezal",
+    "outputOrMount": "Pantalla LCD 4,3\" + báscula digital 0,01 g en la base"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1394,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TOMLOV DM4W es un microscopio digital compacto de 4,3 pulgadas pensado específicamente para numismática: integra en su propia base una báscula de precisión de hasta 500 g con resolución de 0,01 g para detectar falsificaciones por peso mientras revisas cecas y errores de acuñación. Es una solución 2 en 1 muy práctica y económica, aunque su pantalla pequeña lo sitúa un escalón por debajo del TOMLOV DM9 en comodidad visual.",
+  "comparisonTable": {
+    "caption": "TOMLOV DM4W frente a sus hermanos directos de 4,3 pulgadas en Amazon",
+    "headers": [
+      "Modelo",
+      "Pantalla",
+      "Báscula integrada",
+      "Uso principal",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "TOMLOV DM4W",
+        "4,3\" LCD",
+        "Sí (0,01 g hasta 500 g)",
+        "Numismática y verificación de monedas",
+        "Único con pesaje y óptica en un chasis"
+      ],
+      [
+        "TOMLOV DM4S",
+        "4,3\" LCD",
+        "No (base estándar)",
+        "Inspección básica y niños",
+        "Algo más barato, sin báscula"
+      ],
+      [
+        "Elikliv EDM4",
+        "4,3\" LCD",
+        "No (base estándar)",
+        "Monedas y electrónica ocasional",
+        "Chasis equivalente al DM4S"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM4W",
+      "badge": "2 en 1 Numismática",
+      "bestFor": "Coleccionistas de monedas que quieren pesar y revisar detalles en un solo aparato",
+      "category": "Microscopio digital con báscula",
+      "magnificationSpec": "50x – 1000x en pantalla (hasta ~90x óptico efectivo)",
+      "workingDistanceSpec": "15 mm – 130 mm",
+      "priceRange": "52 – 70 € / $49 – $68",
+      "keySpecs": [
+        "Pantalla LCD de 4,3 pulgadas integrada en el cabezal",
+        "Báscula digital en la platina con precisión de 0,01 g (capacidad 500 g)",
+        "Unidades de peso en g, oz, ozt, dwt, ct y gn (incluye onzas troy)",
+        "Batería recargable y ranura microSD para guardar capturas"
+      ],
+      "pros": [
+        "Ahorra espacio en el escritorio al unir microscopio y báscula numismática",
+        "Permite pesar en gramos y onzas troy (ozt) monedas de plata y oro",
+        "Incluye tubo elevador en muchos packs para encuadrar monedas enteras"
+      ],
+      "cons": [
+        "Pantalla de 4,3 pulgadas justa para sesiones largas",
+        "Sin focos cuello de ganso laterales ni salida HDMI"
+      ],
+      "analysis": "El TOMLOV DM4W ataca un problema muy concreto del coleccionista de monedas: cuando compras piezas en mercadillos o revisas lotes de plata, siempre acabas sacando dos herramientas distintas: la lupa o microscopio para ver la fecha, la marca de ceca y los errores de cuño, y la báscula de 0,01 g para comprobar que el peso coincide con la ficha oficial y descartar réplicas chinas de aleación ligera. Al integrar la célula de carga directamente en la platina del microscopio, colocas la moneda una sola vez, lees el peso exacto en la pantalla inferior retroiluminada y revisas el relieve arriba en el panel de 4,3 pulgadas. Eso sí, conviene tener claras sus limitaciones ópticas: es un chasis de entrada con pantalla de 4,3 pulgadas y 8 LED frontales sin focos laterales, por lo que en monedas muy brillantes tipo Proof tendrás que inclinar ligeramente la pieza o colocar un trozo de papel difusor para evitar reflejos.",
+      "queryES": "TOMLOV DM4W microscopio bascula monedas",
+      "queryUS": "TOMLOV DM4W coin microscope with scale"
+    },
+    {
+      "name": "TOMLOV DM4S",
+      "badge": "Versión Sin Báscula",
+      "bestFor": "Presupuestos mínimos que ya tienen báscula aparte o no coleccionan monedas",
+      "category": "Microscopio digital LCD 4,3\"",
+      "magnificationSpec": "50x – 1000x en pantalla",
+      "workingDistanceSpec": "15 mm – 120 mm",
+      "priceRange": "39 – 55 € / $39 – $52",
+      "keySpecs": [
+        "Pantalla LCD de 4,3 pulgadas con 8 LED regulables",
+        "Base plana compacta sin electrónica de pesaje",
+        "Conexión USB a PC para ver la imagen en monitor",
+        "Batería interna de unas 2 horas de autonomía"
+      ],
+      "pros": [
+        "Entre 12 y 18 € más barato que el DM4W",
+        "Muy ligero y fácil de guardar en cualquier cajón"
+      ],
+      "cons": [
+        "No incluye báscula ni focos laterales",
+        "Columna corta si no usas extensor"
+      ],
+      "analysis": "El TOMLOV DM4S comparte exactamente la misma cabeza óptica, sensor y pantalla de 4,3 pulgadas que el DM4W, pero prescinde de la báscula en la base. Si ya posees una báscula joyera de 0,01 g o vas a usar el microscopio para mirar insectos, plantas o placas simples con niños, ahorrarás dinero eligiendo el DM4S. En cambio, para quien empieza desde cero en numismática, el pequeño sobrecoste del DM4W compensa desde el primer día.",
+      "queryES": "TOMLOV DM4S microscopio digital",
+      "queryUS": "TOMLOV DM4S digital microscope"
+    },
+    {
+      "name": "Elikliv EDM4",
+      "badge": "Alternativa Económica",
+      "bestFor": "Compradores que buscan el formato de 4,3\" con el mejor cupón disponible",
+      "category": "Microscopio digital LCD 4,3\"",
+      "magnificationSpec": "50x – 1000x en pantalla",
+      "workingDistanceSpec": "15 mm – 120 mm",
+      "priceRange": "38 – 52 € / $38 – $49",
+      "keySpecs": [
+        "Pantalla de 4,3 pulgadas con soporte regulable en altura",
+        "Anillo de 8 LED con rueda de intensidad",
+        "Compatible con Windows y macOS por USB",
+        "Incluye cable USB y paño de limpieza"
+      ],
+      "pros": [
+        "Precio muy agresivo en campañas de Amazon",
+        "Rendimiento óptico calcado al del TOMLOV DM4S"
+      ],
+      "cons": [
+        "Sin báscula integrada en la base",
+        "Base de plástico/aleación ligera que requiere superficie firme"
+      ],
+      "analysis": "El Elikliv EDM4 compite mano a mano con el TOMLOV DM4S en la franja de entrada de 4,3 pulgadas. No ofrece la báscula del DM4W, pero si tu prioridad es gastar lo menos posible para ver detalles ocasionales en un formato portátil con batería, cumple exactamente con lo esperado y suele aparecer con descuentos frecuentes en Amazon España y Estados Unidos.",
+      "queryES": "Elikliv EDM4 microscopio digital",
+      "queryUS": "Elikliv EDM4 4.3 inch digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-bascula-dm4w",
+      "heading": "Precisión real de la báscula integrada en el TOMLOV DM4W",
+      "level": 2,
+      "paragraphs": [
+        "La báscula del DM4W ocupa la zona útil de la base bajo la lente y cuenta con su propio pequeño display LCD retroiluminado en azul, además de botones físicos para tara (T), cambio de unidad (M) y calibración. Mide desde 0,05 g hasta 500 g con incrementos de 0,01 g.",
+        "En monedas de curso legal y lingotes pequeños, una tolerancia de ±0,02 a ±0,03 g es más que suficiente para verificar si una pieza de plata (como un duro español de 25 g o una onza de 31,10 g) tiene el peso correcto. Además, permite seleccionar onzas troy (ozt) directamente sin hacer conversiones mentales."
+      ],
+      "bullets": [
+        "Resolución: 0,01 g (capacidad máxima 500 g).",
+        "Unidades disponibles: g, oz, ozt, dwt, ct, gn.",
+        "Función tara incluida para pesar monedas dentro de cartones o cápsulas conocidas."
+      ],
+      "callout": {
+        "label": "Consejo para pesaje exacto",
+        "text": "Coloca el microscopio sobre una mesa rígida sin corrientes de aire y evita apoyar la mano sobre la base mientras lees los gramos, ya que la presión en la columna altera la lectura."
+      }
+    },
+    {
+      "id": "optica-campo-visual-monedas",
+      "heading": "Óptica y encuadre de monedas en la pantalla de 4,3 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un microscopio de 7 pulgadas como el DM9, la pantalla del DM4W mide 4,3 pulgadas. Para revisar una fecha, una sobremarca o un error de doble acuñación (doubled die) la nitidez es correcta gracias a su lente de enfoque manual y los 8 LED frontales.",
+        "Al subir el cabezal al máximo de la columna estándar, puedes encuadrar monedas pequeñas y medianas (hasta unos 28–30 mm) por completo. Si coleccionas monedas de 38 a 40 mm, necesitarás utilizar el tubo extensor incluido en la caja o elevar ligeramente la columna para que no se recorten los bordes."
+      ]
+    },
+    {
+      "id": "limitaciones-soldadura-y-reflejos",
+      "heading": "¿Sirve el DM4W para soldadura o solo para numismática?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque técnicamente puede enfocar una placa electrónica, el DM4W no está pensado para soldar. Primero, la base es una báscula sensible al calor y a la presión de herramientas; apoyar un soldador o hacer fuerza con pinzas sobre la platina puede dañar el sensor de peso.",
+        "Segundo, la altura máxima libre y la ausencia de focos cuello de ganso laterales limitan tanto la maniobrabilidad con el cautín como el control de reflejos en estaño y monedas espejo. Para electrónica habitual conviene dar el salto a un modelo de 7 pulgadas con base metálica maciza."
+      ]
+    },
+    {
+      "id": "conexion-pc-y-capturas",
+      "heading": "Guardar fotos en microSD y conexión por USB al ordenador",
+      "level": 3,
+      "paragraphs": [
+        "El cabezal incorpora ranura para tarjeta microSD (hasta 32 GB) para tomar fotos de monedas que quieras vender o catalogar. Si la pantalla de 4,3 pulgadas se te queda pequeña en casa, puedes conectarlo por cable USB a Windows o macOS y verlo en grande usando la aplicación nativa de cámara del sistema."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿te conviene el TOMLOV DM4W o un modelo superior?",
+    "paragraphs": [
+      "El TOMLOV DM4W es una compra redonda si tu objetivo principal es la numismática de presupuesto ajustado y valoras tener microscopio y báscula de 0,01 g en un único equipo compacto que puedes llevar incluso a ferias o reuniones de intercambio gracias a su batería.",
+      "Por el contrario, si pasas muchas horas frente al microscopio, trabajas con monedas Proof muy reflectantes o también quieres soldar electrónica, es mucho más recomendable comprar un TOMLOV DM9 de 7 pulgadas con focos laterales y añadir aparte una báscula de bolsillo de 10 euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La báscula del TOMLOV DM4W pesa en onzas troy (ozt)?",
+      "answer": "Sí. Pulsando el botón de modo (M) puedes alternar entre gramos (g), onzas estándar (oz), onzas troy (ozt), pennyweight (dwt), quilates (ct) y granos (gn)."
+    },
+    {
+      "question": "¿Se puede usar la báscula sin encender la pantalla del microscopio?",
+      "answer": "Sí, la báscula de la base funciona de forma independiente con su propio botón de encendido y pantalla retroiluminada, aunque comparte la alimentación."
+    },
+    {
+      "question": "¿Qué tamaño máximo de moneda se ve entera en el DM4W?",
+      "answer": "Con la columna estándar encuadra sin problemas monedas de hasta 28–30 mm. Para piezas de 38–40 mm como dólares Morgan u onzas de plata, necesitas acoplar el tubo de extensión incluido."
+    },
+    {
+      "question": "¿Funciona en Mac sin instalar drivers raros?",
+      "answer": "Sí. Al conectarlo por USB en modo cámara PC, macOS lo reconoce como webcam estándar y puedes ver la imagen en directo desde Photo Booth o QuickTime."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

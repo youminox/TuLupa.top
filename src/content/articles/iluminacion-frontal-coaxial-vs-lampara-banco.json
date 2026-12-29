@@ -1,0 +1,189 @@
+{
+  "id": 176,
+  "slug": "iluminacion-frontal-coaxial-vs-lampara-banco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Luz LED en la Cabeza vs Lámpara de Banco: Cómo Iluminar Mejor",
+  "metaDescription": "Cuándo basta el foco LED integrado de la visera y cuándo necesitas una fuente ambiental difusa para eliminar sombras en piezas metálicas.",
+  "primaryKeyword": "luz led en lupa cabeza vs lampara mesa",
+  "secondaryKeywords": [
+    "luz led en lupa cabeza vs lampara mesa guia",
+    "luz led en lupa cabeza vs lampara mesa explicacion",
+    "luz led en lupa cabeza vs lampara mesa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre luz led en lupa cabeza vs lampara mesa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.5x – 3.5x en viseras binoculares",
+    "workingDistanceMm": "150 mm – 350 mm según dioptrías",
+    "lensType": "Placas acrílicas o vidrio óptico binocular",
+    "illumination": "Foco LED puntual frontal vs difusor de banco (CRI >90)",
+    "outputOrMount": "Diadema en cabeza / Flexo articulado de mesa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1089,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El foco LED integrado en una lupa de cabeza ofrece luz casi coaxial que sigue tu mirada y resulta ideal para iluminar cavidades estrechas o trabajar sin enchufe. Sin embargo, al ser un punto pequeño y duro, genera brillos especulares molestos en metal, estaño o pintura húmeda; para modelismo y electrónica prolongada, una lámpara de banco difusa ofrece volumen y cero fatiga.",
+  "comparisonTable": {
+    "caption": "Comparativa óptica entre iluminación frontal de visera y lámpara de banco difusa",
+    "headers": [
+      "Parámetro",
+      "LED frontal en lupa de cabeza",
+      "Lámpara de banco difusa",
+      "Impacto en el trabajo"
+    ],
+    "rows": [
+      [
+        "Ángulo de incidencia",
+        "Casi coaxial (0° – 10° respecto al eje visual)",
+        "Lateral o cenital amplio (30° – 60°)",
+        "La luz coaxial aplana el relieve; la lateral define texturas"
+      ],
+      [
+        "Reflejos en metal/barniz",
+        "Altos (punto especular concentrado)",
+        "Bajos y suaves (superficie emisora grande)",
+        "El difusor evita deslumbramientos en soldaduras y miniaturas"
+      ],
+      [
+        "Penetración en huecos",
+        "Excelente (ilumina justo donde miras)",
+        "Limitada si la herramienta proyecta sombra",
+        "El LED frontal gana dentro de carcasas y relojes"
+      ],
+      [
+        "Peso y autonomía",
+        "Añade peso frontal y depende de pilas/USB",
+        "Cero peso en la cabeza, alimentación continua",
+        "Clave en sesiones de más de 1 hora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Óptica de Vidrio",
+      "bestFor": "Trabajar bajo una buena lámpara de banco con máxima nitidez y cero peso extra",
+      "category": "Visera binocular profesional (2.5x)",
+      "magnificationSpec": "2.5x (6 dioptrías)",
+      "workingDistanceSpec": "200 mm (20 cm)",
+      "priceRange": "50 – 70 € / $45 – $65",
+      "keySpecs": [
+        "Lentes de vidrio óptico rectificado sin distorsión cromática",
+        "Distancia de trabajo de 20 cm ideal para pincel y soldador",
+        "Opcional módulo LED lateral Quasar/VisorLite si necesitas luz puntual"
+      ],
+      "pros": [
+        "Calidad óptica muy superior a las viseras con lentes acrílicas",
+        "Al no llevar batería integrada, reparte mejor el peso en largas sesiones"
+      ],
+      "cons": [
+        "No incluye luz LED de serie en la versión estándar"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 demuestra que no necesitas un foco pegado a la frente si cuentas con una buena lámpara de mesa. Sus lentes de vidrio óptico de 2.5x mantienen la nitidez de esquina a esquina y aprovechan la luz ambiental difusa sin reflejos internos.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa cabeza",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Visera con LED",
+      "bestFor": "Reparaciones rápidas, electrónica en campo o mesas sin flexo dedicado",
+      "category": "Lupa de cabeza multifocal con LED",
+      "magnificationSpec": "1.0x a 3.5x (5 lentes intercambiables)",
+      "workingDistanceSpec": "150 mm – 350 mm",
+      "priceRange": "20 – 30 € / $22 – $32",
+      "keySpecs": [
+        "Doble LED frontal recargable por USB con dos intensidades",
+        "5 placas acrílicas intercambiables y correa elástica opcional",
+        "Cabezal LED inclinable de forma independiente"
+      ],
+      "pros": [
+        "Solución todo en uno lista para usar en cualquier habitación",
+        "Muy económica y ligera para tareas puntuales"
+      ],
+      "cons": [
+        "El haz de los LED es algo frío y concentrado sobre superficies brillantes"
+      ],
+      "analysis": "La YOCTOSUN LED Recargable es la opción práctica cuando no quieres depender de un flexo fijo. Sus dos LED frontales regulables iluminan al instante el interior de un cuadro eléctrico o una placa base, aunque si vas a pintar miniaturas durante horas notarás la ventaja de apagarlos y usar una lámpara de banco difusa.",
+      "queryES": "YOCTOSUN lupa cabeza LED recargable",
+      "queryUS": "YOCTOSUN rechargeable headband magnifier LED"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-luz-coaxial-vs-lateral",
+      "heading": "Por qué la dirección de la luz cambia lo que ves bajo la lupa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando enciendes el foco LED montado en la visera de una lupa de cabeza, el haz viaja prácticamente paralelo a tu línea de visión. En óptica aplicada esto se conoce como iluminación casi coaxial. Su gran virtud es que elimina las sombras dentro de cavidades profundas: si miras dentro del chasis de un reloj o debajo de un conector, la luz llega exactamente al fondo.",
+        "El problema aparece en superficies lisas o con relieve sutil. Al no proyectar sombras laterales, los grabados de una moneda, las capas de imprimación de una miniatura o las microfisuras en una soldadura pierden contraste tridimensional. Además, si la superficie es curva y brillante, el ángulo de incidencia igual al de reflexión envía el destello directo del LED hacia tus ojos."
+      ],
+      "bullets": [
+        "Luz coaxial (en cabeza): ideal para cavidades, ranuras, tornillería profunda y reparaciones sin mesa fija.",
+        "Luz lateral/cenital difusa (en banco): imprescindible para evaluar relieve, volumen, color real y evitar brillos."
+      ]
+    },
+    {
+      "id": "reflejos-fatiga-visual",
+      "heading": "Tamaño de la fuente, reflejos especulares y fatiga ocular",
+      "level": 2,
+      "paragraphs": [
+        "Dos lámparas pueden entregar los mismos 1.000 lux sobre una pieza y cansar la vista de forma totalmente distinta. La clave está en el tamaño aparente de la fuente luminosa respecto al objeto.",
+        "El LED de una visera mide apenas unos milímetros, por lo que produce luz dura: sombras cortantes y reflejos punzantes sobre el estaño o la pintura acrílica húmeda. Una lámpara de banco con barra LED larga o anillo difusor reparte los mismos lúmenes sobre una superficie de 30 a 50 centímetros, envolviendo la pieza con transiciones suaves y reduciendo el contraste extremo que obliga a la pupila a reajustarse sin parar."
+      ],
+      "callout": {
+        "label": "Truco rápido si tu visera tiene LED duro",
+        "text": "Si solo dispones de una lupa de cabeza con LED frontal y te molestan los reflejos sobre placas o monedas, pega un pequeño recorte de cinta translúcida (tipo papel cebolla o cinta mate) delante del difusor del LED: perderás un 15 % de potencia pero suavizarás los brillos al instante."
+      }
+    },
+    {
+      "id": "cri-temperatura-color",
+      "heading": "CRI y temperatura de color: dónde fallan los LED de diadema",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de lupas de cabeza económicas montan diodos LED de 6000K–6500K (blanco muy frío con ligero tinte azulado) y un índice de reproducción cromática (CRI) en torno a 70–75. Para buscar un tornillo o leer un código SMD basta, pero para distinguir tonos de piel en modelismo, cables de colores envejecidos o pátinas en sellos y monedas altera los matices.",
+        "Las lámparas de banco dedicadas permiten trabajar entre 4000K y 5000K (blanco neutro) con CRI igual o superior a 90–95, mostrando los colores reales sin forzar el ojo."
+      ]
+    },
+    {
+      "id": "combinacion-optima-taller",
+      "heading": "La combinación ganadora: luz ambiental de banco + refuerzo puntual",
+      "level": 3,
+      "paragraphs": [
+        "No tienes por qué elegir una sola fuente. En un banco de trabajo bien montado, la lámpara de mesa difusa aporta el 80 % de la iluminación general, el volumen y la fidelidad de color, mientras que el LED de la visera permanece apagado y se reserva únicamente para momentos puntuales en los que metes la cabeza dentro de un equipo o necesitas iluminar un recoveco donde el flexo no entra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo para la vista usar el LED de la lupa de cabeza durante horas?",
+      "answer": "No daña el ojo de forma directa, pero su luz dura y fría genera reflejos intensos sobre metal o papel brillante que aceleran la fatiga visual y la sequedad ocular frente a una lámpara de banco difusa."
+    },
+    {
+      "question": "¿Qué temperatura de color conviene más para pintar miniaturas o soldar?",
+      "answer": "Para pintar miniaturas y modelismo busca entre 4500K y 5000K con CRI >90 para no falsear colores. Para electrónica y soldadura funciona bien entre 4000K y 5500K con regulador de brillo."
+    },
+    {
+      "question": "¿Puedo usar una visera sin luz como la OptiVISOR con una lámpara de escritorio normal?",
+      "answer": "Sí, de hecho es la configuración preferida por muchos joyeros, relojeros y modelistas: evitas peso en la frente, no dependes de baterías y aprovechas una luz amplia sin sombras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

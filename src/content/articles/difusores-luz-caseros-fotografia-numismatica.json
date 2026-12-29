@@ -1,0 +1,199 @@
+{
+  "id": 278,
+  "slug": "difusores-luz-caseros-fotografia-numismatica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Difusores de Luz para Fotografía Numismática Bajo Microscopio",
+  "metaDescription": "Elimina reflejos duros en monedas Proof o plata brillante usando cilindros difusores mate y luz rebotada con coste casi cero.",
+  "primaryKeyword": "como hacer difusor luz fotografia monedas microscopio",
+  "secondaryKeywords": [
+    "como hacer difusor luz fotografia monedas microscopio guia",
+    "como hacer difusor luz fotografia monedas microscopio explicacion",
+    "como hacer difusor luz fotografia monedas microscopio consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como hacer difusor luz fotografia monedas microscopio con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "5x – 45x (encuadre completo de moneda)",
+    "workingDistanceMm": "90 mm – 180 mm",
+    "lensType": "Microscopio digital / Estereomicroscopio trinocular",
+    "illumination": "Anillo LED difuso, luz axial o polarizada",
+    "outputOrMount": "Cilindro difusor mate / Anillo LED roscado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los reflejos quemados en monedas Proof o plata sin circular aparecen cuando los diodos LED del microscopio inciden directamente sobre el metal especular. La solución más eficaz y barata es rodear la moneda con un cilindro difusor de plástico translúcido mate (o papel vegetal) e iluminar desde fuera, suavizando sombras y revelando el relieve real sin destellos.",
+  "comparisonTable": {
+    "caption": "Comparativa de técnicas de difusión lumínica para fotografía numismática bajo microscopio",
+    "headers": [
+      "Método de difusión",
+      "Coste aproximado",
+      "Control de brillos Proof",
+      "Revelado de relieve y pátina",
+      "Complejidad de montaje"
+    ],
+    "rows": [
+      [
+        "Anillo LED directo sin difusor",
+        "0 € (de serie)",
+        "Muy malo (puntos blancos en halo)",
+        "Bajo (aplana microarañazos)",
+        "Nula"
+      ],
+      [
+        "Cilindro difusor casero (vaso/ping-pong/lámina)",
+        "1 – 3 €",
+        "Muy alto (luz envolvente 360°)",
+        "Alto (mantiene contraste natural)",
+        "Baja (5 minutos)"
+      ],
+      [
+        "Anillo LED regulable por cuadrantes + difusor",
+        "35 – 55 €",
+        "Muy alto (permite luz rasante)",
+        "Excelente (textura de cuño)",
+        "Baja (acople directo)"
+      ],
+      [
+        "Iluminación polarizada cruzada",
+        "60 – 90 €",
+        "Total (elimina reflejo especular)",
+        "Medio (puede oscurecer lustre)",
+        "Media (requiere analizador)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Anillo Estándar 144 LED",
+      "bestFor": "Iluminación uniforme 360° con regulador de intensidad para combinar con difusor mate",
+      "category": "Iluminación para microscopio",
+      "magnificationSpec": "Compatible con objetivos de 30–61 mm",
+      "workingDistanceSpec": "40 mm – 160 mm",
+      "priceRange": "35 – 50 € / $39 – $55",
+      "keySpecs": [
+        "144 LED blancos fríos con potenciómetro de intensidad continua",
+        "Anillo adaptador de 48 mm incluido",
+        "Luz sin parpadeo ideal para sensores digitales"
+      ],
+      "pros": [
+        "Permite bajar la intensidad con precisión al usar cilindros difusores",
+        "Cubre todo el diámetro de monedas grandes sin sombras laterales"
+      ],
+      "cons": [
+        "Sin difusor añadido, los 144 puntos LED se reflejan en monedas espejo"
+      ],
+      "analysis": "El AmScope LED-144B-ZK es la base más habitual en estereomicroscopios para numismática. Su regulador continuo de brillo permite ajustar la exposición exacta cuando colocas un cilindro difusor de plástico mate entre la moneda y la lente, evitando que la cámara sature los brillos de la plata.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK microscope ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Control de Reflejos",
+      "bestFor": "Monedas encapsuladas (slabs), superficies muy brillantes y detección de limpieza abrasiva",
+      "category": "Anillo LED con polarizador",
+      "magnificationSpec": "Compatible con cabezales estándar",
+      "workingDistanceSpec": "50 mm – 150 mm",
+      "priceRange": "55 – 85 € / $60 – $90",
+      "keySpecs": [
+        "64 LED con filtro polarizador giratorio integrado",
+        "Analizador desmontable para cancelar reflejos especulares",
+        "Control de brillo independiente"
+      ],
+      "pros": [
+        "Reduce drásticamente el reflejo del plástico en monedas graduadas (PCGS/NGC)",
+        "No requiere construir accesorios caseros alrededor de la moneda"
+      ],
+      "cons": [
+        "Resta algo de luz útil al activar la polarización cruzada"
+      ],
+      "analysis": "El AmScope LED-64S Polarizado resuelve el caso más difícil de la numismática: fotografiar monedas dentro de cápsulas acrílicas o slabs sellados, donde un difusor casero no siempre cabe bien. Girando el filtro analizador puedes anular el reflejo del plástico transparente y ver la superficie metálica limpia.",
+      "queryES": "AmScope LED-64S polarizado microscopio",
+      "queryUS": "AmScope LED-64S polarized microscope ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-anillo-led-estropea-fotos",
+      "heading": "Por qué la luz LED directa arruina las fotos de monedas",
+      "level": 2,
+      "paragraphs": [
+        "Una moneda en estado Proof, Flor de Cuño o recién acuñada actúa casi como un espejo. Cuando enciendes el anillo LED integrado de tu microscopio digital directamente encima, cada diodo individual proyecta un punto blanco brillante en la superficie del metal.",
+        "El sensor de la cámara intenta compensar esos puntos tan brillantes oscureciendo el resto de la moneda. El resultado es un círculo de puntos quemados, detalles empastados en las zonas oscuras y un aspecto plano que oculta el lustre original de acuñación o las pátinas tornasoladas."
+      ],
+      "bullets": [
+        "Luz dura puntual: crea microsombras negras y reflejos especulares saturados.",
+        "Luz difusa envolvente: amplía el tamaño aparente de la fuente de luz y suaviza las transiciones.",
+        "Ángulo de incidencia: iluminar desde 30–45 grados laterales resalta mejor el relieve que la luz vertical pura."
+      ]
+    },
+    {
+      "id": "como-hacer-cilindro-difusor",
+      "heading": "Cómo fabricar un cilindro difusor casero en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El truco más efectivo usado por fotógrafos numismáticos profesionales consiste en crear una pequeña tienda de luz cilíndrica justo alrededor de la moneda. No necesitas gastar dinero ni modificar el microscopio."
+      ],
+      "bullets": [
+        "Materiales válidos: un vaso de plástico blanco translúcido (sin dibujos), una botella de leche o yogur blanco mate recortada, una lámina de polipropileno opalino o un tubo hecho con papel vegetal / papel de horno.",
+        "Corte y altura: recorta ambos extremos para obtener un cilindro abierto de unos 6 a 8 cm de diámetro y 5 a 7 cm de alto. Coloca la moneda en el centro sobre un fondo neutro (cartulina gris mate o terciopelo negro).",
+        "Posición de la luz: apaga el anillo LED interno del objetivo y apunta tus dos focos flexibles de cuello de ganso (o dos flexos de mesa) contra las paredes exteriores del cilindro."
+      ],
+      "callout": {
+        "label": "Truco con pelota de ping-pong para monedas pequeñas",
+        "text": "Para monedas de menos de 25 mm o detalles de ceca, corta una pelota de ping-pong blanca mate por la mitad, haz un agujero de 15 mm arriba para la lente del microscopio e ilumina la pelota desde fuera. Obtendrás una cúpula de luz 360° impecable."
+      }
+    },
+    {
+      "id": "luz-axial-y-fondo-neutro",
+      "heading": "Balance de blancos y fondo neutro para fidelidad de color",
+      "level": 2,
+      "paragraphs": [
+        "El material del difusor puede teñir ligeramente la fotografía si tiene un tono amarillento o azulado. El papel vegetal muy fino o el polipropileno blanco neutro mantienen los colores fieles, algo fundamental al documentar monedas de cobre rojo o plata con pátina arcoíris.",
+        "Coloca siempre la moneda sobre una superficie mate (gris medio al 18% o negro mate). Evita fondos blancos brillantes, ya que engañan al exposímetro automático del microscopio digital y subexponen la moneda."
+      ]
+    },
+    {
+      "id": "cuando-usar-polarizacion",
+      "heading": "Cuándo pasar del difusor casero a un anillo polarizado",
+      "level": 3,
+      "paragraphs": [
+        "El cilindro difusor funciona de maravilla con monedas sueltas, pero si fotografías piezas encapsuladas en plástico rígido (slabs) o trabajas en serie con decenas de monedas al día, un anillo LED con polarizador cruzado como el AmScope LED-64S resulta mucho más rápido porque elimina el reflejo del metacrilato sin tener que colocar tubos sobre la platina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el papel de cocina o un pañuelo de papel como difusor?",
+      "answer": "No es lo ideal: dejan pasar poca luz, tienen textura fibrosa irregular y pueden soltar pelusa sobre la moneda. Es mucho mejor usar papel vegetal de dibujo, papel de horno blanco o plástico blanco translúcido mate."
+    },
+    {
+      "question": "¿Por qué no poner el difusor pegado directamente a los LED del microscopio?",
+      "answer": "Puedes pegar una tira de cinta difusora sobre el anillo del microscopio, pero al estar tan cerca de la fuente sigue creando un anillo pequeño que se refleja en monedas espejo. Separar la pared difusora junto a la moneda envuelve mucho mejor el metal."
+    },
+    {
+      "question": "¿Qué temperatura de color es mejor para fotografiar monedas de oro y cobre?",
+      "answer": "La luz blanca neutra de día (entre 5000K y 5500K) reproduce con mayor fidelidad los matices cálidos del oro y el bronce sin enfriarlos ni amarillearlos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": 175,
+  "slug": "apexel-ms002-200x-movil",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-usb-wifi-portatiles",
+  "title": "Apexel MS002 200x CPL: Análisis del Microscopio de Clip Móvil",
+  "metaDescription": "Probamos la lente microscopio Apexel MS002 200x con filtro polarizador CPL y luz LED integrada para cámara de smartphone sin apps ni WiFi.",
+  "primaryKeyword": "apexel ms002 200x",
+  "secondaryKeywords": [
+    "apexel microscopio movil 200x",
+    "lente microscopio smartphone cpl",
+    "apexel 200x opiniones",
+    "microscopio clip iphone android"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir apexel ms002 200x con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Apexel MS002 200x",
+    "Carson MicroFlip MP-250",
+    "Ninyoon 4K WiFi"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Hasta 200x en pantalla (aprox. 20x – 45x óptico según sensor)",
+    "workingDistanceMm": "0 mm – 6 mm (contacto o casi contacto con la muestra)",
+    "lensType": "Sistema multicapa 4 elementos + filtro polarizador CPL integrado",
+    "illumination": "6 LED blancos en anillo frontal (2 niveles de brillo) + batería USB-C",
+    "outputOrMount": "Pinza universal deslizante para smartphone (sin app ni WiFi)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1620,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Apexel MS002 200x CPL destaca entre los accesorios de microscopía para móvil porque prescinde de aplicaciones de terceros y conexiones WiFi inestables: se acopla con una pinza sobre la cámara principal del teléfono y aprovecha directamente su sensor y su estabilizador. Su filtro polarizador CPL marca la diferencia real al eliminar brillos especulares en monedas, insectos y placas electrónicas.",
+  "comparisonTable": {
+    "caption": "Apexel MS002 200x CPL frente a sus alternativas portátiles más vendidas en Amazon",
+    "headers": [
+      "Modelo",
+      "Tipo de conexión",
+      "Filtro CPL",
+      "Distancia de trabajo",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Apexel MS002 200x",
+        "Pinza óptica directa a móvil (sin app)",
+        "Sí (integrado)",
+        "0 – 6 mm (contacto)",
+        "Máxima nitidez en el sensor del teléfono"
+      ],
+      [
+        "Carson MicroFlip MP-250",
+        "Ocular óptico + clip móvil desmontable",
+        "No",
+        "Contacto con base abatible",
+        "Funciona solo sin teléfono y trae luz UV"
+      ],
+      [
+        "Ninyoon 4K WiFi",
+        "Microscopio digital inalámbrico (app)",
+        "No",
+        "10 – 45 mm",
+        "Permite separar el cabezal del móvil"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Apexel MS002 200x",
+      "badge": "Sin App + Filtro CPL",
+      "bestFor": "Fotografía macro de campo, tricomas, minerales, monedas y piel usando la cámara nativa",
+      "category": "Lente microscopio clip para smartphone",
+      "magnificationSpec": "200x equivalente en pantalla (con zoom nativo del móvil)",
+      "workingDistanceSpec": "0 mm – 6 mm desde el aro frontal",
+      "priceRange": "30 – 45 € / $32 – $48",
+      "keySpecs": [
+        "Óptica de 4 elementos en 4 grupos con recubrimiento antirreflejo",
+        "Filtro polarizador CPL integrado para suprimir reflejos metálicos",
+        "Batería interna recargable por USB-C (aprox. 2 horas de uso)",
+        "Compatible con iPhone y Android mediante carril deslizante universal"
+      ],
+      "pros": [
+        "No depende de apps propietarias que dejan de actualizarse",
+        "El filtro CPL mejora de forma notable el contraste en superficies brillantes",
+        "Pesa solo 17,5 gramos y cabe en cualquier bolsillo"
+      ],
+      "cons": [
+        "Exige apoyar o acercar el aro frontal a menos de 6 mm del objeto",
+        "En móviles con múltiples cámaras hay que desactivar el cambio automático a macro"
+      ],
+      "analysis": "El Apexel MS002 200x resuelve el mayor problema de los microscopios WiFi baratos: la compresión de vídeo y las apps llenas de permisos. Al colocar esta lente delante de la cámara principal (1x) de un smartphone moderno, obtienes fotos con el rango dinámico y procesado reales de tu teléfono. En nuestras pruebas sobre monedas y hojas, el anillo de 6 LED aporta luz uniforme y el polarizador CPL corta los destellos blancos sobre resina o estaño. Su distancia de trabajo es casi de contacto (0–5 mm), por lo que no sirve para soldar ni para objetos con relieve profundo.",
+      "queryES": "Apexel MS002 200x microscopio movil CPL",
+      "queryUS": "Apexel MS002 200x phone microscope lens CPL"
+    },
+    {
+      "name": "Carson MicroFlip MP-250",
+      "badge": "Óptico Autónomo",
+      "bestFor": "Uso mixto con ojo directo y móvil, especialmente en botánica y portaobjetos",
+      "category": "Microscopio óptico de bolsillo 100x–250x",
+      "magnificationSpec": "100x – 250x óptico directo",
+      "workingDistanceSpec": "Contacto directo o sobre platina abatible",
+      "priceRange": "22 – 30 € / $20 – $28",
+      "keySpecs": [
+        "Zoom óptico continuo de 100x a 250x con lentes asféricas",
+        "Base abatible integrada para sujetar portaobjetos de vidrio",
+        "Doble iluminación: LED blanco + linterna UV integrada",
+        "Clip digiscoping para acoplar el smartphone al ocular"
+      ],
+      "pros": [
+        "Se puede usar sin teléfono en cualquier excursión o salida de campo",
+        "Incluye luz ultravioleta para billetes y minerales fluorescentes",
+        "Funciona con una pila AA fácil de reemplazar"
+      ],
+      "cons": [
+        "Alinear el clip con el ocular y la cámara lleva más tiempo que en el Apexel",
+        "Carece de filtro polarizador CPL"
+      ],
+      "analysis": "Si dudas entre una lente de clip puro como la Apexel MS002 o un microscopio de bolsillo tradicional con adaptador, el Carson MicroFlip MP-250 es la alternativa más versátil. A diferencia del Apexel, el Carson funciona por sí solo gracias a su ocular óptico real de 100x a 250x y añade una pequeña platina plegable muy útil para observar preparaciones en portaobjetos. Cuando quieres guardar una foto, colocas el clip en el teléfono y lo acoplas al ocular. Sin embargo, al fotografiar a través de un ocular el círculo de imagen muestra viñeteo en los bordes y requiere algo de zoom digital en el móvil para llenar la pantalla, por lo que para fotografía macro pura el Apexel MS002 entrega imágenes más limpias de esquina a esquina.",
+      "queryES": "Carson MicroFlip MP-250 microscopio bolsillo",
+      "queryUS": "Carson MicroFlip MP-250 pocket microscope"
+    },
+    {
+      "name": "Ninyoon 4K WiFi",
+      "badge": "Sin Contacto",
+      "bestFor": "Inspeccionar zonas de difícil acceso donde no cabe un teléfono pegado",
+      "category": "Microscopio digital WiFi portátil",
+      "magnificationSpec": "50x – 1000x en pantalla",
+      "workingDistanceSpec": "10 mm – 45 mm",
+      "priceRange": "35 – 50 € / $38 – $55",
+      "keySpecs": [
+        "Transmisión inalámbrica WiFi a iOS/Android y USB-C a PC",
+        "Sensor CMOS con salida hasta 3840x2160 en modo foto",
+        "Incluye soporte metálico articulado básico para mesa",
+        "8 LED regulables desde el cuerpo cilíndrico"
+      ],
+      "pros": [
+        "No necesitas pegar el smartphone al objeto observado",
+        "Útil para mirar dentro de cajas eléctricas, motores o placas con componentes altos",
+        "Permite grabar vídeo continuo por USB en ordenador"
+      ],
+      "cons": [
+        "Depende de su aplicación móvil y tiene ligera latencia por WiFi",
+        "Volumen mayor que una lente de pinza"
+      ],
+      "analysis": "El Ninyoon 4K WiFi juega en una categoría distinta, pero conviene tenerlo en cuenta si tu objetivo no son superficies planas. Al tener forma de tubo independiente con conexión inalámbrica, puedes meter la punta del microscopio entre componentes altos de una placa base o sobre un soporte de mesa mientras miras la imagen cómodamente en el móvil apoyado a un lado. Su calidad óptica bruta queda por debajo de la combinación Apexel MS002 + sensor de un iPhone o Samsung de gama media-alta, pero gana en ergonomía cuando necesitas entre 15 y 40 milímetros de separación.",
+      "queryES": "Ninyoon 4K microscopio WiFi",
+      "queryUS": "Ninyoon 4K WiFi digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-apexel-ms002",
+      "heading": "Cómo consigue 200x reales sin aplicación ni cables",
+      "level": 2,
+      "paragraphs": [
+        "El Apexel MS002 200x no es una cámara digital independiente, sino un objetivo macro de muy corta distancia focal acoplado dentro de un barrilete con luz LED propia. Al alinearlo sobre la lente principal 1x de tu teléfono, convierte el sensor del móvil en un microscopio de bolsillo.",
+        "La cifra comercial de 200x se alcanza combinando el aumento óptico de la lente (que enfoca un área de apenas 2 a 4 mm de ancho sobre el sensor) con el zoom digital 2x o 3x de la propia app de cámara del teléfono. La ventaja frente a las lentes macro baratas de 15 euros es que el MS002 incorpora 4 elementos ópticos corregidos y un anillo espaciador que fija exactamente la distancia de enfoque."
+      ],
+      "bullets": [
+        "Sin zoom en el móvil: campo visual amplio de unos 4–6 mm sin viñeteo en la mayoría de teléfonos.",
+        "Con zoom 2x nativo: equivale a un aumento muy detallado para ver estomas, tricomas o microfisuras.",
+        "Cero latencia: ves la imagen a 60 fps reales en el visor de tu cámara."
+      ]
+    },
+    {
+      "id": "papel-del-filtro-cpl",
+      "heading": "Por qué el filtro polarizador CPL es el verdadero argumento de compra",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya probado una lupa con luz LED frontal sobre una moneda de plata, una placa con barniz o un insecto iridiscente conoce el problema: la luz rebota directa hacia el sensor y deja manchas blancas quemadas que tapan el detalle.",
+        "El Apexel MS002 integra un filtro polarizador circular (CPL) en su recorrido óptico. Al filtrar la luz reflejada de forma especular, los colores de alas de escarabajos, minerales o pistas de cobre aparecen saturados y con textura definida. Es un componente poco habitual en este rango de precio y el motivo principal por el que supera a copias genéricas sin CPL."
+      ],
+      "callout": {
+        "label": "Consejo para iPhone y Samsung con modo macro",
+        "text": "En teléfonos con varias cámaras traseras (iPhone 13 Pro en adelante o Galaxy S Ultra), el sistema intenta cambiar solo a la lente ultra gran angular cuando acercas el móvil a un objeto. Desactiva el control macro automático en los ajustes de cámara y bloquea el uso exclusivo de la lente principal 1x."
+      }
+    },
+    {
+      "id": "limitaciones-distancia-trabajo",
+      "heading": "Limitaciones reales: distancia de trabajo y profundidad de campo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprarlo debes tener claro su límite físico: el Apexel MS002 trabaja prácticamente pegado al objeto. Su capuchón frontal está diseñado para apoyarse sobre la muestra o quedar a menos de 5 milímetros.",
+        "Esto lo hace excelente para superficies planas o ligeramente texturizadas (billetes, sellos, circuitos impresos planos, hojas, telas, piel o relojes sin cristal abombado), pero inviable si necesitas meter unas pinzas o un soldador entre la lente y la pieza. Además, a ese nivel de cercanía la profundidad de campo es inferior a 1 milímetro, por lo que deberás apoyar bien el pulso o usar un pequeño soporte."
+      ]
+    },
+    {
+      "id": "compatibilidad-pinza-y-fundas",
+      "heading": "Compatibilidad con fundas gruesas y módulos de cámara grandes",
+      "level": 3,
+      "paragraphs": [
+        "La pinza del MS002 cuenta con un carril deslizante de ajuste amplio que se adapta a casi cualquier teléfono actual, incluidos modelos con módulos de cámara prominentes. Aun así, si usas una funda rugerizada muy gruesa (más de 3–4 mm de espesor alrededor de las lentes), la óptica quedará separada del cristal del móvil y aparecerán bordes oscuros (viñeteo); en esos casos conviene retirar la funda para las sesiones de macro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿para quién merece la pena el Apexel MS002 200x?",
+    "paragraphs": [
+      "El Apexel MS002 200x CPL es una de las compras más recomendables por debajo de 45 euros si quieres convertir tu móvil en un microscopio de campo rápido, ligero y sin software propietario. Su filtro polarizador integrado y la calidad de los sensores actuales de smartphone producen capturas muy superiores a las de cualquier microscopio USB básico de 2 megapíxeles.",
+      "Elígelo si vas a inspeccionar monedas, joyería, minerales, botánica, tejidos o placas electrónicas de forma portátil. Si por el contrario necesitas separarte varios centímetros para manipular la muestra con herramientas, o prefieres observar directamente con el ojo sin depender de la batería del móvil, opta por el Carson MicroFlip MP-250 o un microscopio WiFi independiente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito instalar alguna aplicación para usar el Apexel MS002 200x?",
+      "answer": "No. Funciona directamente con la aplicación de cámara nativa de iOS o Android, o con cualquier app de fotografía manual que te permita bloquear la lente principal 1x y ajustar el enfoque o la exposición."
+    },
+    {
+      "question": "¿Se puede usar el Apexel MS002 sin encender su luz LED?",
+      "answer": "Sí, aunque debido a que la pinza y el barrilete quedan pegados a milímetros del objeto, la luz ambiental suele quedar bloqueada por el propio teléfono. En la práctica usarás casi siempre uno de los dos niveles de brillo de su anillo LED."
+    },
+    {
+      "question": "¿Sirve para ver células o bacterias?",
+      "answer": "No. Alcanza un aumento efectivo útil para estructuras milimétricas y submilimétricas (fibras textiles, tricomas, granos de polen grandes, micrograbados o insectos), pero no tiene la resolución óptica ni la iluminación transmitida necesarias para microbiología celular."
+    },
+    {
+      "question": "¿Qué versión elegir: Apexel MS002 200x normal o con CPL?",
+      "answer": "Elige siempre la versión con filtro CPL integrado. La diferencia de precio suele ser de apenas 3 a 5 euros y elimina los reflejos blancos sobre metales, plásticos y superficies húmedas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-usb-wifi-pc-movil",
+    "plugable-usb2-micro-250x",
+    "mejores-microscopios-portatiles-bolsillo",
+    "dino-lite-am2111"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 55,
+  "slug": "que-significan-dioptrias-lampara-lupa-3d-5d-8d",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "3, 5 u 8 Dioptrías en una Lámpara Lupa: Cómo Elegir Bien",
+  "metaDescription": "Fórmula real de dioptrías a aumentos (1.75x, 2.25x y 3x), distancia de trabajo libre y qué valor evita mareos en escritorio y estética.",
+  "primaryKeyword": "diferencia lampara lupa 3 5 y 8 dioptrias",
+  "secondaryKeywords": [
+    "diferencia lampara lupa 3 5 y 8 dioptrias guia",
+    "diferencia lampara lupa 3 5 y 8 dioptrias explicacion",
+    "diferencia lampara lupa 3 5 y 8 dioptrias consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre diferencia lampara lupa 3 5 y 8 dioptrias con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.75x (3D) · 2.25x (5D) · 3.0x (8D)",
+    "workingDistanceMm": "125 mm – 333 mm",
+    "lensType": "Lente de vidrio biconvexa / bifocal 125–175 mm",
+    "illumination": "Anillo SMD LED 1200–2200 lúmenes regulable",
+    "outputOrMount": "Brazo articulado con pinza o base pesada"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1063,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una lámpara lupa de mesa, 3 dioptrías equivalen a 1.75x (con 33 cm de distancia focal), 5 dioptrías a 2.25x (20 cm) y 8 dioptrías a 3.0x (12,5 cm). La opción más equilibrada para escritorio, estética, manicura y soldadura es 5 dioptrías (2.25x), porque ofrece buen detalle dejando espacio cómodo para las manos; 8 dioptrías suele generar mareos y chocar con las herramientas por su escasa distancia libre.",
+  "comparisonTable": {
+    "caption": "Equivalencia real entre dioptrías, aumentos comerciales y espacio útil bajo la lámpara",
+    "headers": [
+      "Dioptrías (D)",
+      "Aumento comercial (D/4 + 1)",
+      "Distancia focal máxima",
+      "Espacio real para manos",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "3D (3 dioptrías)",
+        "1.75x (aumento de 75 %)",
+        "333 mm (~33 cm)",
+        "Muy amplio (25–30 cm)",
+        "Lectura, costura, manicura básica y pintura"
+      ],
+      [
+        "5D (5 dioptrías)",
+        "2.25x (aumento de 125 %)",
+        "200 mm (~20 cm)",
+        "Cómodo (15–18 cm)",
+        "Estética facial, extensión de pestañas, modelismo y PCB"
+      ],
+      [
+        "8D (8 dioptrías)",
+        "3.00x (aumento de 200 %)",
+        "125 mm (~12,5 cm)",
+        "Estrecho (8–11 cm)",
+        "Inspección puntual, extracción de astillas o microcomponentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Equilibrio 5D + 20D",
+      "bestFor": "Escritorio, lectura, costura y trabajos que alternan vista general y detalle",
+      "category": "Lámpara lupa bifocal de pinza",
+      "magnificationSpec": "5D (2.25x) lente principal + lupa insertada 20D (6x)",
+      "workingDistanceSpec": "180 mm – 220 mm en lente principal",
+      "priceRange": "75 – 95 € / $79 – $99",
+      "keySpecs": [
+        "Lente de vidrio real de 178 mm (7 pulgadas) sin deformación central",
+        "Sublente bifocal integrada para detalles puntuales",
+        "1200 lúmenes con 4 niveles de intensidad regulables"
+      ],
+      "pros": [
+        "Diámetro enorme de 7 pulgadas que reduce el efecto túnel",
+        "Resuelve el dilema entre 5D y 8D gracias al inserto de alta potencia"
+      ],
+      "cons": [
+        "El brazo articulado requiere apretar bien la pinza por el peso del cristal"
+      ],
+      "analysis": "La Neatfi XL Bifocal demuestra por qué una lámpara de 5 dioptrías es la compra más versátil: tienes un campo de visión ancho de 178 mm para trabajar sin mareos a 20 cm, y cuando necesitas revisar una astilla o una soldadura dudosa, acercas la pieza al pequeño círculo bifocal inferior sin sacrificar la ergonomía del resto de la sesión.",
+      "queryES": "Neatfi XL Bifocal lampara lupa 1200lm",
+      "queryUS": "Neatfi XL Bifocal magnifying lamp 1200lm"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "Máxima Luz 5D",
+      "bestFor": "Cabinas de estética, relojería y montaje electrónico exigente",
+      "category": "Lámpara lupa profesional de alta potencia",
+      "magnificationSpec": "5D (2.25x) cristal óptico HD",
+      "workingDistanceSpec": "190 mm – 210 mm",
+      "priceRange": "110 – 140 € / $115 – $145",
+      "keySpecs": [
+        "2200 lúmenes SMD sin parpadeo y temperatura de color regulable",
+        "Lente de vidrio de 178 mm sin inserto bifocal que estorbe",
+        "Brazo metálico reforzado con alcance superior a 80 cm"
+      ],
+      "pros": [
+        "Iluminación potente y uniforme sin sombras duras",
+        "Cristal limpio de borde a borde ideal para estética y microsoldadura"
+      ],
+      "cons": [
+        "Precio más elevado que las lámparas básicas de 3D o 5D"
+      ],
+      "analysis": "La Neatfi Elite HD XL apuesta por 5 dioptrías puras combinadas con 2200 lúmenes reales. En cabina de estética o sobre un banco de electrónica, esa reserva de luz blanca regulable aporta tanto contraste como un aumento mayor, pero manteniendo tus manos y pinceles a una distancia natural.",
+      "queryES": "Neatfi Elite HD XL lampara lupa 2200lm",
+      "queryUS": "Neatfi Elite HD XL magnifying lamp 2200lm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-3d-5d-8d",
+      "heading": "Qué miden exactamente las dioptrías en una lámpara lupa",
+      "level": 2,
+      "paragraphs": [
+        "La dioptría (D) es la unidad que mide la potencia óptica de una lente y equivale a la inversa de su distancia focal en metros (D = 1 / f). A diferencia de una lupa de mano pequeña, los fabricantes de lámparas de mesa casi siempre especifican la potencia en dioptrías —3D, 5D u 8D— porque ese número define directamente a qué altura debes colocar el cabezal respecto a la mesa.",
+        "Para traducir las dioptrías al aumento comercial que ves en las cajas (con una \"x\"), la industria aplica la fórmula M = (D / 4) + 1. De ahí salen las cifras habituales: 3D son 1.75x, 5D son 2.25x y 8D equivalen a 3.0x."
+      ],
+      "bullets": [
+        "3D = 1.75x → Distancia focal teórica de 333 mm.",
+        "5D = 2.25x → Distancia focal teórica de 200 mm.",
+        "8D = 3.00x → Distancia focal teórica de 125 mm."
+      ]
+    },
+    {
+      "id": "por-que-8d-marea-y-estorba",
+      "heading": "Por qué 8 dioptrías suelen dar problemas en escritorio y estética",
+      "level": 2,
+      "paragraphs": [
+        "Es muy común pensar que \"cuantas más dioptrías, mejor se ve\" y comprar directamente una lámpara de 8D. El problema aparece al primer minuto de uso real: una lente de 8 dioptrías tiene su punto de enfoque nítido a solo 12,5 centímetros del cristal. Si intentas meter un soldador, unas pinzas largas de pestañas o un pincel debajo, chocarás constantemente contra la carcasa de la lámpara.",
+        "Además, cuanto mayor es la curvatura de una lente grande de vidrio (125–150 mm de diámetro), más acusado es el efecto de distorsión esférica en los bordes. Al mover la cabeza ligeramente para mirar por la lente de 8D, las líneas rectas se curvan hacia afuera y provocan sensación de mareo o náuseas tras veinte minutos."
+      ],
+      "callout": {
+        "label": "Advertencia sobre anuncios inflados",
+        "text": "Desconfía de lámparas de mesa económicas que prometen \"10x\" o \"20x\" en una lente gigante de 15 cm. Una lente real de 10x necesitaría 36 dioptrías y enfocaría a menos de 3 cm; suelen referirse a 10D (3.5x) o a una lupa bifocal diminuta."
+      }
+    },
+    {
+      "id": "cuando-elegir-3d-frente-5d",
+      "heading": "3D frente a 5D: cómo acertar según tu actividad",
+      "level": 2,
+      "paragraphs": [
+        "Las lámparas de 3 dioptrías (1.75x) brillan cuando necesitas cubrir mucha superficie a la vez y trabajar con comodidad postural: leer periódicos o partituras, hacer punto de cruz, pintar lienzos detallados o hacer manicura clásica sin acercar la cara al brazo articulado.",
+        "Las de 5 dioptrías (2.25x) representan el estándar profesional en estética facial, extensión de pestañas, podología, relojería ligera y soldadura de componentes grandes. Te acercan lo suficiente para distinguir poros, pelos finos o grietas en soldaduras sin sacrificar los 18–20 cm de espacio libre."
+      ]
+    },
+    {
+      "id": "importancia-diametro-y-lumenes",
+      "heading": "El papel del diámetro de lente y la luz LED",
+      "level": 3,
+      "paragraphs": [
+        "Dos lámparas de 5D no ofrecen la misma comodidad si una tiene lente de 100 mm y otra de 175 mm. Un cristal más ancho permite mirar con ambos ojos a la vez sin recortar los laterales, reduciendo el cansancio. Igualmente, una iluminación SMD de 1200 a 2200 lúmenes con buen índice de reproducción cromática (CRI > 85) mejora la agudeza visual más que subir de 5D a 8D."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué lámpara lupa recomiendan para extensión de pestañas y estética?",
+      "answer": "La de 5 dioptrías (2.25x) con lente de al menos 125–175 mm y luz LED regulable entre 4000K y 6000K. Permite ver cada pestaña natural con claridad dejando espacio suficiente para manipular las pinzas curvas."
+    },
+    {
+      "question": "¿Sirve una lámpara de 5D para microsoldadura de móviles?",
+      "answer": "Sirve para conectores grandes, cables o placas de fuentes de alimentación, pero para microsoldadura SMD (resistencias 0402 o chips BGA) se queda corta; en ese caso necesitas un microscopio digital HDMI o un estereomicroscopio trinocular."
+    },
+    {
+      "question": "¿Puedo usar una lámpara lupa de 3D si llevo gafas de lectura?",
+      "answer": "Sí, aunque deberás ajustar la altura de la lámpara. Como las gafas de lectura ya suman dioptrías positivas, el punto de enfoque nítido se acercará unos centímetros respecto a mirar sin gafas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

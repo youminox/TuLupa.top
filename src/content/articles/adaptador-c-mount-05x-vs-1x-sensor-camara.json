@@ -1,0 +1,199 @@
+{
+  "id": 118,
+  "slug": "adaptador-c-mount-05x-vs-1x-sensor-camara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Adaptador C-Mount 0.5x vs 1x: Cómo Igualar Campo de Visión",
+  "metaDescription": "Por qué la imagen en tu monitor se ve demasiado recortada con un adaptador 1x y cómo elegir el reductor focal correcto según el tamaño del sensor.",
+  "primaryKeyword": "adaptador c mount 0.5x vs 1x microscopio",
+  "secondaryKeywords": [
+    "adaptador c mount 0.5x vs 1x microscopio guia",
+    "adaptador c mount 0.5x vs 1x microscopio explicacion",
+    "adaptador c mount 0.5x vs 1x microscopio consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre adaptador c mount 0.5x vs 1x microscopio con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Reducción 0.35x, 0.5x, 0.63x o paso directo 1x",
+    "workingDistanceMm": "No altera la distancia de trabajo del objetivo",
+    "lensType": "Rosca C-Mount (1 pulgada / 32 TPI) con o sin lente reductora",
+    "illumination": "Compatible con cualquier anillo LED de microscopio",
+    "outputOrMount": "Puerto trinocular 23.2 mm / 38 mm / montaje C-Mount"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1039,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un adaptador C-Mount 1x proyecta la imagen sin reducirla, lo que recorta drásticamente el campo visual en sensores pequeños de 1/2\" o 1/3\" respecto a lo que ves por los oculares. El adaptador reductor 0.5x (o 0.35x en sensores diminutos) comprime el círculo de imagen para igualar en tu monitor el mismo encuadre amplio de los oculares.",
+  "comparisonTable": {
+    "caption": "Factor de adaptador C-Mount recomendado según el tamaño físico del sensor de la cámara",
+    "headers": [
+      "Tamaño del sensor",
+      "Diagonal aprox.",
+      "Adaptador ideal",
+      "Qué ocurre si usas 1x",
+      "Riesgo de viñeteo"
+    ],
+    "rows": [
+      [
+        "1/3\" (típico USB/HDMI barato)",
+        "~6,0 mm",
+        "0.35x – 0.4x",
+        "Recorte extremo (zoom excesivo)",
+        "Muy bajo incluso con 0.35x"
+      ],
+      [
+        "1/2\" – 1/2.3\" (Sony IMX común)",
+        "~7,8 – 8,0 mm",
+        "0.5x",
+        "Ves menos de la mitad del campo ocular",
+        "Nulo con 0.5x bien ajustado"
+      ],
+      [
+        "2/3\" (cámaras industriales)",
+        "~11,0 mm",
+        "0.63x – 0.7x",
+        "Campo ligeramente cerrado",
+        "Con 0.35x aparecerán esquinas negras"
+      ],
+      [
+        "1\" o APS-C",
+        "16 – 28 mm",
+        "1x (sin reductor)",
+        "Encuadre completo equilibrado",
+        "Cualquier reductor crea viñeteo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Iluminación sin Sombras",
+      "bestFor": "Compensar la menor luminosidad al usar sensores pequeños y adaptadores en trinoculares",
+      "category": "Anillo LED de 144 diodos para microscopio",
+      "magnificationSpec": "Compatible con cabezales de hasta 64 mm",
+      "workingDistanceSpec": "40 mm – 160 mm",
+      "priceRange": "42 – 58 € / $44 – $59",
+      "keySpecs": [
+        "144 LED blancos de alta intensidad con regulación continua",
+        "Control de brillo uniforme de 0 a 100 % sin parpadeo",
+        "Tornillos de montaje para adaptarse a objetivos estándar"
+      ],
+      "pros": [
+        "Mantiene alta velocidad de obturación en cámaras HDMI a 60 fps",
+        "Elimina sombras de pinzas y soldador bajo el cabezal"
+      ],
+      "cons": [
+        "No incluye adaptador C-Mount, es accesorio de iluminación"
+      ],
+      "analysis": "Al montar una cámara en el puerto trinocular con un adaptador 0.5x o 1x, contar con un anillo potente como el AmScope LED-144B-ZK evita que el sensor suba el ruido ISO o baje los fotogramas por segundo al inspeccionar placas oscuras.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Control de Reflejos",
+      "bestFor": "Cámaras HDMI en sensores CMOS donde el brillo del estaño quema la imagen",
+      "category": "Anillo LED compacto con difusor/control",
+      "magnificationSpec": "Para cabezales estándar de estereomicroscopio",
+      "workingDistanceSpec": "40 mm – 130 mm",
+      "priceRange": "32 – 45 € / $34 – $48",
+      "keySpecs": [
+        "64 LED de iluminación dirigida sin parpadeo",
+        "Diseño compacto para no estorbar con herramientas",
+        "Regulador integrado de intensidad"
+      ],
+      "pros": [
+        "Muy útil para evitar zonas quemadas en el sensor de la cámara",
+        "Menor tamaño y peso en el cabezal"
+      ],
+      "cons": [
+        "Menor potencia máxima que el modelo de 144 LED en distancias largas"
+      ],
+      "analysis": "Las cámaras digitales tienen menor rango dinámico que el ojo humano; el AmScope LED-64S ayuda a dosificar la luz sobre soldaduras brillantes para que el adaptador C-Mount entregue una imagen limpia al monitor.",
+      "queryES": "AmScope LED-64S anillo microscopio",
+      "queryUS": "AmScope LED-64S microscope ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-1x-recorta-la-imagen",
+      "heading": "Por qué el adaptador 1x te muestra solo un trozo del campo visual",
+      "level": 2,
+      "paragraphs": [
+        "Cuando conectas por primera vez una cámara HDMI o USB al puerto trinocular de tu microscopio usando un tubo adaptador 1x sin lentes internas, es habitual llevarse una sorpresa: por los oculares ves un chip entero cómodamente, pero en el monitor solo aparece una esquina ampliada en exceso.",
+        "La causa es geométrica, no un defecto de la cámara. El microscopio proyecta en el puerto trinocular un círculo de imagen pensado para oculares de unos 20 a 22 mm de diámetro. Sin embargo, un sensor CMOS estándar de cámara de microscopio (formato 1/2\" o 1/3\") mide apenas entre 6 y 8 mm de diagonal. Sin lente reductora, el sensor pequeño solo captura el recorte central de ese círculo, multiplicando artificialmente el aumento aparente."
+      ],
+      "bullets": [
+        "Adaptador 1x: no lleva lentes (o son neutras); respeta la escala original en el plano focal.",
+        "Adaptador 0.5x: incluye una lente reductora que encoge el círculo de imagen a la mitad.",
+        "Resultado del 0.5x: cabe el doble de anchura y altura sobre el mismo sensor."
+      ]
+    },
+    {
+      "id": "regla-para-elegir-035x-05x-063x",
+      "heading": "Cómo emparejar tu sensor con 0.35x, 0.5x o 1x sin viñeteo",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el factor de reducción correcto es un equilibrio entre amplitud de campo y viñeteo (esquinas negras alrededor de la imagen). Si el reductor encoge demasiado la imagen para el tamaño de tu sensor, verás un túnel negro en los bordes del monitor.",
+        "Como regla general fiable: los sensores de 1/3\" o 1/2.8\" trabajan mejor con reductores de 0.35x o 0.4x; los sensores muy populares de 1/2\" o 1/2.3\" (como muchos Sony IMX 1080p/4K) alcanzan su punto exacto con el adaptador 0.5x; y los sensores grandes de 2/3\" o 1\" piden 0.63x o directamente 1x."
+      ],
+      "callout": {
+        "label": "Nota sobre parfocalidad",
+        "text": "Muchos adaptadores C-Mount 0.5x incluyen un anillo de enfoque ajustable en el propio tubo. Úsalo para igualar el foco de la cámara con el de tus oculares (parfocalidad) y no tener que reenfocar al cambiar de vista."
+      }
+    },
+    {
+      "id": "roscas-c-mount-vs-cs-mount",
+      "heading": "Diferencia entre C-Mount, CS-Mount y diámetro del puerto trinocular",
+      "level": 2,
+      "paragraphs": [
+        "El estándar C-Mount define una rosca de 1 pulgada de diámetro (25,4 mm) con 32 hilos por pulgada y una distancia de brida focal de 17,526 mm hasta el sensor. Es prácticamente universal en cámaras de microscopía industrial y HDMI.",
+        "Ten cuidado de no confundirlo con la rosca de cámara de seguridad CS-Mount (misma rosca, pero 5 mm más corta, 12,526 mm), que requiere un anillo espaciador de 5 mm para enfocar en microscopios. Además, antes de pedir el adaptador, verifica si el puerto superior de tu microscopio es de tubo ocular de 23,2 mm o de rosca directa específica (muy común en estereomicroscopios de 38 mm)."
+      ]
+    },
+    {
+      "id": "impacto-en-luminosidad-y-resolucion",
+      "heading": "¿Se pierde nitidez al usar un adaptador reductor 0.5x?",
+      "level": 3,
+      "paragraphs": [
+        "Al concentrar la misma cantidad de luz en un área cuatro veces menor (mitad de ancho por mitad de alto), un buen adaptador 0.5x con vidrio multicapa aumenta de hecho la luminosidad que llega al sensor, permitiendo usar exposiciones más rápidas y fluidas. Solo los adaptadores muy baratos sin corrección óptica introducen algo de curvatura o aberración cromática en las esquinas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El adaptador C-Mount 0.5x cambia la distancia de trabajo bajo el microscopio?",
+      "answer": "No. La distancia libre entre el objetivo inferior y la mesa depende únicamente de la óptica frontal (y de si usas una lente Barlow), nunca del adaptador superior de la cámara."
+    },
+    {
+      "question": "¿Por qué veo un círculo negro en las esquinas al poner un adaptador 0.35x?",
+      "answer": "Porque tu sensor es demasiado grande (por ejemplo 1/2\" o 2/3\") para un reductor tan agresivo de 0.35x. Cambia a un adaptador 0.5x o 0.63x para llenar el rectángulo completo."
+    },
+    {
+      "question": "¿Puedo usar un adaptador 0.5x en un microscopio biológico monocular?",
+      "answer": "Sí, siempre que compres la versión con inserto de 23,2 mm para tubo ocular estándar. Ten en cuenta que en un monocular sustituye al ocular mientras grabas."
+    },
+    {
+      "question": "¿Qué significa que un adaptador sea parfocal?",
+      "answer": "Significa que te permite ajustar la altura de la lente reductora para que lo que ves nítido por los oculares aparezca también perfectamente enfocado en el monitor al mismo tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

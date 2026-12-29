@@ -1,0 +1,190 @@
+{
+  "id": 66,
+  "slug": "importancia-indice-cri-temperatura-kelvin-lampara-lupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "CRI y Temperatura Kelvin (3000K–6500K) en Lámparas Lupa LED",
+  "metaDescription": "Cómo afecta el índice de reproducción cromática (CRI > 90) al pintar miniaturas, elegir hilos, evaluar piel en estética o leer sin fatiga.",
+  "primaryKeyword": "temperatura color kelvin cri lampara lupa",
+  "secondaryKeywords": [
+    "temperatura color kelvin cri lampara lupa guia",
+    "temperatura color kelvin cri lampara lupa explicacion",
+    "temperatura color kelvin cri lampara lupa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre temperatura color kelvin cri lampara lupa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.75x – 2.25x (3D / 5D) en lámparas lupa",
+    "workingDistanceMm": "200 mm – 320 mm",
+    "lensType": "Lente vidrio/acrílico + anillo SMD LED difuso",
+    "illumination": "3000K – 6500K | CRI 80 estándar vs CRI >90–95 pro",
+    "outputOrMount": "Flexo de pinza o base pesada regulable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 979,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una lámpara lupa LED, la temperatura de color en Kelvin (3000K cálida a 6500K fría) define el tono visual de la luz, mientras que el índice CRI (de 0 a 100) mide con qué fidelidad reproduce los colores reales. Para leer sin fatiga nocturna basta 4000K–4500K, pero para pintar miniaturas, bordar, hacer manicura o evaluar la piel en estética necesitas CRI superior a 90 y luz neutra-día entre 5000K y 6000K.",
+  "comparisonTable": {
+    "caption": "Guía rápida de temperatura Kelvin y CRI mínimo según actividad bajo la lupa",
+    "headers": [
+      "Actividad",
+      "Kelvin recomendados",
+      "CRI mínimo",
+      "Por qué importa"
+    ],
+    "rows": [
+      [
+        "Pintura de miniaturas y bellas artes",
+        "5000K – 5600K (luz día neutra)",
+        "CRI ≥ 95",
+        "Evita mezclas verdosas o tonos de piel apagados"
+      ],
+      [
+        "Estética facial, uñas y dermatología",
+        "5500K – 6000K (blanco frío clínico)",
+        "CRI ≥ 90–95",
+        "Distingue rojeces, poros y subtonos reales"
+      ],
+      [
+        "Soldadura electrónica y relojería",
+        "5000K – 6500K (alto contraste)",
+        "CRI ≥ 80–85",
+        "Maximiza reflejos de pistas, flux y código de colores"
+      ],
+      [
+        "Lectura prolongada y costura doméstica",
+        "3500K – 4500K (blanco neutro/cálido)",
+        "CRI ≥ 85–90",
+        "Reduce el deslumbramiento azul y relaja la vista"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Equilibrio taller",
+      "bestFor": "Lectura, electrónica y costura con regulación de brillo y lente bifocal",
+      "category": "Lámpara lupa LED de mesa",
+      "magnificationSpec": "2.25x (5D) + inserto 5x (20D)",
+      "workingDistanceSpec": "20 – 25 cm",
+      "priceRange": "85 – 115 € / $89 – $119",
+      "keySpecs": [
+        "1200 lúmenes con 4 niveles de intensidad regulables",
+        "Luz blanca fría ~5600K–6000K sin parpadeo visible",
+        "Lente de vidrio de 17,5 cm con lupa puntual de 5x integrada"
+      ],
+      "pros": [
+        "Gran diámetro de visión sin distorsión lateral",
+        "Atenuador táctil muy útil para adaptar el brillo al papel blanco"
+      ],
+      "cons": [
+        "Temperatura fija fría, sin modo cálido de 3000K"
+      ],
+      "analysis": "La Neatfi XL Bifocal de 1200 lúmenes demuestra cómo el control de intensidad compensa una luz fría de 6000K. Al poder bajar el brillo en cuatro pasos, evitas que el papel satinado de una revista devuelva reflejos cegadores mientras mantienes un tono blanco nítido para distinguir hilos o soldaduras.",
+      "queryES": "Neatfi XL Bifocal 1200lm lampara lupa",
+      "queryUS": "Neatfi XL Bifocal magnifying lamp"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "Potencia y precisión",
+      "bestFor": "Pintores de miniaturas, estética y talleres con poca luz ambiental",
+      "category": "Lámpara lupa LED de alta potencia",
+      "magnificationSpec": "2.25x (5 dioptrías) vidrio de 17,5 cm",
+      "workingDistanceSpec": "20 – 25 cm",
+      "priceRange": "125 – 160 € / $130 – $165",
+      "keySpecs": [
+        "2200 lúmenes de salida con SMD LED de alto rendimiento",
+        "Regulación de temperatura de color y brillo según versión",
+        "Brazo metálico largo con pinza reforzada"
+      ],
+      "pros": [
+        "Iluminación sobrada para detectar microdefectos sin sombras",
+        "Permite ajustar intensidad para no quemar colores claros"
+      ],
+      "cons": [
+        "A máxima potencia exige buena distancia si miras superficies metálicas"
+      ],
+      "analysis": "Cuando necesitas iluminar mesas de pintura o cabinas sin luz natural, los 2200 lúmenes de la Neatfi Elite HD XL ofrecen margen de sobra. Su gran superficie de difusión rodea la lente de 17,5 cm evitando sombras duras de los dedos sobre la pieza.",
+      "queryES": "Neatfi Elite HD XL 2200lm lampara lupa",
+      "queryUS": "Neatfi Elite HD XL magnifying lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-kelvin-y-cri",
+      "heading": "Kelvin vs CRI: por qué una luz muy blanca puede tener colores horribles",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir ambos conceptos al leer la ficha de una lámpara lupa en Amazon. Los grados Kelvin (K) indican únicamente el color aparente de la luz: 3000K es amarillo cálido como una bombilla halógena, 4500K es blanco neutro y 6000K–6500K es blanco frío azulado.",
+        "El CRI (Índice de Reproducción Cromática) mide algo distinto: cómo de completo es el espectro de luz que emite el LED respecto a la luz solar (CRI 100). Muchos LED baratos de 6000K tienen un CRI de 70 u 80 porque emiten un pico azul fuerte y carecen de espectro rojo profundo (valor R9). Bajo esa luz, un hilo granate parece marrón y la piel humana adquiere un tono grisáceo enfermizo."
+      ],
+      "bullets": [
+        "CRI 80: suficiente para leer letras negras o soldar estaño.",
+        "CRI 90+: recomendable para costura, filatelia y estética.",
+        "CRI 95+ (con R9 alto): imprescindible para pintura de miniaturas y restauración."
+      ]
+    },
+    {
+      "id": "efecto-kelvin-fatiga-ocular",
+      "heading": "Cómo elegir los Kelvin adecuados para evitar fatiga ocular",
+      "level": 2,
+      "paragraphs": [
+        "A mayor temperatura Kelvin, mayor proporción de luz azul de onda corta. En sesiones diurnas de electrónica o manicura, 5500K–6000K aumentan la sensación de contraste y mantienen la alerta visual.",
+        "Sin embargo, si usas la lámpara lupa por la noche para leer libros de papel blanco o hacer ganchillo antes de dormir, una luz fija de 6500K a máxima potencia contrae la pupila en exceso y provoca escozor ocular. En esos casos conviene elegir modelos con modo regulable hacia 3500K–4500K o con atenuador de brillo."
+      ],
+      "callout": {
+        "label": "Cuidado con el parpadeo (flicker) en LED baratos",
+        "text": "Además del CRI y los Kelvin, comprueba que la lámpara no parpadee al regular el brillo. Apunta con la cámara del móvil en modo vídeo lento hacia el anillo LED: si ves bandas negras moviéndose, ese driver PWM cansará tu vista tras una hora."
+      }
+    },
+    {
+      "id": "lumenes-y-reflejos-sobre-papel",
+      "heading": "Más lúmenes no siempre es mejor: el equilibrio con la distancia",
+      "level": 2,
+      "paragraphs": [
+        "Una lámpara lupa trabaja muy cerca del objeto, normalmente entre 20 y 30 centímetros. A esa distancia, 2000 lúmenes concentrados sobre papel brillante o estaño recién fundido generan deslumbramiento reflejado directo hacia tus ojos.",
+        "Por eso es casi tan importante el difusor translúcido que cubre los LED y el regulador de intensidad (dimmer) como la cifra máxima de lúmenes. Poder bajar la potencia al 40 % o 60 % marca la diferencia en comodidad."
+      ]
+    },
+    {
+      "id": "que-mirar-en-ficha-amazon",
+      "heading": "Qué verificar en la ficha técnica antes de comprar",
+      "level": 3,
+      "paragraphs": [
+        "Si un fabricante no declara el índice CRI en las especificaciones, asume que monta diodos estándar de CRI ~80. Para trabajos donde el color no sea crítico (reparación de móviles, lectura general) no pasa nada; pero si pintas, tiñes o maquillas, busca siempre mención explícita a CRI >90 o Ra >90."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué temperatura de color es mejor para pintar miniaturas y modelismo?",
+      "answer": "Entre 5000K y 5600K (luz día neutra) con un CRI igual o superior a 90–95. Es el rango que menos altera los tonos cálidos y fríos al pasar la figura a iluminación natural."
+    },
+    {
+      "question": "¿La luz de 6500K daña la vista al usar una lámpara lupa?",
+      "answer": "No produce daño físico en dosis normales de escritorio, pero su alto contenido en azul resulta más fatigoso por la noche y sobre papel blanco satinado si no cuenta con regulador de brillo."
+    },
+    {
+      "question": "¿Cuántos lúmenes necesito en una lámpara lupa de mesa?",
+      "answer": "Para uso doméstico y lectura bastan entre 800 y 1200 lúmenes con difusor. Para estética profesional o pintura de detalle en habitaciones con poca luz conviene subir a 1500–2200 lúmenes regulables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

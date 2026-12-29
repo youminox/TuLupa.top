@@ -1,0 +1,190 @@
+{
+  "id": 202,
+  "slug": "como-calibrar-escala-software-microscopio-usb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-usb-wifi-portatiles",
+  "title": "Cómo Calibrar Mediciones Milimétricas en Microscopio USB",
+  "metaDescription": "Por qué cambiar la altura de enfoque invalida la calibración previa y cómo crear perfiles de escala exactos para medir en milímetros.",
+  "primaryKeyword": "calibrar mediciones software microscopio usb",
+  "secondaryKeywords": [
+    "calibrar mediciones software microscopio usb guia",
+    "calibrar mediciones software microscopio usb explicacion",
+    "calibrar mediciones software microscopio usb consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre calibrar mediciones software microscopio usb con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Plugable USB2-MICRO-250X",
+    "Dino-Lite AM2111"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x – 250x según altura de soporte",
+    "workingDistanceMm": "10 mm – 150 mm",
+    "lensType": "Lente macro enfocable por rueda en tubo USB",
+    "illumination": "LED integrado en punta del microscopio",
+    "outputOrMount": "USB 2.0 a PC/Mac (DinoCapture, AmScope, CoolingTech)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 923,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Calibrar mediciones milimétricas en un microscopio USB consiste en asociar una distancia conocida en una regla patrón con su equivalente en píxeles dentro del software. Dado que los microscopios USB varían su aumento al girar la rueda de enfoque o mover la altura del soporte, debes crear un perfil de calibración independiente para cada posición de trabajo fija y no reenfocar tras seleccionarlo.",
+  "comparisonTable": {
+    "caption": "Diferencias entre softwares de calibración para microscopios USB según nivel de precisión",
+    "headers": [
+      "Software",
+      "Compatibilidad",
+      "Perfiles de calibración",
+      "Precisión práctica"
+    ],
+    "rows": [
+      [
+        "DinoCapture 2.0 / 3.0",
+        "Exclusivo Dino-Lite",
+        "Múltiples + lectura de aumento",
+        "Muy alta (calibrado de fábrica + manual)"
+      ],
+      [
+        "AmScope / ToupView",
+        "Cámaras UVC y trinoculares",
+        "Tabla de aumentos ilimitada",
+        "Alta (herramientas de ángulo y área)"
+      ],
+      [
+        "HiView / CoolingTech",
+        "Microscopios USB genéricos",
+        "Básicos (guardar por nombre)",
+        "Media-alta si no cambias resolución"
+      ],
+      [
+        "ImageJ (Fiji)",
+        "Cualquier captura JPG/PNG",
+        "Manual mediante Set Scale",
+        "Muy alta para informes científicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plugable USB2-MICRO-250X",
+      "badge": "USB Económico",
+      "bestFor": "Inspección y mediciones básicas en PC/Mac con soporte estable",
+      "category": "Microscopio USB 2.0 250x",
+      "magnificationSpec": "0x – 250x según distancia",
+      "workingDistanceSpec": "10 mm – 120 mm",
+      "priceRange": "38 – 48 € / $39 – $45",
+      "keySpecs": [
+        "Sensor de 2 MP compatible con UVC estándar (plug & play)",
+        "Soporte flexible con ventosa y regla de calibración impresa",
+        "Rueda de enfoque suave con tope mecánico"
+      ],
+      "pros": [
+        "Incluye regla de calibración básica en la caja",
+        "Funciona sin drivers propietarios en Windows y macOS"
+      ],
+      "cons": [
+        "El brazo flexible cede si lo tocas; mejor usar soporte rígido para medir"
+      ],
+      "analysis": "El Plugable USB2-MICRO-250X es un punto de partida fiable para aprender a calibrar escalas en ordenador. Su sensor de 2 MP mantiene buena definición en líneas finas y al venir con plantilla de calibración permite practicar desde el primer minuto.",
+      "queryES": "Plugable USB2-MICRO-250X microscopio",
+      "queryUS": "Plugable USB2-MICRO-250X digital microscope"
+    },
+    {
+      "name": "Dino-Lite AM2111",
+      "badge": "Referencia Industrial",
+      "bestFor": "Control de calidad, peritajes e informes con calibración repetible",
+      "category": "Microscopio USB profesional",
+      "magnificationSpec": "10x – 70x y 200x en dial calibrado",
+      "workingDistanceSpec": "10 mm – 140 mm",
+      "priceRange": "115 – 145 € / $119 – $149",
+      "keySpecs": [
+        "Dial de aumento con marcas numéricas y bloqueo Scroll Lock",
+        "Software DinoCapture con perfiles por aumento y exportación Excel",
+        "Óptica de baja distorsión en todo el campo"
+      ],
+      "pros": [
+        "El bloqueo del dial evita perder la calibración por un roce accidental",
+        "DinoCapture calcula longitudes, radios, ángulos y áreas al instante"
+      ],
+      "cons": [
+        "Resolución VGA/1.3 MP en el modelo básico AM2111 frente a gamas superiores"
+      ],
+      "analysis": "El Dino-Lite AM2111 demuestra por qué la mecánica del tubo importa al medir: incorpora un bloqueo físico de enfoque y marcas de aumento en el barril que se corresponden con los perfiles de DinoCapture, ahorrando tiempo en inspecciones repetitivas.",
+      "queryES": "Dino-Lite AM2111 microscopio USB",
+      "queryUS": "Dino-Lite AM2111 digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pierde-calibracion-usb",
+      "heading": "Por qué cambiar el enfoque en un microscopio USB invalida la escala",
+      "level": 2,
+      "paragraphs": [
+        "En un microscopio USB de tubo, el mismo anillo que giras para enfocar mueve la lente interna hacia dentro o hacia fuera, cambiando la distancia focal y la relación de ampliación. A diferencia de un microscopio biológico con objetivos fijos (4x, 10x, 40x), un microscopio USB tiene un aumento continuo.",
+        "Si calibras a 8 centímetros de altura y luego bajas el tubo a 3 centímetros y reenfocas, el software seguirá creyendo que cada milímetro mide los mismos píxeles de antes. El resultado será una medición errónea por un factor de 2x o 3x."
+      ],
+      "bullets": [
+        "La calibración solo es válida para una combinación exacta de altura + enfoque + resolución.",
+        "Si cambias de 1280x720 a 1920x1080 en el software, debes recalibrar.",
+        "Marca la altura de tu soporte con cinta o usa topes mecánicos."
+      ]
+    },
+    {
+      "id": "crear-perfiles-multiples-escala",
+      "heading": "Cómo crear perfiles de escala exactos para distintas alturas",
+      "level": 2,
+      "paragraphs": [
+        "La forma profesional de trabajar con un microscopio USB no es recalibrar cada vez, sino crear tres o cuatro perfiles fijos según tus tareas habituales: por ejemplo, \"50x_Monedas\", \"100x_SMD\" y \"200x_Fibras\".",
+        "Para cada perfil, apoya el tubo en una altura fija (o usa la capucha transparente de contacto en máximo aumento), enfoca un micrómetro de platina o regla de precisión, guarda la calibración con un nombre claro y marca la posición del soporte. Al cambiar de tarea, solo seleccionas el perfil correspondiente en el menú desplegable."
+      ],
+      "callout": {
+        "label": "Ventaja de la capucha de contacto",
+        "text": "Muchos microscopios USB traen una punta acrílica transparente pensada para apoyar directamente sobre la pieza en máximo aumento (~200x). Esa posición tiene distancia fija repetible: es el mejor perfil para mediciones consistentes."
+      }
+    },
+    {
+      "id": "alternativa-imagej-sin-software-propietario",
+      "heading": "Cómo medir fotos de cualquier microscopio USB usando ImageJ",
+      "level": 2,
+      "paragraphs": [
+        "Si el software incluido con tu microscopio USB económico es inestable o no funciona en macOS o Linux, puedes capturar la foto con cualquier app de cámara estándar (como Cámara de Windows o Photo Booth) y medir después en ImageJ / Fiji, el estándar gratuito en investigación.",
+        "Solo tienes que hacer dos fotos seguidas sin tocar el microscopio: una de la regla patrón y otra de tu muestra. En ImageJ, trazas una línea sobre la regla, entras en Analyze > Set Scale, introduces la distancia conocida en milímetros y ya puedes medir cualquier imagen capturada en esa misma sesión."
+      ]
+    },
+    {
+      "id": "distorsion-radial-en-bordes",
+      "heading": "Evita medir cerca de los bordes en microscopios USB económicos",
+      "level": 3,
+      "paragraphs": [
+        "Las lentes pequeñas de microscopios USB de menos de 50 euros suelen presentar ligera distorsión de barril en las esquinas del encuadre. Procura centrar siempre tanto la regla patrón al calibrar como el objeto que vas a medir dentro del tercio central de la imagen para mantener la máxima exactitud."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la regla de papel que viene en la caja de algunos microscopios USB?",
+      "answer": "Sirve para pruebas iniciales y objetos de varios milímetros, pero para mediciones por debajo de 1 mm conviene comprar un portaobjetos de calibración de vidrio con escala de 0,01 mm."
+    },
+    {
+      "question": "¿Por qué mis medidas salen al doble de tamaño tras cambiar de ordenador?",
+      "answer": "Probablemente el nuevo ordenador abrió la cámara a distinta resolución (por ejemplo 640x480 en lugar de 1280x720) o el archivo de calibración quedó guardado en el PC anterior."
+    },
+    {
+      "question": "¿Puedo calibrar un microscopio WiFi desde la app del móvil?",
+      "answer": "Las apps móviles (como Max-See) suelen carecer de herramientas de calibración real en milímetros; para medir con exactitud es necesario conectarlo por USB a un ordenador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-usb-wifi-pc-movil",
+    "plugable-usb2-micro-250x",
+    "mejores-microscopios-portatiles-bolsillo",
+    "dino-lite-am2111"
+  ]
+}

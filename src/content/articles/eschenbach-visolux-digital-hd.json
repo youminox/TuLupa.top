@@ -1,0 +1,234 @@
+{
+  "id": 89,
+  "slug": "eschenbach-visolux-digital-hd",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Eschenbach Visolux Digital HD (7\") y XL FHD: Análisis Completo",
+  "metaDescription": "Review de las lupas electrónicas de gran pantalla Eschenbach Visolux Digital con línea guía de lectura, desplazamiento dinámico DLS y conexión HDMI a TV.",
+  "primaryKeyword": "eschenbach visolux digital hd",
+  "secondaryKeywords": [
+    "visolux digital hd 7 pulgadas",
+    "visolux xl fhd 12",
+    "lupa electronica lectura casa",
+    "eschenbach visolux opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir eschenbach visolux digital hd con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Eschenbach Visolux Digital HD 7",
+    "Eschenbach Visolux XL FHD 12",
+    "HumanWare Explore 8"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x – 22x continuo digital HD",
+    "workingDistanceMm": "Apoyo directo sobre papel con soporte inclinado",
+    "lensType": "Cámara HD con enfoque automático y desplazamiento DLS",
+    "illumination": "Doble LED SMD regulable antirreflejos",
+    "outputOrMount": "Pantalla LCD 7\" antirreflejos + salida HDMI a TV"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1549,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eschenbach Visolux Digital HD de 7 pulgadas es una lupa electrónica de sobremesa y viaje diseñada específicamente para personas con baja visión que necesitan leer libros, extractos bancarios o prospectos médicos con máximo contraste. Su gran ventaja frente a modelos genéricos es el sistema DLS (Dynamic Line Scrolling), que permite desplazar la línea de texto lateralmente con botones sin mover físicamente el aparato, además de su salida HDMI directa al televisor del salón.",
+  "comparisonTable": {
+    "caption": "Eschenbach Visolux Digital HD 7\" frente a la Visolux XL FHD 12\" y HumanWare Explore 8",
+    "headers": [
+      "Modelo",
+      "Pantalla",
+      "Rango de aumento",
+      "Salida a TV",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Eschenbach Visolux Digital HD 7",
+        "7\" TFT antirreflejos",
+        "2x – 22x",
+        "Sí (HDMI)",
+        "Desplazamiento lateral DLS sin mover la lupa"
+      ],
+      [
+        "Eschenbach Visolux XL FHD 12",
+        "12\" Full HD táctil",
+        "2x – 22x",
+        "Sí (HDMI)",
+        "Pantalla ancha de escritorio, lectura cómoda"
+      ],
+      [
+        "HumanWare Explore 8",
+        "8\" táctil HD",
+        "2x – 30x",
+        "Sí (HDMI)",
+        "Enfoque de distancia para carteles y pizarras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach Visolux Digital HD 7",
+      "badge": "Referencia 7\" Lectura",
+      "bestFor": "Lectura prolongada en casa y desplazamiento cómodo con botones táctiles grandes",
+      "category": "Lupa electrónica portátil HD 7\"",
+      "magnificationSpec": "2x – 22x continuo",
+      "workingDistanceSpec": "Apoyo directo sobre documento (soporte abatible)",
+      "priceRange": "590 – 750 € / $595 – $720",
+      "keySpecs": [
+        "Pantalla panorámica de 7 pulgadas mate antirreflejos",
+        "Función DLS (Dynamic Line Scrolling) para recorrer renglones sin mover el equipo",
+        "14 modos de falso color de alto contraste (amarillo/negro, blanco/negro, etc.)",
+        "Salida HDMI para proyectar en televisor y ranura SD para guardar capturas"
+      ],
+      "pros": [
+        "Botones físicos grandes con relieve muy fáciles de distinguir al tacto",
+        "Ángulo inclinado natural del soporte reduce reflejos de lámparas de techo",
+        "Excelente nitidez de tipografía sin estelas al deslizar por el papel"
+      ],
+      "cons": [
+        "Precio elevado propio de óptica médica certificada alemana",
+        "Enfocada a lectura cercana: no sirve para enfocar pizarras o carteles lejanos"
+      ],
+      "analysis": "La Eschenbach Visolux Digital HD de 7 pulgadas resuelve el mayor problema de las lupas electrónicas pequeñas: a 10x o 12x apenas caben tres palabras en pantalla y mover el aparato por cada renglón cansa el brazo. Con el sistema DLS integrado, la cámara captura una franja ancha y desplazas el texto lateralmente con los botones sin mover la lupa del libro. Incluye línea guía roja y máscara horizontal para aislar el renglón activo en casos de degeneración macular. Su pantalla mate evita reflejos de techo y el puerto HDMI permite conectarla al televisor del salón.",
+      "queryES": "Eschenbach Visolux Digital HD 7 lupa electronica",
+      "queryUS": "Eschenbach Visolux Digital HD 7 video magnifier"
+    },
+    {
+      "name": "Eschenbach Visolux XL FHD 12",
+      "badge": "Gran Formato 12\"",
+      "bestFor": "Escritorio fijo en casa para leer libros completos, partituras o formularios sin apenas moverla",
+      "category": "Lupa electrónica de sobremesa 12\"",
+      "magnificationSpec": "2x – 22x Full HD",
+      "workingDistanceSpec": "Soporte integrado de escritorio con hueco para escribir",
+      "priceRange": "1.250 – 1.550 € / $1.295 – $1.550",
+      "keySpecs": [
+        "Pantalla táctil Full HD de 12 pulgadas (1920x1080)",
+        "Cámara FHD centrada bajo la pantalla con gran profundidad de campo",
+        "Permite escribir debajo (firmar cheques, crucigramas) gracias a su altura",
+        "Conexión HDMI in/out y guía de lectura por voz opcional en menú"
+      ],
+      "pros": [
+        "Caben columnas enteras de texto incluso con aumentos de 8x–12x",
+        "Permite firmar documentos o rellenar impresos cómodamente",
+        "Imagen Full HD nítida sin bordes pixelados"
+      ],
+      "cons": [
+        "Pesa más de 1 kg: pensada para casa, no para llevar en el bolso",
+        "Inversión económica cercana al doble de la versión de 7 pulgadas"
+      ],
+      "analysis": "La Eschenbach Visolux XL FHD de 12 pulgadas da el salto de lupa portátil a telelupa compacta de escritorio. Su pantalla Full HD de 12 pulgadas cambia por completo la fluidez de lectura: a un aumento medio ves frases completas de margen a margen, reduciendo a la mitad los movimientos de mano. Un detalle clave frente a la versión de 7 pulgadas es que su soporte abatible deja espacio libre para meter un bolígrafo y firmar documentos o hacer pasatiempos viendo la punta en tiempo real. Si el usuario apenas sale con la lupa de casa y el presupuesto lo permite, la XL FHD ofrece una experiencia de lectura superior.",
+      "queryES": "Eschenbach Visolux XL FHD 12 lupa",
+      "queryUS": "Eschenbach Visolux XL FHD 12 video magnifier"
+    },
+    {
+      "name": "HumanWare Explore 8",
+      "badge": "Enfoque Dual 8\"",
+      "bestFor": "Usuarios activos que necesitan leer tanto papel cercano como carteles o pizarras a distancia",
+      "category": "Lupa electrónica portátil táctil 8\"",
+      "magnificationSpec": "2x – 30x (cerca y distancia)",
+      "workingDistanceSpec": "Apoyo en papel o enfoque hasta varios metros",
+      "priceRange": "890 – 1.150 € / $895 – $1.095",
+      "keySpecs": [
+        "Pantalla táctil HD de 8 pulgadas con dos cámaras independientes",
+        "Cámara de lectura cercana + cámara de distancia para menús o señales",
+        "Hasta 30x de ampliación con congelación de imagen y galería",
+        "Peso ligero de unos 580 gramos con funda de transporte"
+      ],
+      "pros": [
+        "Permite leer carteles en supermercados, farmacias o aeropuertos",
+        "Alcanza 30x de aumento frente a los 22x de la Visolux",
+        "Pantalla de 8 pulgadas muy luminosa con control táctil o por botones"
+      ],
+      "cons": [
+        "No cuenta con el desplazamiento dinámico DLS por botones de Eschenbach",
+        "Precio intermedio-alto entre la Visolux 7\" y la 12\""
+      ],
+      "analysis": "La HumanWare Explore 8 es la principal alternativa a la Eschenbach Visolux Digital HD cuando la lupa va a salir de casa con frecuencia. Su punto fuerte frente a la Visolux es incorporar una segunda cámara pensada para enfocar a media y larga distancia: basta plegar el soporte para apuntar al horario de un autobús, la pizarra de una cafetería o las etiquetas de un estante alto. En lectura pura sobre mesa, la Visolux Digital HD resulta más ergonómica gracias a su soporte inclinado y a la función DLS, pero la Explore 8 gana en versatilidad fuera del hogar.",
+      "queryES": "HumanWare Explore 8 lupa electronica",
+      "queryUS": "HumanWare Explore 8 handheld video magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dls-y-guia-lectura-baja-vision",
+      "heading": "Qué aportan el sistema DLS y la máscara de lectura en baja visión",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca una lupa electrónica de gama médica suele haber probado antes aplicaciones de móvil o lupas ópticas de mano de 5x–10x, encontrándose con dos límites: el campo visual minúsculo de las lentes gruesas y el temblor del pulso al sostener el teléfono.",
+        "La Eschenbach Visolux Digital HD apoya directamente sobre el libro mediante un pie inclinado a unos 45 grados. Al activar la función DLS (Dynamic Line Scrolling), puedes recorrer horizontalmente el texto ampliado pulsando las flechas laterales sin arrastrar la lupa por la página. Combinado con la línea guía roja o la máscara negra que oculta los renglones superior e inferior, ayuda a mantener la fijación visual sin saltar de línea por error."
+      ],
+      "bullets": [
+        "Modos de alto contraste: texto amarillo sobre negro, blanco sobre negro y negro sobre blanco.",
+        "Memoria interna y ranura SD para fotografiar recetas, facturas o teléfonos y ampliarlos después.",
+        "Apagado LED regulable para leer en pantallas retroiluminadas de tabletas o móviles sin reflejos."
+      ]
+    },
+    {
+      "id": "conexion-hdmi-televisor",
+      "heading": "Conexión HDMI al televisor: convertir una 7 pulgadas en telelupa",
+      "level": 2,
+      "paragraphs": [
+        "Una prestación muy valorada en la Visolux Digital HD es el puerto mini-HDMI lateral con cable incluido en la caja. Al conectarlo a un televisor del salón, la imagen de la cámara se proyecta en la TV manteniendo todos los modos de contraste y líneas guía.",
+        "En un televisor de 43 o 50 pulgadas, incluso el aumento mínimo de la lupa se multiplica por el tamaño de la pantalla, convirtiendo la unidad portátil en una estación de lectura fija para revisar periódicos, álbumes de fotos o correspondencia sin encorvar el cuello."
+      ],
+      "callout": {
+        "label": "Configuración recomendada para personas mayores",
+        "text": "Si compras la Visolux Digital HD para un familiar mayor, deja preseleccionado en el menú solo sus 2 o 3 modos de contraste favoritos (por ejemplo, color real + blanco sobre negro). Así evitarás que pulse demasiadas veces el botón de color buscando el suyo."
+      }
+    },
+    {
+      "id": "autonomia-y-ergonomia-botones",
+      "heading": "Ergonomía de los botones y autonomía real de batería",
+      "level": 3,
+      "paragraphs": [
+        "A diferencia de las lupas táctiles modernas que obligan a deslizar dedos por la pantalla, la Visolux Digital HD apuesta por botones físicos grandes de alto contraste con relieve táctil y aviso acústico opcional. La batería recargable de litio ofrece en torno a 3,5 a 4 horas de lectura continua, suficientes para varios días de uso doméstico intermitente antes de recargar por USB-C o adaptador."
+      ]
+    },
+    {
+      "id": "visolux-7-vs-12-cual-elegir",
+      "heading": "Visolux Digital HD 7\" vs Visolux XL FHD 12\": cómo decidir",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre la versión de 7 pulgadas y la XL FHD de 12 pulgadas depende de dos factores: movilidad y escritura.",
+        "Si necesitas guardarla en el bolso para ir al banco, leer cartas en el restaurante o llevarla de viaje, la de 7 pulgadas (unos 460 g) es la única realmente portátil. Si va a vivir sobre la mesa del salón o estudio y además quieres firmar papeles o rellenar formularios debajo de la cámara, la XL FHD de 12 pulgadas justifica la diferencia de precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿vale la pena la Eschenbach Visolux Digital HD?",
+    "paragraphs": [
+      "La Eschenbach Visolux Digital HD es una inversión seria, muy por encima en coste de las lupas electrónicas chinas de 100 euros, pero también muy superior en óptica de cámara, pantalla mate antirreflejos, calidad de los botones físicos y fluidez sin retraso al moverla sobre el papel.",
+      "Es la compra más recomendable si buscas una lupa electrónica de 7 pulgadas fiable y fácil de manejar para baja visión en casa, con el respaldo añadido del desplazamiento DLS y la salida HDMI al televisor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Eschenbach Visolux Digital HD lee el texto en voz alta (OCR)?",
+      "answer": "No. La Visolux Digital HD es una lupa electrónica de ampliación visual pura sin síntesis de voz OCR. Si necesitas lectura en voz alta automática debes buscar modelos específicos con OCR como la serie Optelec Compact Speech o sistemas de sobremesa dedicados."
+    },
+    {
+      "question": "¿Se puede escribir debajo de la Visolux Digital HD de 7 pulgadas?",
+      "answer": "Solo de forma muy puntual (como firmar una línea) inclinando la lupa, ya que su soporte está diseñado para apoyar cerca del papel. Para escribir o hacer crucigramas con comodidad es mejor la Visolux XL FHD de 12 pulgadas."
+    },
+    {
+      "question": "¿Cuántos modos de contraste de color incluye?",
+      "answer": "Incluye modo de color verdadero más 14 combinaciones de alto contraste (negro sobre blanco, blanco sobre negro, amarillo sobre negro, amarillo sobre azul, entre otros), que puedes limitar en el menú a las que realmente uses."
+    },
+    {
+      "question": "¿Funciona conectada a la corriente si se agota la batería?",
+      "answer": "Sí, puede utilizarse conectada al cargador de pared mientras recarga la batería sin interrumpir la lectura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

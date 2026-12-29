@@ -1,0 +1,230 @@
+{
+  "id": 69,
+  "slug": "donegan-optivisor-da-4",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Donegan OptiVISOR DA-4 (2x a 25 cm): Análisis y Para Quién Es",
+  "metaDescription": "Review de la placa DA-4 (2x, 25 cm de distancia focal) en la visera Donegan OptiVISOR: la opción más ergonómica para pintura de miniaturas, soldadura y grabado.",
+  "primaryKeyword": "donegan optivisor da 4",
+  "secondaryKeywords": [
+    "optivisor da 4 2x",
+    "optivisor 25 cm distancia trabajo",
+    "donegan da 4 opiniones",
+    "optivisor modelismo"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir donegan optivisor da 4 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-4",
+    "Donegan OptiVISOR DA-5",
+    "Donegan OptiSIGHT"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x reales (4 dioptrías)",
+    "workingDistanceMm": "254 mm (10 pulgadas / 25 cm)",
+    "lensType": "Placa prismática de vidrio óptico crown tallado y pulido",
+    "illumination": "Sin luz de serie (compatible con visor LED opcional)",
+    "outputOrMount": "Diadema de ajuste por rueda con banda acolchada de cuero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1485,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Donegan OptiVISOR DA-4 combina una placa de vidrio óptico crown de 2 aumentos (4 dioptrías) con una distancia focal de 25 centímetros, la más cómoda para trabajar horas seguidas sin encorvar la espalda ni chocar herramientas contra la visera. Es el estándar de oro para pintura de miniaturas, grabado y soldadura general, aunque si buscas más detalle en piezas diminutas conviene compararla con la DA-5 (2.5x) o la ligera OptiSIGHT.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Donegan OptiVISOR DA-4 frente a sus alternativas directas de la marca",
+    "headers": [
+      "Modelo",
+      "Aumento / Dioptrías",
+      "Distancia de trabajo",
+      "Material de lente",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Donegan OptiVISOR DA-4",
+        "2x (4 dioptrías)",
+        "25 cm (10\")",
+        "Vidrio óptico crown prismático",
+        "Miniaturas, soldadura, costura y relojería general"
+      ],
+      [
+        "Donegan OptiVISOR DA-5",
+        "2.5x (5 dioptrías)",
+        "20 cm (8\")",
+        "Vidrio óptico crown prismático",
+        "Microsoldadura SMD, engaste fino y grabado"
+      ],
+      [
+        "Donegan OptiSIGHT",
+        "1.75x / 2x / 2.5x (intercambiables)",
+        "35 – 20 cm",
+        "Acrílico óptico ligero",
+        "Uso ocasional si buscas menos peso en la cabeza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-4",
+      "badge": "Más ergonómica",
+      "bestFor": "Pintura de miniaturas, modelismo, soldadura con cautín y costura detallada",
+      "category": "Lupa de diadema profesional",
+      "magnificationSpec": "2x (4 dioptrías)",
+      "workingDistanceSpec": "25 cm (10 pulgadas)",
+      "priceRange": "55 – 75 € / $45 – $60",
+      "keySpecs": [
+        "Placa óptica prismática de vidrio crown rectificado y pulido",
+        "Visera abatible de ABS resistente con bloqueo lateral",
+        "Diadema ajustable con rueda trasera y almohadilla de cuero genuino",
+        "Espacio libre suficiente para llevarla sobre gafas graduadas o de seguridad"
+      ],
+      "pros": [
+        "Los 25 cm de distancia focal evitan dolores cervicales y te dejan mover pinceles largos",
+        "Cero fatiga ocular gracias al tallado prismático que relaja la convergencia",
+        "Vidrio óptico irrayable que no amarillea ni se enturbia con el paso de los años"
+      ],
+      "cons": [
+        "No incluye iluminación LED integrada de fábrica",
+        "Estética industrial algo voluminosa frente a gafas lupa ligeras"
+      ],
+      "analysis": "Dentro del catálogo de Donegan, la placa DA-4 es la más equilibrada para el 80 % de trabajos manuales. A primera vista, 2 aumentos pueden parecer pocos comparados con las cifras infladas de gafas lupa baratas, pero en visión binocular real a 25 cm equivalen a duplicar el tamaño aparente de una miniatura o una placa PCB manteniendo un campo amplio y una postura natural. Su secreto está en las lentes prismáticas de vidrio crown fabricadas en Estados Unidos: al mirar tan de cerca, nuestros ojos tienden a bizquear para converger en el objeto; el prisma corrige ese ángulo para que tus músculos oculares trabajen relajados durante horas. Además, la banda de cuero acolchada y la visera cerrada bloquean la luz del techo para evitar reflejos, y puedes abatirla hacia arriba con un toque cuando necesitas mirar la pantalla del ordenador.",
+      "queryES": "Donegan OptiVISOR DA-4",
+      "queryUS": "Donegan OptiVISOR DA-4 2x"
+    },
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Mayor detalle",
+      "bestFor": "Engaste de joyería, microsoldadura SMD y talla fina donde necesitas acercarte más",
+      "category": "Lupa de diadema profesional",
+      "magnificationSpec": "2.5x (5 dioptrías)",
+      "workingDistanceSpec": "20 cm (8 pulgadas)",
+      "priceRange": "55 – 75 € / $45 – $60",
+      "keySpecs": [
+        "Placa de vidrio óptico crown de 2.5 aumentos reales",
+        "Misma diadema y sistema abatible que el modelo DA-4",
+        "Placas intercambiables mediante dos tornillos laterales"
+      ],
+      "pros": [
+        "Un 25 % más de aumento real para componentes muy pequeños",
+        "Misma calidad óptica prismática sin distorsión",
+        "Compatible con todas las placas de repuesto Donegan"
+      ],
+      "cons": [
+        "Los 20 cm de distancia obligan a acercar más la cara a humos de soldadura o pinceles",
+        "Profundidad de campo algo menor que la DA-4"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 es idéntica en estructura a la DA-4, cambiando únicamente la placa óptica por una de 5 dioptrías (2.5x). Ese salto reduce la distancia de enfoque de 25 cm a 20 cm. En joyería o reparación de relojes mecánicos donde apoyas las muñecas en un banco alto, esos 20 cm son ideales para distinguir pivotes y engastes diminutos. Sin embargo, si pintas figuras de 28 mm con pinceles largos o sueldas con cautín estándar, los 5 cm extra de la DA-4 marcan una gran diferencia en comodidad cervical y seguridad para no quemar la visera.",
+      "queryES": "Donegan OptiVISOR DA-5",
+      "queryUS": "Donegan OptiVISOR DA-5 2.5x"
+    },
+    {
+      "name": "Donegan OptiSIGHT",
+      "badge": "Opción ligera",
+      "bestFor": "Usuarios que encuentran pesada la OptiVISOR clásica o necesitan alternar aumentos rápido",
+      "category": "Visera lupa ligera",
+      "magnificationSpec": "1.75x, 2x y 2.5x (3 placas incluidas)",
+      "workingDistanceSpec": "35 cm, 25 cm y 20 cm",
+      "priceRange": "35 – 50 € / $30 – $45",
+      "keySpecs": [
+        "Incluye tres placas acrílicas intercambiables (nº 3, 4 y 5)",
+        "Diseño abierto sin carcasa superior cerrada",
+        "Peso reducido y compatible con gafas graduadas"
+      ],
+      "pros": [
+        "Más ligera sobre el puente nasal y la frente",
+        "Trae tres aumentos distintos en la misma caja por menos dinero"
+      ],
+      "cons": [
+        "Las lentes son de acrílico óptico, más sensibles a arañazos que el vidrio crown",
+        "Al no llevar visera superior cerrada deja pasar reflejos de lámparas del techo"
+      ],
+      "analysis": "La Donegan OptiSIGHT es la alternativa económica y ligera dentro de la propia marca. En lugar de una sola placa de vidrio pesado, incluye tres viseras de acrílico (1.75x, 2x y 2.5x) que encajan a presión en una diadema abierta. Es práctica si aún no sabes qué distancia focal prefieres o si trabajas en sesiones cortas. No obstante, tras meses de uso intenso, el vidrio óptico de la OptiVISOR DA-4 conserva intacta su transparencia frente al acrílico y su visera cerrada protege mucho mejor del deslumbramiento de los tubos fluorescentes o focos superiores.",
+      "queryES": "Donegan OptiSIGHT lupa visera",
+      "queryUS": "Donegan OptiSIGHT magnifying visor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-25-cm-son-clave",
+      "heading": "La regla de los 25 cm: por qué la DA-4 supera en ergonomía a las lupas de 3x o 4x",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores novatos buscan directamente la lupa de diadema con más aumentos posibles (3.5x, 4x o más), pero en óptica la distancia focal es inversamente proporcional a las dioptrías. Una lente de 3.5x (DA-10) te obliga a trabajar a unos 10 centímetros de tus ojos.",
+        "Con la Donegan OptiVISOR DA-4 dispones de 25 centímetros limpios entre la visera y tu proyecto. Eso te permite apoyar los codos en la mesa, manejar un aerógrafo, un pincel del 000 o un soldador sin chocar contra el plástico de la visera, y respirar lejos de los vapores de colofonia o pegamentos cianoacrilatos."
+      ],
+      "bullets": [
+        "DA-4 (2x): 25 cm de espacio libre — equilibrio óptimo entre tamaño y postura.",
+        "DA-5 (2.5x): 20 cm — ideal para relojería y electrónica SMD fina.",
+        "DA-7 (2.75x): 15 cm — solo para tareas muy puntuales de micrograbado."
+      ]
+    },
+    {
+      "id": "iluminacion-y-visera-cerrada",
+      "heading": "Cómo iluminar bien cuando usas una OptiVISOR DA-4 sin LED",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las gafas lupa chinas con dos LED frontales de luz azulada, la OptiVISOR DA-4 no trae luz integrada de serie. En realidad, en modelismo y pintura esto suele ser una ventaja: la luz frontal desde la frente aplana las sombras y dificulta juzgar volúmenes y degradados.",
+        "La combinación ganadora es usar la OptiVISOR DA-4 bajo un flexo LED de mesa con alto CRI (>90) situado ligeramente por encima y a un lado de la pieza. La propia visera de la Donegan actúa como parasol bloqueando la luz directa del flexo para que no te deslumbre. Si necesitas luz portátil para reparaciones fuera del taller, Donegan vende por separado el accesorio acoplable VisorLIGHT."
+      ],
+      "callout": {
+        "label": "Posibilidad de ampliar con lentes intercambiables",
+        "text": "Si compras la OptiVISOR DA-4 y más adelante necesitas más aumento para una tarea concreta, no tienes que comprar otra diadema: puedes adquirir suelta la placa de vidrio DA-5 (2.5x) o DA-7 (2.75x) y cambiarla con dos tornillos en un minuto."
+      }
+    },
+    {
+      "id": "uso-con-gafas-graduadas",
+      "heading": "Comodidad sobre gafas graduadas y ajuste de la diadema",
+      "level": 2,
+      "paragraphs": [
+        "El chasis de la OptiVISOR DA-4 está moldeado con profundidad suficiente para pasar por delante de casi cualquier montura de gafas graduadas sin presionar las patillas. Solo debes girar la rueda trasera lo justo para que la banda de cuero quede firme en la frente sin apretar las sienes."
+      ]
+    },
+    {
+      "id": "cuidado-de-la-lupa-prismatica",
+      "heading": "Mantenimiento del vidrio crown y la banda de cuero",
+      "level": 3,
+      "paragraphs": [
+        "Al ser vidrio óptico auténtico, puedes limpiar las huellas dactilares con líquido limpiacristales y paño de microfibra sin miedo a crear microarañazos. Si trabajas pintando miniaturas con aerógrafo, conviene abatir la visera o limpiar el polvo seco con aire antes de pasar el paño para no arrastrar pigmentos abrasivos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿es la Donegan OptiVISOR DA-4 tu mejor opción?",
+    "paragraphs": [
+      "La Donegan OptiVISOR DA-4 es probablemente la lupa de diadema más fiable y duradera que puedes comprar para modelismo, pintura de figuras, soldadura electrónica y manualidades de precisión. Su combinación de vidrio óptico prismático sin distorsión y 25 cm de distancia focal protege tanto tu vista como tus cervicales.",
+      "Elige la DA-5 solo si trabajas habitualmente con componentes SMD minúsculos o engaste de joyería a 20 cm, y opta por la Donegan OptiSIGHT únicamente si buscas el menor peso posible para usos breves y ocasionales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Donegan OptiVISOR DA-4 sirve si uso gafas progresivas?",
+      "answer": "Sí, pero deberás mirar a través de la parte superior (visión de lejos) de tus gafas progresivas, nunca por la zona inferior de lectura, para que los dos sistemas ópticos no se sumen y distorsionen la distancia focal."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la OptiVISOR auténtica y las copias económicas de Amazon?",
+      "answer": "Las copias suelen usar lentes de acrílico planas sin tallado prismático ni diadema de cuero. Tras 20 o 30 minutos provocan dolor de cabeza por esfuerzo de convergencia ocular, además de rayarse fácilmente."
+    },
+    {
+      "question": "¿Puedo acoplar una lupa auxiliar para un solo ojo (OptiLOUPE)?",
+      "answer": "Sí. Donegan fabrica el accesorio abatible OptiLOUPE de 2.5x que se atornilla en cualquiera de los dos lados de la OptiVISOR DA-4 para alcanzar un total de 4.5x puntuales en un ojo cuando necesitas revisar un detalle extremo."
+    },
+    {
+      "question": "¿Cuánto pesa aproximadamente la Donegan OptiVISOR DA-4?",
+      "answer": "Pesa alrededor de 190–200 gramos gracias a la placa de vidrio óptico real, repartidos de forma equilibrada alrededor de toda la cabeza mediante la banda trasera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

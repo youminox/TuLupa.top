@@ -1,0 +1,190 @@
+{
+  "id": 200,
+  "slug": "como-medir-componentes-smd-pantalla-microscopio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Cómo Medir Componentes y Pistas con un Microscopio Digital",
+  "metaDescription": "Guía práctica para calibrar software de medición en milímetros y micras usando una regla patrón de 0.01 mm sin errores de escala.",
+  "primaryKeyword": "como medir con microscopio digital",
+  "secondaryKeywords": [
+    "como medir con microscopio digital guia",
+    "como medir con microscopio digital explicacion",
+    "como medir con microscopio digital consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como medir con microscopio digital con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "20x – 220x efectivos en pantalla",
+    "workingDistanceMm": "20 mm – 180 mm (altura bloqueada tras calibrar)",
+    "lensType": "Objetivo macro de distancia focal variable + sensor CMOS",
+    "illumination": "Anillo LED uniforme sin sombras en escala",
+    "outputOrMount": "Software PC (AmScope/HiView) o menú HDMI con retícula"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir componentes SMD, anchos de pista o grietas con un microscopio digital, necesitas calibrar el software (como AmScope, HiView o el menú HDMI integrado) colocando un micrómetro de platina de 0,01 mm exactamente a la misma altura a la que estará tu placa. Una vez fijada la escala píxeles/milímetro, no muevas el enfoque ni la columna o invalidarás la medición.",
+  "comparisonTable": {
+    "caption": "Tamaños reales de componentes SMD y qué patrón conviene usar para calibrarlos",
+    "headers": [
+      "Encapsulado / Elemento",
+      "Dimensiones reales (mm)",
+      "Patrón recomendado",
+      "Precisión necesaria"
+    ],
+    "rows": [
+      [
+        "Resistencia / Cond. 1206",
+        "3,20 x 1,60 mm",
+        "Regla metálica 0,5 mm o patrón",
+        "±0,05 mm"
+      ],
+      [
+        "Resistencia / Cond. 0603",
+        "1,60 x 0,80 mm",
+        "Micrómetro platina 0,1 mm",
+        "±0,02 mm"
+      ],
+      [
+        "Resistencia / Cond. 0402",
+        "1,00 x 0,50 mm",
+        "Micrómetro platina 0,01 mm",
+        "±0,01 mm"
+      ],
+      [
+        "Pista fina móvil / paso QFN",
+        "0,10 – 0,40 mm",
+        "Micrómetro platina 0,01 mm",
+        "±0,005 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Pantalla Grande",
+      "bestFor": "Medir piezas y componentes SMD cómodamente desde PC vía USB",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x marketing (~180x óptico)",
+      "workingDistanceSpec": "20 mm – 160 mm",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Columna de 260 mm con escala milimetrada orientativa",
+        "Compatible con software de medición en Windows por USB",
+        "Panel IPS de 10,1 pulgadas para inspecciones previas"
+      ],
+      "pros": [
+        "Poste alto permite medir placas completas o componentes medianos",
+        "Buena nitidez para distinguir bordes de pads y pistas"
+      ],
+      "cons": [
+        "Las mediciones avanzadas requieren conectar al ordenador"
+      ],
+      "analysis": "El TOMLOV DM9 Max facilita la captura de referencias estables gracias a su base amplia y columna de 260 mm. Al conectarlo por USB a un PC con software de calibración, ofrece contraste suficiente para trazar líneas exactas entre pines y pistas de cobre.",
+      "queryES": "TOMLOV DM9 Max microscopio digital",
+      "queryUS": "TOMLOV DM9 Max digital microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "Mayor Rigidez",
+      "bestFor": "Mediciones repetibles en electrónica gracias a su soporte metálico firme",
+      "category": "Microscopio digital HDMI Pro",
+      "magnificationSpec": "Hasta 270x en monitor 27\"",
+      "workingDistanceSpec": "50 mm – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Soporte metálico pesado con mínima holgura mecánica",
+        "Retículas y cuadrículas integradas en salida HDMI",
+        "Sensor UHD 4 MP con bordes definidos"
+      ],
+      "pros": [
+        "Mantiene la altura de trabajo firme entre medición y medición",
+        "Imagen limpia en monitor externo para marcar puntos con precisión"
+      ],
+      "cons": [
+        "Para exportar medidas numéricas en mm conviene usar software USB en PC"
+      ],
+      "analysis": "El Andonstar AD407 Pro destaca por la estabilidad de su columna metálica, un factor clave cuando calibras una escala y necesitas que el cabezal no baje ni medio milímetro mientras cambias de placa.",
+      "queryES": "Andonstar AD407 Pro microscopio",
+      "queryUS": "Andonstar AD407 Pro microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-altura-fija",
+      "heading": "Por qué nunca debes mover el enfoque después de calibrar",
+      "level": 2,
+      "paragraphs": [
+        "Un microscopio digital no tiene un aumento fijo como un objetivo 10x de laboratorio; su aumento real cambia cada milímetro que subes o bajas la columna y cada cuarto de vuelta que giras el anillo de enfoque. Eso significa que 100 píxeles en pantalla pueden equivaler a 1,00 mm a una altura y a 0,45 mm si acercas la lente.",
+        "Por eso, la regla absoluta al medir componentes SMD es bloquear la altura del poste y el barrilete de enfoque justo después de calibrar con tu regla patrón. Para enfocar piezas de distinto grosor, usa calzos o eleva la muestra en lugar de tocar el objetivo."
+      ],
+      "bullets": [
+        "Mide siempre a la misma distancia de trabajo guardada en tu perfil.",
+        "Desactiva cualquier zoom digital (1x) antes de calibrar.",
+        "Fija la resolución de captura (por ejemplo 1920x1080) y no la cambies."
+      ]
+    },
+    {
+      "id": "paso-a-paso-calibracion-patron",
+      "heading": "Cómo calibrar el software con una regla patrón de 0,01 mm paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Las reglas de plástico escolares tienen trazos demasiado gruesos para medir resistencias 0402 o pistas de placa base. Necesitas un portaobjetos de calibración (micrómetro de platina) con escala grabada de 0,01 mm o al menos una galga metálica de precisión de 0,1 mm.",
+        "Coloca la regla patrón sobre el tapete de trabajo, ajusta el microscopio a la distancia cómoda para tu placa y enfoca las líneas de la escala hasta verlas nítidas. En el software (como HiView, CoolingTech o AmScope), abre la herramienta de calibración, traza una línea recta entre dos marcas conocidas —cuanto más larga mejor, por ejemplo 5 mm o 10 mm completos— e introduce ese valor exacto en milímetros."
+      ],
+      "callout": {
+        "label": "Truco para reducir el error de píxel",
+        "text": "Calibra siempre abarcando al menos el 60–80% del ancho de la pantalla (por ejemplo 5 mm en lugar de 0,5 mm). Cualquier error de un píxel al hacer clic se reparte entre cinco milímetros y desaparece prácticamente."
+      }
+    },
+    {
+      "id": "medicion-componentes-smd-sin-errores",
+      "heading": "Cómo medir resistencias, condensadores y pasos entre pines (pitch)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez guardado el perfil de calibración (por ejemplo \"Altura_12cm_1080p\"), retira el patrón y coloca la placa electrónica exactamente al mismo nivel. Para identificar si un condensador perdido era 0402 (1,0 x 0,5 mm) o 0201 (0,6 x 0,3 mm), mide directamente entre los bordes internos o centros de los pads de soldadura.",
+        "Cuando necesites medir el paso (pitch) de un circuito integrado SOIC o QFP, no midas de un pin al siguiente. Mide desde el centro del primer pin hasta el centro del último pin de la fila y divide el resultado entre el número de espacios: obtendrás la medida exacta de catálogo (1,27 mm, 0,8 mm, 0,5 mm o 0,4 mm)."
+      ]
+    },
+    {
+      "id": "error-paralaje-y-altura-pieza",
+      "heading": "Cuidado con el error de paralaje en componentes altos",
+      "level": 3,
+      "paragraphs": [
+        "Si calibraste la escala sobre la superficie de la mesa, pero ahora intentas medir la parte superior de un conector USB o un condensador electrolítico de 6 mm de altura, ese objeto estará más cerca de la lente y parecerá más grande de lo real. Para piezas con volumen, apoya la regla de calibración a la misma cota vertical que la cara que vas a medir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo medir en milímetros directamente en la pantalla del microscopio sin PC?",
+      "answer": "La mayoría de microscopios LCD económicos solo muestran una retícula en cruz sin escala real en milímetros en su pantalla integrada. Para medir con precisión numérica hace falta conectarlos por USB a un ordenador con software calibrable."
+    },
+    {
+      "question": "¿Qué error de precisión tiene medir pistas con un microscopio digital?",
+      "answer": "Bien calibrado con un micrómetro de platina de 0,01 mm y a altura fija, el margen de error habitual ronda entre ±0,01 mm y ±0,03 mm, suficiente para identificar cualquier encapsulado SMD."
+    },
+    {
+      "question": "¿Sirve una regla normal de papelería para calibrar el microscopio?",
+      "answer": "Solo para mediciones aproximadas de varios milímetros (como monedas o tornillos). Para electrónica SMD, el grosor de la tinta impresa en una regla común introduce errores grandes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

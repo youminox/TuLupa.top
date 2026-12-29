@@ -1,0 +1,234 @@
+{
+  "id": 65,
+  "slug": "amscope-b120c",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "AmScope B120C: Análisis del Microscopio Binocular de Laboratorio",
+  "metaDescription": "Evaluamos el AmScope B120C binocular con platina mecánica 3D y condensador Abbe 1.25 NA. Rendimiento en 400x/1000x inmersión, pros y alternativas.",
+  "primaryKeyword": "amscope b120c",
+  "secondaryKeywords": [
+    "amscope b120c opiniones",
+    "amscope b120c analisis",
+    "microscopio binocular laboratorio",
+    "amscope b120c 40x 2500x"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir amscope b120c con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "AmScope B120C",
+    "Swift SW350B",
+    "OMAX M82ES"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "40x – 2500x (óptico útil hasta 1000x en inmersión)",
+    "workingDistanceMm": "0,13 mm (100x) – 18 mm (4x)",
+    "lensType": "4 objetivos acromáticos DIN (4x, 10x, 40x, 100x aceite)",
+    "illumination": "LED transmitido regulable + condensador Abbe 1.25 NA",
+    "outputOrMount": "Cabezal binocular Siedentopf 30° + platina mecánica 3D"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1624,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AmScope B120C es uno de los microscopios binoculares compuestos más equilibrados para estudiantes universitarios, veterinaria y laboratorio doméstico. Su cabezal Siedentopf, la platina mecánica de doble capa y el condensador Abbe 1.25 NA ofrecen una base óptica sólida hasta 1000x con aceite de inmersión, aunque el salto a 2500x con oculares 25x es aumento vacío y conviene compararlo con el Swift SW350B o el OMAX M82ES.",
+  "comparisonTable": {
+    "caption": "AmScope B120C frente a sus principales rivales binoculares de laboratorio en Amazon",
+    "headers": [
+      "Modelo",
+      "Cabezal binocular",
+      "Condensador",
+      "Aumento útil real",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "AmScope B120C",
+        "Siedentopf 30° (53–77 mm)",
+        "Abbe 1.25 NA con iris",
+        "40x – 1000x (incluye WF25x)",
+        "Referencia clásica y repuestos DIN fáciles"
+      ],
+      [
+        "Swift SW350B",
+        "Siedentopf 30° (48–75 mm)",
+        "Abbe 1.25 NA con iris",
+        "40x – 1000x (incluye WF25x)",
+        "Asa de transporte integrada en el brazo"
+      ],
+      [
+        "OMAX M82ES",
+        "Deslizante 45°",
+        "Abbe 1.25 NA con iris",
+        "40x – 1000x (incluye WF20x)",
+        "Oculares 20x más utilizables, cabezal menos fluido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope B120C",
+      "badge": "Estándar de laboratorio",
+      "bestFor": "Estudiantes de biología, medicina, veterinaria y análisis de muestras teñidas",
+      "category": "Microscopio binocular compuesto",
+      "magnificationSpec": "40x – 2500x nominal (40x–1000x óptico útil con WF10x)",
+      "workingDistanceSpec": "0,13 mm (100x aceite) – 18 mm (4x)",
+      "priceRange": "230 – 280 € / $220 – $265",
+      "keySpecs": [
+        "Cabezal binocular Siedentopf inclinable 30° y giratorio 360°",
+        "Cuatro objetivos acromáticos DIN: 4x, 10x, 40x retráctil y 100x inmersión",
+        "Platina mecánica de doble capa (110x140 mm) con mandos coaxiales X-Y",
+        "Condensador Abbe 1.25 NA con diafragma iris y portafiltros"
+      ],
+      "pros": [
+        "Mecánica de enfoque coaxial grueso y fino muy precisa sin holguras",
+        "El cabezal Siedentopf mantiene el enfoque al ajustar la distancia interpupilar",
+        "Estándar DIN 160 mm compatible con objetivos plan-acromáticos futuros"
+      ],
+      "cons": [
+        "Los oculares WF25x incluidos generan aumento vacío a 2500x con poca luz",
+        "No trae asa de transporte integrada en el chasis ni puerto trinocular"
+      ],
+      "analysis": "El AmScope B120C lleva años siendo el punto de partida recomendado en facultades de ciencias y clínicas veterinarias que buscan un microscopio serio sin superar los 300 euros. Su mayor virtud frente a modelos escolares de plástico es la estabilidad del cuerpo metálico en forma de C y un sistema de enfoque coaxial con ajuste fino graduado, imprescindible cuando trabajas con el objetivo de 40x o con el de 100x en aceite de inmersión. Con los oculares WF10x de serie, la nitidez en 40x, 100x y 400x resulta limpia en el centro del campo, y el condensador Abbe 1.25 NA permite regular el cono de luz mediante el diafragma iris para ganar contraste en preparaciones sin teñir, como protozoos o sedimentos urinarios. Su punto débil es el marketing del 2500x: al montar los oculares WF25x sobre el objetivo 100x, la imagen se oscurece y pierde definición por difracción. Úsalos solo de forma puntual en 40x o 100x y deja los WF10x como configuración principal.",
+      "queryES": "AmScope B120C microscopio binocular",
+      "queryUS": "AmScope B120C binocular compound microscope"
+    },
+    {
+      "name": "Swift SW350B",
+      "badge": "Ergonomía portátil",
+      "bestFor": "Quien mueve el microscopio entre aulas o mesas y valora un asa integrada",
+      "category": "Microscopio binocular compuesto",
+      "magnificationSpec": "40x – 2500x nominal (óptico útil hasta 1000x)",
+      "workingDistanceSpec": "0,13 mm (100x aceite) – 18 mm (4x)",
+      "priceRange": "240 – 295 € / $230 – $275",
+      "keySpecs": [
+        "Cabezal Siedentopf giratorio 360° con ajuste interpupilar 48–75 mm",
+        "Asa metálica trasera integrada en la columna",
+        "Platina mecánica de doble capa con pinza de resorte",
+        "Iluminación LED transmitida con reóstato lateral"
+      ],
+      "pros": [
+        "Más cómodo y seguro de transportar gracias al asa del brazo",
+        "Rango interpupilar desde 48 mm apto para rostros más estrechos",
+        "Rendimiento óptico prácticamente idéntico al B120C"
+      ],
+      "cons": [
+        "Acabado de pintura algo más propenso a marcas si roza con aceite",
+        "Igual que el AmScope, los oculares 25x sobran a altos aumentos"
+      ],
+      "analysis": "El Swift SW350B compite cara a cara con el AmScope B120C y comparte arquitectura óptica acromática DIN de 160 mm. Sobre la platina, la resolución de bacterias teñidas con Gram a 1000x y el contraste del condensador Abbe son equivalentes en ambos equipos. La diferencia real está en el chasis: Swift incorpora un asa integrada en el brazo posterior y permite cerrar la distancia interpupilar hasta 48 mm (frente a los 53 mm mínimos del B120C), un detalle práctico si lo van a usar adolescentes o varias personas en un laboratorio compartido. Si el B120C está más caro o sin stock en Amazon, el SW350B ofrece exactamente el mismo nivel óptico con un extra de portabilidad.",
+      "queryES": "Swift SW350B microscopio binocular",
+      "queryUS": "Swift SW350B binocular compound microscope"
+    },
+    {
+      "name": "OMAX M82ES",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuestos ajustados que buscan platina mecánica y condensador Abbe",
+      "category": "Microscopio binocular compuesto",
+      "magnificationSpec": "40x – 2000x nominal (óptico útil hasta 1000x)",
+      "workingDistanceSpec": "0,13 mm (100x aceite) – 18 mm (4x)",
+      "priceRange": "195 – 245 € / $185 – $230",
+      "keySpecs": [
+        "Cabezal binocular deslizante inclinado a 45°",
+        "Objetivos acromáticos 4x, 10x, 40x y 100x inmersión",
+        "Oculares WF10x y WF20x incluidos",
+        "Condensador Abbe 1.25 NA con cremallera de altura"
+      ],
+      "pros": [
+        "Suele situarse entre 30 y 45 € por debajo del AmScope B120C",
+        "Los oculares WF20x son algo más luminosos que unos 25x",
+        "Platina mecánica robusta con topes de seguridad"
+      ],
+      "cons": [
+        "El cabezal deslizante a 45° exige reenfocar ligeramente al cambiar la separación ocular",
+        "Postura de cuello algo menos natural en sesiones largas que a 30°"
+      ],
+      "analysis": "El OMAX M82ES es la opción de entrada cuando quieres mantener los cuatro objetivos DIN y el condensador Abbe 1.25 NA reduciendo la inversión inicial. A diferencia del AmScope B120C, utiliza un cabezal binocular de tipo deslizante inclinado a 45 grados en lugar de un mecanismo Siedentopf a 30 grados. Esto significa que al abrir o cerrar los tubos para adaptarlos a tus ojos varía ligeramente la longitud del tubo óptico y tendrás que tocar el mando fino. Tampoco resulta tan relajado para el cuello tras dos horas de conteo celular. Aun así, en nitidez central a 400x y 1000x cumple con creces para prácticas escolares y análisis básicos.",
+      "queryES": "OMAX M82ES microscopio binocular",
+      "queryUS": "OMAX M82ES binocular microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cabezal-siedentopf-y-ergonomia",
+      "heading": "Por qué importa el cabezal Siedentopf del AmScope B120C",
+      "level": 2,
+      "paragraphs": [
+        "En microscopios binoculares económicos es habitual encontrar cabezales deslizantes planos donde separar los oculares acorta la distancia óptica. El AmScope B120C monta un cabezal Siedentopf inclinado a 30 grados: los tubos pivotan en arco manteniendo constante la longitud focal de 160 mm.",
+        "Además, incluye ajuste dióptrico en el ocular izquierdo. Si tienes distinta graduación en cada ojo, enfocas primero con el ojo derecho usando los mandos de la columna y luego giras el anillo del ocular izquierdo hasta igualar la nitidez. En sesiones de estudio de más de una hora, evitarás la fatiga visual típica de los monoculares."
+      ],
+      "bullets": [
+        "Inclinación de 30°: mantiene la espalda recta sobre una mesa estándar de 75 cm.",
+        "Rango interpupilar de 53 a 77 mm: válido para la mayoría de adultos.",
+        "Giro de 360°: permite compartir la observación con un compañero sin mover la base."
+      ]
+    },
+    {
+      "id": "realidad-400x-1000x-2500x",
+      "heading": "Rendimiento óptico real: 400x, 1000x en inmersión y la trampa del 2500x",
+      "level": 2,
+      "paragraphs": [
+        "La física óptica marca un límite claro llamado apertura numérica (NA). El objetivo 100x del AmScope B120C tiene una apertura de 1.25 NA cuando colocas una gota de aceite de inmersión entre el cubreobjetos y la lente frontal. Por regla general, el aumento máximo útil de un microscopio equivale a 1000 veces su apertura numérica: es decir, unos 1000x–1250x.",
+        "Con los oculares WF10x obtienes 40x, 100x, 400x y 1000x reales con buena resolución de glóbulos rojos, levaduras, esporas y bacterias teñidas. Al cambiar a los oculares WF25x para llegar a 2500x, simplemente agrandas una imagen que ya ha alcanzado el límite de difracción de la luz visible: verás el campo más oscuro y borroso sin ganar detalle nuevo."
+      ],
+      "callout": {
+        "label": "Uso obligatorio del aceite de inmersión",
+        "text": "Nunca uses el objetivo 100x en seco ni dejes restos de aceite en el objetivo 40x. Aplica una sola gota de aceite de tipo A o B sobre el cubreobjetos para 1000x y limpia la lente con papel óptico y alcohol isopropílico o xilol al terminar."
+      }
+    },
+    {
+      "id": "platina-mecanica-y-condensador-abbe",
+      "heading": "Platina mecánica 3D y control de contraste con el Abbe 1.25 NA",
+      "level": 2,
+      "paragraphs": [
+        "Mover un portaobjetos con los dedos a 400x es casi imposible porque un desplazamiento de medio milímetro saca la muestra del campo visual. La platina mecánica del B120C incorpora mandos coaxiales bajos en el lado derecho que mueven la pinza milímetro a milímetro en los ejes X e Y con escalas Vernier.",
+        "Justo debajo de la platina se aloja el condensador Abbe 1.25 NA con diafragma iris y cremallera de altura. Cerrar ligeramente el iris cuando observas muestras transparentes sin tinción (como agua de charca o epitelio bucal) aumenta de golpe el relieve y el contraste de las membranas."
+      ]
+    },
+    {
+      "id": "cuando-elegir-version-trinocular",
+      "heading": "¿Te conviene el B120C o deberías dar el salto a un trinocular?",
+      "level": 3,
+      "paragraphs": [
+        "El AmScope B120C es puramente visual: si quieres hacer fotos puntuales, tendrás que retirar un ocular y colocar una cámara USB ocular o un adaptador de móvil. Si planeas documentar muestras de forma diaria o proyectarlas en clase, te compensa pasar directamente a un microscopio trinocular con puerto dedicado como el Swift SW380T o el AmScope T490B."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿para quién es el AmScope B120C?",
+    "paragraphs": [
+      "El AmScope B120C es una apuesta segura si necesitas un microscopio biológico real para bachillerato avanzado, universidad, clínica veterinaria o microscopía amateur seria. Su combinación de cabezal Siedentopf, mecánica coaxial precisa y objetivos DIN estándar supera con claridad a cualquier equipo monocular o digital de juguete.",
+      "Solo te recomendamos mirar sus alternativas directas en dos escenarios: elige el Swift SW350B si necesitas transportarlo con frecuencia gracias a su asa trasera o si lo usarán personas con menor distancia interpupilar, o el OMAX M82ES si el presupuesto está muy ajustado y no te importa prescindir del cabezal Siedentopf."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El AmScope B120C sirve para ver monedas, placas electrónicas o insectos enteros?",
+      "answer": "No. Es un microscopio biológico compuesto de luz transmitida: la luz atraviesa muestras muy finas y translúcidas sobre un portaobjetos. Para objetos opacos como monedas, minerales o PCB necesitas un estereomicroscopio binocular de luz reflejada."
+    },
+    {
+      "question": "¿Se pueden comprar objetivos plan-acromáticos para mejorar el AmScope B120C?",
+      "answer": "Sí. Utiliza rosca RMS estándar y longitud de tubo de 160 mm (DIN), por lo que puedes sustituir el objetivo 40x o 100x por objetivos plan-acromáticos 160/0.17 si buscas un campo totalmente plano hasta los bordes."
+    },
+    {
+      "question": "¿Incluye aceite de inmersión y portaobjetos en la caja?",
+      "answer": "La mayoría de kits del B120C en Amazon incluyen un frasco pequeño de aceite de inmersión y filtro azul, aunque conviene revisar la ficha del vendedor por si el paquete base no trae portaobjetos ni cubreobjetos preparados."
+    },
+    {
+      "question": "¿Se puede usar en Europa a 220V-240V?",
+      "answer": "Sí, los modelos actuales utilizan un adaptador de corriente universal de 100–240V 50/60Hz. Si compras la versión estadounidense, solo necesitarás un adaptador físico de clavija plana a enchufe europeo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

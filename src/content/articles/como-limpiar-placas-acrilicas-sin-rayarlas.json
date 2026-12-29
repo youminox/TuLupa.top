@@ -1,0 +1,196 @@
+{
+  "id": 208,
+  "slug": "como-limpiar-placas-acrilicas-sin-rayarlas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Cómo Limpiar Lentes Acrílicas de Lupas sin Rayarlas ni Opacarlas",
+  "metaDescription": "Por qué el alcohol fuerte o el papel seco estropean el acrílico óptico y qué método con agua destilada y microfibra prolonga su claridad.",
+  "primaryKeyword": "limpiar lentes acrilicas lupa sin rayar",
+  "secondaryKeywords": [
+    "limpiar lentes acrilicas lupa sin rayar guia",
+    "limpiar lentes acrilicas lupa sin rayar explicacion",
+    "limpiar lentes acrilicas lupa sin rayar consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre limpiar lentes acrilicas lupa sin rayar con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1,5x – 5x (placas de diadema, viseras y lupas de lectura)",
+    "workingDistanceMm": "100 mm – 400 mm",
+    "lensType": "Polimetilmetacrilato (PMMA / acrílico óptico) o policarbonato",
+    "illumination": "Sensible a disolventes y microarañazos por luz rasante",
+    "outputOrMount": "Placas intercambiables de visera o lentes fijas sin marco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 1003,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las lentes acrílicas (PMMA) de las lupas de diadema y lectura son mucho más blandas que el vidrio y se dañan de forma irreversible con alcohol isopropílico puro, acetona o papel de cocina seco. Para limpiarlas sin rayarlas ni opacarlas, sopla primero el polvo suelto, humedece con agua tibia y una gota de jabón neutro, y seca dando toques suaves con microfibra óptica limpia.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de productos y materiales de limpieza con lentes acrílicas (PMMA) vs vidrio óptico",
+    "headers": [
+      "Producto / Material",
+      "Efecto en acrílico (PMMA)",
+      "Efecto en vidrio óptico",
+      "Veredicto para lupas acrílicas"
+    ],
+    "rows": [
+      [
+        "Agua tibia + gota de jabón neutro",
+        "Seguro, disuelve grasa sin atacar el polímero",
+        "Seguro",
+        "Método recomendado"
+      ],
+      [
+        "Spray limpiagafas sin alcohol",
+        "Seguro y antiestático si indica apto para plásticos",
+        "Seguro",
+        "Apto para uso rápido"
+      ],
+      [
+        "Alcohol isopropílico (>70%)",
+        "Provoca microfisuras internas (crazing) y velo blanco",
+        "Seguro (salvo cementos)",
+        "Prohibido en acrílico"
+      ],
+      [
+        "Acetona / Disolvente de flux",
+        "Derrite y opaca la superficie al instante",
+        "Seguro en cristal puro",
+        "Prohibido (destruye la placa)"
+      ],
+      [
+        "Papel de cocina o camiseta",
+        "Fibras de celulosa dura crean microarañazos circulares",
+        "Riesgo bajo si no hay polvo",
+        "Evitar siempre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Uso Diario Acrílico",
+      "bestFor": "Trabajos domésticos con placas acrílicas intercambiables que requieren cuidado suave",
+      "category": "Gafas lupa con placas acrílicas",
+      "magnificationSpec": "1,0x / 1,5x / 2,0x / 2,5x / 3,5x",
+      "workingDistanceSpec": "150 mm – 400 mm",
+      "priceRange": "18 – 26 € / $19 – $27",
+      "keySpecs": [
+        "5 placas acrílicas ligeras intercambiables con estuche",
+        "Tratamiento superficial básico sensible a disolventes",
+        "Batería recargable USB y luz LED frontal"
+      ],
+      "pros": [
+        "Muy ligeras sobre el puente nasal gracias al acrílico",
+        "Fáciles de reemplazar si una placa se daña"
+      ],
+      "cons": [
+        "Las placas se rayan si las limpias en seco con la camiseta o les cae alcohol"
+      ],
+      "analysis": "Las gafas-lupa como la YOCTOSUN LED usan placas de acrílico óptico para no pesar en la nariz. Mantenerlas transparentes durante años depende exclusivamente de evitar limpiezas en seco y guardarlas en su caja tras cada sesión.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN LED head magnifier rechargeable"
+    },
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Alternativa de Vidrio",
+      "bestFor": "Talleres de soldadura con flux y disolventes donde el acrílico sufre demasiado",
+      "category": "Visera con placa de vidrio óptico",
+      "magnificationSpec": "2,5x reales",
+      "workingDistanceSpec": "200 mm",
+      "priceRange": "45 – 62 € / $42 – $58",
+      "keySpecs": [
+        "Placa de vidrio óptico crown tallado resistente a arañazos",
+        "Inmune a vapores de flux, alcohol isopropílico y acetona",
+        "Diseño de visera abatible compatible con gafas"
+      ],
+      "pros": [
+        "Soporta limpiezas frecuentes con limpiacristales o alcohol sin opacarse",
+        "Claridad óptica superior"
+      ],
+      "cons": [
+        "Mayor peso y precio que las diademas de placas acrílicas"
+      ],
+      "analysis": "Si trabajas a diario soldando electrónica con flux y limpias placas con alcohol isopropílico, las lentes acrílicas acabarán veladas por las salpicaduras. En ese entorno compensa pasar a una visera con placa de vidrio como la Donegan OptiVISOR.",
+      "queryES": "Donegan OptiVISOR DA-5",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-opaca-y-raya-el-acrilico",
+      "heading": "Por qué el alcohol y el papel arruinan las lentes acrílicas",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de lupas de diadema, viseras económicas y lupas de página completa están fabricadas en **PMMA (polimetilmetacrilato)** o policarbonato óptico para mantener el peso bajo. A diferencia del vidrio mineral, el acrílico tiene una dureza superficial baja (alrededor de 2–3 en la escala de Mohs): basta una partícula microscópica de polvo silíceo arrastrada en seco con un pañuelo de papel para dejar una tela de araña de microarañazos.",
+        "Más grave aún es el ataque químico. Si aplicas **alcohol etílico, alcohol isopropílico de 99%, limpiacristales con amoniaco o acetona**, el disolvente penetra en las microtensiones del plástico y provoca un fenómeno llamado *crazing*: cientos de microfisuras internas que vuelven la lente lechosa y ya no se pueden pulir."
+      ]
+    },
+    {
+      "id": "metodo-paso-a-paso-para-limpiar-acrilico",
+      "heading": "Protocolo paso a paso para limpiar placas acrílicas sin dejar marcas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando veas huellas dactilares, grasa de la frente o salpicaduras sobre la placa de tu lupa, sigue siempre estos cuatro pasos en orden:"
+      ],
+      "bullets": [
+        "1. Sopla o barre el polvo seco: usa una pera de aire de fotografía o un pincel suave de pelo natural antes de tocar la lente con ningún paño.",
+        "2. Humedece con agua tibia y jabón neutro: prepara un bol con agua templada (o destilada si tu agua del grifo tiene mucha cal) y una sola gota de lavavajillas suave sin cremas hidratantes.",
+        "3. Lava con las yemas de los dedos limpias o aclara bajo un chorro suave sin frotar con fuerza.",
+        "4. Seca con bayeta de microfibra óptica limpia: apoya la microfibra dando toques suaves para absorber las gotas, o deslízala sin hacer presión circular."
+      ],
+      "callout": {
+        "label": "Regla de oro con la microfibra",
+        "text": "Una bayeta de microfibra que ha estado suelta encima de la mesa de taller acumula virutas de estaño, polvo mineral y serrín. Guárdala siempre dentro de una bolsa zip limpia y lávala de vez en cuando solo con agua y jabón, nunca con suavizante."
+      }
+    },
+    {
+      "id": "limpieza-rapida-sin-grifo-y-flux",
+      "heading": "Qué hacer si solo tienes spray limpiagafas o manchas de flux",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas limpiar la lupa rápido en el escritorio sin ir al fregadero, utiliza únicamente un **spray limpiagafas etiquetado expresamente como libre de alcohol y amoniaco** (los formulados para lentes orgánicas con tratamiento antirreflejante suelen ser seguros para PMMA).",
+        "En caso de que te haya saltado una gota de resina de soldadura (flux) sobre una lupa acrílica, no intentes quitarla con alcohol isopropílico. Empapa un bastoncillo con agua tibia jabonosa y ablanda el residuo con paciencia, o acepta el cambio de placa si el disolvente ya ha mordido el plástico."
+      ]
+    },
+    {
+      "id": "se-pueden-pulir-los-aranazos-en-acrilico",
+      "heading": "¿Se pueden pulir los arañazos si la lente ya está rayada?",
+      "level": 3,
+      "paragraphs": [
+        "En lentes ópticas de aumento no conviene usar pastas abrasivas caseras como bicarbonato o pasta de dientes. Aunque en faros de coche funcionan para quitar lo opaco, en una lupa de precisión alteran la curvatura asférica de la superficie y generan ondas que marean al mirar. Si una placa acrílica está muy rayada, lo más sano para tu vista es sustituirla por un recambio nuevo o cambiar a una visera de vidrio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar toallitas húmedas desechables para gafas en mi lupa acrílica?",
+      "answer": "Solo si el envase especifica claramente que no contienen alcohol ni disolventes. Muchas toallitas húmedas baratas llevan isopropanol y celulosa rígida, dos enemigos directos del acrílico óptico."
+    },
+    {
+      "question": "¿Por qué no debo usar suavizante al lavar el paño de microfibra?",
+      "answer": "El suavizante deja una película cerosa en las fibras del paño que, al pasarlo por la lente, crea ráfagas aceitosas difíciles de quitar y atrae más polvo."
+    },
+    {
+      "question": "¿Sirve el agua del grifo o es mejor agua destilada?",
+      "answer": "Para aclarar sirve el agua del grifo, pero si vives en una zona con agua muy dura (mucha cal), dar el último aclarado con agua destilada evita cercos blancos al secar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": 107,
+  "slug": "lente-barlow-07x-wd120-microscopio",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Lente Barlow 0.7x (WD120 mm): Análisis del Punto Dulce Ergonómico",
+  "metaDescription": "Por qué muchos técnicos prefieren la Barlow 0.7x (120 mm) frente a la 0.5x: mantiene una postura cómoda de cuello y aumenta el espacio libre para soldar.",
+  "primaryKeyword": "lente barlow 0.7x wd120",
+  "secondaryKeywords": [
+    "lente auxiliar 0.7x estereomicroscopio",
+    "wd120 microsoldadura",
+    "barlow 0.7x opiniones",
+    "mejor barlow ergonomia"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir lente barlow 0.7x wd120 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Lente Barlow 0.7x WD120 48mm",
+    "Lente Barlow 0.5x WD165 48mm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Factor 0.7x sobre el zoom del microscopio (ej. 7x-45x pasa a 4.9x-31.5x)",
+    "workingDistanceMm": "120 mm – 130 mm libres bajo el objetivo",
+    "lensType": "Lente auxiliar acromática roscada M48 x 0,75 mm",
+    "illumination": "Compatible con anillo LED estándar de 48 mm / 60 mm",
+    "outputOrMount": "Rosca macho M48 para cabezales trinoculares y binoculares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1488,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lente Barlow 0.7x (WD120 mm) es el accesorio más equilibrado para estereomicroscopios de microsoldadura porque amplía la distancia de trabajo desde los 100 mm de serie hasta unos 120–130 mm sin obligarte a subir tanto los oculares como ocurre con la 0.5x. Ganas espacio real para la pistola de aire caliente y el cautín manteniendo una postura de cuello saludable.",
+  "comparisonTable": {
+    "caption": "Comparativa óptica y ergonómica entre objetivo de serie, Barlow 0.7x y Barlow 0.5x",
+    "headers": [
+      "Configuración óptica",
+      "Aumento resultante (base 7x–45x)",
+      "Distancia de trabajo (WD)",
+      "Postura de oculares",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Sin Barlow (1.0x serie)",
+        "7x – 45x",
+        "100 mm",
+        "Baja / natural",
+        "Inspección SMD, biología, relojería sin aire caliente"
+      ],
+      [
+        "Barlow 0.7x WD120",
+        "4.9x – 31.5x",
+        "120 – 130 mm",
+        "Media (muy cómoda)",
+        "Microsoldadura diaria con cautín y tobera de aire"
+      ],
+      [
+        "Barlow 0.5x WD165",
+        "3.5x – 22.5x",
+        "165 – 175 mm",
+        "Muy alta (exige silla baja)",
+        "Placas grandes, reballing con pistola ancha o tallado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lente Barlow 0.7x WD120 48mm (AmScope / OMAX / Relife)",
+      "badge": "Equilibrio Ergonómico",
+      "bestFor": "Técnicos de microsoldadura que buscan espacio para cautín sin encorvar el cuello",
+      "category": "Lente auxiliar estereomicroscopio M48",
+      "magnificationSpec": "Factor 0.7x (reduce aumento un 30%)",
+      "workingDistanceSpec": "120 mm de distancia de trabajo",
+      "priceRange": "28 – 45 € / $30 – $49",
+      "keySpecs": [
+        "Rosca estándar M48 x 0,75 mm compatible con AmScope, Swift, Relife y Eakins",
+        "Cuerpo metálico anodizado en negro con vidrio óptico multicapa",
+        "Eleva la distancia libre de 100 mm a ~125 mm reales"
+      ],
+      "pros": [
+        "Mantiene los oculares a una altura cómoda para jornadas de 8 horas",
+        "Conserva un aumento máximo de ~31.5x, suficiente para BGA y pads 0201",
+        "Amplía el campo visual un 43 % respecto al objetivo sin lente"
+      ],
+      "cons": [
+        "Reduce ligeramente la luminosidad si tu anillo LED es muy flojo",
+        "Debe comprobarse que la rosca del microscopio sea M48 (algunos usan M42 o M50)"
+      ],
+      "analysis": "La Barlow 0.7x WD120 es la lente preferida en talleres de reparación de móviles y portátiles donde se pasan horas frente al estereomicroscopio. Frente a los 100 mm escasos del objetivo de serie, esos 20 a 25 mm extra marcan la diferencia entre quemar el anillo de plástico con la tobera de aire caliente o trabajar holgado con el cautín en ángulo. Lo mejor frente a la 0.5x es la ergonomía: al no tener que subir el cabezal 6,5 cm adicionales, tus ojos siguen alineados con los oculares sin elevar los hombros ni bajar el asiento al mínimo. Además, mantener 31.5x de aumento máximo sigue siendo más que suficiente para soldar puentes en conectores FPC o líneas de 0,1 mm.",
+      "queryES": "lente barlow 0.7x 48mm microscopio WD120",
+      "queryUS": "0.7x barlow lens 48mm stereo microscope WD120"
+    },
+    {
+      "name": "Lente Barlow 0.5x WD165 48mm",
+      "badge": "Máxima Altura Libre",
+      "bestFor": "Quien necesita 16,5 cm libres bajo el cabezal para placas madre o grabados",
+      "category": "Lente auxiliar estereomicroscopio M48",
+      "magnificationSpec": "Factor 0.5x (reduce aumento a la mitad)",
+      "workingDistanceSpec": "165 mm de distancia de trabajo",
+      "priceRange": "25 – 42 € / $28 – $45",
+      "keySpecs": [
+        "Rosca M48 x 0,75 mm universal para cabezales trinocular 7x–45x",
+        "Duplica el campo de visión horizontal en la base",
+        "Permite manipular boquillas grandes de aire caliente sin rozar el LED"
+      ],
+      "pros": [
+        "Espacio libre enorme para herramientas verticales o placas altas",
+        "Ideal para revisar áreas amplias de una placa base de un vistazo"
+      ],
+      "cons": [
+        "Obliga a subir tanto la columna que puede resultar incómoda en mesas estándar",
+        "El zoom máximo cae a 22.5x, algo justo para microcomponentes 01005"
+      ],
+      "analysis": "La Barlow 0.5x WD165 es la más vendida por defecto en kits de microsoldadura, pero muchos técnicos la cambian por la 0.7x tras probarla unas semanas. Sus 165 mm de distancia de trabajo ofrecen un hueco formidable para trabajar con pistola de aire caliente en vertical, aunque a costa de elevar el cabezal casi 7 cm por encima de su altura normal. Si eres alto o tienes una mesa de trabajo estándar, eso obliga a estirar el cuello hacia arriba o bajar mucho la silla. Sigue siendo la mejor opción para grabadores de joyería, paleontología o placas muy voluminosas, pero menos equilibrada para electrónica fina prolongada.",
+      "queryES": "lente barlow 0.5x 48mm microscopio WD165",
+      "queryUS": "0.5x barlow lens 48mm stereo microscope WD165"
+    },
+    {
+      "name": "AmScope SM07X Barlow 0.7x (o equivalente 0.7x con filtro)",
+      "badge": "Óptica Calibrada",
+      "bestFor": "Estereomicroscopios AmScope serie SM / ZM y clones compatibles M48",
+      "category": "Lente auxiliar de marca óptica",
+      "magnificationSpec": "Factor 0.7x",
+      "workingDistanceSpec": "120 mm",
+      "priceRange": "45 – 65 € / $49 – $69",
+      "keySpecs": [
+        "Vidrio óptico de baja dispersión con tratamiento antirreflejos",
+        "Rosca de precisión M48 x 0,75 mm sin holguras",
+        "Mantiene el anillo LED en su misma posición inferior"
+      ],
+      "pros": [
+        "Mejor control de reflejos internos bajo anillos LED potentes",
+        "Acabado mecánico de rosca muy suave"
+      ],
+      "cons": [
+        "Cuesta casi el doble que las lentes Barlow OEM genéricas"
+      ],
+      "analysis": "Si ya invertiste en un estereomicroscopio AmScope de gama SM o ZM y notas pérdida de contraste con lentes Barlow sin marca, la versión original de AmScope ofrece un mejor recubrimiento antirreflejos y un centrado de vidrio más estricto. No cambia las leyes físicas de la distancia de trabajo (sigue siendo WD120 mm), pero evita velos blanquecinos cuando trabajas con placas de cobre muy reflectantes y luz LED al máximo.",
+      "queryES": "AmScope 0.7x barlow lens microscopio",
+      "queryUS": "AmScope SM07X 0.7x barlow lens 48mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-07x-supera-05x-ergonomia",
+      "heading": "El problema ergonómico oculto de la Barlow 0.5x frente a la 0.7x",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo compra primero la lente Barlow 0.5x pensando que más distancia libre siempre es mejor. Sin embargo, en un estereomicroscopio 7x–45x estándar, pasar de 100 mm a 165 mm significa elevar todo el cabezal óptico 6,5 centímetros más arriba respecto a la mesa.",
+        "Cuando subes el cabezal 6,5 cm, los oculares también suben 6,5 cm. Si tu mesa tiene los habituales 75 cm de altura, acabas estirando la columna cervical o trabajando con la silla bajada al mínimo y los codos en ángulo forzado. La Barlow 0.7x WD120 solo añade 2 a 2,5 cm de altura extra: lo justo para que el cautín y la tobera entren sin chocar con el anillo LED, pero conservando los oculares a la altura natural de tus ojos."
+      ],
+      "bullets": [
+        "Ganancia real de altura sobre 1.0x: +20 a +25 mm (suficiente para soldar cómodo).",
+        "Campo visual ampliado: ves un 43 % más de superficie de placa sin mover el PCB.",
+        "Aumento máximo conservado: 31.5x frente a los 22.5x escasos de la 0.5x."
+      ]
+    },
+    {
+      "id": "compatibilidad-rosca-m48",
+      "heading": "Cómo comprobar si tu microscopio usa rosca M48 antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los estereomicroscopios trinoculares modernos tipo Greenough (AmScope SM, Swift, Relife, Mechanic, Eakins o Kaisi) utilizan una rosca interna de 48 mm con paso 0,75 mm (M48 x 0,75) en la parte inferior del cabezal.",
+        "No obstante, existen modelos económicos con rosca M42 o cabezales antiguos con rosca de 50 mm. Antes de pedir tu Barlow 0.7x, mide con un calibre el diámetro interior de la rosca donde va sujeto el anillo LED o revisa el manual del cabezal. Si ya usas un anillo LED que se fija por tornillos laterales alrededor del barrilete, comprueba también que el anillo pueda acoplarse al diámetro exterior de la nueva lente."
+      ],
+      "callout": {
+        "label": "Protege tu Barlow del flux",
+        "text": "Una ventaja colateral de montar una Barlow 0.7x es que actúa como escudo frente al humo del flux y las salpicaduras de estaño, protegiendo el objetivo principal del microscopio. Límpiala con alcohol isopropílico suave solo cuando notes neblina."
+      }
+    },
+    {
+      "id": "impacto-en-luminosidad-y-enfoque",
+      "heading": "¿Se pierde luz o nitidez al poner una Barlow 0.7x?",
+      "level": 3,
+      "paragraphs": [
+        "Cualquier cristal adicional entre la muestra y el objetivo absorbe un pequeño porcentaje de luz (alrededor del 3 % al 5 % en lentes con buen tratamiento) y aleja el foco 20 mm, reduciendo ligeramente la intensidad que llega desde el anillo LED. En la práctica, si trabajas con un anillo LED de 144 diodos o una luz polarizada moderna, apenas tendrás que subir un 10 % el potenciómetro para compensarlo."
+      ]
+    },
+    {
+      "id": "cuando-elegir-07x-vs-05x-vs-10x",
+      "heading": "Guía rápida: 1.0x (sin lente), 0.7x o 0.5x según tu trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Mantén el objetivo de serie (1.0x, WD100 mm) si solo haces inspección visual, entomología, gemología o soldaduras muy pequeñas donde apenas usas pistola de aire. Pasa a la Barlow 0.7x (WD120 mm) si reparas móviles, portátiles o consolas a diario y necesitas espacio real sin destrozarte las cervicales.",
+        "Reserva la Barlow 0.5x (WD165 mm) exclusivamente para trabajos con herramientas muy altas (grabado de anillos con buril, placas de servidor muy voluminosas) o si eres de estatura baja y prefieres tener el cabezal elevado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: la mejora más rentable para tu estereomicroscopio",
+    "paragraphs": [
+      "Por unos 30 a 45 euros, la lente Barlow 0.7x WD120 es probablemente la actualización con mejor retorno de inversión para cualquier técnico de microsoldadura. Soluciona la estrechez de los 100 mm originales sin caer en la pérdida de aumento ni en la altura incómoda de la 0.5x.",
+      "Antes de añadirla al carrito en Amazon, confirma dos detalles sencillos: que tu cabezal tenga rosca M48 x 0,75 mm y que tu soporte de columna tenga margen de sobra para subir el cabezal 2,5 cm adicionales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La lente Barlow 0.7x sirve para cualquier microscopio?",
+      "answer": "Sirve para estereomicroscopios binoculares o trinoculares con rosca inferior M48 x 0,75 mm (la mayoría de AmScope, Relife, Mechanic, Eakins y Swift). No sirve para microscopios biológicos de torreta ni para microscopios digitales USB baratos."
+    },
+    {
+      "question": "¿Puedo usar un cristal protector UV junto con la Barlow 0.7x?",
+      "answer": "Sí, muchas Barlow 0.7x incluyen rosca frontal M48 para añadir un cristal transparente de protección contra el humo del flux sin afectar a la distancia de trabajo."
+    },
+    {
+      "question": "¿Cuántos centímetros reales deja libres la WD120?",
+      "answer": "Entre 120 y 130 mm desde la parte inferior de la lente hasta la placa enfocada, dependiendo de si tienes montado un anillo LED debajo del barrilete."
+    },
+    {
+      "question": "¿Pierde mucho aumento respecto a no llevar lente?",
+      "answer": "Multiplica tu rango por 0.7. Un cabezal típico de 7x–45x pasa a ofrecer 4.9x–31.5x, conservando más que suficiente zoom para componentes 0201 y pistas finas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

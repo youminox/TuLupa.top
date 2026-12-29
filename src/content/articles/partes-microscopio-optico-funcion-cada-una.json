@@ -1,0 +1,197 @@
+{
+  "id": 92,
+  "slug": "partes-microscopio-optico-funcion-cada-una",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "Partes de un Microscopio Óptico y Función Exacta de Cada Pieza",
+  "metaDescription": "Recorrido técnico desde el ocular y revólver de objetivos hasta el condensador Abbe, diafragma iris y tornillos macrométrico y micrométrico.",
+  "primaryKeyword": "partes del microscopio optico y sus funciones",
+  "secondaryKeywords": [
+    "partes del microscopio optico y sus funciones guia",
+    "partes del microscopio optico y sus funciones explicacion",
+    "partes del microscopio optico y sus funciones consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre partes del microscopio optico y sus funciones con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope M150C-I",
+    "Bresser Junior Biolux SEL"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "40x – 1000x (oculares 10x/25x × objetivos 4x/10x/40x)",
+    "workingDistanceMm": "0,15 mm (40x/100x) a 18 mm (4x)",
+    "lensType": "Sistema óptico compuesto acromático DIN 160 mm",
+    "illumination": "Luz LED transmitida inferior con condensador y diafragma",
+    "outputOrMount": "Cabezal monocular/binocular con tubos estándar 23,2 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1127,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un microscopio óptico compuesto se divide en dos sistemas coordinados: el sistema óptico (oculares, objetivos en el revólver y condensador con diafragma iris) que forma y amplía la imagen, y el sistema mecánico (brazo, platina con carro XY y tornillos macrométrico y micrométrico) que sostiene la muestra y controla el enfoque a escala micrométrica. Entender qué hace el diafragma iris y cuándo cambiar del tornillo macrométrico al micrométrico evita romper portaobjetos y mejora el contraste de forma inmediata.",
+  "comparisonTable": {
+    "caption": "Componentes principales del microscopio óptico compuesto y su función exacta",
+    "headers": [
+      "Pieza",
+      "Sistema",
+      "Función óptica o mecánica",
+      "Detalle clave de uso"
+    ],
+    "rows": [
+      [
+        "Ocular (10x / 25x)",
+        "Óptico",
+        "Amplía la imagen real generada por el objetivo",
+        "Tubo estándar de 23,2 mm; incluye puntero o dioptría"
+      ],
+      [
+        "Objetivos (4x, 10x, 40x, 100x)",
+        "Óptico",
+        "Recogen luz de la muestra y dan el aumento primario",
+        "El 40x y 100x llevan resorte retráctil de seguridad"
+      ],
+      [
+        "Condensador Abbe + Diafragma",
+        "Óptico / Luz",
+        "Concentra y regula el cono de luz bajo la muestra",
+        "Cerrar el iris sube el contraste pero baja resolución"
+      ],
+      [
+        "Tornillo macrométrico",
+        "Mecánico",
+        "Desplazamiento rápido de la platina para buscar foco",
+        "Usar solo con el objetivo de menor aumento (4x)"
+      ],
+      [
+        "Tornillo micrométrico",
+        "Mecánico",
+        "Ajuste fino de enfoque (escala de micras)",
+        "Imprescindible en objetivos 40x y 100x"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope M150C-I",
+      "badge": "Estándar Académico",
+      "bestFor": "Estudiantes y uso doméstico serio que buscan chasis metálico y enfoque coaxial fino/grueso",
+      "category": "Microscopio óptico monocular compuesto",
+      "magnificationSpec": "40x – 1000x (oculares WF10x, WF25x + objetivos 4x, 10x, 40x)",
+      "workingDistanceSpec": "Estándar DIN para portaobjetos 1–1,2 mm",
+      "priceRange": "115 – 145 € / $105 – $135",
+      "keySpecs": [
+        "Estructura íntegra de metal con cabezal giratorio 360°",
+        "Tornillos macrométrico y micrométrico separados/coaxiales precisos",
+        "Condensador de lente única con diafragma de disco de 5 aperturas"
+      ],
+      "pros": [
+        "Mecánica metálica sin holguras al enfocar a 400x",
+        "Lentes de vidrio acromáticas reales con estándar DIN reemplazable"
+      ],
+      "cons": [
+        "Platina sencilla con pinzas (sin carro mecánico XY micrométrico de serie)"
+      ],
+      "analysis": "El AmScope M150C-I es el ejemplo clásico de microscopio óptico bien construido para aprender anatomía instrumental: todas sus piezas responden al estándar DIN real, permitiendo ver células, tejidos y protozoos sin sufrir las vibraciones de los modelos plásticos de juguete.",
+      "queryES": "AmScope M150C-I microscopio optico",
+      "queryUS": "AmScope M150C-I compound microscope"
+    },
+    {
+      "name": "Bresser Junior Biolux SEL",
+      "badge": "Kit Completo Escolar",
+      "bestFor": "Iniciación juvenil con maletín, muestras preparadas y adaptador para smartphone",
+      "category": "Microscopio biológico escolar",
+      "magnificationSpec": "40x – 1600x (con lente Barlow 2x en ocular)",
+      "workingDistanceSpec": "Luz transmitida e incidente dual",
+      "priceRange": "85 – 115 € / $90 – $120",
+      "keySpecs": [
+        "Doble iluminación LED (inferior para portaobjetos y superior para objetos opacos)",
+        "Rueda de filtros de color bajo la platina",
+        "Incluye maletín rígido, soporte móvil y juego de herramientas"
+      ],
+      "pros": [
+        "Listo para empezar desde el primer minuto con muestras incluidas",
+        "La luz superior permite mirar también monedas o insectos a 40x"
+      ],
+      "cons": [
+        "Carece de tornillo micrométrico independiente de alta precisión"
+      ],
+      "analysis": "El Bresser Junior Biolux SEL simplifica algunas partes del microscopio tradicional (sustituye el condensador Abbe por una rueda de filtros y prescinde de micrométrico coaxial) a cambio de incluir doble iluminación y accesorios para iniciarse en casa.",
+      "queryES": "Bresser Junior Biolux SEL microscopio",
+      "queryUS": "Bresser Junior Biolux SEL microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistema-optico-ocular-y-objetivos",
+      "heading": "El sistema óptico: oculares, tubo y revólver de objetivos",
+      "level": 2,
+      "paragraphs": [
+        "La luz recorre el microscopio de abajo arriba. Primero atraviesa la muestra en el portaobjetos y entra en el objetivo, que es la pieza más cara y determinante del equipo. Los objetivos van montados en una pieza giratoria llamada revólver portaobjetivos y llevan un código de colores estándar: rojo (4x), amarillo (10x), azul (40x) y blanco/negro (100x de inmersión en aceite).",
+        "La imagen invertida sube por el tubo hasta el ocular (habitualmente 10x), que la amplía para tu ojo. El aumento total es el producto de ambos: objetivo 40x por ocular 10x da 400x reales. Aunque muchos kits añaden oculares 25x para anunciar \"1000x\", por encima de 1000x sin inmersión en aceite solo se obtiene aumento vacío (más grande pero borroso)."
+      ],
+      "bullets": [
+        "4x (rojo): exploración inicial y enfoque rápido.",
+        "10x (amarillo): ideal para tejidos vegetales, polen y protozoos grandes.",
+        "40x (azul): células humanas, levaduras y algas; requiere cubreobjetos.",
+        "100x (blanco): bacterias; exige gota de aceite de inmersión."
+      ]
+    },
+    {
+      "id": "condensador-y-diafragma-iris",
+      "heading": "Condensador Abbe y diafragma iris: los grandes olvidados",
+      "level": 2,
+      "paragraphs": [
+        "Debajo de la platina se encuentra el condensador (en equipos avanzados un condensador Abbe con tornillo de altura, y en modelos básicos una lente fija con rueda de agujeros). Su misión es concentrar los rayos de la lámpara LED inferior en un cono uniforme que ilumine justo la zona que mira el objetivo.",
+        "Integrado en el condensador está el diafragma iris (una palanquita lateral que abre o cierra el paso de luz). Mucha gente lo deja abierto al 100 % y se queja de que las células transparentes no se ven. Si cierras parcialmente el diafragma iris, aumentas el contraste y la profundidad de campo, revelando núcleos y membranas sin teñir la muestra."
+      ],
+      "callout": {
+        "label": "Equilibrio del diafragma iris",
+        "text": "No cierres el diafragma por completo para ganar contraste: si lo cierras demasiado aparecen anillos de difracción y pierdes nitidez en detalles finos. Ajústalo hasta cubrir aproximadamente el 70–80 % del cono del objetivo."
+      }
+    },
+    {
+      "id": "sistema-mecanico-macrometrico-micrometrico",
+      "heading": "Sistema mecánico: platina XY y tornillos macrométrico y micrométrico",
+      "level": 2,
+      "paragraphs": [
+        "El brazo metálico soporta todo el cabezal y sirve de asa segura para transportar el microscopio (nunca lo cojas por el tubo del ocular). Sobre él se fija la platina, la mesa perforada donde descansa el portaobjetos. En microscopios de estudio serio, la platina incorpora un carro mecánico con dos mandos coaxiales (ejes X e Y) que mueven la muestra con suavidad sin tener que empujar el cristal con los dedos.",
+        "En los laterales de la base están los mandos de enfoque. El tornillo macrométrico (rueda grande) sube y baja la platina varios milímetros por vuelta y solo debe usarse con el objetivo 4x. Una vez enfocada la muestra, cambia a 10x o 40x y usa exclusivamente el tornillo micrométrico (rueda pequeña): a 400x la distancia entre el objetivo y el cristal es menor de medio milímetro, y girar el macrométrico sin mirar puede estallar el cubreobjetos."
+      ]
+    },
+    {
+      "id": "fuente-de-iluminacion",
+      "heading": "Fuente de iluminación y reóstato de intensidad",
+      "level": 3,
+      "paragraphs": [
+        "En la base descansa la fuente de luz, hoy casi siempre un LED blanco frío o neutro de bajo consumo alimentado por red o pilas, acompañado de una rueda lateral (reóstato) para regular la intensidad. Regular la luz desde el reóstato —y no cerrando el diafragma— es la forma correcta de evitar deslumbramientos cuando pasas de objetivos de alto aumento a objetivos de 4x."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre tornillo macrométrico y micrométrico?",
+      "answer": "El macrométrico realiza movimientos amplios y rápidos de la platina para localizar la muestra con el objetivo 4x. El micrométrico desplaza la platina unas pocas micras por giro y sirve para afinar el enfoque en objetivos de 40x y 100x sin riesgo de chocar contra el cristal."
+    },
+    {
+      "question": "¿Para qué sirve el resorte en los objetivos de 40x y 100x?",
+      "answer": "Es un muelle retráctil de seguridad: si al enfocar subes demasiado la platina y tocas el portaobjetos, la punta del objetivo se retrae hacia dentro para amortiguar el golpe y evitar rayar la lente frontal."
+    },
+    {
+      "question": "¿Por qué no veo nada cuando pongo el objetivo de 100x en seco?",
+      "answer": "El objetivo de 100x está calculado ópticamente para trabajar con aceite de inmersión entre la lente y el cubreobjetos. Sin aceite, la refracción en el aire dispersa la luz y la imagen queda oscura y borrosa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

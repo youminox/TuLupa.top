@@ -1,0 +1,203 @@
+{
+  "id": 144,
+  "slug": "como-elegir-placa-donegan-optivisor-segun-oficio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Cómo Elegir Placa Donegan OptiVISOR (DA-3 a DA-10) por Oficio",
+  "metaDescription": "Guía práctica según tu actividad: joyería, engaste, relojería, modelismo, electrónica SMD, grabado o costura con medidas reales en centímetros.",
+  "primaryKeyword": "que placa donegan optivisor comprar",
+  "secondaryKeywords": [
+    "que placa donegan optivisor comprar guia",
+    "que placa donegan optivisor comprar explicacion",
+    "que placa donegan optivisor comprar consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre que placa donegan optivisor comprar con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1.5x (DA-2) hasta 3.5x (DA-10) en vidrio óptico",
+    "workingDistanceMm": "100 mm (DA-10) hasta 500 mm (DA-2)",
+    "lensType": "Placas prismáticas binoculares intercambiables de vidrio óptico",
+    "illumination": "Luz de taller o módulo LED accesorio Quasar / VisorLIGHT",
+    "outputOrMount": "Visera de diadema ajustable manos libres sobre gafas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1073,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir placa Donegan OptiVISOR cruza aumento y distancia focal en centímetros: la DA-5 (2.5x a 20 cm) es la más versátil para joyería, modelismo y electrónica; la DA-3 (1.75x a 35 cm) y DA-4 (2x a 25 cm) destacan en costura, pintura y soldadura; y la DA-7 (2.75x a 15 cm) o DA-10 (3.5x a 10 cm) en engaste y relojería.",
+  "comparisonTable": {
+    "caption": "Tabla oficial de placas Donegan OptiVISOR: aumento, distancia focal y oficios recomendados",
+    "headers": [
+      "Placa",
+      "Aumento",
+      "Distancia focal",
+      "Oficios recomendados"
+    ],
+    "rows": [
+      [
+        "DA-2 (5 dioptrías)",
+        "1.5x",
+        "50 cm (20\")",
+        "Lectura de partituras, pintura en lienzo, carpintería fina"
+      ],
+      [
+        "DA-3 (7 dioptrías)",
+        "1.75x",
+        "35 cm (14\")",
+        "Costura, bordado, aerografía, soldadura estándar con espacio"
+      ],
+      [
+        "DA-4 (8 dioptrías)",
+        "2.0x",
+        "25 cm (10\")",
+        "Pintura de miniaturas, talla en madera, electrónica pasante"
+      ],
+      [
+        "DA-5 (10 dioptrías)",
+        "2.5x",
+        "20 cm (8\")",
+        "Joyería general, modelismo detallado, SMD, afilado y odontología"
+      ],
+      [
+        "DA-7 (11 dioptrías)",
+        "2.75x",
+        "15 cm (6\")",
+        "Engaste de gemas, relojería de pulsera, grabado fino con buril"
+      ],
+      [
+        "DA-10 (14 dioptrías)",
+        "3.5x",
+        "10 cm (4\")",
+        "Microengaste, inspección de espirales de reloj, SMD 0402"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "La Más Polivalente",
+      "bestFor": "Joyería, modelismo, electrónica y trabajos diarios a 20 cm de los ojos",
+      "category": "Visera binocular de vidrio óptico",
+      "magnificationSpec": "2.5x (placa DA-5 de 10 dioptrías)",
+      "workingDistanceSpec": "20 cm (8 pulgadas)",
+      "priceRange": "55 – 75 € / $45 – $62",
+      "keySpecs": [
+        "Lentes prismáticas de vidrio óptico tallado (no acrílico)",
+        "Diadema acolchada con banda de cuero genuino y ajuste rápido",
+        "Visera abatible que se levanta sin quitarse la diadema"
+      ],
+      "pros": [
+        "Claridad y ausencia de fatiga visual muy superiores a lupas de plástico",
+        "Placas intercambiables con dos pasadores en segundos"
+      ],
+      "cons": [
+        "No incluye luz LED de serie (se compra aparte o se usa flexo de mesa)"
+      ],
+      "analysis": "El Donegan OptiVISOR con placa DA-5 es el modelo más vendido en talleres profesionales porque sus 20 cm de distancia de trabajo permiten manejar limas, pinceles, pinzas o un cautín sin golpear la visera ni encorvar en exceso la espalda. Su vidrio óptico prismático alinea ambos ojos de forma natural, evitando el dolor de cabeza típico de las lupas económicas.",
+      "queryES": "Donegan OptiVISOR DA-5",
+      "queryUS": "Donegan OptiVISOR DA-5"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Pack Económico con Luz",
+      "bestFor": "Aficionados que quieren probar varios aumentos (1x a 3.5x) con luz LED incluida",
+      "category": "Gafa-visera LED con 5 lentes",
+      "magnificationSpec": "1.0x, 1.5x, 2.0x, 2.5x, 3.5x",
+      "workingDistanceSpec": "10 cm – 35 cm según lente",
+      "priceRange": "20 – 28 € / $18 – $25",
+      "keySpecs": [
+        "Incluye 5 lentes acrílicas intercambiables en estuche",
+        "Luz LED frontal recargable por USB con dos intensidades",
+        "Patillas intercambiables por cinta elástica"
+      ],
+      "pros": [
+        "Precio muy bajo para experimentar qué aumento encaja con tu oficio",
+        "Luz LED integrada muy práctica en lugares poco iluminados"
+      ],
+      "cons": [
+        "Lentes acrílicas más propensas a rayarse y con menor nitidez que Donegan"
+      ],
+      "analysis": "Si no tienes claro qué distancia focal te resulta cómoda antes de invertir en un Donegan OptiVISOR de vidrio, una visera económica como la YOCTOSUN permite probar desde 1.5x hasta 3.5x por menos de 25 euros. Eso sí, en cuanto trabajes varias horas seguidas notarás por qué los profesionales acaban pasando al vidrio óptico de Donegan.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN LED headband magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-aumento-vs-distancia",
+      "heading": "La regla de oro: a más aumento, más cerca te obliga a trabajar",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar una placa Donegan OptiVISOR es elegir la DA-10 (3.5x) pensando que \"cuanto más aumente, mejor\". En las placas prismáticas de vidrio, el aumento y la distancia focal están ligados físicamente: cada paso extra de ampliación te acerca varios centímetros hacia la pieza.",
+        "Con una DA-10 enfocas a apenas 10 centímetros de tu cara. Eso funciona bien si estás engastando una piedra diminuta con las manos apoyadas en la astillera de joyero, pero es inviable si manejas un soldador caliente (riesgo de quemarte o respirar humo de flux) o si pintas una maqueta con pinceles largos."
+      ],
+      "bullets": [
+        "Mide con una regla la distancia real entre tus ojos y tus manos en tu postura cómoda de trabajo.",
+        "Si trabajas a 30–35 cm: elige DA-3 (1.75x).",
+        "Si trabajas a 20–25 cm: elige DA-4 (2.0x) o DA-5 (2.5x).",
+        "Si trabajas a 10–15 cm con apoyo de muñecas: elige DA-7 (2.75x) o DA-10 (3.5x)."
+      ]
+    },
+    {
+      "id": "recomendacion-por-oficio",
+      "heading": "Qué placa Donegan elegir según tu oficio concreto",
+      "level": 2,
+      "paragraphs": [
+        "En costura, punto de cruz y bordado, necesitas ver un área amplia del bastidor y mover agujas largas sin chocar con la visera; la placa DA-3 (1.75x a 35 cm) o la DA-4 (2.0x a 25 cm) son las más descansadas. Lo mismo aplica a la pintura de miniaturas de wargames donde el pincel y la paleta requieren espacio.",
+        "En joyería, reparación de placas electrónicas SMD, odontología y modelismo naval de alta precisión, la DA-5 (2.5x a 20 cm) es el estándar indiscutible. Solo en relojería mecánica, microengaste con microscopio o grabado con buril bajo apoyo firme merece la pena dar el salto a la DA-7 (2.75x a 15 cm) o a la DA-10 (3.5x a 10 cm)."
+      ],
+      "callout": {
+        "label": "El truco de la lente accesoria OptiLOUPE",
+        "text": "Si compras un OptiVISOR con placa DA-4 o DA-5 para tener buena distancia habitual, puedes acoplar lateralmente la pequeña lupa abatible Donegan OptiLOUPE (2.5x adicionales sobre un ojo). Cuando necesites revisar una soldadura o una uña de engaste puntual, la bajas un segundo y vuelves a subirla."
+      }
+    },
+    {
+      "id": "compatibilidad-con-gafas-y-dioptrias",
+      "heading": "¿Se puede usar el OptiVISOR con gafas graduadas?",
+      "level": 2,
+      "paragraphs": [
+        "Sí. La visera del Donegan OptiVISOR está diseñada con suficiente profundidad frontal para bajarla cómodamente por encima de gafas de lectura, progresivas o de protección de taller sin rozar las monturas.",
+        "Ten en cuenta un detalle óptico importante: las distancias focales oficiales de la tabla (20 cm para DA-5, 25 cm para DA-4) están calculadas para vista emétrope o usando tu corrección habitual de lectura/lejos. Si te quitas tus gafas de presbicia, la distancia focal efectiva cambiará ligeramente según tus dioptrías."
+      ]
+    },
+    {
+      "id": "vidrio-optico-donegan-vs-acrilico",
+      "heading": "Por qué las placas de vidrio Donegan cansan menos la vista",
+      "level": 3,
+      "paragraphs": [
+        "A diferencia de las lupas de diadema baratas con láminas acrílicas rectas, las placas Donegan originales (modelos DA) están talladas en vidrio óptico prismático que converge suavemente la línea de visión de ambos ojos hacia el mismo punto focal. Esto elimina el esfuerzo muscular de bizquear a corta distancia y mantiene la transparencia intacta aunque trabajes cerca de disolventes o virutas metálicas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden comprar placas sueltas de Donegan e intercambiarlas en la misma visera?",
+      "answer": "Sí. La estructura de diadema del OptiVISOR es idéntica para todas las graduaciones: basta retirar dos pequeños pasadores plásticos laterales para cambiar en segundos una placa DA-3 por una DA-5 o DA-7."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre las placas DA y las LP de Donegan?",
+      "answer": "Las placas DA (Dual-Plate) son las originales de vidrio óptico tallado y pulido de máxima claridad. Las placas LP son una línea más económica fabricada en plástico acrílico ligero."
+    },
+    {
+      "question": "¿Qué placa Donegan es mejor si solo puedo comprar una para empezar?",
+      "answer": "La DA-5 (2.5x a 20 cm) si haces trabajos minuciosos de mesa (joyería, modelismo, electrónica), o la DA-4 (2.0x a 25 cm) si usas gafas gruesas o herramientas largas como agujas de costura y pinceles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

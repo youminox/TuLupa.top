@@ -1,0 +1,188 @@
+{
+  "id": 164,
+  "slug": "distancia-correcta-sujetar-lupa-de-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "A Qué Distancia Colocar una Lupa de Mano del Papel y del Ojo",
+  "metaDescription": "Error más común al usar lupas de mano (alejarla demasiado) y cómo encontrar la distancia focal exacta para ver nítido sin mareo.",
+  "primaryKeyword": "a que distancia poner una lupa para leer",
+  "secondaryKeywords": [
+    "a que distancia poner una lupa para leer guia",
+    "a que distancia poner una lupa para leer explicacion",
+    "a que distancia poner una lupa para leer consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre a que distancia poner una lupa para leer con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "MagniPros 3X Página Completa SMD LED",
+    "Eschenbach Mobilux LED 3.5x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x – 5x habituales en lectura y baja visión",
+    "workingDistanceMm": "60 mm – 180 mm (distancia lente-papel según dioptrías)",
+    "lensType": "Lente biconvexa, asférica o Fresnel de página completa",
+    "illumination": "LED SMD frío/cálido sin deslumbramiento",
+    "outputOrMount": "Sujeción manual o apoyo con pie plegable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1034,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El error más frecuente al usar una lupa de mano es alejarla demasiado del papel y del ojo, lo que invierte la imagen y provoca mareo. Coloca primero la lupa casi pegada al texto y ve levantándola poco a poco hasta su distancia focal exacta (6 a 15 cm según aumento), manteniendo el ojo cerca de la lente.",
+  "comparisonTable": {
+    "caption": "Distancias focales aproximadas y campo visual según el aumento de la lupa de lectura",
+    "headers": [
+      "Aumento / Dioptrías",
+      "Distancia lupa-papel",
+      "Distancia recomendada ojo-lupa",
+      "Campo visual útil",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "2x – 2.5x (4–6 D)",
+        "14 – 20 cm",
+        "15 – 25 cm (flexible)",
+        "Muy amplio (media página)",
+        "Lectura fluida de libros y periódicos"
+      ],
+      [
+        "3x – 3.5x (8–10 D)",
+        "9 – 12 cm",
+        "8 – 15 cm",
+        "Medio (varias líneas)",
+        "Letra pequeña, prospectos, baja visión"
+      ],
+      [
+        "5x – 6x (16–20 D)",
+        "5 – 6,5 cm",
+        "3 – 6 cm (cerca del ojo)",
+        "Estrecho (pocas palabras)",
+        "Ingredientes, sellos y detalles puntuales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MagniPros 3X Página Completa SMD LED",
+      "badge": "Lectura Amplia 3x",
+      "bestFor": "Leer libros o revistas sin mover la mano constantemente línea por línea",
+      "category": "Lupa Fresnel rectangular LED",
+      "magnificationSpec": "3x reales en lámina rectangular grande",
+      "workingDistanceSpec": "~10 – 13 cm sobre la página",
+      "priceRange": "18 – 26 € / $17 – $24",
+      "keySpecs": [
+        "Lente Fresnel rectangular de página completa (aprox. 18 x 11 cm)",
+        "Iluminación SMD LED con 3 tonos de color regulables",
+        "Mango ergonómico plegable para lectura horizontal o vertical"
+      ],
+      "pros": [
+        "Abarca columnas enteras de texto sin marear al desplazarla",
+        "Muy ligera para personas mayores con poca fuerza en la muñeca"
+      ],
+      "cons": [
+        "La lente Fresnel muestra finos anillos concéntricos si la inclinas mal"
+      ],
+      "analysis": "La MagniPros 3X Página Completa facilita mucho encontrar y mantener la distancia correcta sobre el papel porque su gran superficie rectangular cubre todo el ancho de un libro. Al tener un aumento moderado de 3x, permite leer con los brazos relajados a unos 10–13 cm del texto sin tener que pegar la cara a la página.",
+      "queryES": "MagniPros 3X lupa pagina completa LED",
+      "queryUS": "MagniPros 3X full page magnifying glass LED"
+    },
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Óptica Asférica",
+      "bestFor": "Baja visión y lectura exigente sin distorsión en los bordes",
+      "category": "Lupa asférica de mano 3.5x",
+      "magnificationSpec": "3.5x (10 dioptrías) con lente asférica PXM",
+      "workingDistanceSpec": "~10 cm exactos al papel",
+      "priceRange": "65 – 90 € / $69 – $95",
+      "keySpecs": [
+        "Lente asférica PXM con revestimiento cera-tec antirrayaduras",
+        "Filtro de contraste y luz LED blanca homogénea",
+        "Óptica alemana calibrada para baja visión"
+      ],
+      "pros": [
+        "Letras rectas y nítidas hasta el mismo borde de la lente",
+        "Construcción robusta pensada para uso diario durante años"
+      ],
+      "cons": [
+        "Precio muy superior al de una lupa de farmacia convencional"
+      ],
+      "analysis": "La Eschenbach Mobilux LED 3.5x corrige la curvatura de bordes típica de las lupas baratas gracias a su lente asférica. Esto es crucial cuando cuesta mantener siempre la misma distancia con el pulso: aunque te acerques o alejes un centímetro de la distancia óptima de 10 cm, el texto sigue siendo legible sin generar náuseas ni distorsión en las líneas.",
+      "queryES": "Eschenbach Mobilux LED 3.5x lupa",
+      "queryUS": "Eschenbach Mobilux LED 3.5x magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-mas-comun-alejar-lupa",
+      "heading": "El error número uno: alejar la lupa del papel hasta invertir la imagen",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo el mundo que coge una lupa de mano por primera vez hace lo mismo: extiende el brazo hacia el libro y acerca la lupa poco a poco desde arriba buscando el tamaño más grande. Cuando superas la distancia focal de la lente (por ejemplo, más de 12 cm en una lupa de 3x), la imagen deja de ser nítida, empieza a deformarse como un ojo de pez y acaba viéndose boca abajo.",
+        "Leer cerca de ese límite provoca fatiga visual en pocos minutos y sensación de mareo al mover la mano sobre los renglones. La regla de oro es exactamente la contraria: empieza apoyando la lupa casi encima del texto y ve separándola despacio hasta que las letras se vean grandes y nítidas."
+      ],
+      "bullets": [
+        "Distancia lupa-papel menor que la focal = imagen derecha, nítida y cómoda.",
+        "Distancia lupa-papel mayor que la focal = imagen invertida, borrosa y con mareo.",
+        "A mayor aumento (x), más cerca del papel debe quedar la lupa."
+      ]
+    },
+    {
+      "id": "distancia-del-ojo-a-la-lupa",
+      "heading": "A qué distancia colocar el ojo respecto a la lupa",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la distancia entre la lupa y el papel es fija para lograr nitidez, la distancia entre tu ojo y la lupa controla cuánto campo de visión abarcas de golpe. Piensa en la lupa como en una ventana: cuanto más acercas la cara a la ventana, más paisaje ves a través del mismo marco.",
+        "En lupas suaves de 2x para leer libros, puedes mantener el ojo a unos 20–25 cm sin problema. Pero en lupas de 4x o 5x para prospectos de medicamentos, si dejas el ojo a 30 cm solo verás una o dos letras en el centro; acércate a unos 5–8 cm de la lente y el campo se abrirá de inmediato."
+      ],
+      "callout": {
+        "label": "Usa siempre tus gafas de lectura",
+        "text": "Si usas gafas graduadas de cerca (presbicia o astigmatismo), no te las quites al usar una lupa de lectura de 2x o 3x. La lupa amplía el texto, pero tus gafas siguen corrigiendo tu enfoque ocular para evitar dolor de cabeza."
+      }
+    },
+    {
+      "id": "alternativa-sin-pulso-lupas-apoyo",
+      "heading": "Si te tiembla el pulso o te cansas: lupas con pie o atril",
+      "level": 2,
+      "paragraphs": [
+        "Mantener una lupa de mano suspendida a exactamente 10 cm del papel durante veinte minutos cansa la muñeca y el antebrazo, especialmente en personas mayores. En cuanto el brazo se relaja un centímetro, el texto entra y sale de foco constantemente.",
+        "Para lectura prolongada, conviene elegir lupas con soporte plegable integrado o lupas con pie transparente (tipo cúpula o base fija) que se apoyan directamente sobre la hoja, garantizando la distancia focal exacta sin esfuerzo muscular."
+      ]
+    },
+    {
+      "id": "iluminacion-y-reflejos-papel",
+      "heading": "Cómo evitar reflejos molestos en papel satinado",
+      "level": 3,
+      "paragraphs": [
+        "En revistas o prospectos de papel brillante, la luz LED integrada puede crear un reflejo blanco justo en el centro de la lente si colocas la lupa totalmente paralela a la hoja. Inclina ligeramente la lupa unos 5 a 10 grados hacia un lado para desviar el reflejo fuera de tu línea de visión."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué veo el texto al revés cuando alejo mucho la lupa?",
+      "answer": "Porque has superado la distancia focal de la lente convergente. Acerca la lupa hacia el papel hasta que quede por debajo de su distancia focal y la imagen volverá a verse derecha y nítida."
+    },
+    {
+      "question": "¿Qué aumento es mejor para leer libros sin marearse?",
+      "answer": "Entre 2x y 3x es el rango ideal para lectura continua, ya que ofrece una distancia de trabajo cómoda (10–20 cm) y permite abarcar varias líneas a la vez sin mover tanto la mano."
+    },
+    {
+      "question": "¿Debo quitarme las gafas de cerca para usar una lupa de mano?",
+      "answer": "No, salvo que tengas miopía muy alta o te resulte incómodo. Las lupas de lectura están calibradas para trabajar junto con tu corrección habitual de visión cercana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "id": 93,
+  "slug": "tomlov-dm602-pro",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "TOMLOV DM602 Pro: Análisis del Sistema Triple Lente 10.1\"",
+  "metaDescription": "Probamos el TOMLOV DM602 Pro con 3 lentes dedicadas para soldadura, monedas y biología en pantalla 10.1\" HDMI. Especificaciones, pros y comparativa.",
+  "primaryKeyword": "tomlov dm602 pro",
+  "secondaryKeywords": [
+    "tomlov dm602 pro triple lente",
+    "tomlov dm602 opiniones",
+    "microscopio triple objetivo",
+    "tomlov dm602 hdmi"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir tomlov dm602 pro con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "TOMLOV DM602 Pro",
+    "Andonstar AD246S-M",
+    "TOMLOV DM9 Max"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Lente L (60x–240x), Lente A (18x–720x), Lente D (1560x–2040x digital)",
+    "workingDistanceMm": "12 mm – 320 mm según lente montada",
+    "lensType": "Sistema modular de 3 lentes intercambiables",
+    "illumination": "8 LED en cabezal + 2 focos laterales + luz inferior biológica",
+    "outputOrMount": "Pantalla IPS 10,1\" + HDMI 1080p + USB a PC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1514,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El TOMLOV DM602 Pro es un microscopio digital todo en uno con pantalla IPS de 10,1 pulgadas y tres lentes intercambiables (soldadura a larga distancia, monedas/uso general y portaobjetos biológicos con luz inferior). Frente a modelos de lente única como el DM9 Max, ofrece mucha más distancia libre para soldar y permite ver preparaciones celulares reales; su rival directo es el Andonstar AD246S-M, frente al cual destaca por su pantalla de 10,1\" en lugar de 7\".",
+  "comparisonTable": {
+    "caption": "TOMLOV DM602 Pro frente a Andonstar AD246S-M y TOMLOV DM9 Max",
+    "headers": [
+      "Modelo",
+      "Pantalla",
+      "Sistema de lentes",
+      "Salida de vídeo",
+      "Punto fuerte principal"
+    ],
+    "rows": [
+      [
+        "TOMLOV DM602 Pro",
+        "10,1\" IPS",
+        "3 lentes (L, A y D biológica)",
+        "HDMI + USB",
+        "Pantalla gigante y máxima polivalencia"
+      ],
+      [
+        "Andonstar AD246S-M",
+        "7\" LCD",
+        "3 lentes (L, A y D biológica)",
+        "HDMI + USB",
+        "Soporte más robusto y filtro UV en lente"
+      ],
+      [
+        "TOMLOV DM9 Max",
+        "10,1\" IPS",
+        "1 lente fija multiuso",
+        "HDMI + USB",
+        "Más económico si no necesitas biología ni soldar alto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM602 Pro",
+      "badge": "Todo en Uno 10,1\"",
+      "bestFor": "Quien busca un solo equipo para soldar placas, ver monedas enteras y observar portaobjetos",
+      "category": "Microscopio digital triple lente 10,1\"",
+      "magnificationSpec": "Hasta 2040x en pantalla con sus 3 lentes dedicadas",
+      "workingDistanceSpec": "12 mm – 320 mm según objetivo instalado",
+      "priceRange": "185 – 235 € / $189 – $239",
+      "keySpecs": [
+        "Pantalla IPS abatible de 10,1 pulgadas con colores vivos",
+        "3 lentes magnéticas/roscadas: L (soldadura), A (monedas) y D (portaobjetos)",
+        "Base grande con luz transmitida inferior integrada y pinzas para muestras",
+        "Salida HDMI 1080p simultánea, mando inalámbrico y tarjeta microSD 64 GB"
+      ],
+      "pros": [
+        "La lente L deja espacio real para cautín y pistola de aire sin estorbar",
+        "Pantalla de 10,1 pulgadas evita depender de un monitor externo en el taller",
+        "Incluye luz inferior y preparaciones de muestra para uso educativo/biológico"
+      ],
+      "cons": [
+        "Cambiar de lente lleva unos segundos cada vez que pasas de monedas a soldadura",
+        "La base con luz inferior ocupa bastante fondo en mesas estrechas"
+      ],
+      "analysis": "El TOMLOV DM602 Pro nace para resolver el gran dilema de los microscopios digitales de lente única: si la lente enfoca de cerca para ver células o pines minúsculos, no te deja espacio para soldar; y si la subes para soldar, pierdes resolución en muestras pequeñas. Al dividir el trabajo en tres objetivos físicos dedicados, cada tarea rinde mucho mejor. La lente L (60x–240x en pantalla) trabaja entre 90 mm y 300 mm de altura, ideal para electrónica y placas base. La lente A (18x–720x) cubre desde monedas grandes enteras hasta detalles de relojería. Por último, la lente D se acerca a apenas 12 mm sobre la base retroiluminada para observar tejidos vegetales, alas de insectos o preparaciones en portaobjetos. Sumado a su panel IPS de 10,1 pulgadas y salida HDMI, es uno de los kits más completos del catálogo de TOMLOV.",
+      "queryES": "TOMLOV DM602 Pro microscopio triple lente",
+      "queryUS": "TOMLOV DM602 Pro triple lens digital microscope"
+    },
+    {
+      "name": "Andonstar AD246S-M",
+      "badge": "Rival Mecánico",
+      "bestFor": "Quien prioriza soporte metálico más rígido para soldadura diaria y conecta a monitor HDMI",
+      "category": "Microscopio digital triple lente 7\"",
+      "magnificationSpec": "Lente L (60x–240x), A (18x–720x), D (1560x–2040x)",
+      "workingDistanceSpec": "12 mm – 320 mm",
+      "priceRange": "175 – 220 € / $179 – $229",
+      "keySpecs": [
+        "Pantalla integrada de 7 pulgadas",
+        "Tres lentes equivalentes (L, A, D) con filtro protector incluido",
+        "Soporte metálico con ajuste de inclinación reforzado",
+        "Salida HDMI UHD 2160p en grabación/salida compatible con TV 4K"
+      ],
+      "pros": [
+        "Estructura de columna y pomos más firme para uso intensivo de taller",
+        "Incluye filtro UV protector en la lente de soldadura",
+        "Salida a monitor externo muy nítida"
+      ],
+      "cons": [
+        "Pantalla integrada de 7 pulgadas bastante más pequeña que la del DM602 Pro",
+        "Menos cómodo para trabajar sin monitor externo"
+      ],
+      "analysis": "El Andonstar AD246S-M comparte exactamente el concepto de tres lentes intercambiables (L, A y D) e incluso una base biológica muy similar. ¿Dónde está la diferencia real? En la pantalla y el chasis. Andonstar monta un panel de 7 pulgadas —más compacto pero menos inmersivo si no enchufas un monitor— a cambio de una columna con algo menos de holgura y una salida UHD hacia monitores externos. Si vas a trabajar casi siempre mirando un monitor de 24 pulgadas por HDMI, el AD246S-M es ligeramente más rígido; si vas a usar la propia pantalla del microscopio, las 10,1 pulgadas IPS del TOMLOV DM602 Pro ganan por goleada.",
+      "queryES": "Andonstar AD246S-M microscopio",
+      "queryUS": "Andonstar AD246S-M HDMI digital microscope"
+    },
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Opción Ahorro 10,1\"",
+      "bestFor": "Numismática y electrónica ligera cuando no necesitas lentes intercambiables ni biología",
+      "category": "Microscopio digital IPS 10,1\"",
+      "magnificationSpec": "5x – 1500x en pantalla (lente única)",
+      "workingDistanceSpec": "20 mm – 160 mm",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Misma pantalla IPS de 10,1 pulgadas con parasol abatible",
+        "Columna alta de 260 mm con una sola lente versátil",
+        "Salida HDMI 1080p y dos focos flexibles en base"
+      ],
+      "pros": [
+        "Cuesta entre 55 y 75 euros menos que el DM602 Pro",
+        "No tienes que andar cambiando objetivos ni guardando lentes sueltas",
+        "Perfecto para ver monedas grandes completas sin esfuerzo"
+      ],
+      "cons": [
+        "Sin luz inferior para portaobjetos transparentes",
+        "Menor distancia de trabajo máxima que la lente L del DM602 Pro"
+      ],
+      "analysis": "El TOMLOV DM9 Max es la alternativa interna más sensata para evitar gastar de más. Si tu objetivo principal son monedas, sellos, minerales o soldar conectores sencillos de vez en cuando, no necesitas pagar por el sistema de triple lente ni por la plataforma biológica del DM602 Pro. El DM9 Max te da exactamente la misma pantalla IPS de 10,1 pulgadas y salida HDMI por unos 60 euros menos y con un manejo más inmediato.",
+      "queryES": "TOMLOV DM9 Max microscopio 10.1",
+      "queryUS": "TOMLOV DM9 Max 10.1 inch digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-rinden-las-tres-lentes",
+      "heading": "Análisis de las 3 lentes del TOMLOV DM602 Pro en el mundo real",
+      "level": 2,
+      "paragraphs": [
+        "El atractivo del DM602 Pro reside en sus tres objetivos desmontables, que se acoplan bajo el sensor y redefinen el rango de enfoque:",
+        "La lente L (Soldadura) está diseñada para trabajar entre 90 mm y 300 mm de altura. A 150–180 mm de distancia deja espacio cómodo para meter cautín, pinzas y tobera de aire caliente mientras ves los pines en la pantalla IPS de 10,1 pulgadas. La lente A (Monedas y uso general) cubre de 12 mm a 320 mm y es la que usarás para numismática, relojes o minerales. La lente D (Biología) trabaja pegada a 12–18 mm sobre la base con luz transmitida para ver preparaciones en portaobjetos."
+      ],
+      "bullets": [
+        "Lente L: 60x–240x en pantalla, gran distancia libre para herramientas.",
+        "Lente A: 18x–720x en pantalla, abarca desde monedas de 40 mm hasta detalles de cuño.",
+        "Lente D: 1560x–2040x comerciales (uso exclusivo con portaobjetos y luz inferior)."
+      ]
+    },
+    {
+      "id": "pantalla-ips-10-pulgadas-y-hdmi",
+      "heading": "Pantalla IPS de 10,1 pulgadas, HDMI y base iluminada",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de 7 pulgadas a 10,1 pulgadas IPS cambia la ergonomía del taller: puedes sentarte recto, apoyar los brazos en la mesa y mirar la pantalla sin forzar las cervicales ni perder contraste desde ángulos laterales.",
+        "Además, el puerto HDMI emite señal limpia a 1080p hacia un monitor grande o televisor mientras la pantalla integrada sigue encendida, algo muy práctico para demostraciones educativas o revisión rápida. En la base metálica integra una ventana con luz LED inferior regulable pensada para la lente D, además de los dos clásicos focos laterales cuello de ganso."
+      ],
+      "callout": {
+        "label": "Nota sobre la lente D biológica",
+        "text": "Aunque el DM602 Pro permite ver células vegetales grandes, tejidos y microorganismos de estanque con la lente D, no sustituye a un microscopio óptico biológico compuesto con objetivo 100x de inmersión para bacteriología."
+      }
+    },
+    {
+      "id": "fluidez-y-latencia-soldadura",
+      "heading": "Latencia en pantalla y cuidado frente al humo de flux",
+      "level": 3,
+      "paragraphs": [
+        "A 1080p, la tasa de refresco es fluida para soldar componentes SMD medianos (0603, 0402, conectores HDMI o USB-C) sin tirones molestos al mover las pinzas. Eso sí, recuerda que las lentes intercambiables no siempre traen filtro UV de repuesto fácil de encontrar aparte, por lo que conviene usar extractor de humos cuando trabajes con la lente L."
+      ]
+    },
+    {
+      "id": "dm602-pro-vs-competencia",
+      "heading": "TOMLOV DM602 Pro vs Andonstar AD246S-M vs DM9 Max",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre estos tres modelos se resume en tres perfiles claros. Elige el TOMLOV DM602 Pro si quieres pantalla grande de 10,1 pulgadas y vas a aprovechar tanto la lente de soldadura como la de biología en familia o laboratorio casero.",
+        "Quédate con el Andonstar AD246S-M si trabajas siempre conectado a un monitor HDMI externo y buscas una columna algo más rígida, o ahorra comprando el TOMLOV DM9 Max si solo vas a revisar monedas y soldar de forma ocasional."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿merece la pena el TOMLOV DM602 Pro?",
+    "paragraphs": [
+      "El TOMLOV DM602 Pro es uno de los microscopios digitales más versátiles de Amazon porque no te obliga a elegir entre electrónica, coleccionismo o biología básica. Su pantalla IPS de 10,1 pulgadas hace que trabajar sin ordenador ni monitor adicional sea realmente cómodo.",
+      "Solo ten presente que ocupa más espacio en mesa que un modelo compacto de 7 pulgadas y que si nunca vas a usar portaobjetos ni soldar a gran altura, el TOMLOV DM9 Max cubre el 80 % de tus necesidades por menos dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El TOMLOV DM602 Pro incluye la tarjeta microSD y las 3 lentes en la caja?",
+      "answer": "Sí, el paquete estándar incluye las tres lentes (L, A y D), soporte con luz inferior, dos focos laterales, mando a distancia, portaobjetos preparados de muestra y tarjeta microSD de 64 GB."
+    },
+    {
+      "question": "¿Se puede usar la pantalla integrada y un monitor HDMI al mismo tiempo?",
+      "answer": "Sí, el DM602 Pro permite visualización simultánea en la pantalla IPS de 10,1 pulgadas y en un monitor o televisor conectado por HDMI."
+    },
+    {
+      "question": "¿Tiene batería interna o funciona solo enchufado?",
+      "answer": "La pantalla y el cabezal cuentan con batería recargable integrada para uso portátil puntual, aunque para usar los focos laterales y la luz biológica de la base al máximo brillo se recomienda mantenerlo conectado por USB-C a la corriente."
+    },
+    {
+      "question": "¿Qué distancia libre queda para soldar con la lente L?",
+      "answer": "La lente L ofrece entre 90 mm y 300 mm de distancia de trabajo, dejando en la práctica unos 15 a 20 cm muy cómodos para manejar cautín y estación de aire caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

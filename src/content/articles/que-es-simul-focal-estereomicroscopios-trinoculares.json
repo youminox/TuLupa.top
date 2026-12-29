@@ -1,0 +1,185 @@
+{
+  "id": 262,
+  "slug": "que-es-simul-focal-estereomicroscopios-trinoculares",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Qué Significa Simul-Focal en un Microscopio Trinocular",
+  "metaDescription": "Diferencia entre cabezales donde debes desviar la luz al puerto de cámara y sistemas simul-focales que muestran imagen en oculares y HDMI a la vez.",
+  "primaryKeyword": "que es simul focal en microscopio trinocular",
+  "secondaryKeywords": [
+    "que es simul focal en microscopio trinocular guia",
+    "que es simul focal en microscopio trinocular explicacion",
+    "que es simul focal en microscopio trinocular consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre que es simul focal en microscopio trinocular con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "7x – 45x (o hasta 90x con Barlow) en estereomicroscopios",
+    "workingDistanceMm": "100 mm – 165 mm (con lente Barlow 0.5x)",
+    "lensType": "Cabezal trinocular con divisor óptico permanente (prismas)",
+    "illumination": "Anillo LED externo (144 LED o polarizado) de alta intensidad",
+    "outputOrMount": "Puerto C-Mount + dos oculares WF10x activos simultáneamente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Simul-focal en un microscopio trinocular significa que puedes ver la muestra por los dos oculares y, al mismo tiempo y de forma continua, enviar imagen a la cámara HDMI o USB sin tirar de ninguna palanca divisora. Los sistemas convencionales desvían la luz de uno de los oculares hacia el puerto superior, dejándote temporalmente con visión monocular.",
+  "comparisonTable": {
+    "caption": "Trinocular estándar con palanca vs Trinocular Simul-Focal",
+    "headers": [
+      "Característica",
+      "Trinocular estándar (palanca)",
+      "Trinocular Simul-Focal"
+    ],
+    "rows": [
+      [
+        "Visión al usar cámara",
+        "Pierdes un ocular (solo ves con 1 ojo)",
+        "Ves con ambos ojos + monitor a la vez"
+      ],
+      [
+        "Reparto de luz",
+        "100 % a oculares o 100 % a cámara/1 ocular",
+        "División fija continua (ej. 50/50 u 80/20)"
+      ],
+      [
+        "Necesidad de luz LED",
+        "Estándar (anillo 56–144 LED)",
+        "Alta (requiere anillo potente como 144 LED)"
+      ],
+      [
+        "Uso ideal",
+        "Fotos puntuales con máxima luz en cámara",
+        "Microsoldadura, docencia, streaming y vídeo continuo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Compañero Simul-Focal",
+      "bestFor": "Compensar la pérdida de brillo del divisor simul-focal en microsoldadura y placas PCB",
+      "category": "Anillo de luz LED para microscopio",
+      "magnificationSpec": "Compatible con cabezales de hasta 64 mm de diámetro",
+      "workingDistanceSpec": "40 – 160 mm de alcance útil",
+      "priceRange": "45 – 65 € / $45 – $65",
+      "keySpecs": [
+        "144 LED blancos fríos con regulador de intensidad continuo",
+        "Control independiente de 4 zonas/cuadrantes para iluminación direccional",
+        "Anillo adaptador metálico universal de 48 mm incluido"
+      ],
+      "pros": [
+        "Potencia sobrada para que tanto los oculares como la cámara reciban luz limpia",
+        "El control por cuadrantes reduce reflejos en soldaduras"
+      ],
+      "cons": [
+        "Sin polarizador integrado (para brillos extremos conviene modelo polarizado)"
+      ],
+      "analysis": "Un cabezal simul-focal divide la luz de forma permanente entre tus ojos y el sensor de la cámara, lo que reduce el brillo disponible en cada vía. El anillo AmScope LED-144B-ZK resuelve esa pérdida entregando 144 LED regulables por cuadrantes, logrando imagen luminosa y sin ruido en la cámara HDMI.",
+      "queryES": "AmScope LED-144B-ZK anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK 144 LED ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Antirreflejos Pro",
+      "bestFor": "Grabar placas brillantes, minerales o joyas desde un puerto simul-focal sin destellos blancos",
+      "category": "Anillo LED con polarizador",
+      "magnificationSpec": "Montura estándar de 48–60 mm",
+      "workingDistanceSpec": "50 – 150 mm",
+      "priceRange": "75 – 95 € / $75 – $95",
+      "keySpecs": [
+        "64 LED con polarizador y analizador giratorio integrados",
+        "Elimina reflejos especulares en estaño, resina y metales pulidos",
+        "Regulador de intensidad en el bloque de control"
+      ],
+      "pros": [
+        "Mejora drásticamente el contraste en grabaciones HDMI de microsoldadura",
+        "Protege el objetivo frente a salpicaduras leves de flux"
+      ],
+      "cons": [
+        "El filtro polarizador absorbe algo de luz, exigiendo subir la potencia LED"
+      ],
+      "analysis": "Cuando grabas vídeo desde un estereomicroscopio simul-focal, los sensores digitales saturan con facilidad ante los brillos del flux o las pistas doradas. El AmScope LED-64S polarizado limpia esos reflejos antes de que entren al divisor óptico.",
+      "queryES": "AmScope LED-64S anillo LED polarizado microscopio",
+      "queryUS": "AmScope LED-64S polarized ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-divisor-optico-simul-focal",
+      "heading": "Cómo funciona por dentro un cabezal simul-focal frente a uno tradicional",
+      "level": 2,
+      "paragraphs": [
+        "En un estereomicroscopio trinocular clásico (sin simul-focal), el cabezal lleva una varilla o palanca metálica en el lateral. Cuando la empujas hacia dentro, dos prismas envían el 100 % de la luz a ambos oculares. Cuando tiras de ella para grabar, un prisma se desplaza y desvía toda la luz de uno de los dos ojos hacia el tubo vertical de la cámara.",
+        "El sistema simul-focal elimina esa palanca mecánica e instala un divisor de haz fijo (beam splitter) en uno de los caminos ópticos. Así, la luz se reparte de forma simultánea y permanente: ves la imagen estereoscópica en 3D por los dos oculares mientras un cliente, alumno o grabadora observa exactamente lo mismo en el monitor."
+      ]
+    },
+    {
+      "id": "parfocalidad-y-ajuste-de-c-mount",
+      "heading": "Simul-focal no es lo mismo que parfocal: cómo ajustar el enfoque en ambos",
+      "level": 2,
+      "paragraphs": [
+        "Es frecuente confundir \"simul-focal\" (ver a la vez en oculares y cámara) con \"parfocal\" (que ambos planos estén enfocados exactamente a la vez al mover el zoom). Si conectas una cámara HDMI a un microscopio simul-focal y la ves borrosa mientras por los oculares se ve nítida, el equipo no está roto: solo falta calibrar el adaptador C-Mount.",
+        "Para dejarlo perfectamente parfocal:"
+      ],
+      "bullets": [
+        "1. Ajusta primero las dioptrías de tus dos oculares al mínimo y enfoca la muestra al zoom máximo (45x) mirando por ellos.",
+        "2. Baja el zoom al mínimo (7x) y comprueba que sigue enfocado; si no, reajusta el aro de dioptrías.",
+        "3. Sin tocar la rueda de enfoque del microscopio, gira el anillo de enfoque del adaptador C-Mount (por ejemplo 0.5x o 0.35x) hasta que el monitor HDMI quede nítido."
+      ]
+    },
+    {
+      "id": "por-que-necesita-mas-luz-un-simul-focal",
+      "heading": "El peaje óptico del simul-focal: la pérdida de luminosidad",
+      "level": 2,
+      "paragraphs": [
+        "La luz no se multiplica dentro del cabezal. Si un divisor simul-focal envía un 50 % o un 20–30 % de los fotones hacia el puerto superior de la cámara, el ocular correspondiente —o ambos, según diseño— recibirá menos luz que en un binocular puro.",
+        "En un taller de microsoldadura, compensar esto es sencillo: basta con montar un anillo de al menos 144 LED con regulación de potencia (como el AmScope LED-144B-ZK) en lugar de los aros básicos de 48 o 56 LED. De este modo tanto tus ojos como el sensor CMOS trabajan con señal limpia y sin grano."
+      ],
+      "callout": {
+        "label": "Factor de adaptador C-Mount",
+        "text": "Para que el encuadre del monitor coincida con lo que ves por los oculares WF10x, usa un adaptador C-Mount de 0.5x (para sensores de 1/2\") o 0.35x (para sensores pequeños de 1/3\"). Un adaptador 1x sin lente reductora recorta demasiado la imagen."
+      }
+    },
+    {
+      "id": "cuando-no-necesitas-simul-focal",
+      "heading": "¿Cuándo puedes prescindir del simul-focal y ahorrar dinero?",
+      "level": 3,
+      "paragraphs": [
+        "Si solo tomas fotografías puntuales para un informe de calidad o laboratorio biológico y durante el 95 % del tiempo miras por los oculares, un trinocular convencional con palanca te da más brillo y cuesta menos. El simul-focal brilla en reparación en directo, clases presenciales con proyector y creación de contenido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo convertir un microscopio trinocular normal en simul-focal?",
+      "answer": "No con un adaptador externo; el reparto continuo depende del bloque de prismas internos del cabezal. Tendrías que sustituir el cabezal completo por uno simul-focal."
+    },
+    {
+      "question": "¿Por qué en mi microscopio simul-focal se ve más oscuro un ocular que el otro?",
+      "answer": "En algunos modelos económicos el divisor de haz solo toma luz de uno de los dos tubos ópticos (por ejemplo el izquierdo), reduciendo ligeramente su brillo frente al derecho. Los diseños de gama media equilibran mejor la transmisión."
+    },
+    {
+      "question": "¿Qué cámara HDMI conviene montar en un puerto simul-focal?",
+      "answer": "Una cámara C-Mount de 1080p a 60 fps reales con sensor de 1/2\" o 1/2.8\" (como sensores Sony IMX), acompañada de un adaptador C-Mount 0.5x con ajuste de enfoque."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

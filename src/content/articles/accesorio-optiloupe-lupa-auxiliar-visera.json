@@ -1,0 +1,194 @@
+{
+  "id": 288,
+  "slug": "accesorio-optiloupe-lupa-auxiliar-visera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Cómo Funciona una Lente Auxiliar Abatible (+2.5x) en Viseras",
+  "metaDescription": "Añade aumento puntual rápido en un ojo para revisar soldaduras o engastes sin quitar la visera principal ni cambiar la placa de cristal.",
+  "primaryKeyword": "que es optiloupe donegan como funciona",
+  "secondaryKeywords": [
+    "que es optiloupe donegan como funciona guia",
+    "que es optiloupe donegan como funciona explicacion",
+    "que es optiloupe donegan como funciona consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre que es optiloupe donegan como funciona con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "+2.5x adicional sobre la placa principal (ej. 2.5x → 5x)",
+    "workingDistanceMm": "65 mm – 100 mm al abatir la lupa auxiliar",
+    "lensType": "Lente monocular abatible pivotante sobre visera",
+    "illumination": "Dependiente de luz de trabajo o LED auxiliar",
+    "outputOrMount": "Fijación lateral izquierda o derecha en OptiVISOR"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 991,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lente auxiliar abatible como el OptiLOUPE de Donegan es un pequeño monóculo de +2.5x que se acopla al lateral de una visera lupa (izquierdo o derecho) y se gira frente a un solo ojo cuando necesitas inspección puntual de alta precisión. Al sumarse a la placa principal, permite revisar microsoldaduras, engastes o marcas diminutas sin desmontar la visera ni cambiar lentes.",
+  "comparisonTable": {
+    "caption": "Aumento total y distancia de trabajo aproximada al combinar placas Donegan con OptiLOUPE (+2.5x)",
+    "headers": [
+      "Placa principal",
+      "Sin auxiliar (binocular)",
+      "Con OptiLOUPE abatido (monocular)",
+      "Distancia de trabajo al abatir"
+    ],
+    "rows": [
+      [
+        "Placa nº 3 (1.75x / 3D)",
+        "1.75x a ~350 mm",
+        "~4.25x puntual",
+        "~100 – 115 mm"
+      ],
+      [
+        "Placa nº 4 (2.0x / 4D)",
+        "2.0x a ~250 mm",
+        "~4.5x puntual",
+        "~90 – 105 mm"
+      ],
+      [
+        "Placa nº 5 (2.5x / 5D)",
+        "2.5x a ~200 mm",
+        "~5.0x puntual",
+        "~75 – 90 mm"
+      ],
+      [
+        "Placa nº 7 (2.75x / 7D)",
+        "2.75x a ~150 mm",
+        "~5.25x puntual",
+        "~65 – 80 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Base Compatible OptiLOUPE",
+      "bestFor": "Joyeros, relojeros y grabadores que usan el accesorio abatible OptiLOUPE original",
+      "category": "Visera lupa profesional de cristal",
+      "magnificationSpec": "2.5x binocular (ampliable a ~5x con OptiLOUPE)",
+      "workingDistanceSpec": "200 mm (85 mm con auxiliar)",
+      "priceRange": "55 – 70 € / $49 – $65",
+      "keySpecs": [
+        "Lente binocular de vidrio óptico templado resistente a rayones",
+        "Orificio lateral preparado para montar Donegan OptiLOUPE",
+        "Diadema de ajuste rápido con dial trasero"
+      ],
+      "pros": [
+        "Óptica de cristal nítida compatible de serie con el accesorio OptiLOUPE",
+        "Resiste chispas leves, polvo de talla y limpiezas frecuentes"
+      ],
+      "cons": [
+        "El accesorio OptiLOUPE suele venderse por separado"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 es el compañero natural del OptiLOUPE. Su placa nº 5 de 2.5x te da 20 centímetros cómodos para trabajar con ambas manos, y en cuanto necesitas comprobar el cierre de una garra o un puente de estaño, bajas el monóculo auxiliar lateral para ver a unos 5x sin soltar la herramienta.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa visera",
+      "queryUS": "Donegan OptiVISOR DA-5"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quien prefiere gafas lupa con lente auxiliar integrada y LED recargable",
+      "category": "Gafas lupa con luz LED",
+      "magnificationSpec": "1.0x a 3.5x (hasta 6x combinando lentes)",
+      "workingDistanceSpec": "100 mm – 350 mm",
+      "priceRange": "18 – 26 € / $19 – $27",
+      "keySpecs": [
+        "Cinco lentes acrílicas intercambiables + doble ranura",
+        "Batería recargable por USB con dos niveles de brillo",
+        "Incluye banda elástica intercambiable por patillas"
+      ],
+      "pros": [
+        "Permite combinar dos lentes a la vez sin comprar accesorios aparte",
+        "Muy económica para trabajos ocasionales"
+      ],
+      "cons": [
+        "Menor calidad óptica y durabilidad que el cristal de Donegan"
+      ],
+      "analysis": "Si no quieres gastar en una OptiVISOR más el accesorio OptiLOUPE aparte, modelos tipo gafa como la YOCTOSUN LED Recargable permiten montar dos placas acrílicas en tándem para subir el aumento rápidamente, aunque sacrificando nitidez frente al vidrio óptico.",
+      "queryES": "YOCTOSUN gafas lupa LED recargable",
+      "queryUS": "YOCTOSUN rechargeable magnifying glasses LED"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-y-como-se-instala",
+      "heading": "Qué es exactamente un accesorio OptiLOUPE y cómo se acopla",
+      "level": 2,
+      "paragraphs": [
+        "El OptiLOUPE es una pequeña lupa circular de aumento adicional (+2.5x, equivalente a unas 10 dioptrías extra) montada en un brazo pivotante corto. Se fija mediante un tornillo en el lateral de la carcasa de la visera OptiVISOR, pudiendo colocarse tanto en el lado izquierdo como en el derecho según tu ojo dominante.",
+        "Cuando no la necesitas, permanece plegada hacia un lado o arriba fuera de tu campo de visión, dejándote trabajar con la placa binocular principal de 2x o 2.5x con total normalidad. En el instante en que necesitas inspeccionar un detalle minúsculo, la bajas con un dedo delante de un ojo."
+      ]
+    },
+    {
+      "id": "por-que-es-monocular-y-no-binocular",
+      "heading": "Por qué el aumento alto en viseras funciona mejor en un solo ojo",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente pregunta por qué no poner una placa principal de 5x para los dos ojos y olvidarse del accesorio. La razón es puramente óptica: cuanto mayor es el aumento, más cerca queda el punto focal y más deben converger tus ojos hacia la nariz.",
+        "A 5 aumentos con una visera binocular, tendrías que forzar la vista a menos de 9 centímetros del objeto, provocando fatiga ocular y visión doble en pocos minutos. Usando un monóculo auxiliar abatible sobre un solo ojo, el cerebro suprime la imagen borrosa del otro ojo durante los diez segundos que dura la comprobación y vuelves al instante a tu visión binocular cómoda."
+      ],
+      "bullets": [
+        "Evita tener que parar, quitarte la visera y buscar una lupa de mano 10x.",
+        "Elimina la fatiga de convergencia propia de placas binoculares muy potentes.",
+        "Permite revisar soldaduras SMD, engastes de pavé y defectos de grabado sin soltar las pinzas."
+      ]
+    },
+    {
+      "id": "instalacion-segun-ojo-dominante",
+      "heading": "Cómo elegir el lado correcto: ojo dominante y ergonomía",
+      "level": 2,
+      "paragraphs": [
+        "Antes de atornillar la lente auxiliar, comprueba cuál es tu ojo dominante: haz un triángulo con ambas manos estiradas, encuadra un objeto lejano y cierra un ojo y luego el otro; el ojo que mantiene el objeto centrado es el dominante. Instala el accesorio en ese mismo lado para que enfocar sea automático.",
+        "Si tienes diferencias notables de graduación entre un ojo y otro y trabajas sin gafas, colocarla en el ojo con mejor agudeza visual te dará una imagen más nítida."
+      ],
+      "callout": {
+        "label": "Compatibilidad real",
+        "text": "El accesorio OptiLOUPE original de Donegan está diseñado específicamente para los modelos OptiVISOR de carcasa cerrada (DA-2, DA-3, DA-4, DA-5, DA-7, DA-10), que ya traen la muesca lateral de montaje."
+      }
+    },
+    {
+      "id": "cuando-compensa-comprar-accesorio",
+      "heading": "¿Cuándo compensa añadir una lente auxiliar frente a cambiar de lupa?",
+      "level": 3,
+      "paragraphs": [
+        "Compensa claramente en trabajos mixtos donde pasas el 85% del tiempo a 2x–2.5x (montaje, pintura, talla, soldadura estándar) y el 15% restante verificando tolerancias críticas. Si en cambio necesitas 5x o 10x de forma continua durante horas, es más saludable pasar a un microscopio estereoscópico binocular."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Donegan OptiLOUPE sirve para la Donegan OptiSIGHT o para viseras Carson?",
+      "answer": "No de forma directa sin bricolaje. Está diseñado para encajar en los laterales perforados de la serie Donegan OptiVISOR (como la DA-5 o DA-7), no en la OptiSIGHT ni en viseras de otras marcas."
+    },
+    {
+      "question": "¿Puedo usar dos OptiLOUPE a la vez, uno en cada ojo?",
+      "answer": "Técnicamente podrían montarse, pero no es recomendable: al bajar la distancia de trabajo por debajo de 8 cm, la convergencia forzada de ambos ojos genera mareo y visión doble."
+    },
+    {
+      "question": "¿De qué material es la lente del OptiLOUPE?",
+      "answer": "A diferencia de las placas principales de la OptiVISOR (que son de vidrio óptico), el pequeño monóculo OptiLOUPE suele ser de acrílico óptico ligero para no añadir peso lateral excesivo al brazo abatible."
+    },
+    {
+      "question": "¿Cuánto acerca la distancia de trabajo al bajar la lente auxiliar?",
+      "answer": "Si usas una OptiVISOR DA-5 (20 cm de distancia normal), al abatir el OptiLOUPE tendrás que acercar la cabeza hasta unos 7,5–9 centímetros de la pieza para lograr foco perfecto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 146,
+  "slug": "como-colocar-tercera-mano-soldar-sin-quemar-lupa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Cómo Colocar una Tercera Mano para Soldar PCB sin Dañar la Lupa",
+  "metaDescription": "Distancias seguras frente al cautín a 350 °C, fundas de silicona en pinzas de cocodrilo para no marcar pistas y gestión del humo.",
+  "primaryKeyword": "como usar tercera mano soldadura pcb",
+  "secondaryKeywords": [
+    "como usar tercera mano soldadura pcb guia",
+    "como usar tercera mano soldadura pcb explicacion",
+    "como usar tercera mano soldadura pcb consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como usar tercera mano soldadura pcb con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Neatfi XL Bifocal 1200lm",
+    "Neatfi Elite HD XL 2200lm"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "1,75x – 2,25x (3 – 5 dioptrías en lupa de vidrio)",
+    "workingDistanceMm": "180 mm – 280 mm libres bajo la lente",
+    "lensType": "Lente de vidrio mineral resistente a salpicaduras leves",
+    "illumination": "Anillo LED superior lateralizado a 30–45°",
+    "outputOrMount": "Brazos flexibles con pinzas protegidas en silicona"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1066,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para soldar PCB con una tercera mano sin quemar la lupa ni marcar la placa, sitúa una lente de vidrio de 3 a 5 dioptrías a 180–220 mm de altura, cubre las mordazas dentadas con funda de silicona o termorretráctil y coloca un extractor lateral para desviar el humo de flux lejos de la óptica.",
+  "comparisonTable": {
+    "caption": "Parámetros seguros de montaje según el tipo de lupa y trabajo de soldadura",
+    "headers": [
+      "Configuración",
+      "Altura lente–PCB",
+      "Material recomendado",
+      "Riesgo térmico",
+      "Estabilidad de pinzas"
+    ],
+    "rows": [
+      [
+        "Lupa de pinza integrada (3–5 dpt)",
+        "180 – 250 mm",
+        "Vidrio mineral",
+        "Bajo si hay extractor lateral",
+        "Media (brazos cortos)"
+      ],
+      [
+        "Lámpara lupa de mesa independiente",
+        "200 – 280 mm",
+        "Vidrio HD o PXM endurecido",
+        "Muy bajo por amplia holgura",
+        "Alta (base separada)"
+      ],
+      [
+        "Lupa acrílica barata de brazo corto",
+        "80 – 120 mm",
+        "Acrílico blando",
+        "Alto (deformación y vaho de flux)",
+        "Baja (vibra al tocar)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Neatfi XL Bifocal 1200lm",
+      "badge": "Vidrio Bifocal Seguro",
+      "bestFor": "Soldadura general de PCB manteniendo la lente alta y protegida del cautín",
+      "category": "Lámpara lupa de mesa LED",
+      "magnificationSpec": "2,25x (5 dpt) + inserto 5x (20 dpt)",
+      "workingDistanceSpec": "180 mm – 230 mm",
+      "priceRange": "75 – 95 € / $79 – $99",
+      "keySpecs": [
+        "Lente de vidrio real de 178 mm resistente a salpicaduras puntuales de flux",
+        "Brazo articulado independiente de la tercera mano para evitar vibraciones",
+        "1200 lúmenes regulables en 4 intensidades"
+      ],
+      "pros": [
+        "Al ir fijada al borde de la mesa no transmite golpes a la PCB",
+        "Amplia distancia libre para maniobrar cautín y pistola de aire"
+      ],
+      "cons": [
+        "El inserto pequeño de 5x obliga a acercar más la placa"
+      ],
+      "analysis": "Separar la lupa de la base de la tercera mano mediante una lámpara articulada de vidrio como la Neatfi XL Bifocal elimina el mayor fallo de los soportes todo-en-uno: la cercanía excesiva al cautín. Con 20 cm libres de altura trabajas cómodo con pinzas y estaño sin riesgo de quemar la óptica.",
+      "queryES": "Neatfi XL Bifocal 1200lm lampara lupa",
+      "queryUS": "Neatfi XL Bifocal LED magnifying lamp"
+    },
+    {
+      "name": "Neatfi Elite HD XL 2200lm",
+      "badge": "Máxima Visibilidad SMD",
+      "bestFor": "Inspeccionar pistas finas y puentes de estaño sin reflejos molestos",
+      "category": "Lámpara lupa profesional LED",
+      "magnificationSpec": "2,25x (5 dioptrías)",
+      "workingDistanceSpec": "180 mm – 250 mm",
+      "priceRange": "90 – 115 € / $95 – $120",
+      "keySpecs": [
+        "Lente de vidrio HD de 7 pulgadas (178 mm)",
+        "2200 lúmenes de potencia útil bajo luz ambiental pobre",
+        "Tapa protectora superior abatible"
+      ],
+      "pros": [
+        "Iluminación muy intensa para detectar microgrietas en soldaduras frías",
+        "Vidrio grueso fácil de limpiar con alcohol isopropílico"
+      ],
+      "cons": [
+        "Requiere mordaza firme en el tablero de trabajo"
+      ],
+      "analysis": "La Neatfi Elite HD XL aporta casi el doble de flujo luminoso para distinguir el brillo correcto de una soldadura sin plomo bien hecha. Su lente de vidrio soporta limpieza con isopropílico si en algún momento se deposita residuo de colofonia.",
+      "queryES": "Neatfi Elite HD XL 2200lm lampara lupa",
+      "queryUS": "Neatfi Elite HD XL 2200lm magnifying lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "distancia-segura-lente-cautin",
+      "heading": "Altura mínima entre la lente y la punta del cautín a 350 °C",
+      "level": 2,
+      "paragraphs": [
+        "Un soldador estándar trabaja entre 320 °C y 380 °C, y una pistola de aire caliente supera fácilmente los 400 °C en la boquilla. Muchos soportes económicos de tercera mano traen una lupa pequeña de 8x o 10x fijada a apenas 80 mm de las pinzas: a esa altura basta un giro distraído de la mano para tocar el marco plástico o derretir una lente acrílica.",
+        "La regla práctica es trabajar con una lupa de 3 a 5 dioptrías (1,75x a 2,25x) situada entre 180 mm y 250 mm por encima de la PCB. A esa distancia cabe perfectamente el cuerpo del cautín en ángulo de 45 grados, no bloqueas tu propia luz y el calor convectivo se disipa antes de llegar al cristal."
+      ],
+      "bullets": [
+        "Usa siempre lente de vidrio mineral si vas a soldar debajo con frecuencia.",
+        "Inclina la lupa unos 10–15 grados hacia ti en lugar de dejarla totalmente horizontal: reduce los reflejos del anillo LED en el estaño fundido.",
+        "Si necesitas más de 3x, utiliza una lámpara lupa independiente o un microscopio con filtro UV."
+      ]
+    },
+    {
+      "id": "proteger-pinzas-cocodrilo-silicona",
+      "heading": "Cómo evitar que las pinzas de cocodrilo arranquen pistas de la PCB",
+      "level": 2,
+      "paragraphs": [
+        "Las mordazas metálicas desnudas de una tercera mano tienen dientes afilados pensados para sujetar cables gruesos, no placas de circuito impreso con máscara antisoldante delicada. Si muerdes directamente el borde de una PCB o un componente SMD, es fácil levantar una pista de cobre o provocar un cortocircuito al probar tensión.",
+        "La solución más limpia cuesta menos de dos euros: enfunda cada mandíbula de la pinza con un trozo de tubo termorretráctil de pared media o funda de silicona de 4–6 mm. Así ganas agarre elástico, proteges el barniz de la placa y evitas marcas metálicas."
+      ],
+      "callout": {
+        "label": "Truco del disipador térmico",
+        "text": "Si vas a soldar cables gruesos a conectores XT60 o terminales de latón, deja una pinza sin funda agarrando el pin metálico cercano al plástico: actuará como disipador y evitará que la carcasa del conector se funda."
+      }
+    },
+    {
+      "id": "gestion-humo-flux-sobre-optica",
+      "heading": "Gestión del humo de flux para no empañar la lente",
+      "level": 2,
+      "paragraphs": [
+        "Incluso sin tocar la lupa con el cautín, el humo ascendente de la resina de colofonia (flux) deposita una película pegajosa y amarillenta sobre la cara inferior de la lente. Con el tiempo, esa capa difumina el contraste y crea halos alrededor de los reflejos.",
+        "Coloca un pequeño extractor de carbón activo o un ventilador de 120 mm en el lateral derecho o trasero de la tercera mano, nunca detrás de tu cara. Al crear una corriente horizontal suave a la altura de la placa, el penacho de humo se desvía antes de subir hacia la lupa y tus pulmones."
+      ],
+      "bullets": [
+        "Limpia el residuo de flux en lentes de vidrio con un paño humedecido en alcohol isopropílico al 99%.",
+        "Nunca uses alcohol ni acetona sobre lentes acrílicas o policarbonato, ya que las vuelve opacas al instante."
+      ]
+    },
+    {
+      "id": "posicion-correcta-brazos-y-peso",
+      "heading": "Cómo equilibrar la base y los brazos articulados sin que vuelque",
+      "level": 3,
+      "paragraphs": [
+        "Las terceras manos ligeras de hierro fundido pequeño tienden a volcar cuando extiendes los brazos hacia delante para sujetar una placa mediana. Orienta siempre los brazos hacia el centro de gravedad de la base, apoya el borde inferior de la PCB sobre la mesa o sobre una alfombrilla de silicona térmica cuando hagas fuerza con el desoldador, y reserva las pinzas solo para mantener el ángulo estable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar una lupa acrílica para soldar electrónica?",
+      "answer": "Solo si está montada en un brazo alto (más de 20 cm) y usas extractor de humo. A menos de 12 cm, el calor del cautín y los vapores de flux acaban opacando o deformando el plástico."
+    },
+    {
+      "question": "¿Cuántas dioptrías son ideales para soldar componentes pasantes y SMD grandes?",
+      "answer": "Entre 3 dioptrías (1,75x) y 5 dioptrías (2,25x). Ofrecen visión binocular natural, buena percepción de profundidad y suficiente espacio libre para manejar el soldador y las pinzas."
+    },
+    {
+      "question": "¿Cómo limpio la resina de estaño pegada en la lupa?",
+      "answer": "Si la lente es de vidrio mineral, usa una gota de alcohol isopropílico sobre una microfibra suave. Si es de acrílico o plástico PXM, usa únicamente agua tibia con una gota de jabón neutro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

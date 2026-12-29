@@ -1,0 +1,188 @@
+{
+  "id": 158,
+  "slug": "como-usar-lupa-cuentahilos-escala-milimetrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Cómo Usar una Lupa Cuentahílos en Impresión, Textil y Diseño",
+  "metaDescription": "Medición de lineatura LPI, registro CMYK en artes gráficas y conteo de hilos por pulgada cuadrada en telas con escalas graduadas.",
+  "primaryKeyword": "como usar lupa cuentahilos",
+  "secondaryKeywords": [
+    "como usar lupa cuentahilos guia",
+    "como usar lupa cuentahilos explicacion",
+    "como usar lupa cuentahilos consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como usar lupa cuentahilos con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "8x – 12x real (óptica fija plegable)",
+    "workingDistanceMm": "20 mm – 28 mm (altura del chasis)",
+    "lensType": "Lente acromática o doblete/triplete con base graduada",
+    "illumination": "Luz ambiente lateral o LED integrado en marco",
+    "outputOrMount": "Base plegable con escala en mm y pulgadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1003,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar una lupa cuentahílos correctamente debes desplegar su estructura en forma de Z o U, apoyar la base graduada plana sobre el tejido o papel impreso y acercar el ojo al máximo a la lente superior. Su altura fija coincide con la distancia focal exacta, permitiendo contar hilos por pulgada o revisar la trama CMYK sin sujetarla en el aire.",
+  "comparisonTable": {
+    "caption": "Aplicaciones prácticas y escalas habituales al trabajar con lupa cuentahílos",
+    "headers": [
+      "Sector de uso",
+      "Aumento ideal",
+      "Escala utilizada",
+      "Qué se inspecciona",
+      "Detalle crítico"
+    ],
+    "rows": [
+      [
+        "Textil y confección",
+        "8x – 10x",
+        "1 pulgada (25,4 mm) / 1 cm",
+        "Densidad de urdimbre y trama",
+        "Contar hilos completos en ventana cuadrada"
+      ],
+      [
+        "Artes gráficas e imprenta",
+        "10x – 12x",
+        "Milímetros (0,5 / 1 mm)",
+        "Registro CMYK, roseta y ganancia de punto",
+        "Lente acromática sin aberración de color"
+      ],
+      [
+        "Filatelia y numismática",
+        "10x",
+        "Milímetros",
+        "Dentado de sellos y microtextos",
+        "Evitar rayar piezas con la base metálica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Óptica Acromática",
+      "bestFor": "Inspección de impresión CMYK y detalles finos sin distorsión de color",
+      "category": "Lupa triplete 10x acromática",
+      "magnificationSpec": "10x reales con lente triplete de 21 mm",
+      "workingDistanceSpec": "~25 mm (enfoque manual de mano)",
+      "priceRange": "38 – 52 € / $39 – $49",
+      "keySpecs": [
+        "Tres lentes cementadas que eliminan halos de color",
+        "Campo plano de borde a borde",
+        "Cuerpo metálico plegable muy robusto"
+      ],
+      "pros": [
+        "Fidelidad cromática perfecta para revisar tintas cian, magenta y amarillo",
+        "Sin distorsión geométrica en los bordes"
+      ],
+      "cons": [
+        "No tiene base graduada fija; es una lupa de mano de joyero"
+      ],
+      "analysis": "Cuando revisas pruebas de imprenta en CMYK, una lupa barata de una sola lente añade bordes azulados o rojizos que confunden un fallo de registro real con una aberración de la propia lente. El BelOMO 10x Triplet corrige por completo ese defecto y ofrece una nitidez de referencia, aunque tendrás que sujetarlo a pulso o combinarlo con un tipómetro aparte.",
+      "queryES": "BelOMO 10x Triplet lupa",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Estándar Profesional",
+      "bestFor": "Diseñadores gráficos, peritos e impresores que exigen precisión óptica",
+      "category": "Lupa triplete Hastings 10x",
+      "magnificationSpec": "10x reales (15,8 mm de diámetro)",
+      "workingDistanceSpec": "~25 mm de distancia focal",
+      "priceRange": "48 – 68 € / $45 – $65",
+      "keySpecs": [
+        "Diseño óptico Hastings Triplet libre de aberración esférica",
+        "Carcasa metálica giratoria protectora",
+        "Fabricación óptica de alta precisión"
+      ],
+      "pros": [
+        "Máxima claridad para distinguir puntos de trama y microimpresión",
+        "Durabilidad de por vida en el bolsillo"
+      ],
+      "cons": [
+        "Carece de luz LED integrada y de regla en la base"
+      ],
+      "analysis": "El Bausch & Lomb Hastings Triplet 10x es un clásico en talleres de preimpresión y control de calidad. Su óptica de tres elementos permite distinguir si dos tintas están desplazadas apenas 0,05 mm sin cansar la vista ni deformar las líneas rectas de una retícula.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-lupa-cuentahilos",
+      "heading": "Cómo colocar y enfocar una lupa cuentahílos paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una lupa de mano convencional que mueves arriba y abajo para encontrar el foco, la lupa cuentahílos está diseñada para trabajar apoyada directamente sobre la superficie. Su chasis plegable sitúa la lente exactamente a su distancia focal (unos 20 a 25 mm en modelos de 10x).",
+        "Para usarla bien, despliega las tres piezas metálicas hasta formar un ángulo recto firme, apoya la base cuadrada sobre el tejido o el pliego impreso evitando zonas con luz de techo directa que tapen tu propia cabeza, y acerca el ojo a unos 2–3 cm de la lente superior. Si la alejas mucho del ojo, el campo visual se reduce a un agujero diminuto."
+      ],
+      "bullets": [
+        "1. Abre la base y verifica que quede completamente plana sobre la muestra.",
+        "2. Orienta la abertura lateral hacia una ventana o flexo de mesa para iluminar la ventana.",
+        "3. Alinea la marca cero de la escala milimétrica o en pulgadas con el primer hilo o borde."
+      ]
+    },
+    {
+      "id": "contar-hilos-textil-pulgada",
+      "heading": "Conteo de hilos en textil: urdimbre, trama y pulgadas cuadradas",
+      "level": 2,
+      "paragraphs": [
+        "La ventana inferior de una cuentahílos clásica suele medir exactamente 1 pulgada cuadrada (25,4 x 25,4 mm) o 20 x 20 mm, con marcas grabadas cada milímetro y cada fracción de pulgada. Para medir la densidad de una tela (por ejemplo, sábanas de 300 hilos o lonas técnicas), alinea un borde de la ventana con un hilo vertical.",
+        "Con ayuda de una aguja fina o la punta de un punzón, ve contando los hilos verticales (urdimbre) dentro de una pulgada y repite la operación en horizontal (trama). La suma de ambos valores da el número total de hilos por pulgada cuadrada (TPI)."
+      ],
+      "callout": {
+        "label": "Truco para telas oscuras",
+        "text": "En tejidos negros o azul marino es casi imposible distinguir cada hilo solo con luz superior. Coloca una hoja de papel blanco o una mesa retroiluminada debajo de la tela para ver cada hueco por contraste."
+      }
+    },
+    {
+      "id": "artes-graficas-registro-cmyk",
+      "heading": "Uso en imprenta y diseño: registro CMYK, roseta y lineatura LPI",
+      "level": 2,
+      "paragraphs": [
+        "En artes gráficas, la lupa cuentahílos sirve para verificar tres parámetros críticos nada más salir el pliego de la máquina offset o digital: el registro de planchas, la forma del punto de trama y la limpieza de los textos calados.",
+        "Al mirar un color compuesto (como un verde o un gris neutro), debes ver una roseta ordenada de puntos cian, magenta, amarillo y negro. Si observas halos de color en los bordes de una letra negra o los puntos de una tinta se montan de forma irregular sobre otra, hay un problema de registro que conviene corregir antes de tirar toda la tirada."
+      ]
+    },
+    {
+      "id": "errores-comunes-cuentahilos",
+      "heading": "Por qué a veces se ve borroso al mirar por una cuentahílos",
+      "level": 3,
+      "paragraphs": [
+        "Si usas gafas graduadas de cerca o tienes miopía/hipermetropía acusada, la altura fija del chasis metálico puede no coincidir exactamente con tu foco sin gafas. La solución es sencilla: mantén puestas tus gafas de lectura habituales o apoya la lupa sobre un soporte fino de 1 mm si necesitas compensar ligeramente la distancia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué aumento es mejor en una lupa cuentahílos: 8x, 10x o 12x?",
+      "answer": "El estándar más versátil es 10x. Ofrece un campo visual suficientemente amplio (unos 20–25 mm) para contar hilos y revisar tramas CMYK sin que el ojo tenga que pegarse en exceso."
+    },
+    {
+      "question": "¿Se puede usar una cuentahílos con base metálica sobre monedas o sellos valiosos?",
+      "answer": "Sí, pero con precaución: la base metálica puede rayar una moneda Proof o enganchar el dentado de un sello. Para ese uso es preferible una lupa de joyero sin contacto directo o colocar un acetato fino debajo."
+    },
+    {
+      "question": "¿Por qué las lupas cuentahílos económicas deforman los colores?",
+      "answer": "Porque montan una sola lente acrílica o de vidrio simple con aberración cromática. Para revisar impresión en color profesional conviene una lente acromática doblete o triplete."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": 70,
+  "slug": "como-calcula-lente-barlow-aumento-distancia-trabajo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "Cómo Modifica una Lente Barlow el Aumento y Distancia de Trabajo",
+  "metaDescription": "Cálculo exacto al montar objetivos auxiliares 0.5x, 0.7x, 1.5x o 2.0x en estereomicroscopios: relación inversa entre zoom y espacio libre.",
+  "primaryKeyword": "como funciona lente barlow microscopio",
+  "secondaryKeywords": [
+    "como funciona lente barlow microscopio guia",
+    "como funciona lente barlow microscopio explicacion",
+    "como funciona lente barlow microscopio consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como funciona lente barlow microscopio con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "AmScope LED-144B-ZK",
+    "AmScope LED-64S Polarizado"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Factor 0.3x, 0.5x, 0.7x, 1.5x o 2.0x sobre el zoom base",
+    "workingDistanceMm": "30 mm (2.0x) hasta 287 mm (0.3x) en base 100 mm",
+    "lensType": "Objetivo auxiliar roscado M48 (típico) para estereomicroscopio",
+    "illumination": "Anillo LED externo regulable (ajustar al cambiar altura)",
+    "outputOrMount": "Rosca frontal de cabezal trinocular/binocular"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 957,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lente Barlow (u objetivo auxiliar) en un estereomicroscopio multiplica el aumento total por su factor (0.5x, 0.7x, 1.5x o 2.0x) y modifica la distancia de trabajo de forma exactamente inversa: si montas una Barlow 0.5x, el aumento se reduce a la mitad pero la distancia libre entre la lente y la mesa se duplica (pasando de ~100 mm a ~165–200 mm), algo imprescindible para soldar placas sin quemar el objetivo.",
+  "comparisonTable": {
+    "caption": "Efecto real de las lentes Barlow más comunes sobre un estereomicroscopio base 7x–45x (100 mm de distancia)",
+    "headers": [
+      "Lente Barlow",
+      "Aumento resultante (con WF10x)",
+      "Distancia de trabajo aprox.",
+      "Campo visual",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Sin Barlow (1.0x)",
+        "7x – 45x",
+        "100 mm",
+        "Estándar",
+        "Inspección general, insectos y minerales"
+      ],
+      [
+        "Barlow 0.5x",
+        "3.5x – 22.5x",
+        "165 – 200 mm",
+        "Doble de ancho",
+        "Microsoldadura SMD con pistola de aire caliente"
+      ],
+      [
+        "Barlow 0.7x",
+        "4.9x – 31.5x",
+        "120 – 135 mm",
+        "40 % más amplio",
+        "Equilibrio para soldar y ver placas medianas"
+      ],
+      [
+        "Barlow 2.0x",
+        "14x – 90x",
+        "30 – 35 mm",
+        "Mitad de ancho",
+        "Inspección extrema sin herramientas debajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope LED-144B-ZK",
+      "badge": "Anillo potente",
+      "bestFor": "Iluminar a 165–200 mm de altura cuando montas una Barlow 0.5x para soldar",
+      "category": "Anillo LED para estereomicroscopio",
+      "magnificationSpec": "Compatible con roscas estándar de 48–61 mm",
+      "workingDistanceSpec": "Óptimo entre 50 mm y 220 mm",
+      "priceRange": "45 – 65 € / $45 – $65",
+      "keySpecs": [
+        "144 LED de alta intensidad con control de brillo continuo",
+        "Anillo de montaje con tornillos de fijación (48–61 mm)",
+        "Alimentación estable sin parpadeo en cámara"
+      ],
+      "pros": [
+        "Mantiene buena iluminación incluso al duplicar la altura con Barlow 0.5x",
+        "Reparte la luz en 360° evitando sombras del cautín"
+      ],
+      "cons": [
+        "En placas muy reflectantes requiere bajar brillo o usar polarizador"
+      ],
+      "analysis": "Al enroscar una lente Barlow 0.5x o 0.7x, el cabezal del estereomicroscopio sube varios centímetros y un anillo LED débil pierde intensidad rápidamente por la ley del cuadrado inverso. El AmScope LED-144B-ZK compensa esa distancia extra con 144 diodos regulables que mantienen las soldaduras bien iluminadas.",
+      "queryES": "AmScope LED-144B anillo luz microscopio",
+      "queryUS": "AmScope LED-144B-ZK microscope ring light"
+    },
+    {
+      "name": "AmScope LED-64S Polarizado",
+      "badge": "Sin reflejos",
+      "bestFor": "Eliminar brillos metálicos en PCB, monedas y gemas bajo el estereomicroscopio",
+      "category": "Anillo LED polarizado",
+      "magnificationSpec": "Rosca/anclaje estándar para cabezal estéreo",
+      "workingDistanceSpec": "Óptimo entre 40 mm y 160 mm",
+      "priceRange": "75 – 95 € / $79 – $99",
+      "keySpecs": [
+        "64 LED con polarizador y analizador giratorio integrados",
+        "Elimina reflejos especulares en estaño, silicio y minerales",
+        "Regulador de intensidad independiente"
+      ],
+      "pros": [
+        "Permite leer serigrafías diminutas en chips brillantes sin reflejos blancos",
+        "Compacto y fácil de acoplar debajo de la lente Barlow"
+      ],
+      "cons": [
+        "El filtro polarizador reduce parte del brillo máximo a distancias muy altas"
+      ],
+      "analysis": "Si trabajas con una Barlow 0.7x o sin Barlow sobre placas con mucho flux o cristales de silicio, el anillo polarizado AmScope LED-64S apaga los destellos blancos cegadores girando suavemente su filtro inferior.",
+      "queryES": "AmScope LED-64S anillo polarizado microscopio",
+      "queryUS": "AmScope LED-64S polarized ring light"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-aumento-y-distancia",
+      "heading": "La fórmula exacta: relación inversa entre aumento y espacio libre",
+      "level": 2,
+      "paragraphs": [
+        "En un estereomicroscopio clásico (como un AmScope SM-4T o simuladores 7x–45x), el cabezal óptico tiene una distancia de trabajo fija de unos 100 mm. Cuando enroscas una lente Barlow auxiliar en la parte inferior del objetivo, modificas la convergencia de la luz antes de que entre en el cuerpo del zoom.",
+        "La matemática es sencilla: Aumento nuevo = Aumento base × Factor Barlow. En sentido contrario, la distancia de trabajo se divide por ese factor (con pequeñas variaciones según el diseño óptico interno de cada lente). Una Barlow 0.5x recorta el zoom a la mitad (3.5x–22.5x) pero eleva el cabezal hasta 165–200 mm sobre la mesa."
+      ],
+      "bullets": [
+        "Factor < 1.0 (0.3x, 0.5x, 0.7x): menos aumento, campo visual más grande y mucha más altura libre.",
+        "Factor > 1.0 (1.5x, 2.0x): más aumento, campo estrecho y distancia muy corta.",
+        "El rango de zoom relativo del dial (ej. 6.5:1) no cambia."
+      ]
+    },
+    {
+      "id": "cuidado-con-la-altura-de-columna",
+      "heading": "El problema oculto de la Barlow 0.5x: ¿llega tu columna tan arriba?",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una lente Barlow 0.5x o 0.3x, mide la altura máxima del poste vertical de tu microscopio. Muchos soportes de mesa económicos tienen columnas de apenas 240 o 260 mm.",
+        "Si el cuerpo óptico mide unos 150 mm y necesitas 180–200 mm libres debajo de la lente para enfocar con una Barlow 0.5x, la columna estándar se quedará corta y no podrás subir el cabezal lo suficiente para lograr foco. En soportes cortos suele funcionar mucho mejor una Barlow 0.7x (125–135 mm de distancia de trabajo)."
+      ],
+      "callout": {
+        "label": "Protección contra humos de soldadura",
+        "text": "Incluso si te basta el aumento sin Barlow, muchos técnicos instalan una lente protectora 1.0x (vidrio plano) o una 0.7x para sellar el objetivo principal frente a salpicaduras de estaño y vapores de flux."
+      }
+    },
+    {
+      "id": "barlow-y-iluminacion-anillo",
+      "heading": "Cómo afecta cambiar la Barlow al anillo de luz LED",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de lentes Barlow llevan rosca macho superior (frecuentemente M48 x 0.75 mm) para entrar en el cabezal y una rosca hembra o reborde inferior para volver a sujetar el anillo LED. Sin embargo, si subes el microscopio a 180 mm con una 0.5x, la luz del anillo se dispersa mucho más y pierde potencia sobre la placa, por lo que conviene usar anillos de al menos 144 LED."
+      ]
+    },
+    {
+      "id": "por-que-no-usar-barlow-2x-para-soldar",
+      "heading": "¿Sirve una Barlow 2.0x para microsoldadura?",
+      "level": 3,
+      "paragraphs": [
+        "No. Aunque llegar a 90x suena tentador para ver pistas rotas, una Barlow 2.0x reduce la distancia libre a apenas 30 mm. A tres centímetros de la placa no cabe ni la punta curva de un soldador ni la boquilla de aire caliente, y cualquier vapor golpeará directamente el cristal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las lentes Barlow usan la misma rosca M48?",
+      "answer": "La rosca M48 x 0.75 mm es la más extendida en estereomicroscopios tipo AmScope SM, Eakins o Swift, pero algunos modelos compactos usan M42 o M50. Mide el diámetro interno de tu objetivo antes de pedirla."
+    },
+    {
+      "question": "¿Qué lente Barlow es mejor para reparar placas base de móviles y consolas?",
+      "answer": "La 0.5x si tienes brazo articulado alto (por sus ~165–200 mm libres para aire caliente), o la 0.7x si usas columna estándar y quieres mantener más aumento útil (hasta ~31.5x) con unos 130 mm libres."
+    },
+    {
+      "question": "¿Pierde calidad óptica el microscopio al añadir una lente Barlow?",
+      "answer": "Una Barlow de buena calidad apenas introduce pérdida visible en el centro, aunque siempre añade dos superficies de vidrio más. Para recuperar el aumento perdido con una 0.5x sin perder distancia, muchos técnicos combinan Barlow 0.5x con oculares WF15x o WF20x."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "como-funciona-polarizacion-cruzada-microscopia"
+  ]
+}

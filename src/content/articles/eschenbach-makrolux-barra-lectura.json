@@ -1,0 +1,231 @@
+{
+  "id": 121,
+  "slug": "eschenbach-makrolux-barra-lectura",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Eschenbach Makrolux: Análisis de la Barra de Lectura Campo Claro",
+  "metaDescription": "Evaluamos la lupa de campo claro Eschenbach Makrolux con luz SMD integrada que desliza suavemente sobre columnas de texto sin tener que sujetarla en el aire.",
+  "primaryKeyword": "eschenbach makrolux",
+  "secondaryKeywords": [
+    "barra de lectura lupa campo claro",
+    "eschenbach makrolux 2.2x",
+    "lupa barra lineas texto",
+    "makrolux opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir eschenbach makrolux con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Eschenbach Makrolux",
+    "Eschenbach Scribolux",
+    "MagniPros 3X Página Completa SMD LED"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2.2x (versión barra) / 3.6x (según modelo Makrolux)",
+    "workingDistanceMm": "0 mm (apoyo directo sobre el papel)",
+    "lensType": "Bloque acrílico PXM de campo claro asférica",
+    "illumination": "LED SMD integrado con apagado automático",
+    "outputOrMount": "Deslizamiento directo sobre el texto con base protectora"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1503,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eschenbach Makrolux es una lupa de campo claro apoyada directamente sobre el papel que concentra la luz ambiental e incorpora un LED SMD para leer varias líneas de texto seguidas sin cansar la muñeca. Frente a lupas de página completa baratas, ofrece nitidez asférica sin distorsiones, siendo ideal para baja visión leve, periódicos y prospectos.",
+  "comparisonTable": {
+    "caption": "Eschenbach Makrolux frente a alternativas de lectura apoyada y página completa",
+    "headers": [
+      "Modelo",
+      "Aumento real",
+      "Tipo de lente",
+      "Iluminación",
+      "Uso óptimo"
+    ],
+    "rows": [
+      [
+        "Eschenbach Makrolux",
+        "2.2x (barra) / 3.6x (bloque)",
+        "Bloque acrílico PXM campo claro",
+        "LED SMD integrado (30 min auto-off)",
+        "Lectura continua de libros y periódicos"
+      ],
+      [
+        "Eschenbach Scribolux",
+        "2.8x (7 dioptrías)",
+        "Lente asférica elevada con soporte",
+        "LED SMD bajo la lente",
+        "Leer y escribir/rellenar formularios debajo"
+      ],
+      [
+        "MagniPros 3X Página Completa",
+        "~2x – 3x nominal (Fresnel)",
+        "Lámina Fresnel PVC flexible",
+        "Marco con 5 LED SMD",
+        "Ver una página entera de golpe con bajo presupuesto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eschenbach Makrolux",
+      "badge": "Óptica Alemana Campo Claro",
+      "bestFor": "Leer libros, revistas y columnas de periódico sin temblores en la mano",
+      "category": "Lupa de campo claro con luz LED",
+      "magnificationSpec": "2.2x (formato barra) / 3.6x (formato bloque)",
+      "workingDistanceSpec": "Apoyo directo sobre la página",
+      "priceRange": "85 – 125 € / $89 – $129",
+      "keySpecs": [
+        "Material óptico PXM ultraligero con revestimiento cera-tec antirrayaduras",
+        "Efecto campo claro: recoge luz lateral y la proyecta sobre el texto",
+        "Iluminación LED SMD de bajo consumo con apagado automático a los 30 min",
+        "Incluye funda blanda de microfibra y 3 pilas AA"
+      ],
+      "pros": [
+        "No requiere mantener el pulso en el aire: desliza suavemente sobre la hoja",
+        "Contraste altísimo gracias a la luz guiada dentro del bloque óptico",
+        "Lente inclinada ergonómicamente para no doblar tanto el cuello"
+      ],
+      "cons": [
+        "Precio elevado frente a barras de lectura sin marca",
+        "No deja espacio debajo para meter un bolígrafo y escribir"
+      ],
+      "analysis": "La Eschenbach Makrolux resuelve uno de los problemas más habituales en personas mayores o con baja visión: el temblor de la mano y la fatiga del brazo al sujetar una lupa convencional en el aire. Al apoyarse directamente sobre el papel, la distancia focal es siempre exacta y no tienes que buscar el punto de enfoque. Su secreto está en la óptica de campo claro fabricada en material PXM con recubrimiento endurecido cera-tec: el propio bloque acrílico canaliza la luz hacia la línea de texto y, cuando el ambiente es oscuro, su LED SMD integrado ilumina el papel sin reflejos cegadores. Además, la cara superior está ligeramente biselada para que leas en una postura más natural. Si necesitas leer novelas, facturas o columnas de prensa durante ratos largos, la comodidad es incomparable.",
+      "queryES": "Eschenbach Makrolux lupa campo claro",
+      "queryUS": "Eschenbach Makrolux brightfield magnifier"
+    },
+    {
+      "name": "Eschenbach Scribolux",
+      "badge": "Para Leer y Escribir",
+      "bestFor": "Crucigramas, firmar documentos, rellenar formularios y costura en mesa",
+      "category": "Lupa de apoyo abierta con LED",
+      "magnificationSpec": "2.8x (7 dioptrías)",
+      "workingDistanceSpec": "~75 mm de altura libre bajo lente",
+      "priceRange": "95 – 130 € / $99 – $135",
+      "keySpecs": [
+        "Lente asférica amplia de 100 × 75 mm con recubrimiento cera-tec",
+        "Patas abiertas que dejan pasar la mano y el bolígrafo por debajo",
+        "Iluminación LED SMD uniforme con interruptor táctil grande",
+        "Apagado automático tras 30 minutos"
+      ],
+      "pros": [
+        "Permite escribir, hacer sudokus o cortar uñas bajo la lupa",
+        "Aumento superior (2.8x) manteniendo un campo ancho y plano"
+      ],
+      "cons": [
+        "Ocupa más volumen para llevar en el bolso que la Makrolux",
+        "Precio similar o ligeramente superior"
+      ],
+      "analysis": "Dentro del propio catálogo alemán de Eschenbach, la Scribolux es la alternativa natural a la Makrolux cuando la tarea no es solo leer. Mientras que la Makrolux toca el papel y bloquea el paso de cualquier herramienta, la Scribolux se eleva sobre una estructura abierta que deja espacio para introducir un bolígrafo, unas pinzas o un pincel fino. Si la lupa es para alguien que disfruta haciendo crucigramas, firmando cheques o leyendo con algo más de aumento (2.8x frente a 2.2x), la Scribolux resulta más versátil; si el uso es exclusivamente lectura en sofá o escritorio, la Makrolux desliza más rápido.",
+      "queryES": "Eschenbach Scribolux lupa lectura",
+      "queryUS": "Eschenbach Scribolux stand magnifier"
+    },
+    {
+      "name": "MagniPros 3X Página Completa SMD LED",
+      "badge": "Opción Económica",
+      "bestFor": "Presupuestos ajustados que quieren ampliar una página entera de forma ocasional",
+      "category": "Lupa Fresnel de página completa",
+      "magnificationSpec": "Hasta 3x nominal (~1.8x – 2x reales)",
+      "workingDistanceSpec": "70 – 120 mm en el aire",
+      "priceRange": "18 – 26 € / $17 – $24",
+      "keySpecs": [
+        "Lámina Fresnel grande de PVC óptico",
+        "Marco rígido con 5 LED SMD regulables",
+        "Mango plegable ligero para sostenerla horizontal o vertical"
+      ],
+      "pros": [
+        "Cubre toda una página de libro de una sola vez",
+        "Cuesta menos de una cuarta parte que una Eschenbach"
+      ],
+      "cons": [
+        "Requiere sujetarla en el aire a una altura concreta para enfocar",
+        "Los anillos Fresnel muestran ligero brillo o líneas con luz lateral"
+      ],
+      "analysis": "La MagniPros 3X de página completa representa el enfoque opuesto a la Eschenbach Makrolux. Por unos 20 euros ofrece una lámina Fresnel grande con marco LED que permite abarcar una página entera sin deslizar la mano línea a línea. Sin embargo, exige mantenerla suspendida en el aire a unos 10 cm del papel, lo que cansa la muñeca tras 15 minutos, y su nitidez óptica es claramente inferior a la de un bloque asférico PXM. Es una solución económica válida para consultas rápidas de mapas o catálogos, pero no compite en confort visual diario con la Makrolux.",
+      "queryES": "MagniPros lupa pagina completa LED",
+      "queryUS": "MagniPros 3X full page magnifier LED"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-campo-claro",
+      "heading": "Qué es una lupa de campo claro y por qué desliza tan bien",
+      "level": 2,
+      "paragraphs": [
+        "Una lupa de campo claro es un bloque óptico sólido diseñado para descansar directamente sobre la superficie impresa. A diferencia de una lente convencional que necesita aire entre el cristal y el texto para formar imagen, la base plana del bloque se apoya sobre la hoja y concentra la luz que entra por los laterales.",
+        "El resultado visual sorprende desde el primer segundo: el texto parece flotar en la superficie superior del bloque con un contraste mucho mayor que el del papel circundante, casi como si estuviera retroiluminado. En el caso de la Eschenbach Makrolux, la base incorpora unos patines o reborde sutil que permite deslizarla por la página sin engancharse en el papel."
+      ],
+      "bullets": [
+        "Cero enfoque manual: siempre está a la distancia correcta sobre la hoja.",
+        "Sin vibraciones: ideal para personas con temblor esencial o artritis.",
+        "Luz guiada: aprovecha la luz de la habitación y suma el LED SMD cuando hace falta."
+      ]
+    },
+    {
+      "id": "version-barra-22x-vs-bloque-36x",
+      "heading": "Makrolux 2.2x en barra frente a la versión 3.6x: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Eschenbach comercializa la familia Makrolux principalmente en formato barra ancha de 2.2x (pensada para abarcar el ancho completo de una columna de periódico o media página de libro) y en formato bloque cuadrado de 3.6x para quienes necesitan letras más grandes.",
+        "La versión de barra 2.2x permite leer de forma mucho más fluida porque reduces los movimientos laterales de la mano en cada renglón. La versión de 3.6x amplía más cada carácter, pero muestra menos palabras a la vez y resulta más pesada si tienes que moverla por toda una página de libro."
+      ],
+      "callout": {
+        "label": "Detalle práctico de uso",
+        "text": "Si vas a usar la Makrolux en libros de tapa blanda gruesos, ten en cuenta que cerca del lomo central el papel se curva y la barra rígida pierde parte del apoyo plano en las primeras letras del renglón."
+      }
+    },
+    {
+      "id": "recubrimiento-ceratec-y-led",
+      "heading": "Material óptico PXM, dureza cera-tec y sistema LED SMD",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil de cualquier lupa que roza constantemente contra el papel es el desgaste de su cara inferior. Eschenbach fabrica la Makrolux en polímero óptico PXM ligero y le aplica su tratamiento endurecedor cera-tec, que eleva la resistencia frente a microrayaduras sin alcanzar el peso peligroso del vidrio macizo.",
+        "En cuanto a la iluminación, el diodo LED SMD emite una luz blanca neutra uniforme sobre el área ampliada y se alimenta con pilas AA estándar alojadas en un compartimento lateral fácil de abrir. Incluye un temporizador de apagado automático a los 30 minutos para evitar que las pilas se agoten si alguien olvida apagar el interruptor."
+      ]
+    },
+    {
+      "id": "limitaciones-lupa-apoyada",
+      "heading": "Cuándo NO conviene comprar una lupa de campo claro",
+      "level": 3,
+      "paragraphs": [
+        "Aunque es excelente para lectura pasiva, la Makrolux no sirve para inspeccionar objetos tridimensionales (monedas con relieve alto, plantas, circuitos electrónicos) ni para tareas manuales bajo la lente como enhebrar agujas o escribir. Para cualquiera de esos usos necesitas una lupa con patas abiertas como la Eschenbach Scribolux o una visera de diadema."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿merece la pena pagar por la Eschenbach Makrolux?",
+    "paragraphs": [
+      "Si buscas una lupa de regalo para una persona mayor o para alguien con baja visión leve que lee todos los días libros o prensa, la Eschenbach Makrolux justifica su precio frente a las barras económicas sin marca. La diferencia en claridad de bordes, contraste del campo claro y suavidad del interruptor se nota desde el primer minuto.",
+      "Elige la Makrolux si la prioridad absoluta es leer texto plano con comodidad en una mesa o atril. Si además necesita escribir crucigramas o firmar papeles mirando por la lupa, elige la Eschenbach Scribolux; y si solo busca un apoyo barato para ver facturas de vez en cuando, una Fresnel con LED como la MagniPros cumple por mucho menos dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Eschenbach Makrolux sirve para libros de bolsillo con el lomo curvo?",
+      "answer": "Funciona mejor sobre páginas planas (periódicos, revistas, documentos impresos o libros abiertos sobre atril). En libros pequeños muy gruesos, la curvatura junto al lomo dificulta apoyar la barra plana."
+    },
+    {
+      "question": "¿Se puede escribir debajo de la Eschenbach Makrolux?",
+      "answer": "No, porque el bloque óptico descansa directamente sobre el papel. Si necesitas escribir o hacer pasatiempos bajo la lupa, debes elegir la Eschenbach Scribolux."
+    },
+    {
+      "question": "¿Qué pilas utiliza y cuánto duran?",
+      "answer": "Utiliza pilas AA estándar fáciles de reemplazar y cuenta con apagado automático tras 30 minutos de inactividad para prolongar la autonomía."
+    },
+    {
+      "question": "¿Se raya la base al deslizarla sobre el papel?",
+      "answer": "El tratamiento cera-tec y el diseño ligeramente elevado de los apoyos protegen la superficie óptica del roce normal con papel limpio, aunque conviene evitar deslizarla sobre mesas con polvo arenoso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

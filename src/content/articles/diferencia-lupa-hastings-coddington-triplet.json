@@ -1,0 +1,189 @@
+{
+  "id": 174,
+  "slug": "diferencia-lupa-hastings-coddington-triplet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Lupa Hastings Triplet vs Coddington: Diferencias Ópticas",
+  "metaDescription": "Comparamos la arquitectura de tres lentes cementadas Hastings frente al cilindro tallado Coddington en luminosidad, nitidez y coste.",
+  "primaryKeyword": "diferencia lupa hastings y coddington",
+  "secondaryKeywords": [
+    "diferencia lupa hastings y coddington guia",
+    "diferencia lupa hastings y coddington explicacion",
+    "diferencia lupa hastings y coddington consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre diferencia lupa hastings y coddington con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "7x – 20x (10x estándar gemológico)",
+    "workingDistanceMm": "18 mm – 28 mm según aumento",
+    "lensType": "Triplete cementado (Hastings) vs cilindro ranurado (Coddington)",
+    "illumination": "Luz natural o lámpara externa (sin LED en clásicas)",
+    "outputOrMount": "Cuerpo plegable metálico tipo joyero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 977,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lupa Hastings Triplet une tres lentes de distintos índices de refracción cementadas entre sí para eliminar casi por completo la aberración cromática y la distorsión hasta los bordes. La lupa Coddington logra una buena corrección a menor coste usando un solo cilindro grueso de vidrio con una ranura central opaca, pero deja pasar menos luz y ofrece un campo visual más estrecho.",
+  "comparisonTable": {
+    "caption": "Arquitectura óptica comparada: Hastings Triplet vs Coddington",
+    "headers": [
+      "Parámetro",
+      "Hastings Triplet",
+      "Coddington",
+      "Ventaja práctica"
+    ],
+    "rows": [
+      [
+        "Construcción óptica",
+        "3 lentes cementadas (2 tipos de vidrio)",
+        "1 cilindro sólido con ranura central",
+        "Hastings: corrección apocromática/acromática superior"
+      ],
+      [
+        "Luminosidad",
+        "Alta (sin diafragma restrictivo)",
+        "Media-baja (la ranura recorta luz)",
+        "Hastings: mejor en interiores"
+      ],
+      [
+        "Nitidez en bordes",
+        "Plana de borde a borde",
+        "Nítida en centro, cae algo en periferia",
+        "Hastings: clave en gemología y sellos"
+      ],
+      [
+        "Precio habitual (10x)",
+        "35 – 75 €",
+        "18 – 35 €",
+        "Coddington: opción robusta económica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Numismática, botánica, geología y joyería con campo amplio de 21 mm",
+      "category": "Lupa Triplet acromática",
+      "magnificationSpec": "10x reales",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "35 – 48 € / $38 – $50",
+      "keySpecs": [
+        "Lente triplete acromática de 21 mm de diámetro con tratamiento antirreflejo",
+        "Cuerpo metálico negro mate que evita reflejos internos",
+        "Gran luminosidad frente a tripletes pequeños de 15 mm"
+      ],
+      "pros": [
+        "Diámetro generoso de 21 mm muy cómodo para descansar la vista",
+        "Nitidez y fidelidad de color sobresalientes por debajo de 50 €"
+      ],
+      "cons": [
+        "Sin luz LED integrada (requiere buena luz ambiente)"
+      ],
+      "analysis": "La BelOMO 10x Triplet es el ejemplo perfecto de por qué un triplete bien fabricado supera a cualquier Coddington en luminosidad y amplitud de campo: sus 21 mm dejan entrar mucha más luz y muestran monedas enteras de tamaño pequeño con bordes planos.",
+      "queryES": "BelOMO 10x Triplet lupa joyero",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Estándar Profesional",
+      "bestFor": "Tasación gemológica, relojería y uso profesional intensivo",
+      "category": "Lupa Hastings Triplet",
+      "magnificationSpec": "10x reales (15,8 mm de lente)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "52 – 75 € / $55 – $79",
+      "keySpecs": [
+        "Diseño original Hastings de tres elementos cementados",
+        "Carcasa metálica giratoria clásica de bolsillo",
+        "Corrección de color y distorsión de referencia en laboratorio"
+      ],
+      "pros": [
+        "Calidad óptica de referencia mundial para identificar inclusiones",
+        "Construcción metálica prácticamente indestructible"
+      ],
+      "cons": [
+        "Diámetro de lente algo más pequeño (15,8 mm) que la BelOMO"
+      ],
+      "analysis": "La Bausch & Lomb Hastings Triplet 10x es la referencia histórica en gemología y geología de campo. Aunque su lente es más compacta que la de BelOMO, la precisión de su pulido y el control de aberraciones permiten distinguir microfracturas y tallas sin fatiga ocular.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x lupa",
+      "queryUS": "Bausch Lomb Hastings Triplet 10x loupe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-tres-lentes-hastings",
+      "heading": "Cómo funciona una lupa Hastings Triplet (y por qué es el estándar)",
+      "level": 2,
+      "paragraphs": [
+        "Una lupa sencilla de una sola lente biconvexa sufre dos defectos inevitables al subir de 5x: aberración esférica (las líneas rectas se curvan en los bordes como un barril) y aberración cromática (aparecen halos azules y amarillos alrededor de los detalles).",
+        "El diseño inventado por Charles Sheldon Hastings resuelve ambos problemas cementando tres lentes individuales con bálsamo o resina óptica: una lente central biconvexa de vidrio crown rodeada por dos meniscos divergentes de vidrio flint de distinto índice de refracción. Al trabajar juntas como un único bloque sólido sin espacios de aire internos, anulan los halos de color y entregan una imagen plana hasta el borde."
+      ]
+    },
+    {
+      "id": "como-funciona-cilindro-coddington",
+      "heading": "La lupa Coddington: ingenio de una sola pieza de vidrio",
+      "level": 2,
+      "paragraphs": [
+        "Fabricar y alinear tres vidrios distintos es caro. La lupa Coddington logra una corrección sorprendente a menor precio partiendo de un único cilindro grueso de vidrio con ambos extremos tallados en forma semiesférica.",
+        "Para eliminar los rayos periféricos que causarían desenfoque y aberración esférica, se talla una ranura circular profunda justo en la cintura del cilindro y se rellena con pintura negra opaca, actuando como un diafragma fijo integrado. Es un diseño muy resistente al polvo y la humedad al no tener lentes pegadas que puedan deslaminarse."
+      ],
+      "bullets": [
+        "Ventaja Coddington: cuerpo sólido sin cemento interno que pueda despegarse con golpes o calor extremo.",
+        "Desventaja Coddington: el diafragma central recorta la entrada de luz y reduce el campo visual útil."
+      ]
+    },
+    {
+      "id": "comparativa-luminosidad-y-campo-visual",
+      "heading": "Luminosidad, distancia de trabajo y fatiga visual en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia más evidente al alternar ambas lupas en una habitación con luz normal es el brillo. Mientras que una Hastings Triplet aprovecha toda la apertura de su diámetro frontal, la Coddington oscurece la escena por culpa de su cintura estrecha, obligándote a trabajar bajo un flexo potente o al aire libre.",
+        "Además, en la Coddington debes acercar mucho el ojo a la lente para abarcar el campo completo, mientras que una Hastings Triplet de 21 mm (como la BelOMO) permite una posición ligeramente más relajada."
+      ],
+      "callout": {
+        "label": "Cuidado con los falsos 'Triplet' baratos",
+        "text": "En Amazon abundan lupas de 8–10 € etiquetadas como 'Triplet' que en realidad montan dos lentes simples separadas por un aro de plástico. Un triplete real está cementado en un bloque óptico continuo y no tiene reflejos internos dobles al mirarlo al trasluz."
+      }
+    },
+    {
+      "id": "cual-comprar-segun-aficion",
+      "heading": "Cuál elegir: gemología, numismática o trabajo de campo",
+      "level": 3,
+      "paragraphs": [
+        "Si vas a evaluar diamantes, gemas de color, relojería fina o errores de acuñación en monedas donde el color real y la nitidez perimetral lo son todo, invierte en una Hastings Triplet auténtica (BelOMO 10x o Bausch & Lomb). Reserva la Coddington para mochilas de geología o botánica en exteriores a plena luz del sol, donde su robustez de pieza única y menor coste brillan más."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las lupas de joyero profesionales son casi siempre de 10x?",
+      "answer": "El aumento 10x es el estándar internacional en gemología (GIA) porque ofrece suficiente detalle para detectar inclusiones y tallas manteniendo unos 25 mm de distancia de trabajo y una profundidad de campo manejable a mano alzada."
+    },
+    {
+      "question": "¿Se puede deslaminar una lupa Hastings Triplet con el calor?",
+      "answer": "Los modelos modernos usan cementos sintéticos muy estables, pero dejar una lupa triplete al sol dentro de un coche en verano o sumergirla en agua caliente puede dañar la unión entre cristales; guárdala siempre en su funda."
+    },
+    {
+      "question": "¿Es mejor una lupa Hastings Triplet sin luz o una lupa barata con LED?",
+      "answer": "En calidad óptica gana por goleada la Hastings Triplet, aunque requiere buena luz ambiente. Si trabajas a menudo en zonas oscuras, existen tripletes con LED incorporado de marcas especializadas, o puedes combinar la Hastings con una linterna pequeña."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}

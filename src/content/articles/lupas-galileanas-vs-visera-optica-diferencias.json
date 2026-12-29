@@ -1,0 +1,193 @@
+{
+  "id": 128,
+  "slug": "lupas-galileanas-vs-visera-optica-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-diadema-viseras-manos-libres",
+  "title": "Lupas Galileanas vs Visera Óptica: Distancia Focal y Uso",
+  "metaDescription": "Comparativa técnica entre sistemas telescópicos galileanos (35–42 cm de distancia de trabajo) y viseras prismáticas clásicas (15–25 cm).",
+  "primaryKeyword": "lupas galileanas vs visera optica",
+  "secondaryKeywords": [
+    "lupas galileanas vs visera optica guia",
+    "lupas galileanas vs visera optica explicacion",
+    "lupas galileanas vs visera optica consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre lupas galileanas vs visera optica con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "Donegan OptiVISOR DA-5",
+    "YOCTOSUN LED Recargable"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Visera 1.5x–3.5x vs Galileanas 2.5x–3.5x",
+    "workingDistanceMm": "Visera 100–350 mm vs Galileanas 320–450 mm",
+    "lensType": "Placas prismáticas binoculares vs dobletes telescópicos",
+    "illumination": "Externa o LED frontal acoplado",
+    "outputOrMount": "Diadema de visera vs montura de gafas o cinta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal está en la distancia de trabajo: una visera óptica prismática de 2.5x te obliga a acercar la cabeza a unos 20 cm del objeto, mientras que unas lupas galileanas telescópicas de 2.5x mantienen una postura erguida a 35–42 cm de distancia. Las galileanas cuidan el cuello y permiten usar herramientas largas; las viseras ofrecen mayor campo visual por mucho menos dinero.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre visera óptica prismática y lupas telescópicas galileanas",
+    "headers": [
+      "Parámetro óptico",
+      "Visera óptica (ej. OptiVISOR)",
+      "Lupas galileanas (ej. 2.5x / 3.5x)",
+      "Impacto práctico"
+    ],
+    "rows": [
+      [
+        "Distancia de trabajo a 2.5x",
+        "18 – 22 cm",
+        "35 – 42 cm",
+        "Galileanas evitan encorvar cuello y espalda"
+      ],
+      [
+        "Campo visual (amplitud)",
+        "Muy amplio (sin efecto túnel)",
+        "Moderado (65 – 95 mm)",
+        "Visera permite ver más mesa de un vistazo"
+      ],
+      [
+        "Profundidad de campo",
+        "Estrecha a 2.5x–3.5x",
+        "Media-alta (mayor tolerancia)",
+        "Galileanas perdonan más movimiento de cabeza"
+      ],
+      [
+        "Rango de precio habitual",
+        "25 – 75 €",
+        "90 – 600+ €",
+        "Visera es mucho más accesible para hobby"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Donegan OptiVISOR DA-5",
+      "badge": "Estándar Visera",
+      "bestFor": "Modelismo, joyería y electrónica a distancia media con lentes de vidrio óptico",
+      "category": "Visera óptica binocular 2.5x",
+      "magnificationSpec": "2.5x (placa óptica #5 de vidrio)",
+      "workingDistanceSpec": "~200 mm (8 pulgadas)",
+      "priceRange": "55 – 75 € / $49 – $69",
+      "keySpecs": [
+        "Lentes prismáticas de vidrio óptico tallado (no acrílico)",
+        "Visera abatible que bloquea reflejos de luz cenital",
+        "Diadema acolchada con ajuste trasero de rosca"
+      ],
+      "pros": [
+        "Campo visual amplio y muy natural para trabajar sobre la mesa",
+        "Compatible con gafas graduadas debajo de la visera"
+      ],
+      "cons": [
+        "A 2.5x obliga a trabajar a unos 20 cm de distancia"
+      ],
+      "analysis": "La Donegan OptiVISOR DA-5 es la referencia indiscutible en viseras ópticas de taller. Sus placas de vidrio prismático reducen la convergencia forzada de los ojos y ofrecen una nitidez muy superior a las copias acrílicas baratas. Es perfecta si trabajas apoyado en una mesa bien iluminada y buscas un campo amplio sin pagar el coste de unas lupas telescópicas.",
+      "queryES": "Donegan OptiVISOR DA-5 lupa visera",
+      "queryUS": "Donegan OptiVISOR DA-5 headband magnifier"
+    },
+    {
+      "name": "YOCTOSUN LED Recargable",
+      "badge": "Versátil con LED",
+      "bestFor": "Bricolaje, lectura y manualidades ocasionales con iluminación frontal integrada",
+      "category": "Visera/Gafas lupa con LED",
+      "magnificationSpec": "1.0x a 3.5x (5 lentes intercambiables)",
+      "workingDistanceSpec": "100 mm – 350 mm",
+      "priceRange": "22 – 32 € / $24 – $35",
+      "keySpecs": [
+        "Cinco placas acrílicas intercambiables en estuche rígido",
+        "Doble LED recargable por USB con ángulo ajustable",
+        "Permite alternar entre patillas y cinta elástica"
+      ],
+      "pros": [
+        "Precio muy económico para probar distintos aumentos",
+        "Luz frontal integrada útil para reparar enchufes o zonas oscuras"
+      ],
+      "cons": [
+        "Lentes acrílicas tienen menor resistencia al rayado que el vidrio"
+      ],
+      "analysis": "Si quieres experimentar qué aumento y qué distancia de trabajo te resultan más cómodos antes de invertir en óptica de vidrio o en un sistema galileano, la visera/gafas YOCTOSUN permite probar desde 1.5x hasta 3.5x con luz LED incluida por menos de 30 euros.",
+      "queryES": "YOCTOSUN lupa diadema LED recargable",
+      "queryUS": "YOCTOSUN rechargeable LED head magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cada-sistema",
+      "heading": "Cómo funciona una visera prismática frente a un telescopio galileano",
+      "level": 2,
+      "paragraphs": [
+        "Una visera óptica clásica (como la Donegan OptiVISOR o las lupas de diadema con placas intercambiables) utiliza lentes simples de aumento con un ligero tallado prismático hacia dentro. La lente actúa igual que una lupa de mano puesta cerca de tus ojos: cuanto más aumento tiene, más corta es su distancia focal y más tienes que acercarte al objeto.",
+        "Las lupas galileanas, en cambio, son pequeños telescopios compuestos formados por dos lentes separadas en un barrilete: una lente objetivo positiva delante y una lente ocular negativa detrás. Esa combinación telescópica amplía la imagen manteniendo el punto de enfoque mucho más lejos, normalmente entre 32 y 45 centímetros."
+      ],
+      "bullets": [
+        "Visera óptica: una sola lente por ojo, foco corto (15–25 cm en 2x–3x), campo muy ancho.",
+        "Sistema galileano: par de cilindros ópticos ajustados a tu distancia interpupilar, foco largo (35–42 cm)."
+      ]
+    },
+    {
+      "id": "ergonomia-cuello-y-espacio-herramientas",
+      "heading": "Impacto en cervicales y espacio libre para soldador o bisturí",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas 20 minutos pintando una miniatura, inclinarte a 20 cm de la mesa con una visera no supone mayor problema. Pero en jornadas de 3 a 6 horas diarias —como odontología, veterinaria, cirugía menor, microsoldadura o restauración de arte—, mantener el cuello flexionado a 20 cm provoca contracturas cervicales rápidas.",
+        "Con unas lupas galileanas de 2.5x o 3.5x mantienes la espalda recta en la silla y los ojos a unos 40 cm del plano de trabajo. Ese margen extra también evita que el humo del cautín suba directo a tu cara o que las herramientas largas choquen contra la visera."
+      ],
+      "callout": {
+        "label": "Regla de ergonomía",
+        "text": "Si superas las 2 horas seguidas al día trabajando con aumento y notas tensión en nuca o trapecios, el problema no es el peso de la diadema, sino la distancia focal corta de la visera."
+      }
+    },
+    {
+      "id": "campo-visual-y-efecto-tunel",
+      "heading": "Campo visual, periferia y ajuste interpupilar",
+      "level": 2,
+      "paragraphs": [
+        "No todo son ventajas en las lupas galileanas. Al mirar a través de dos tubos telescópicos estrechos, la visión periférica queda rodeada por el borde negro del cilindro (un ligero efecto túnel) y es obligatorio alinear exactamente cada barrilete con la distancia entre tus pupilas.",
+        "Las viseras ópticas de placa ancha ganan claramente en amplitud: puedes ver la pieza ampliada y, bajando apenas la vista por debajo de la placa, localizar el destornillador o el bote de pintura sobre el escritorio sin quitarte nada de la cabeza."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-una",
+      "heading": "Resumen práctico: qué sistema elegir según tu actividad",
+      "level": 3,
+      "paragraphs": [
+        "Elige una visera óptica de vidrio (como Donegan OptiVISOR) para modelismo, numismática, costura, electrónica de hobby y trabajos donde necesites un campo ancho y presupuesto contenido. Da el salto a lupas galileanas si eres profesional clínico, joyero de engaste fino o técnico que pasa media jornada mirando placas y prioriza mantener la espalda recta a 40 cm."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las lupas galileanas sirven para soldar electrónica?",
+      "answer": "Sí, de hecho son muy apreciadas en microsoldadura porque te permiten trabajar con el cautín y la pistola de aire caliente a 35–40 cm de distancia sin inhalar tanto humo de flux ni manchar las lentes."
+    },
+    {
+      "question": "¿Puedo usar una visera óptica si llevo gafas graduadas?",
+      "answer": "Sí. Casi todas las viseras clásicas como la Donegan OptiVISOR están diseñadas para abatirse y colocarse por delante de tus gafas graduadas sin tocarlas."
+    },
+    {
+      "question": "¿Por qué las lupas galileanas baratas de internet a veces marean?",
+      "answer": "Si los dos tubos telescópicos no están bien colimados (alineados al mismo punto focal) o si no ajustas correctamente la distancia interpupilar a tus ojos, verás doble o sentirás mareo a los pocos minutos."
+    },
+    {
+      "question": "¿Existen lupas prismáticas Keplerianas con aún más aumento?",
+      "answer": "Sí. Por encima de 3.5x (4x, 5x o 6x) se usan sistemas Keplerianos con prismas internos. Ofrecen mayor nitidez y campo a altos aumentos que las galileanas, pero son más pesadas y bastante más caras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-diadema-manos-libres",
+    "donegan-optivisor-da-5",
+    "mejores-gafas-lupa-luz-led",
+    "yoctosun-lupa-diadema-led-recargable"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 180,
+  "slug": "leer-prospectos-medicamentos-etiquetas-baja-vision",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-lectura-mano-baja-vision",
+  "title": "Cómo Leer Prospectos de Medicamentos y Etiquetas sin Esfuerzo",
+  "metaDescription": "Soluciones prácticas portátiles y en casa (lupas tarjeta LED, funciones de congelación de imagen en lupas digitales y lupas 5x).",
+  "primaryKeyword": "como leer letra pequena medicamentos lupa",
+  "secondaryKeywords": [
+    "como leer letra pequena medicamentos lupa guia",
+    "como leer letra pequena medicamentos lupa explicacion",
+    "como leer letra pequena medicamentos lupa consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre como leer letra pequena medicamentos lupa con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "MagniPros 3X Página Completa SMD LED",
+    "Eschenbach Mobilux LED 3.5x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "3x – 6x (8D a 20D) para tipografía de 4–6 puntos",
+    "workingDistanceMm": "60 mm – 140 mm según aumento",
+    "lensType": "Asférica PXM o Fresnel acrílica con luz LED",
+    "illumination": "LED blanco neutro/cálido sin sombras (alto contraste)",
+    "outputOrMount": "Lupa de mano ergonómica / Lupa electrónica con congelación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 998,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para leer prospectos de medicamentos y etiquetas con letra de 4 o 5 puntos sin forzar la vista necesitas entre 3x y 5x de aumento real combinado con luz LED directa sobre el papel. En casa funcionan mejor las lupas asféricas con iluminación uniforme o página completa; fuera de casa, las lupas tarjeta LED para cartera o las lupas electrónicas con botón de congelación.",
+  "comparisonTable": {
+    "caption": "Qué tipo de lupa elegir según el formato del prospecto o etiqueta",
+    "headers": [
+      "Solución óptica",
+      "Aumento ideal",
+      "Ventaja principal",
+      "Limitación clave"
+    ],
+    "rows": [
+      [
+        "Lupa asférica con LED (mano)",
+        "3.5x – 5x (10D–20D)",
+        "Nitidez uniforme y gran contraste en papel fino",
+        "Campo visual reducido (hay que deslizarla por la línea)"
+      ],
+      [
+        "Lupa página completa Fresnel",
+        "2x – 3x",
+        "Abarca columnas enteras de un prospecto sin moverla",
+        "Aumento justo si hay presbicia avanzada o baja visión"
+      ],
+      [
+        "Lupa tarjeta LED (bolsillo)",
+        "3x – 5x",
+        "Cabe en la cartera para el supermercado o la farmacia",
+        "Lente pequeña y pilas de botón de poca autonomía"
+      ],
+      [
+        "Lupa electrónica con congelación",
+        "4x – 16x digital",
+        "Permite fotografiar un bote curvo y leerlo cómodo",
+        "Precio más elevado y requiere recarga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MagniPros 3X Página Completa SMD LED",
+      "badge": "Lectura Cómoda",
+      "bestFor": "Leer prospectos desplegados completos, tablas nutricionales y facturas en casa",
+      "category": "Lupa rectangular de página completa con LED",
+      "magnificationSpec": "3x (lente Fresnel óptica)",
+      "workingDistanceSpec": "100 mm – 130 mm",
+      "priceRange": "18 – 26 € / $18 – $25",
+      "keySpecs": [
+        "Lente rectangular amplia que cubre toda una columna de prospecto",
+        "LED SMD regulables con 3 temperaturas de color",
+        "Mango plegable ligero para sujetar sin cansar la muñeca"
+      ],
+      "pros": [
+        "Evita ir saltando palabra a palabra como en lupas redondas pequeñas",
+        "Luz sin parpadeos ideal para papel fino de farmacia"
+      ],
+      "cons": [
+        "Menos aumento que una lupa de mano 5x para letras diminutas en botes curvos"
+      ],
+      "analysis": "La MagniPros 3X Página Completa resulta muy práctica para desplegar un prospecto de medicamento sobre la mesa y leer párrafos enteros de un vistazo, con iluminación regulable que evita reflejos en papeles satinados.",
+      "queryES": "MagniPros 3X lupa pagina completa LED",
+      "queryUS": "MagniPros 3X page magnifier SMD LED"
+    },
+    {
+      "name": "Eschenbach Mobilux LED 3.5x",
+      "badge": "Óptica Baja Visión",
+      "bestFor": "Personas mayores o con baja visión que necesitan máxima nitidez en letra diminuta",
+      "category": "Lupa asférica de mano profesional",
+      "magnificationSpec": "3.5x (10 dioptrías)",
+      "workingDistanceSpec": "100 mm",
+      "priceRange": "65 – 85 € / $70 – $90",
+      "keySpecs": [
+        "Lente asférica PXM con recubrimiento antirrayado cera-tec",
+        "Incluye 3 filtros intercambiables de temperatura de color",
+        "Control de voltaje constante con pilas AA estándar"
+      ],
+      "pros": [
+        "Imagen nítida de borde a borde sin distorsión en los extremos",
+        "Botón deslizante grande fácil de accionar con artritis"
+      ],
+      "cons": [
+        "Precio notablemente superior al de lupas genéricas"
+      ],
+      "analysis": "La Eschenbach Mobilux LED 3.5x es la referencia médica para lectura de prospectos y etiquetas: su óptica asférica PXM elimina la borrosidad periférica y mantiene el brillo estable hasta agotar las pilas.",
+      "queryES": "Eschenbach Mobilux LED 3.5x lupa",
+      "queryUS": "Eschenbach Mobilux LED 3.5x magnifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cuesta-leer-prospectos",
+      "heading": "Por qué los prospectos y botes son más difíciles de leer que un libro",
+      "level": 2,
+      "paragraphs": [
+        "La tipografía de un libro estándar oscila entre 10 y 12 puntos sobre papel opaco de buen contraste. En cambio, los prospectos farmacéuticos e ingredientes de envases suelen imprimirse en cuerpos de 4 a 6 puntos, con interlineado mínimo y tinta gris oscura sobre papel muy fino o plástico brillante.",
+        "Por eso unas gafas de presbicia de +2.00 o +2.50 dioptrías se quedan cortas. Para compensar ese tamaño y la pérdida de contraste, el ojo necesita tanto aumento óptico real (entre 3x y 5x) como una fuente de luz blanca directa que eleve la reflectancia del papel."
+      ],
+      "bullets": [
+        "Papel de prospecto fino: transparenta el texto del reverso si la luz viene de atrás; ilumínalo siempre desde el frente o en ángulo suave.",
+        "Botes cilíndricos y blísteres: curvan las líneas y crean brillos metálicos; conviene luz difusa y lente pequeña."
+      ]
+    },
+    {
+      "id": "que-aumento-elegir-3x-5x",
+      "heading": "Qué aumento elegir: 3x frente a 5x y el problema del campo visual",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual es comprar directamente una lupa de 10x o 15x pensando que se verá mejor. En óptica, a mayor aumento menor diámetro útil de lente y menor distancia focal. Con una lupa 10x apenas caben dos o tres letras en el centro y hay que pegar el papel a 2 centímetros del ojo.",
+        "Para lectura fluida de prospectos, el rango óptimo está entre 3x (8–10 dioptrías) y 5x (16–20 dioptrías). Con 3x–3.5x puedes abarcar varias palabras a la vez manteniendo una postura natural; reserva el 5x únicamente para fechas de caducidad microscópicas o si existe baja visión diagnosticada."
+      ]
+    },
+    {
+      "id": "soluciones-en-casa-y-fuera",
+      "heading": "Soluciones en el supermercado y en casa: tarjeta LED y congelación de imagen",
+      "level": 2,
+      "paragraphs": [
+        "Fuera de casa, el problema suele aparecer frente a las estanterías del supermercado o en la farmacia, donde la luz cenital es pobre. Una lupa tipo tarjeta de crédito con LED integrado cabe en la cartera y permite comprobar alérgenos o precios por kilo en segundos.",
+        "Si además hay temblor en las manos o cuesta enfocar botes curvos en estantes bajos, la mejor herramienta es una lupa electrónica portátil (o incluso la cámara del móvil en modo lupa) con función de congelación de imagen: encuadras la etiqueta, pulsas el botón de captura y luego la lees cómodamente a la distancia que prefieras con alto contraste invertido (letras amarillas o blancas sobre fondo negro)."
+      ],
+      "callout": {
+        "label": "Truco inmediato en el teléfono",
+        "text": "Tanto iOS (app Lupa integrada) como Android permiten activar el modo Lupa con linterna, congelar la imagen de un envase y aplicar filtros de alto contraste sin instalar aplicaciones de pago."
+      }
+    },
+    {
+      "id": "consejos-baja-vision-iluminacion",
+      "heading": "Consejos de iluminación para evitar deslumbramientos en blísteres",
+      "level": 3,
+      "paragraphs": [
+        "Cuando leas aluminio de blísteres o etiquetas plastificadas bajo una lupa con LED, inclina ligeramente el envase unos 15 grados respecto a la lente. Ese pequeño ángulo desvía el reflejo especular fuera de tu eje visual y deja el texto nítido y legible sin deslumbrarte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos aumentos necesita una lupa para leer letra pequeña de medicamentos?",
+      "answer": "Entre 3x y 5x reales con luz LED integrada. Con 3x–3.5x se leen cómodamente columnas de prospectos; 5x es útil para fechas de caducidad diminutas o baja visión moderada."
+    },
+    {
+      "question": "¿Es mejor una lupa redonda o rectangular para leer prospectos?",
+      "answer": "La lupa rectangular o de página completa es más cómoda para seguir líneas horizontales de texto desplegado sobre la mesa, mientras que la redonda compacta se maneja mejor sobre botes curvos y cajas."
+    },
+    {
+      "question": "¿Qué ventaja tiene una lupa electrónica frente a una de vidrio?",
+      "answer": "Permite congelar la imagen para leer sin mantener el pulso firme, ofrece aumentos variables de 4x a 16x y cuenta con modos de alto contraste (por ejemplo, texto blanco sobre fondo negro) muy útiles en patologías maculares."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-con-luz-lectura-mayores",
+    "mejores-lupas-electronicas-baja-vision",
+    "magnipros-3x-lupa-pagina-completa",
+    "eschenbach-mobilux-led"
+  ]
+}

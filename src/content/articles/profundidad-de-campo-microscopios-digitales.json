@@ -1,0 +1,189 @@
+{
+  "id": 184,
+  "slug": "profundidad-de-campo-microscopios-digitales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "microscopios-digitales-pantalla",
+  "title": "Profundidad de Campo en Microscopios Digitales: Cómo Ampliarla",
+  "metaDescription": "Entiende por qué al acercarte solo queda enfocada una capa fina de la placa y qué técnicas de iluminación y apertura mejoran la nitidez vertical.",
+  "primaryKeyword": "profundidad de campo microscopio digital",
+  "secondaryKeywords": [
+    "profundidad de campo microscopio digital guia",
+    "profundidad de campo microscopio digital explicacion",
+    "profundidad de campo microscopio digital consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre profundidad de campo microscopio digital con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "TOMLOV DM9 Max",
+    "Andonstar AD407 Pro"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "15x – 220x óptico efectivo",
+    "workingDistanceMm": "40 mm – 220 mm según altura de columna",
+    "lensType": "Objetivo macro de apertura fija o diafragma pequeño",
+    "illumination": "LED laterales oblicuos (mejoran relieve aparente)",
+    "outputOrMount": "Columna alta / Apilamiento de enfoque (focus stacking)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 977,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La profundidad de campo en un microscopio digital se reduce drásticamente al acercar la lente al objeto, dejando enfocada solo una lámina de décimas de milímetro. Para ampliarla sin cambiar de equipo, sube la columna y usa un monitor más grande (menos aumento óptico puro), añade iluminación lateral intensa y, en fotografía estática, aplica apilamiento de enfoque (focus stacking).",
+  "comparisonTable": {
+    "caption": "Cómo varía la profundidad de campo típica según la distancia de trabajo y el método",
+    "headers": [
+      "Configuración en microscopio digital",
+      "Distancia de trabajo",
+      "Profundidad de campo aprox.",
+      "Uso práctico"
+    ],
+    "rows": [
+      [
+        "Lente muy cerca (máximo aumento óptico)",
+        "15 – 25 mm",
+        "0,15 – 0,4 mm",
+        "Superficies planas (sellos, pistas PCB lisas)"
+      ],
+      [
+        "Altura media de trabajo",
+        "60 – 110 mm",
+        "1,0 – 2,5 mm",
+        "Soldadura SMD, monedas con relieve"
+      ],
+      [
+        "Columna alta + monitor 24\" HDMI",
+        "150 – 220 mm",
+        "3,0 – 6,0 mm",
+        "Componentes altos, insectos, relojería"
+      ],
+      [
+        "Focus stacking (foto estática)",
+        "Cualquiera",
+        "Completa (todo el objeto)",
+        "Fotografía de minerales, insectos y numismática"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "TOMLOV DM9 Max",
+      "badge": "Columna Alta 260 mm",
+      "bestFor": "Ganar profundidad de campo trabajando más alto sin perder tamaño visual gracias al panel 10,1\"",
+      "category": "Microscopio digital IPS 10,1\" HDMI",
+      "magnificationSpec": "5x – 1500x marketing (~180x óptico efectivo)",
+      "workingDistanceSpec": "20 mm – 160 mm+",
+      "priceRange": "125 – 155 € / $135 – $165",
+      "keySpecs": [
+        "Poste vertical de 260 mm que permite alejar la lente",
+        "Pantalla IPS de 10,1 pulgadas + salida HDMI 1080p",
+        "Dos focos cuello de ganso para luz rasante"
+      ],
+      "pros": [
+        "La columna alta y pantalla grande permiten trabajar con menor aumento óptico y mayor profundidad enfocada",
+        "Excelente iluminación lateral para dar sensación de relieve"
+      ],
+      "cons": [
+        "Sigue siendo una lente de apertura fija sin diafragma mecánico"
+      ],
+      "analysis": "El TOMLOV DM9 Max ayuda a mitigar la poca profundidad de campo gracias a su poste de 260 mm y pantalla de 10,1\": al trabajar más alto, la óptica enfoca un volumen vertical mucho mayor.",
+      "queryES": "TOMLOV DM9 Max microscopio digital 10.1",
+      "queryUS": "TOMLOV DM9 Max 10.1 inch digital microscope"
+    },
+    {
+      "name": "Andonstar AD407 Pro",
+      "badge": "Gran Distancia Focal",
+      "bestFor": "Microsoldadura y piezas con relieve que exigen trabajar a 150–200 mm de altura",
+      "category": "Microscopio digital HDMI Pro",
+      "magnificationSpec": "Hasta 270x en monitor 27\"",
+      "workingDistanceSpec": "50 mm – 220 mm",
+      "priceRange": "175 – 220 € / $185 – $235",
+      "keySpecs": [
+        "Óptica de larga distancia focal pensada para placas con condensadores altos",
+        "Sensor UHD 4 MP con salida HDMI 60 fps",
+        "Soporte metálico pesado de gran altura"
+      ],
+      "pros": [
+        "Amplio margen vertical enfocado en placas con componentes de distinta altura",
+        "Imagen fluida sin estelas al mover la placa"
+      ],
+      "cons": [
+        "Precio superior al de modelos básicos de 7 pulgadas"
+      ],
+      "analysis": "El Andonstar AD407 Pro está diseñado específicamente con una óptica de distancia focal larga: permite ver nítidos tanto la placa base como la parte superior de un conector USB sin estar reenfocando cada segundo.",
+      "queryES": "Andonstar AD407 Pro microscopio HDMI",
+      "queryUS": "Andonstar AD407 Pro digital microscope"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-desenfoca-fondo",
+      "heading": "Por qué solo ves nítida una fina rebanada del objeto al acercarte",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas fotografiar un escarabajo o un condensador electrolítico acercando la lente de tu microscopio digital a 2 centímetros, notarás que cuando enfocas las patas o la base de soldadura, la parte superior queda completamente borrosa. No es un defecto de tu equipo: es una ley física de la óptica geométrica.",
+        "La profundidad de campo (la franja vertical que aparece aceptablemente nítida) disminuye de forma cuadrática a medida que aumenta la magnificación sobre el sensor. Duplicar el aumento óptico reduciendo la distancia de trabajo divide aproximadamente por cuatro el grosor de la zona enfocada."
+      ],
+      "bullets": [
+        "A 20 mm de la lente: apenas 0,2–0,4 mm de espesor enfocado.",
+        "A 100 mm de la lente: entre 1,5 y 3 mm enfocados (suficiente para soldadura SMD)."
+      ]
+    },
+    {
+      "id": "truco-subir-columna-monitor-grande",
+      "heading": "Técnica 1: Sube la columna y delega el aumento en la pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la forma más efectiva de ganar profundidad de campo en tiempo real mientras trabajas con tus manos. En lugar de bajar el cabezal hasta tocar la placa para conseguir aumento óptico puro, sube la columna todo lo que puedas hasta obtener la amplitud vertical que necesitas.",
+        "Para no perder tamaño visual de los componentes pequeños, conecta el microscopio por HDMI a un monitor de 24 pulgadas o usa una pantalla integrada de 10,1 pulgadas. Al ampliar por proyección sobre un monitor grande (y no acercando la lente), conservas varios milímetros de profundidad enfocada y además ganas espacio para el soldador."
+      ]
+    },
+    {
+      "id": "iluminacion-y-apertura-efectiva",
+      "heading": "Técnica 2: Iluminación lateral y diafragma improvisado (pinhole)",
+      "level": 2,
+      "paragraphs": [
+        "En fotografía macro, cerrar el diafragma (subir el número f/) amplía la profundidad de campo. La mayoría de microscopios digitales económicos tienen apertura fija, pero cuentan con sensores muy luminosos.",
+        "Si trabajas con piezas estáticas y mucha luz de los focos laterales, puedes probar a colocar una pequeña máscara de cartulina negra con un agujero circular de 2 a 3 mm centrado delante del objetivo (con cuidado de no tocar el cristal). Al reducir el cono de entrada de luz, la profundidad de campo aumenta de forma visible a cambio de exigir más iluminación LED. Además, usar luz lateral a 45° en lugar del anillo frontal crea microsombras que aumentan la sensación de nitidez."
+      ],
+      "callout": {
+        "label": "Evita la difracción extrema",
+        "text": "Si haces un agujero demasiado pequeño (menos de 1,5 mm) delante de la lente, la difracción de la luz suavizará toda la imagen aunque ganes profundidad. Busca el equilibrio entre 2,5 y 3,5 mm."
+      }
+    },
+    {
+      "id": "focus-stacking-para-fotos",
+      "heading": "Técnica 3: Apilamiento de enfoque (focus stacking) para fotografía",
+      "level": 3,
+      "paragraphs": [
+        "Si tu objetivo es sacar fotografías espectaculares de monedas, minerales o insectos donde todo el volumen salga enfocado desde el primer plano hasta el fondo, ninguna óptica única puede lograrlo a 50x. La solución es capturar entre 8 y 20 fotos girando ligeramente la rueda de enfoque (o subiendo la columna milímetro a milímetro) y combinarlas en programas gratuitos como CombineZP o software de edición como Helicon Focus o Photoshop."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en un microscopio digital se ve todo plano comparado con un binocular?",
+      "answer": "Un microscopio digital tiene un solo objetivo y una sola cámara (visión monocular), por lo que carece de visión estereoscópica real. Usar luz lateral en ángulo ayuda a recuperar la sensación de volumen."
+    },
+    {
+      "question": "¿Una lente Barlow 0.5x aumenta la profundidad de campo?",
+      "answer": "Sí. Al reducir el aumento óptico a la mitad y duplicar la distancia de trabajo, la profundidad de campo se multiplica de forma notable, algo muy valorado en microsoldadura."
+    },
+    {
+      "question": "¿El zoom digital afecta a la profundidad de campo?",
+      "answer": "El zoom digital por software no cambia el plano óptico enfocado, pero al recortar y estirar píxeles hace más evidente cualquier ligero desenfoque en zonas fuera de plano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-digitales",
+    "mejores-microscopios-digitales-microsoldadura",
+    "tomlov-dm9-max",
+    "andonstar-ad407-pro"
+  ]
+}

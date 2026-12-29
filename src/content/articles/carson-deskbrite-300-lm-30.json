@@ -1,0 +1,234 @@
+{
+  "id": 167,
+  "slug": "carson-deskbrite-300-lm-30",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "lamparas-lupa-mesa-soldadura",
+  "title": "Carson DeskBrite 300 (LM-30): Análisis de la Lupa de Sobremesa",
+  "metaDescription": "Review de la lupa compacta de sobremesa Carson DeskBrite 300 (2x con lente bifocal 5x) con cuello flexible y alimentación por pilas o cable USB.",
+  "primaryKeyword": "carson deskbrite 300 lm 30",
+  "secondaryKeywords": [
+    "carson deskbrite opiniones",
+    "lupa escritorio cuello flexible carson",
+    "carson lm 30 analisis",
+    "lupa sobremesa 2x 5x"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir carson deskbrite 300 lm 30 con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Carson DeskBrite 300 LM-30",
+    "Brightech LightView Pro Flex",
+    "Newacalox 5X/10X Mordaza"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "2x principal + 5x inserto bifocal puntual",
+    "workingDistanceMm": "120 mm – 250 mm según posición del cuello",
+    "lensType": "Lente acrílica cristalina de 105 mm (4,1 pulgadas)",
+    "illumination": "Anillo de 12 LED blancos de bajo consumo",
+    "outputOrMount": "Base lastrada de sobremesa + cuello de ganso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1553,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Carson DeskBrite 300 (LM-30) es una lupa de sobremesa compacta y muy práctica para mesas pequeñas donde no cabe una lámpara de brazo largo con mordaza. Combina una lente de 105 mm a 2x con un inserto bifocal 5x y funciona tanto con cable USB como con 3 pilas AAA, aunque si buscas vidrio mineral o brazo de gran alcance conviene compararla con la Brightech LightView Pro Flex.",
+  "comparisonTable": {
+    "caption": "Carson DeskBrite 300 (LM-30) frente a lámparas lupa alternativas en Amazon",
+    "headers": [
+      "Modelo",
+      "Aumento y lente",
+      "Anclaje",
+      "Alimentación",
+      "Mejor uso"
+    ],
+    "rows": [
+      [
+        "Carson DeskBrite 300 LM-30",
+        "2x (105 mm) + 5x bifocal acrílica",
+        "Base estable de escritorio",
+        "USB o 3 pilas AAA",
+        "Manualidades, lectura y escritorio pequeño"
+      ],
+      [
+        "Brightech LightView Pro Flex",
+        "2.25x (4,5\" vidrio real)",
+        "Base pesada + pinza opcional",
+        "Corriente AC (110–240V)",
+        "Estética, costura y lectura prolongada"
+      ],
+      [
+        "Newacalox 5X/10X Mordaza",
+        "5x o 10x vidrio",
+        "Mordaza de tornillo al borde",
+        "USB 5V (3 tonos de luz)",
+        "Soldadura y electrónica con brazos auxiliares"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Carson DeskBrite 300 LM-30",
+      "badge": "Compacta y Dual",
+      "bestFor": "Escritorios con poco espacio, costura, filatelia y reparación ocasional",
+      "category": "Lupa de sobremesa con LED",
+      "magnificationSpec": "2x lente principal + 5x sublente integrada",
+      "workingDistanceSpec": "120 mm – 250 mm",
+      "priceRange": "32 – 44 € / $34 – $45",
+      "keySpecs": [
+        "Lente de 105 mm de diámetro con mínima distorsión perimetral",
+        "Cuello de ganso flexible de unos 30 cm para orientar el ángulo",
+        "12 ledes dispuestos alrededor de la lente para iluminación sin sombras",
+        "Doble alimentación: cable USB incluido o 3 pilas AAA para usar sin cables"
+      ],
+      "pros": [
+        "Ocupa poquísimo espacio y se mueve de habitación en segundos",
+        "La alimentación dual USB/pilas permite usarla lejos de un enchufe",
+        "Base con buen peso que no vuelca al doblar el cuello en ángulos normales"
+      ],
+      "cons": [
+        "Lente acrílica más sensible a arañazos que el vidrio mineral",
+        "El cuello de 30 cm limita la altura si quieres trabajar piezas grandes debajo"
+      ],
+      "analysis": "La Carson DeskBrite 300 (código LM-30) resuelve un problema frecuente: la mayoría de lámparas lupa de taller exigen atornillar una mordaza al borde de la mesa y ocupan medio escritorio. Aquí tienes una base plana antideslizante que colocas junto al teclado o en la mesita del salón y guardas en un armario al terminar. Su lente acrílica de 105 mm ofrece un 2x real muy limpio para leer prospectos, revisar sellos, deshacer nudos de costura o inspeccionar placas de circuitos pequeños. Cuando necesitas ver un código impreso minúsculo, basta con desplazar la pieza bajo la burbuja inferior de 5x. El aro de 12 LED da una luz blanca uniforme de apoyo y, al admitir tanto cable USB conectado a un cargador de móvil como 3 pilas AAA, resulta comodísima para llevarla a cualquier rincón.",
+      "queryES": "Carson DeskBrite 300 LM-30 lupa sobremesa",
+      "queryUS": "Carson DeskBrite 300 LM-30 LED magnifier"
+    },
+    {
+      "name": "Brightech LightView Pro Flex",
+      "badge": "Óptica de Vidrio",
+      "bestFor": "Quien prioriza lente de cristal real y mayor potencia lumínica fija",
+      "category": "Lámpara lupa de escritorio",
+      "magnificationSpec": "2.25x (3 dioptrías) sin bifocal",
+      "workingDistanceSpec": "180 mm – 320 mm",
+      "priceRange": "48 – 65 € / $49 – $68",
+      "keySpecs": [
+        "Lente de vidrio auténtico de 4,5 pulgadas (resistente a rayones)",
+        "Aro LED de 800 lúmenes con luz diurna de 6000K",
+        "Cuello flexible robusto con base pesada estable",
+        "Alimentación directa a red eléctrica"
+      ],
+      "pros": [
+        "Cristal óptico que no se raya al limpiarlo con frecuencia",
+        "Iluminación mucho más potente (800 lm) que la Carson de 12 LED",
+        "Sin burbuja bifocal que corte la parte inferior del campo visual"
+      ],
+      "cons": [
+        "No funciona con pilas ni por USB; requiere enchufe cercano",
+        "Más voluminosa y pesada para moverla de sitio"
+      ],
+      "analysis": "La Brightech LightView Pro Flex sube un escalón en construcción y potencia luminosa. Frente a la Carson LM-30, sustituye el acrílico por una lente de vidrio auténtico de 2.25x que soporta limpiezas diarias sin perder transparencia y añade un aro LED de 800 lúmenes capaz de iluminar toda la zona de trabajo como lámpara principal. A cambio, pierdes la portabilidad de las pilas o el USB y el inserto de 5x. Es la opción lógica si la lupa va a vivir fija en un escritorio de estética, pintura o lectura.",
+      "queryES": "Brightech LightView Pro Flex lámpara lupa",
+      "queryUS": "Brightech LightView Pro Flex magnifying lamp"
+    },
+    {
+      "name": "Newacalox 5X/10X Mordaza",
+      "badge": "Para Soldadura",
+      "bestFor": "Soldar electrónica con cautín, sujetar cables y PCB",
+      "category": "Lámpara lupa con mordaza",
+      "magnificationSpec": "5x o 10x según versión de lente",
+      "workingDistanceSpec": "100 mm – 220 mm",
+      "priceRange": "25 – 36 € / $26 – $38",
+      "keySpecs": [
+        "Brazo articulado metálico largo con mordaza de mesa",
+        "Lente de cristal resistente al calor del soldador",
+        "Regulador USB de brillo en 10 niveles y 3 temperaturas de color",
+        "Disponible en kits con pinzas cocodrilo de tercera mano"
+      ],
+      "pros": [
+        "El vidrio soporta mejor el humo de flux y las chispas accidentales",
+        "Brazo largo que deja mucho más espacio libre para herramientas",
+        "Control de temperatura cálida/neutra/fría muy útil contra reflejos"
+      ],
+      "cons": [
+        "Requiere un borde de mesa libre para apretar la mordaza",
+        "La lente de 10x tiene distorsión notable en los bordes"
+      ],
+      "analysis": "Si tu objetivo principal es soldar placas con estaño, la Newacalox con mordaza es más adecuada que la Carson DeskBrite 300. El motivo es doble: su brazo largo permite apartar y acercar la lupa por encima del cautín sin tropezar con la base, y su lente de cristal no se derrite ni se opaca si salta una gota de flux caliente. Por el contrario, para leer, coser o revisar monedas sobre la mesa del salón, su mordaza resulta menos práctica que la base independiente de Carson.",
+      "queryES": "Newacalox lámpara lupa mordaza escritorio USB",
+      "queryUS": "Newacalox magnifying glass desk lamp clamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "optica-2x-5x-deskbrite-300",
+      "heading": "Lente principal 2x y burbuja 5x: cómo rinde en el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro de 105 mm de la Carson DeskBrite 300 permite mirar con ambos ojos a la vez sin forzar la convergencia. A diferencia de las lupas baratas de 5x completas que deforman los bordes como un ojo de pez, el aumento 2x de la lente principal mantiene las líneas rectas en documentos, sellos o tarjetas.",
+        "La pequeña lente secundaria de 5x integrada en la parte inferior sirve para comprobaciones rápidas: leer el número de serie de un chip, verificar la marca de ceca de una moneda o enhebrar una aguja fina. No está pensada para trabajar media hora seguida mirando solo por esa burbuja, sino como apoyo puntual."
+      ],
+      "bullets": [
+        "Diámetro útil de 105 mm: visión binocular cómoda a 25–35 cm de los ojos.",
+        "Sublente bifocal 5x: ideal para detalles puntuales sin cambiar de lupa.",
+        "Borde sin marco inferior grueso: reduce la sensación de obstáculo visual."
+      ]
+    },
+    {
+      "id": "alimentacion-usb-vs-pilas-aaa",
+      "heading": "Cable USB o pilas AAA: autonomía y potencia del aro LED",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes del modelo LM-30 frente a las primeras generaciones de lámparas de mesa es su flexibilidad eléctrica. Si la tienes junto al ordenador o un enchufe, conectas el cable USB incluido a un adaptador de 5V y te olvidas de gastar pilas.",
+        "Si necesitas llevártela al sofá, a una mesa de jardín o a una feria de coleccionismo, insertas 3 pilas AAA en la base y el aro de 12 LED funciona de forma autónoma. Eso sí, el brillo está pensado como luz de relleno cercana (~150 lúmenes efectivos), suficiente para eliminar sombras bajo la lente pero insuficiente para iluminar toda una habitación a oscuras."
+      ],
+      "callout": {
+        "label": "Consejo para evitar reflejos en monedas",
+        "text": "Al mirar monedas brillantes o papel satinado bajo los 12 LED, inclina ligeramente la cabeza de la lupa unos 15 grados hacia un lado; así el reflejo del anillo de luz rebota fuera de tu línea de visión."
+      }
+    },
+    {
+      "id": "estabilidad-cuello-flexible-y-altura",
+      "heading": "Estabilidad de la base y límites del cuello flexible",
+      "level": 2,
+      "paragraphs": [
+        "El cuello de ganso de unos 30 cm mantiene bien la postura una vez colocado, siempre que mantengas el cabezal dentro del radio de la base. Si estiras la lente completamente hacia delante fuera de la vertical de la peana, la base puede cabecear ligeramente al tocar el interruptor.",
+        "Su altura máxima útil ronda los 22–25 cm sobre la mesa. Es espacio de sobra para colocar un libro, un álbum de sellos o una placa electrónica plana, pero resulta justo si pretendes meter debajo una maqueta alta o un objeto voluminoso."
+      ]
+    },
+    {
+      "id": "sirve-para-soldar-o-solo-lectura",
+      "heading": "¿Sirve la Carson DeskBrite 300 para soldar electrónica?",
+      "level": 3,
+      "paragraphs": [
+        "Solo para retoques puntuales y con precaución. Al llevar lente acrílica, acercar la punta del soldador a menos de 10 cm o dejar que el humo ácido del flux condense sobre ella puede marcar el plástico de forma irreversible. Si vas a soldar a menudo, elige una lámpara lupa con lente de vidrio mineral como la Newacalox o pasa a un microscopio digital con mayor distancia de trabajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿merece la pena la Carson DeskBrite 300?",
+    "paragraphs": [
+      "La Carson DeskBrite 300 (LM-30) es una compra excelente si buscas una lupa de sobremesa compacta, ligera y sin mordazas para leer, coser, hacer manicura, revisar sellos o montar maquetas pequeñas en cualquier mesa de casa. La posibilidad de alimentarla por USB o con 3 pilas AAA la hace mucho más versátil que las lámparas con cable fijo.",
+      "Solo te recomendamos descartarla en favor de otras opciones si vas a soldar con frecuencia (donde necesitas lente de vidrio como en la Newacalox) o si quieres una lámpara fija muy luminosa de 800 lúmenes para trabajar muchas horas al día (donde gana la Brightech LightView Pro Flex)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Carson DeskBrite 300 funciona sin pilas conectada solo por USB?",
+      "answer": "Sí. Puedes usarla conectada mediante su cable USB a un ordenador, regleta USB o cargador de móvil de 5V sin necesidad de tener pilas instaladas en la base."
+    },
+    {
+      "question": "¿De qué material es la lente de la Carson LM-30?",
+      "answer": "Es una lente acrílica óptica de 105 mm (2x con inserto 5x). Es mucho más ligera que el cristal para que el cuello flexible no ceda por el peso, pero conviene limpiarla solo con paño de microfibra suave."
+    },
+    {
+      "question": "¿Sirve para leer libros completos o periódicos?",
+      "answer": "Su diámetro de 105 mm cubre varias líneas de texto o una columna de periódico con gran comodidad y sin distorsión, aunque si quieres ver una página entera de golpe necesitarás una lámina Fresnel plana."
+    },
+    {
+      "question": "¿Incluye regulador de intensidad en los LED?",
+      "answer": "No. El modelo LM-30 cuenta con un interruptor de encendido y apagado en la base para los 12 ledes, sin niveles intermedios de atenuación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-lupa-mesa-con-luz",
+    "neatfi-xl-bifocal-led",
+    "mejores-terceras-manos-soldadura-con-lupa",
+    "brightech-lightview-pro-flex"
+  ]
+}

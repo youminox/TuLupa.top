@@ -1,0 +1,234 @@
+{
+  "id": 171,
+  "slug": "amscope-mu500-camara-ocular-usb",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-iluminacion-muestras",
+  "title": "AmScope MU500 (5 MP USB): Análisis de la Cámara para Microscopio",
+  "metaDescription": "Cómo convertir cualquier microscopio óptico tradicional en digital con la cámara ocular AmScope MU500 de 5 MP: adaptadores 23/30/30.5 mm y software de medición.",
+  "primaryKeyword": "amscope mu500 camara microscopio",
+  "secondaryKeywords": [
+    "camara ocular usb microscopio",
+    "amscope mu300 mu500 opiniones",
+    "digitalizar microscopio optico",
+    "camara 5mp microscopio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir amscope mu500 camara microscopio con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "AmScope MU500 5MP",
+    "AmScope MU300 3MP",
+    "Swiftcam SC503 5MP"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "Equivalente aprox. 10x – 12x sobre el sensor (lente reductora 0.5x opcional según kit)",
+    "workingDistanceMm": "Depende del microscopio óptico anfitrión",
+    "lensType": "Sensor CMOS Aptina color 1/2,5\" (5 MP reales)",
+    "illumination": "Usa la luz transmitida o reflejada del microscopio",
+    "outputOrMount": "USB 2.0 + montura C y adaptadores 23,2 / 30 / 30,5 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La AmScope MU500 es una cámara ocular USB de 5 megapíxeles reales diseñada para digitalizar casi cualquier microscopio biológico o estereoscópico tradicional sin gastar en un cabezal nuevo. Incluye adaptadores para tubos de 23,2 mm, 30 mm y 30,5 mm junto a software de medición en Windows, aunque su interfaz USB 2.0 limita los fotogramas por segundo a máxima resolución frente a modelos USB 3.0.",
+  "comparisonTable": {
+    "caption": "AmScope MU500 frente a sus alternativas directas en Amazon",
+    "headers": [
+      "Modelo",
+      "Resolución nativa",
+      "Interfaz",
+      "Adaptadores incluidos",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "AmScope MU500 5MP",
+        "5 MP (2592x1944)",
+        "USB 2.0",
+        "23,2 / 30 / 30,5 mm + montura C",
+        "Equilibrio entre detalle fotográfico y precio"
+      ],
+      [
+        "AmScope MU300 3MP",
+        "3 MP (2048x1536)",
+        "USB 2.0",
+        "23,2 / 30 / 30,5 mm",
+        "Algo más económica y ligera en archivos"
+      ],
+      [
+        "Swiftcam SC503 5MP",
+        "5 MP (2592x1944)",
+        "USB 2.0 / 3.0 según versión",
+        "23,2 / 30 / 30,5 mm + lente 0.5x",
+        "Suele incluir lente reductora 0.5x para mayor campo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope MU500 5MP",
+      "badge": "Estándar 5 MP",
+      "bestFor": "Capturar fotos nítidas de muestras biológicas, enseñanza y medición de micras",
+      "category": "Cámara ocular USB para microscopio",
+      "magnificationSpec": "Sensor 1/2,5\" (campo algo más cerrado sin reductor 0.5x)",
+      "workingDistanceSpec": "Según microscopio (23,2 / 30 / 30,5 mm)",
+      "priceRange": "125 – 165 € / $130 – $170",
+      "keySpecs": [
+        "Sensor CMOS Aptina de 5,1 MP (2592 x 1944 píxeles reales)",
+        "Cuerpo metálico con rosca C-Mount y tres casquillos adaptadores",
+        "Software AmScope (Windows) con calibración micrométrica y apilado",
+        "Compatible con UVC / macOS y Linux mediante software estándar"
+      ],
+      "pros": [
+        "Fotografías fijas muy detalladas para informes, clases o afición seria",
+        "Se adapta tanto a microscopios biológicos (23,2 mm) como estereomicroscopios (30/30,5 mm)",
+        "Software Windows muy completo para medir longitudes, ángulos y áreas"
+      ],
+      "cons": [
+        "A 5 MP completos el vídeo por USB 2.0 ronda los 7–15 fps",
+        "El software en macOS es más básico que la suite completa de Windows"
+      ],
+      "analysis": "La AmScope MU500 es una de las formas más limpias de dar vida digital a un microscopio óptico de calidad que ya tienes en casa o en el laboratorio. En lugar de hacer malabares sujetando un smartphone frente al ocular, quitas un ocular de 23,2 mm (o usas los anillos de 30 / 30,5 mm en un estereomicroscopio) y encajas directamente la cámara en el tubo. Su sensor de 5 megapíxeles reales entrega capturas limpias de preparados histológicos, esporas, microalgas o minerales sin interpolación falsa. Ten en cuenta un matiz importante: por USB 2.0, ver la imagen en directo a 2592x1944 va a unos 7–10 fps, suficientes para enfocar muestras fijas pero algo lentos si persigues protozoos rápidos; para vídeo fluido basta con bajar la vista previa a 1280x960 o 640x480.",
+      "queryES": "AmScope MU500 5MP cámara microscopio USB",
+      "queryUS": "AmScope MU500 5MP USB microscope camera"
+    },
+    {
+      "name": "AmScope MU300 3MP",
+      "badge": "Opción Económica",
+      "bestFor": "Aulas, estudiantes y captura básica cuando 5 MP no son imprescindibles",
+      "category": "Cámara ocular USB 3 MP",
+      "magnificationSpec": "Sensor 1/2\" CMOS",
+      "workingDistanceSpec": "Adaptadores 23,2 / 30 / 30,5 mm",
+      "priceRange": "85 – 115 € / $90 – $120",
+      "keySpecs": [
+        "Resolución nativa de 3,1 MP (2048 x 1536 píxeles)",
+        "Misma compatibilidad de tubos que la MU500",
+        "Software de medición y captura incluido",
+        "Menor peso de archivo por fotografía"
+      ],
+      "pros": [
+        "Ahorra entre 30 y 45 euros manteniendo la misma construcción metálica",
+        "Fluidez ligeramente superior en ordenadores antiguos",
+        "Suficiente para proyectar en clase o guardar apuntes digitales"
+      ],
+      "cons": [
+        "Menor margen para recortar o imprimir ampliaciones grandes",
+        "Sigue limitada por el ancho de banda USB 2.0 a resolución máxima"
+      ],
+      "analysis": "La AmScope MU300 comparte chasis, adaptadores y filosofía con la MU500, recortando únicamente la resolución del sensor de 5 MP a 3 MP. En pantallas Full HD (1920x1080) o proyectores de aula, la diferencia de nitidez entre ambas es pequeña porque el monitor ya limita la salida. La MU500 compensa cuando necesitas imprimir láminas, recortar el centro de una célula o hacer mediciones muy finas; si solo quieres documentar prácticas escolares o ver muestras en el portátil gastando menos, la MU300 cumple perfectamente.",
+      "queryES": "AmScope MU300 3MP cámara microscopio",
+      "queryUS": "AmScope MU300 3MP USB microscope camera"
+    },
+    {
+      "name": "Swiftcam SC503 5MP",
+      "badge": "Con Reductor 0.5x",
+      "bestFor": "Quien busca un campo visual más parecido al que ve por el ocular",
+      "category": "Cámara ocular USB 5 MP",
+      "magnificationSpec": "5 MP + lente reductora 0.5x en varios packs",
+      "workingDistanceSpec": "Tubos 23,2 / 30 / 30,5 mm",
+      "priceRange": "115 – 155 € / $120 – $160",
+      "keySpecs": [
+        "Sensor CMOS de 5 MP con buena sensibilidad cromática",
+        "Suele incluir lente reductora 0.5x para no recortar tanto el campo",
+        "Adaptadores de goma/metal para oculares estándar y estéreo",
+        "Software compatible con Windows y macOS"
+      ],
+      "pros": [
+        "La lente reductora 0.5x evita el efecto 'zoom excesivo' en pantalla",
+        "Fácil de instalar en microscopios Swift, AmScope y OMAX",
+        "Incluye portaobjetos de calibración en varios paquetes"
+      ],
+      "cons": [
+        "La óptica adicional del reductor puede introducir un ligero viñeteo si no se centra bien",
+        "Atención al comprar: verifica si la oferta concreta es USB 2.0 o USB 3.0"
+      ],
+      "analysis": "La Swiftcam SC503 es el rival más directo de la AmScope MU500 en Amazon. Su principal atractivo frente a los packs básicos de la MU500 es que suele comercializarse junto a una lente reductora 0.5x. ¿Por qué importa esto? Porque un sensor de 1/2,5\" es más pequeño que la imagen que proyecta el objetivo del microscopio, haciendo que en pantalla veas solo el centro de lo que ves por el ocular. Con el reductor 0.5x recuperas un campo visual amplio y más natural.",
+      "queryES": "Swiftcam SC503 5MP cámara microscopio",
+      "queryUS": "Swiftcam SC503 5MP microscope camera"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-tubos-23-30-305",
+      "heading": "Compatibilidad: tubos de 23,2 mm, 30 mm, 30,5 mm y puerto trinocular",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una cámara ocular, mide el diámetro interior del tubo donde encajas el ocular de tu microscopio. La gran ventaja de la AmScope MU500 es que viene preparada para los tres estándares universales del mercado.",
+        "En microscopios biológicos compuestos el tubo mide 23,2 mm, medida nativa de la lente de la cámara. En estereomicroscopios binoculares de taller o joyería los tubos suelen ser de 30 mm o 30,5 mm, para los que se incluyen dos casquillos adaptadores. Y si tienes un microscopio trinocular con puerto C-Mount, puedes desenroscar el adaptador ocular y roscar directamente el cuerpo de la cámara."
+      ],
+      "bullets": [
+        "23,2 mm directo: microscopios biológicos monocular/binocular estándar.",
+        "30 mm y 30,5 mm con casquillo: estereomicroscopios de lupa binocular.",
+        "Rosca C-Mount (1\" x 32 TPI): cabezales trinoculares dedicados."
+      ]
+    },
+    {
+      "id": "por-que-se-ve-mas-ampliado-en-pantalla",
+      "heading": "Por qué la imagen en pantalla parece más ampliada que por el ocular",
+      "level": 2,
+      "paragraphs": [
+        "Es la sorpresa número uno al estrenar una cámara ocular: miras una muestra con el objetivo 10x por el ocular y ves el insecto entero, pero al conectar la MU500 en el ordenador solo ves la cabeza ocupando toda la pantalla.",
+        "Esto ocurre por el factor de recorte del sensor CMOS (1/2,5\"). Si necesitas encuadrar la misma área amplia que ves con tus ojos, necesitarás añadir una lente reductora 0.5x en el adaptador (algunos kits la traen y otros se venden aparte)."
+      ],
+      "callout": {
+        "label": "Nota sobre la velocidad de vídeo (FPS)",
+        "text": "Al usar USB 2.0, si seleccionas 2592x1944 en la vista previa notarás retardo al mover la platina. Trabaja en modo vista previa a 1280x960 o 1024x768 para enfocar suave y deja los 5 MP completos solo para disparar la foto."
+      }
+    },
+    {
+      "id": "software-medicion-calibracion",
+      "heading": "Software AmScope, calibración micrométrica y compatibilidad Mac/Windows",
+      "level": 2,
+      "paragraphs": [
+        "En Windows, la suite incluida (ToupView / AmScope) es sorprendentemente potente: permite ajustar balance de blancos, exposición manual, añadir escala en micras tras calibrar con una regla micrométrica y realizar apilado de enfoque (focus stacking) básico.",
+        "En macOS y Linux funciona como cámara UVC estándar o mediante la app AmScope Lite, aunque con menos herramientas avanzadas de medición y anotación que la versión de Windows."
+      ]
+    },
+    {
+      "id": "cuando-dar-salto-usb3-o-hdmi",
+      "heading": "¿Cuándo conviene saltar a una cámara USB 3.0 o HDMI?",
+      "level": 3,
+      "paragraphs": [
+        "Si grabas vídeo fluido de microorganismos nadando a 60 fps o haces microsoldadura mirando un monitor sin ordenador de por medio, la MU500 USB 2.0 se queda corta. Para vídeo rápido en PC busca la serie MU503 USB 3.0, y para latencia cero en taller elige una cámara HDMI directa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión de compra: ¿merece la pena la AmScope MU500?",
+    "paragraphs": [
+      "La AmScope MU500 es una solución fiable y bien construida para digitalizar cualquier microscopio óptico existente con una calidad fotográfica real de 5 megapíxeles. Sus adaptadores cubren prácticamente todos los tubos del mercado y su software de Windows aporta herramientas de medición muy útiles para estudio y laboratorio doméstico.",
+      "Solo te recomendamos alternativas en dos casos: elige la Swiftcam SC503 si quieres un pack que incluya lente reductora 0.5x para conservar un campo visual ancho, o baja a la AmScope MU300 si solo proyectas en clase y quieres ahorrar unos euros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la AmScope MU500 para cualquier marca de microscopio?",
+      "answer": "Sí, siempre que tu microscopio tenga tubo de ocular estándar de 23,2 mm, 30 mm o 30,5 mm, o bien un puerto trinocular con rosca C-Mount. Funciona en marcas como AmScope, Swift, OMAX, Bresser, Olympus antiguos o Celestron."
+    },
+    {
+      "question": "¿Necesita alimentación externa aparte del cable USB?",
+      "answer": "No. Toma toda la energía necesaria directamente del puerto USB del ordenador mediante el cable incluido."
+    },
+    {
+      "question": "¿Funciona la AmScope MU500 en Mac?",
+      "answer": "Sí, es compatible con macOS (incluye versión básica de software y también se reconoce en aplicaciones compatibles con UVC), aunque las funciones avanzadas de apilado y medición son más completas en Windows."
+    },
+    {
+      "question": "¿Por qué no incluye portaobjetos de calibración en todos los packs?",
+      "answer": "Depende del vendedor en Amazon: el pack estándar suele traer la cámara, el cable USB y los adaptadores de 30/30,5 mm; si necesitas medir micras con exactitud, conviene añadir una lámina de calibración 0,01 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-anillos-luz-led-accesorios-microscopio",
+    "mejores-kits-muestras-portaobjetos-microscopio",
+    "amscope-led-144b-zk-anillo-led",
+    "lente-barlow-05x-wd165-microscopio"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": 81,
+  "slug": "amscope-se306r-p",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "microscopios-opticos-estereoscopicos",
+  "title": "AmScope SE306R-P: Análisis del Estereomicroscopio 20x-40x",
+  "metaDescription": "Análisis del estereomicroscopio binocular AmScope SE306R-P con iluminación LED superior e inferior, cuerpo metálico y visión 3D nítida para rocas e insectos.",
+  "primaryKeyword": "amscope se306r p",
+  "secondaryKeywords": [
+    "amscope se306r p analisis",
+    "estereomicroscopio amscope 20x 40x",
+    "lupa binocular amscope opiniones",
+    "estereomicroscopio luz dual"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) orientada a comparar y elegir amscope se306r p con modelos reales en Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "AmScope SE306R-P",
+    "Swift S41-20",
+    "National Geographic Estereoscópico 20x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "20x y 40x fijos mediante torreta giratoria (objetivos 2x / 4x + oculares WF10x)",
+    "workingDistanceMm": "57 mm – 75 mm aprox. bajo objetivo",
+    "lensType": "Cabezal binocular inclinado 45° con ajuste interpupilar y dióptrico",
+    "illumination": "Luz halógena/LED incidente superior + transmitida inferior (versión -LED o estándar)",
+    "outputOrMount": "Soporte de brazo delantero (pillar stand) metálico con pinzas y placas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1364,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AmScope SE306R-P es uno de los estereomicroscopios binoculares de iniciación más sólidos de Amazon gracias a su chasis metálico, doble aumento 20x/40x mediante torreta giratoria y visión estereoscópica 3D real sin retardo de pantalla. Es una elección excelente para entomología, mineralogía, botánica y educación, aunque su distancia de trabajo de unos 57–70 mm y el poste fijo limitan su uso en microsoldadura intensiva con pistola de aire caliente.",
+  "comparisonTable": {
+    "caption": "AmScope SE306R-P frente a otros estereomicroscopios binoculares de entrada",
+    "headers": [
+      "Modelo",
+      "Aumentos",
+      "Iluminación",
+      "Tipo de soporte",
+      "Punto fuerte"
+    ],
+    "rows": [
+      [
+        "AmScope SE306R-P",
+        "20x y 40x",
+        "Superior + inferior (dual)",
+        "Poste vertical metálico (P)",
+        "Construcción metálica y gran estabilidad"
+      ],
+      [
+        "Swift S41-20",
+        "20x",
+        "Superior + inferior LED",
+        "Base fija con asa integrada",
+        "Más ligero y con pilas para campo"
+      ],
+      [
+        "National Geographic Estereoscópico 20x",
+        "20x fijo",
+        "Solo superior LED",
+        "Base ligera a pilas",
+        "Precio bajo para niños pequeños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AmScope SE306R-P",
+      "badge": "Binocular 20x/40x",
+      "bestFor": "Coleccionistas de minerales, insectos, monedas, botánica y estudiantes de ciencias",
+      "category": "Estereomicroscopio binocular óptico",
+      "magnificationSpec": "20x y 40x (oculares WF10x incluidos; ampliable a 10x/80x con oculares opcionales)",
+      "workingDistanceSpec": "~57 mm (2-1/4 pulgadas)",
+      "priceRange": "155 – 210 € / $149 – $199",
+      "keySpecs": [
+        "Cabezal binocular a 45° con dos pares de objetivos (2x y 4x) en torreta",
+        "Iluminación dual incidente y transmitida con interruptores separados",
+        "Soporte de poste metálico (P = Pillar Stand) con mayor recorrido vertical",
+        "Incluye disco de vidrio esmerilado y placa reversible blanco/negro"
+      ],
+      "pros": [
+        "Visión tridimensional real con gran profundidad de campo a 20x",
+        "Cuerpo pesado de metal que no vibra ni se mueve al enfocar",
+        "Permite observar tanto objetos opacos (rocas) como translúcidos (hojas, larvas)"
+      ],
+      "cons": [
+        "57 mm de distancia libre quedan justos para soldar placas grandes",
+        "Revisa si la variante concreta trae bombilla halógena (calienta más) o LED"
+      ],
+      "analysis": "La serie SE306 de AmScope lleva años siendo un referente en laboratorios escolares y mesas de coleccionistas. En concreto, la variante SE306R-P (con cabezal inclinado hacia delante y soporte de poste vertical 'P' en lugar de brazo fijo corto) resulta muy práctica porque permite subir o bajar todo el cabezal a lo largo de la barra cromada para acomodar rocas, fósiles o cajas Petri de cierto grosor. A 20x, la imagen estereoscópica tiene una nitidez y sensación de volumen que ningún microscopio digital de pantalla plana iguala. Cambiar a 40x es tan rápido como girar un cuarto de vuelta la torreta negra frontal. Eso sí, ten presente que la versión clásica SE306R-P utiliza iluminación halógena de 10W (muy cálida pero genera calor), mientras que el SE306R-PZ-LED o SE306-LED monta diodos LED fríos: verifica la ficha del vendedor en Amazon antes de pedir.",
+      "queryES": "AmScope SE306R-P microscopio estereoscopico",
+      "queryUS": "AmScope SE306R-P stereo microscope"
+    },
+    {
+      "name": "Swift S41-20",
+      "badge": "Portátil con Batería",
+      "bestFor": "Uso escolar en casa o salidas de campo donde no hay enchufe cerca",
+      "category": "Estereomicroscopio binocular 20x",
+      "magnificationSpec": "20x fijos (objetivos 2x + oculares WF10x)",
+      "workingDistanceSpec": "~70 mm",
+      "priceRange": "115 – 145 € / $109 – $139",
+      "keySpecs": [
+        "Iluminación LED superior e inferior fría y de bajo consumo",
+        "Asa de transporte integrada en el brazo metálico",
+        "Funciona con pilas recargables o adaptador de corriente",
+        "Ajuste interpupilar de 55 a 75 mm para niños y adultos"
+      ],
+      "pros": [
+        "Iluminación LED fresca ideal para insectos vivos y muestras húmedas",
+        "Más ligero y fácil de guardar o transportar"
+      ],
+      "cons": [
+        "Solo ofrece un aumento fijo de 20x (sin torreta de 40x)"
+      ],
+      "analysis": "El Swift S41-20 es la alternativa más directa si buscas un estereomicroscopio binocular de marca reconocida pero quieres gastar algo menos y tener iluminación LED portátil. Su óptica a 20x es muy clara y luminosa para observar sellos, monedas, flores o minerales pequeños, y el hecho de funcionar con pilas permite llevarlo al jardín o al aula sin cables. Su limitación frente al AmScope SE306R-P es carecer del segundo paso a 40x y del soporte de poste alto para especímenes voluminosos.",
+      "queryES": "Swift S41-20 microscopio estereoscopico",
+      "queryUS": "Swift S41-20 stereo microscope"
+    },
+    {
+      "name": "National Geographic Estereoscópico 20x",
+      "badge": "Iniciación Infantil",
+      "bestFor": "Primer contacto ocasional para niños de 7 a 12 años",
+      "category": "Lupa binocular básica 20x",
+      "magnificationSpec": "20x fijos",
+      "workingDistanceSpec": "~70 mm",
+      "priceRange": "55 – 75 € / $59 – $79",
+      "keySpecs": [
+        "Cuerpo compacto ligero con iluminación LED superior",
+        "Funciona con 2 pilas AA sin necesidad de enchufe",
+        "Incluye juego básico de muestras minerales",
+        "Oculares WF10x de goma blanda"
+      ],
+      "pros": [
+        "Muy sencillo de usar para niños pequeños desde el primer minuto",
+        "Precio accesible para regalo educativo"
+      ],
+      "cons": [
+        "Sin luz transmitida inferior ni ajuste dióptrico fino en el ocular",
+        "Mayor presencia de plástico en cremallera y base"
+      ],
+      "analysis": "El modelo de National Geographic (fabricado bajo licencia por Bresser) cumple como juguete científico serio para despertar curiosidad en niños pequeños: les permite ver la textura de una piedra, una moneda o una hoja en 3D sin la frustración de preparar portaobjetos. Sin embargo, si el microscopio lo va a usar un adulto, un estudiante de secundaria o un coleccionista exigente, la diferencia mecánica y óptica frente al AmScope SE306R-P es abismal.",
+      "queryES": "National Geographic microscopio estereoscopico 20x",
+      "queryUS": "National Geographic stereo microscope 20x"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vision-estereo-3d-vs-digital",
+      "heading": "Por qué la visión 3D real del SE306R-P supera a las pantallas en relieve",
+      "level": 2,
+      "paragraphs": [
+        "Un estereomicroscopio como el AmScope SE306R-P no divide la luz de un solo objetivo hacia dos ojos; en su interior aloja dos trenes ópticos independientes ligeramente inclinados entre sí (sistema Greenough). Cada ojo recibe una perspectiva distinta del objeto, y tu cerebro reconstruye una imagen tridimensional auténtica.",
+        "Al examinar un cristal de cuarzo, los estambres de una flor o la fractura de un metal, percibes al instante qué parte está más alta y cuál más profunda, con cero latencia y un rango dinámico muy superior al de cualquier sensor CMOS económico."
+      ]
+    },
+    {
+      "id": "que-significa-r-y-p-en-amscope",
+      "heading": "Descifrando el código SE306R-P: cabezal inclinado y poste vertical",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura de AmScope puede resultar confusa en Amazon. En el código SE306R-P:",
+        "La letra R (Forward-mounted / Reverse) indica cómo está orientado el cabezal binocular respecto a la columna, ofreciendo una postura natural al sentarse frente a la mesa. La letra P señala el soporte tipo Pillar Stand (poste cilíndrico vertical con collarín de bloqueo), que permite elevar el cabezal mucho más alto que el brazo fijo estándar (Arm Stand) para colocar rocas grandes o piezas voluminosas debajo."
+      ],
+      "bullets": [
+        "20x (objetivo 2x): campo visual de ~10 mm, gran profundidad de campo, ideal para disección e insectos.",
+        "40x (objetivo 4x): campo visual de ~5 mm, excelente para micro-minerales, polen o detalles de acuñación.",
+        "Platina dual: usa el disco blanco/negro para objetos opacos y el vidrio esmerilado con luz inferior para muestras translúcidas."
+      ]
+    },
+    {
+      "id": "halogena-vs-led-en-se306",
+      "heading": "Ojo al comprar: versión halógena vs versión LED (-LED)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran el AmScope SE306R-P pensando que trae luz LED fría y se sorprenden al recibir bombillas halógenas de 12V/10W. La luz halógena tiene un índice de reproducción cromática excelente (colores muy naturales en minerales y tejidos), pero calienta la platina tras varios minutos y las bombillas tienen vida limitada.",
+        "Si trabajas con insectos frescos, plantas vivas o niños pequeños, busca explícitamente la variante con LED (como SE306R-PZ-LED o SE306-LED) para evitar quemaduras al tocar la lámpara superior."
+      ],
+      "callout": {
+        "label": "Si tu objetivo es soldar placas",
+        "text": "Aunque el SE306R-P sirve para inspeccionar soldaduras puntuales, sus 57 mm de distancia de trabajo dejan poco espacio para el cautín. Para microsoldadura diaria conviene un estereomicroscopio zoom (7x–45x) con lente Barlow 0.5x."
+      }
+    },
+    {
+      "id": "ampliar-con-camara-usb",
+      "heading": "¿Se puede poner cámara para sacar fotos en el SE306R-P?",
+      "level": 3,
+      "paragraphs": [
+        "Sí. Aunque no es un cabezal trinocular con puerto dedicado, puedes retirar uno de los oculares de 30,5 mm (o usar el adaptador incluido en cámaras oculares AmScope MD/MU) e insertar una cámara USB directamente en el tubo ocular para capturar fotos en PC, sacrificando momentáneamente la visión por ese ojo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión: ¿para quién es el AmScope SE306R-P?",
+    "paragraphs": [
+      "El AmScope SE306R-P es una apuesta segura si buscas tu primer estereomicroscopio óptico de verdad con construcción metálica duradera, dos aumentos bien escalonados (20x y 40x) e iluminación superior e inferior para todo tipo de muestras sólidas o translúcidas.",
+      "Solo te recomendamos mirar otras opciones si tu uso principal es la reparación electrónica con estación de aire caliente (necesitarás más distancia de trabajo con un zoom trinocular) o si buscas algo ultraligero a pilas para excursiones al campo (donde encaja mejor el Swift S41-20)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el AmScope SE306R-P para ver bacterias o células sanguíneas?",
+      "answer": "No. Al llegar hasta 40x (máximo 80x con oculares opcionales 20x), está pensado para objetos macroscópicos en 3D (insectos, rocas, monedas, plantas, PCB), no para microbiología celular que requiere 400x–1000x."
+    },
+    {
+      "question": "¿Puedo usar gafas graduadas mientras miro por el AmScope SE306R-P?",
+      "answer": "Sí, especialmente si no tienes astigmatismo severo puedes incluso quitarte las gafas y compensar con el anillo dióptrico del ocular izquierdo y la cremallera de enfoque."
+    },
+    {
+      "question": "¿Cuál es la distancia máxima de objetos que caben debajo?",
+      "answer": "Gracias al poste vertical (Pillar Stand), puedes deslizar el cabezal hacia arriba y enfocar especímenes de hasta unos 8–10 cm de altura sin problema."
+    },
+    {
+      "question": "¿Qué diámetro tienen los tubos oculares para accesorios?",
+      "answer": "Utiliza el estándar de estereomicroscopios de 30,5 mm de diámetro interior, compatible con oculares WF5x, WF15x o WF20x y cámaras oculares USB."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-microscopios-escolares-estudiantes",
+    "mejores-estereomicroscopios-binoculares",
+    "swift-sw380t",
+    "carson-microbrite-plus-mm-300"
+  ]
+}

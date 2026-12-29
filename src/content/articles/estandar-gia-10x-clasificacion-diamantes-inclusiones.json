@@ -1,0 +1,189 @@
+{
+  "id": 78,
+  "slug": "estandar-gia-10x-clasificacion-diamantes-inclusiones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "lupas-joyero-relojero-coleccionismo",
+  "title": "Estándar GIA 10x: Por Qué los Gemólogos Usan 10 Aumentos",
+  "metaDescription": "Entiende cómo se evalúa la pureza (FL, IF, VVS, VS, SI) de un diamante a 10x y por qué una lupa de 30x no sirve para certificar claridad.",
+  "primaryKeyword": "estandar 10x diamantes lupa joyero",
+  "secondaryKeywords": [
+    "estandar 10x diamantes lupa joyero guia",
+    "estandar 10x diamantes lupa joyero explicacion",
+    "estandar 10x diamantes lupa joyero consejos"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español sobre estandar 10x diamantes lupa joyero con datos ópticos reales, tabla técnica y recomendación contextual.",
+  "amazonBrandsModels": [
+    "BelOMO 10x Triplet",
+    "Bausch & Lomb Hastings Triplet 10x"
+  ],
+  "opticsSpecBadge": {
+    "magnificationRange": "10x exactos (estándar internacional GIA / CIBJO)",
+    "workingDistanceMm": "25 mm (distancia focal estándar de un triplete 10x)",
+    "lensType": "Triplete acromático y aplanático de 3 lentes cementadas",
+    "illumination": "Luz neutra equilibrada sin reflejos parásitos",
+    "outputOrMount": "Lupa plegable de bolsillo con cuerpo negro mate antirreflejos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 965,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El estándar internacional del GIA (Gemological Institute of America) fija exactamente 10 aumentos con lente triplete corregida como referencia única para graduar la pureza de un diamante (de FL/IF hasta I3). Si usas una lupa de 20x o 30x, verás inclusiones microscópicas que no cuentan en la escala oficial, y además perderás campo visual y profundidad de campo, haciendo mucho más difícil inspeccionar la piedra completa.",
+  "comparisonTable": {
+    "caption": "Relación entre aumento de la lupa y evaluación gemológica bajo estándar GIA",
+    "headers": [
+      "Aumento de lupa",
+      "Distancia focal aprox.",
+      "Campo visual típico",
+      "Validez para graduar pureza",
+      "Uso real en joyería"
+    ],
+    "rows": [
+      [
+        "10x Triplete",
+        "25 mm",
+        "18 – 21 mm",
+        "Estándar oficial (GIA / IGI / HRD)",
+        "Clasificación de claridad y talla"
+      ],
+      [
+        "20x",
+        "12,5 mm",
+        "10 – 12 mm",
+        "No válido (exagera inclusiones VVS)",
+        "Revisión puntual de micrograbados láser"
+      ],
+      [
+        "30x / 40x económica",
+        "6 – 8 mm",
+        "5 – 8 mm",
+        "No válido y óptica distorsionada",
+        "Uso limitado por poca profundidad de campo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BelOMO 10x Triplet",
+      "badge": "Referencia 21 mm",
+      "bestFor": "Gemólogos, tasadores y coleccionistas que buscan gran campo visual sin distorsión",
+      "category": "Lupa triplete 10x de 21 mm",
+      "magnificationSpec": "10x reales (corregida acromática y aplanática)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "38 – 55 € / $39 – $55",
+      "keySpecs": [
+        "Lente triplete de 21 mm de diámetro con vidrio óptico de alta transmisión",
+        "Revestimiento antirreflejos y carcasa interior negra mate",
+        "Cuerpo metálico plegable resistente"
+      ],
+      "pros": [
+        "Campo visual amplio de 21 mm muy cómodo para diamantes engastados",
+        "Ausencia casi total de aberración cromática en los bordes"
+      ],
+      "cons": [
+        "Algo más voluminosa que las lupas Hastings de 14–16 mm"
+      ],
+      "analysis": "La BelOMO 10x Triplet es una de las favoritas entre gemólogos y numismáticos porque combina una corrección óptica limpia hasta el borde con una lente generosa de 21 mm, facilitando iluminar la piedra mientras miras a 10x.",
+      "queryES": "BelOMO 10x Triplet lupa",
+      "queryUS": "BelOMO 10x Triplet loupe"
+    },
+    {
+      "name": "Bausch & Lomb Hastings Triplet 10x",
+      "badge": "Clásico Profesional",
+      "bestFor": "Tasadores y joyeros que priorizan precisión óptica compacta",
+      "category": "Lupa triplete Hastings 10x",
+      "magnificationSpec": "10x reales (fórmula Hastings de tres elementos)",
+      "workingDistanceSpec": "~25 mm",
+      "priceRange": "50 – 75 € / $52 – $75",
+      "keySpecs": [
+        "Tres lentes cementadas que corrigen color y curvatura de campo",
+        "Lente compacta de 15,8 mm con gran nitidez central",
+        "Fabricación robusta de bolsillo"
+      ],
+      "pros": [
+        "Nitidez de referencia en el centro del campo visual",
+        "Tamaño compacto ideal para llevar siempre en el bolsillo"
+      ],
+      "cons": [
+        "Diámetro menor que la BelOMO; exige acercar más el ojo"
+      ],
+      "analysis": "El diseño Hastings de Bausch & Lomb es el estándar histórico de la gemología estadounidense. Su lente más pequeña obliga a mantener una técnica de sujeción precisa junto al ojo, recompensando con una lectura cristalina de plumas, cristales y nubes internas.",
+      "queryES": "Bausch Lomb Hastings Triplet 10x",
+      "queryUS": "Bausch & Lomb Hastings Triplet 10x"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-escala-gia-10x",
+      "heading": "Qué significa realmente que un diamante sea FL, VVS o SI a 10x",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un certificado del GIA indica que una piedra es Flawless (FL) o Internally Flawless (IF), no afirma que el diamante sea atómicamente perfecto bajo un microscopio electrónico. Significa que un graduador entrenado, observando la gema bajo iluminación normalizada con una lupa triplete corregida de 10 aumentos, no detecta inclusiones internas.",
+        "Toda la escala de pureza —desde IF, pasando por VVS1/VVS2 (inclusiones muy, muy difíciles de ver a 10x), VS1/VS2 (difíciles), SI1/SI2 (fáciles a 10x) hasta I1–I3 (visibles a simple vista)— está calibrada exclusivamente para 10x. Cambiar el aumento rompe la escala de comparación."
+      ],
+      "bullets": [
+        "FL / IF: sin inclusiones visibles a 10x bajo luz estándar.",
+        "VVS1 / VVS2: inclusiones diminutas que cuesta localizar incluso a 10x.",
+        "VS1 / VS2: inclusiones menores visibles con algo de práctica a 10x.",
+        "SI1 / SI2: inclusiones evidentes de inmediato al mirar con lupa 10x."
+      ]
+    },
+    {
+      "id": "por-que-30x-no-es-mejor",
+      "heading": "Por qué una lupa de 30x o 40x empeora tu criterio",
+      "level": 2,
+      "paragraphs": [
+        "Es intuitivo pensar que si 10x es bueno, 30x te dará el triple de información. En gemología ocurre justo lo contrario. Al subir a 30x, la profundidad de campo se desploma a fracciones de milímetro: enfocas la tabla superior del diamante y el pabellón inferior queda completamente borroso.",
+        "Además, casi todas las lupas baratas de 30x y 40x vendidas en línea usan lentes simples o dobletes sin corrección acromática, generando halos azules y amarillos alrededor de las facetas que pueden confundirse con inclusiones o dispersión del propio diamante."
+      ],
+      "callout": {
+        "label": "Cuándo sí se usa más aumento",
+        "text": "En laboratorio se emplean microscopios binoculares de 10x a 45x para localizar y dibujar el mapa de inclusiones con comodidad, pero la decisión final de si una marca afecta al grado de pureza se verifica siempre bajando a 10x."
+      }
+    },
+    {
+      "id": "triplete-vs-lente-simple",
+      "heading": "Qué debe tener una lupa 10x apta para gemología",
+      "level": 2,
+      "paragraphs": [
+        "No basta con que el metal diga \"10x\". Para cumplir el criterio profesional necesitas una lupa triplete (tres cristales pegados entre sí) que sea a la vez acromática (elimina bordes de color) y aplanática (mantiene las líneas rectas en los bordes sin efecto ojo de pez).",
+        "También es fundamental que el aro que rodea la lente sea negro mate y no cromado brillante. Un bisel plateado refleja luz blanca directamente sobre la corona del diamante, dificultando distinguir entre un reflejo superficial y una inclusión real."
+      ]
+    },
+    {
+      "id": "tecnica-sujecion-correcta",
+      "heading": "Cómo sujetar la lupa 10x y la piedra sin cansar la vista",
+      "level": 3,
+      "paragraphs": [
+        "Acerca la lupa todo lo posible a tu ojo (apoyando el dedo pulgar o el borde de la carcasa suavemente en el pómulo) y mueve la mano que sostiene las pinzas o el diamante hasta los 25 mm de distancia donde la imagen hace foco. Mantén ambos ojos abiertos para evitar tensión ocular y usa una lámpara de luz neutra de unos 5000K–5500K."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo leer el número láser del certificado GIA en el filetín con una lupa 10x?",
+      "answer": "Con práctica y muy buena luz lateral se llega a intuir la presencia del grabado, pero leer todos los dígitos con claridad suele requerir 20x o un microscopio gemológico."
+    },
+    {
+      "question": "¿Las lupas 10x con luz LED integrada sirven para graduar diamantes?",
+      "answer": "Sirven para inspecciones rápidas, pero los LEDs frontales muy cerca de la lente suelen crear reflejos directos molestos sobre las facetas y pueden alterar ligeramente la percepción de color si no son de alto CRI."
+    },
+    {
+      "question": "¿Cómo sé si mi lupa dice 10x pero en realidad tiene menos aumento?",
+      "answer": "Coloca la lupa sobre una regla milimetrada: una lupa 10x auténtica tiene una distancia focal de unos 25 mm (2,5 cm). Si enfoca a 5 cm, en realidad es de 5x."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lupas-joyero-gemologia",
+    "mejores-lupas-numismatica-monedas",
+    "belomo-10x-triplet",
+    "bausch-lomb-hastings-triplet-10x"
+  ]
+}
