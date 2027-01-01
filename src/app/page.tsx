@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelOpticsScrollFilm from "@/components/home/RavelOpticsScrollFilm";
 import RavelOpticsShowcaseSection from "@/components/home/RavelOpticsShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import OpticalMagnifierSelector from "@/components/OpticalMagnifierSelector";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Optical Magnifier Selector + Diopters Converter */}
       <OpticalMagnifierSelector publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon ES Flagship Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

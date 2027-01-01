@@ -80,6 +80,7 @@ export default function ClientEffects() {
       if (!target || typeof target.closest !== "function") return;
       const anchor = target.closest<HTMLAnchorElement>("a[href]");
       if (!anchor || !anchor.href) return;
+      if (anchor.dataset.chatTracked === "1") return;
 
       let parsed: URL;
       try {

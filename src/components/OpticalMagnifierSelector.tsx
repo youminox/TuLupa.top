@@ -4,6 +4,16 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import AmazonButton from "@/components/AmazonButton";
 import {
+  detectUserAmazonRegion,
+  REGION_EVENT,
+  type AmazonRegion,
+} from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  resolveLiveProductMatch,
+  type AmazonBundleResult,
+} from "@/lib/amazon-creators-client";
+import {
   OPTICAL_TASKS,
   SELECTOR_PRODUCTS,
   type BudgetTierId,
@@ -45,8 +55,20 @@ export default function OpticalMagnifierSelector({
 
   // Quick Diopters <-> Magnification <-> Focal Length Converter
   const [diopters, setDiopters] = useState<number>(5);
+  const [region, setRegion] = useState<AmazonRegion>("ES");
+  const [liveBundle, setLiveBundle] = useState<AmazonBundleResult | null>(null);
 
   const publishedSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (e: Event) => {
+      const custom = e as CustomEvent<AmazonRegion>;
+      if (custom.detail === "ES" || custom.detail === "US") setRegion(custom.detail);
+    };
+    window.addEventListener(REGION_EVENT, onRegion);
+    return () => window.removeEventListener(REGION_EVENT, onRegion);
+  }, []);
 
   useEffect(() => {
     const onPreset = (e: Event) => {
@@ -97,6 +119,19 @@ export default function OpticalMagnifierSelector({
       .slice(0, 3)
       .map((x) => x.prod);
   }, [taskId, wd, format, budget]);
+
+  useEffect(() => {
+    if (region !== "ES" || recommendations.length === 0) return;
+    let cancelled = false;
+    void fetchAmazonBundle({
+      searchQueries: recommendations.map((r) => r.queryES),
+    }).then((res) => {
+      if (!cancelled) setLiveBundle(res);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region, recommendations]);
 
   // Optical math for converter
   const magCommercial = (diopters / 4 + 1).toFixed(2);
@@ -367,31 +402,65 @@ export default function OpticalMagnifierSelector({
 
               {recommendations.map((rec, idx) => {
                 const hasLiveGuide = rec.articleSlug && publishedSet.has(rec.articleSlug);
+                const liveMatch =
+                  region === "ES"
+                    ? resolveLiveProductMatch({ queryES: rec.queryES }, liveBundle).liveItem
+                    : null;
+                const showLivePrice = Boolean(
+                  region === "ES" && liveMatch?.price_display && !liveMatch.is_out_of_stock
+                );
+                const liveImg =
+                  region === "ES"
+                    ? liveMatch?.image_medium_url || liveMatch?.image_large_url || null
+                    : null;
+
                 return (
                   <div
                     key={rec.name}
                     className="rounded-3xl border border-white/12 bg-[#1a1514] p-5 transition-colors hover:border-[#c8101a]/60"
                   >
                     <div className="flex flex-wrap items-start justify-between gap-3">
-                      <div>
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="rounded-full bg-[#c8101a] px-2.5 py-0.5 font-mono text-[10px] font-bold text-white">
-                            OPCIÓN #{idx + 1}
-                          </span>
-                          <span className="rounded-full bg-white/10 px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#ece0d8]">
-                            {rec.equipmentType}
-                          </span>
-                          <span className="font-mono text-xs font-bold text-[#ff9da2]">
-                            {rec.priceLabel}
-                          </span>
+                      <div className="flex items-start gap-3">
+                        {liveImg && (
+                          <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-white p-1.5">
+                            <img
+                              src={liveImg}
+                              alt={rec.name}
+                              loading="lazy"
+                              className="max-h-11 max-w-11 object-contain"
+                            />
+                          </div>
+                        )}
+                        <div>
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="rounded-full bg-[#c8101a] px-2.5 py-0.5 font-mono text-[10px] font-bold text-white">
+                              OPCIÓN #{idx + 1}
+                            </span>
+                            <span className="rounded-full bg-white/10 px-2.5 py-0.5 font-mono text-[10px] font-bold text-[#ece0d8]">
+                              {rec.equipmentType}
+                            </span>
+                            {showLivePrice && liveMatch && (
+                              <span className="rounded-full bg-emerald-500/20 px-2.5 py-0.5 font-mono text-xs font-black text-emerald-300">
+                                {liveMatch.price_display}
+                                {liveMatch.in_stock ? " · ✓ En stock" : ""}
+                              </span>
+                            )}
+                            {region === "ES" && liveMatch?.is_out_of_stock && (
+                              <span className="rounded-full bg-amber-500/20 px-2.5 py-0.5 font-mono text-[10px] font-bold text-amber-200">
+                                Sin stock en Amazon.es
+                              </span>
+                            )}
+                          </div>
+                          <h4 className="mt-2 text-lg font-black text-white sm:text-xl">
+                            {rec.name}
+                          </h4>
                         </div>
-                        <h4 className="mt-2 text-lg font-black text-white sm:text-xl">
-                          {rec.name}
-                        </h4>
                       </div>
                       <AmazonButton
                         queryES={rec.queryES}
                         queryUS={rec.queryUS}
+                        asinES={liveMatch?.asin}
+                        directUrlES={region === "ES" ? liveMatch?.detail_page_url : null}
                         compact
                         label="Ver en Amazon"
                       />
