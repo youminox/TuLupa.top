@@ -8,7 +8,7 @@
   --red-hover: #a90c15;
   --cobalt: #0a2a9c;
   --ochre: #7a4a00;
-  --pad: clamp(20px, 2.8vw, 48px);
+  --pad: clamp(16px, 4.2vw, 48px);
 }
 
 @layer base {
@@ -41,11 +41,13 @@
   }
 }
 
+@layer components {
 .wrap {
   width: 100%;
   max-width: 1280px;
   margin-inline: auto;
   padding-inline: var(--pad);
+}
 }
 
 .font-mono {
@@ -53,13 +55,16 @@
 }
 
 /* Ravel Typography & Controls */
+@layer components {
 .ravel-h {
   font-weight: 900;
   letter-spacing: -0.055em;
   line-height: 0.88;
   color: var(--ink);
 }
+}
 
+@layer components {
 .btn {
   display: inline-flex;
   align-items: center;
@@ -77,12 +82,16 @@
   text-decoration: none;
   cursor: pointer;
 }
+}
 
+@layer components {
 .btn:hover {
   transform: scale(1.04);
   background-color: var(--red-hover);
 }
+}
 
+@layer components {
 .more {
   display: inline-block;
   padding: 10px 0 4px;
@@ -94,10 +103,13 @@
   transition: color 0.25s ease, border-color 0.25s ease;
   text-decoration: none;
 }
+}
 
+@layer components {
 .more:hover {
   color: var(--red);
   border-color: var(--red);
+}
 }
 
 /* Ravel Film Stage & Overlays */
@@ -282,6 +294,7 @@ section#equipos .row-copy p {
   .ravel-say-s3 {
     left: 50% !important;
     top: 54% !important;
+    transform: translateX(-50%);
     font-size: 52px !important;
   }
 
