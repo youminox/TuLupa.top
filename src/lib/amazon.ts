@@ -3,7 +3,7 @@ export const AMAZON_TAG_ES = "charlielingan-21";
 
 export type AmazonRegion = "ES" | "US";
 
-export const REGION_STORAGE_KEY = "tulupa_amazon_region";
+export const REGION_STORAGE_KEY = "tulupa_amazon_region_v2";
 export const REGION_EVENT = "tulupa-region-change";
 
 export function detectUserAmazonRegion(): AmazonRegion {
@@ -14,23 +14,7 @@ export function detectUserAmazonRegion(): AmazonRegion {
   } catch {
     // ignore storage errors
   }
-
-  try {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      tz.startsWith("Europe/") ||
-      lang === "es-es"
-    ) {
-      return "ES";
-    }
-    return "US";
-  } catch {
-    return "ES";
-  }
+  return "ES";
 }
 
 export function setUserAmazonRegion(region: AmazonRegion): void {
